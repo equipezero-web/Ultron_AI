@@ -4,10 +4,118 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-11-28T16:55:50.121Z",
-  "oldestEventAt": "2026-11-27T17:40:00.000Z",
-  "windowStartAt": "2026-11-27T16:55:50.121Z",
+  "updatedAt": "2026-11-28T22:40:11.388Z",
+  "oldestEventAt": "2026-11-27T22:47:00.000Z",
+  "windowStartAt": "2026-11-27T22:40:11.388Z",
   "events": [
+    {
+      "id": "event-c0e66cc",
+      "category": "brasil",
+      "title": "Pela 1ª vez na história, Brasil é o país com mais títulos da Libertadores",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQclA0ZUZGeWNBTWl0Yy16eE9kNTQ1U19LLW9MNmdRRjQtaWtFRkhtNmMxcTFmWVUwTERHQTR1WmZzak1nakJPbEs5NDUxOWxjOWdLZ3J5ZkxxUGtTQkt5MHVXMnNUc1RFc3BKVXVKSVN6LXBZLTBnaG8xQVdYckk2bmRnUnJDanJkNGVGa3ZHRm1vSHN3Nk1GOUducEV4aGRFMEFybWRKM2haQnBW",
+      "description": "Pela 1ª vez na história, Brasil é o país com mais títulos da Libertadores &nbsp;&nbsp; Metrópoles",
+      "imageUrl": null,
+      "source": "Metrópoles",
+      "publishedAt": "2026-11-28T22:13:00.000Z",
+      "firstSeenAt": "2026-11-28T22:40:11.388Z",
+      "lastSeenAt": "2026-11-28T22:40:11.388Z"
+    },
+    {
+      "id": "event-bb7af9ce",
+      "category": "brasil",
+      "title": "Conmebol homenageia Chapecoense na final da Libertadores",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNV0VxUzdtYXpFNFFNeHNHcUxETFZ6aVJqc3ZFZV9zOVc4cm5qOWhjNVRNY1FMVlZldTJZckJYZnh2YTlwVzZGYi1GZWFXT2t4RllMa1ZpUDY1QldVbnNuSGEtWi0tUUJscjdSb2FSQUpabDNXMFBwTUtvVEg1MThYVmZDQ2ZDWnY3ZDVMbnZ5c3ZTNDUya2U5eVFkRTBlYjF6LWlrMURYTVBCUFhOX0pCb2NfdkJWeXdzd1pCY3hGb3JCOEc3Z0FJZ0dDSnNVYi1CWjNxY3B3NDlkM2FpS2RUQkF6cw",
+      "description": "Conmebol homenageia Chapecoense na final da Libertadores &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-11-28T21:09:10.000Z",
+      "firstSeenAt": "2026-11-28T22:40:11.388Z",
+      "lastSeenAt": "2026-11-28T22:40:11.388Z"
+    },
+    {
+      "id": "event-d7171b91",
+      "category": "mundo",
+      "title": "Milhares de pessoas vão às ruas na Geórgia em marcha pró-europeia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdS1HTUxONjlLc25wUWFEam4wSU4tQi01eEJCVkQ3RXZxbFllX3ZiZHZ1U1RQLUtpczhVXzZfZjFpcTJTaE1ZdHN1OFNxY0dadVQzUjI0dnJ3aFIyMk55Umw4OWtJSXJTbVpqQVI1aUo2Y3hEUWMwaE9LUkVUWVN3SFkwVTlTdHJOZDZ5cEgwSVJQeVJIMFVPRlRPSG9HTEk5NjVxZURQUTJlZFBVWk9mT3VZYThKRE9VejU4b05n0gHMAUFVX3lxTE1kd25QYS10UV8zOXdOZkpKb0JHQnVHU1RqT25mTElJVWpMd1VzZDBnRWp4cnVvSFRmLWx5bXJkTE5LaFEwLVlBYW8zQlp2NGphRUNyZXMweGJWeVphNElrd3FkZ3NwZk5PSG00eHNicHRDZW1kWDJyTzYtNHA0UW1nY1NZUzEwamo5UFNXbUpKajVtMUFzSFdnWnZMLWZiRU5LOEFEZm45dlpBdkJrTW5jWHdtdk01RHRpREtzRWJJbTdzZnRhLXpoenAyVg",
+      "description": "Milhares de pessoas vão às ruas na Geórgia em marcha pró-europeia &nbsp;&nbsp; O GLOBO",
+      "imageUrl": null,
+      "source": "O GLOBO",
+      "publishedAt": "2026-11-28T20:38:24.000Z",
+      "firstSeenAt": "2026-11-28T22:40:11.388Z",
+      "lastSeenAt": "2026-11-28T22:40:11.388Z"
+    },
+    {
+      "id": "event-870075b",
+      "category": "santa-catarina",
+      "title": "Domingo terá sol e calor, mas semana começa com aumento do risco de temporais em SC",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaVJ4MjhrT0d2Vkplb1VmeWdYWnQzczVkRXd3UW1MUXpsNzltU0FWdFpZTDlLNUc2bENSX3FEcklrQmk2QnA0aG1lTE91TkZDVVcwZzQ1RUgxWHdodUxxbzdSWmtuUVg4X0tKTzAyVDlhektqOGN5cXBrc3dZTXdTdzZRTDhnTDE2b1Jla1BmUUE2V1Jka3NsZnNpZC16NGlIODZwVmU0djdVbXpoaFVhTXNKNm5XNWRnWF9uYTNUMzVvYXdwNDMyWg",
+      "description": "Domingo terá sol e calor, mas semana começa com aumento do risco de temporais em SC &nbsp;&nbsp; PortalRBV",
+      "imageUrl": null,
+      "source": "PortalRBV",
+      "publishedAt": "2026-11-28T20:37:13.000Z",
+      "firstSeenAt": "2026-11-28T22:40:11.388Z",
+      "lastSeenAt": "2026-11-28T22:40:11.388Z"
+    },
+    {
+      "id": "event-219196d0",
+      "category": "mundo",
+      "title": "Espanha vai às urnas em eleição legislativa que pode fortalecer a guinada à direita na Europa",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPbUNYUGU2eWpUSVRRM1FYZ2V5NFVsVkJwZzZqVUFtdE4wUVF2Zms4a1UzXzVWZ1NYNHVpS1AtRmhpQ2RBcXpNV0w0YTRsNUVScDR0c0RYQS0tazFyOHI0MldfeVU0NTRLbkRlVnh6c1Ryd2JXZk1MLTh0eERZeWFKWFp0eE5WcGUtRFJkbjlvcURHX29rTXp4OXo5VmgzTUpQb3RwbWJQa3M2RzJRVG85Yk1wYXdWa0pCbjMyRXU3OEZ6eU1yQnlrQmkyWEFZWVVmalUtLU15aHY2elp1SkFCMGtUNHJTYkk4QmtaUFI0bWFMaW1ldU1OamlWWXdnVUJfcTBqSk1maU9oQkljNlJnaENhQ0g",
+      "description": "Espanha vai às urnas em eleição legislativa que pode fortalecer a guinada à direita na Europa &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-11-28T20:21:00.000Z",
+      "firstSeenAt": "2026-11-28T22:40:11.388Z",
+      "lastSeenAt": "2026-11-28T22:40:11.388Z"
+    },
+    {
+      "id": "event-60814c17",
+      "category": "mundo",
+      "title": "Terremoto de magnitude 5 atinge a Califórnia; ameaça de tsunami é descartada",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQV0dTZVpxdkU2ekNUN2ozRlRGRTZQRXhNXzlJNWRRVUp6TF9zRTFRX3JfbFhiWVgtMUdiOHVUSm45eURaYlR0dlVrU0lZTjNOZUowbXp0cVJzX2lRUEhoaXVNLXRLaGlHUGs0a21GeTJiMnBpdUw3bW1iWlJjSmYyOGFoY3JwZ1JnX1hlRUpVZzI2QnlVVjhtWU1aWmp5OHpPOXVTeHJWSFdzTWtDR1BKSVJUbnVmVEpDN001OU1scFREa2JGRDRDM1I2SUJ5UUFSRnp0eXZMSFNBbVgzT0o0V0paOEIwYU1BV1F2VXUwOVZtY1U",
+      "description": "Terremoto de magnitude 5 atinge a Califórnia; ameaça de tsunami é descartada &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-11-28T19:58:00.000Z",
+      "firstSeenAt": "2026-11-28T22:40:11.388Z",
+      "lastSeenAt": "2026-11-28T22:40:11.388Z"
+    },
+    {
+      "id": "event-244d7913",
+      "category": "brasil",
+      "title": "Brasil de 70 é eleito o maior time da história, e Santos aparece no Top10",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOelF5cXdSbV9PckoxUnhTenVBUkk4UFR0RkJxanJTbzBCaDVkMTVhdHVOZDZhX3FsemZ5U0xLTXdHcTdldkZFRUdmdU5UblZpaEhZSFFRNFhvUWVyS3MyZWV4bUI5ZGc5T0lFSjlFMDVDTjFON1VMMzROY21fVzV6OUNKbXhVSmRheXJ0VG5yT0M1dWJ1dzNOU09KaGNMNEJQMFBXak55UzhwajB2UGlKSExyWVZLQVNiZXppVUhzWlg3M0YzQTN6d1FrcGJiY1pJdHhrZEJEWkd3ZGJlajZvVEZGRE90SGRWcXZZc3cwbWx2aU1UeTFaMnJYdWl1RFRrRG9vRA",
+      "description": "Brasil de 70 é eleito o maior time da história, e Santos aparece no Top10 &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-11-28T19:26:00.000Z",
+      "firstSeenAt": "2026-11-28T22:40:11.388Z",
+      "lastSeenAt": "2026-11-28T22:40:11.388Z"
+    },
+    {
+      "id": "event-ca32e3b4",
+      "category": "brasil",
+      "title": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
+      "description": "A organização humanitária Médicos Sem Fronteiras (MSF) manifestou indignação após um ataque com drone israelense ter matado dois de seus funcionários que trabalhavam como guardas do lado de fora de uma clínica médica em Gaza. \"Nossas instalações estavam claramente identificadas com os logotipos da MSF, e sua localização havia sido comunicada e era de conhecimento das Forças Armadas israelenses\", afirmou a organização. \"Exigimos que os responsáveis prestem contas.\" Notícias relacionadas: Exército israelense mata dois trabalhadores dos Médicos Sem Fronteiras. As Forças Armadas de Israel confirmaram o ataque dessa sexta-feira (27), mas afirmaram que os dois funcionários da MSF eram \"terroristas se passando por trabalhadores humanitários\". Não foram apresentadas provas para sustentar essa alegação. As Forças Armadas israelenses identificaram os dois como Ahmed Sufyan Muhammad Ali Abu Hasira e Moaz Yousef Alitsbach, membros do grupo islâmico palestino Hamas, afirmando que o último era comandante de uma célula de artilharia. O ataque eleva para 17 o número total de funcionários da MSF mort",
+      "imageUrl": "https://imagens.ebc.com.br/wrDBock-dmmLwogTiGTnCDrcfIU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/2026-11-28t102629z_1279784742_rc2xwoadobdn_rtrmadp_3_israel-palestinians-gaza.jpg?itok=aBIy86g0",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-11-28T19:02:00.000Z",
+      "firstSeenAt": "2026-11-28T22:40:11.388Z",
+      "lastSeenAt": "2026-11-28T22:40:11.388Z"
+    },
+    {
+      "id": "event-bd47aac8",
+      "category": "santa-catarina",
+      "title": "Defesa Civil alerta para chuvas intensas em Santa Catarina neste fim de semana",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjNneHVVU3lPM01hVm5hcm0yUkxqYkU4TGNWZEk5aFpwc3RjQ3FlZXB2V0R3LVo2VDVYc2RQcFA5M1F1VXYxblMtam1RQmk0MndLcGUtVHBJWHFJWXVyVDN1QWNmaTVPSUV0My1EMkY0cWMzSlVnWnNhOWh5cXNseG1LWWxSVmVRVFVpbEJNUlBsSVlMcUptMjZRQ1BCNlNvZ0E0U0I4aHdqal9xZi1venVPOFB3Z9IBvgFBVV95cUxNbDR2VGhLUDZGdGp3WnI3WjEwQTg1dTQ2cU9jTWVNMklPTFhINnMzVXBDbTc5anA4SUpoNGIwVVpLQThIclNMak5Cd3JjY2pac25tbGZSVDFVdEhCemhQbXlkc3hmYUh2RWNMd2MxZ3dlWURib1FSajVDclpDQmlMOU5feXhhNllMa1BYMWJnbnBHdE0zbHdPVWRDRFpoSVZQUVRsX1BNR0ZxNm9sY3lvRXFUbXh2RmVocnlPbG13",
+      "description": "Defesa Civil alerta para chuvas intensas em Santa Catarina neste fim de semana &nbsp;&nbsp; MAUÁ AGORA!",
+      "imageUrl": null,
+      "source": "MAUÁ AGORA!",
+      "publishedAt": "2026-11-28T17:06:32.000Z",
+      "firstSeenAt": "2026-11-28T22:40:11.388Z",
+      "lastSeenAt": "2026-11-28T22:40:11.388Z"
+    },
     {
       "id": "event-cafd2a6",
       "category": "brasil",
@@ -57,6 +165,18 @@
       "lastSeenAt": "2026-11-28T16:55:50.121Z"
     },
     {
+      "id": "event-3d5a5fd2",
+      "category": "clima",
+      "title": "Super El Niño: fenômeno deve atingir pico em dezembro de 2026 e afetar chuvas no Brasil - TNOnline",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeHh0M01jeGQ4dEpudXhqbWNPYXZ0bFBodlhnSHR3R0hDbkszUXpvcW5OdUExWDRXMHp0V21LVllCakJYWWNldzlldFpOVzFtdjdtc2ZWYWhMMnJ3a3VReXZ6RlBPTUlENWtNbDZMQld3cEp4eW5VaXFWcHpCTGdaMDN5RUZKbzZSSEh4Zkd1MC1lYjNyOG1yWGFWU0lBVVdCa0ZEZlNXTXdpLW1lSDRnZjd4QXFiQVFsUXJlSFo3aHRsVTJWN3I2NUo5dEVGQWxSUHNmbFhVSzVudzUxZ0530gHfAUFVX3lxTE94eHQzTWN4ZDh0Sm51eGptY09hdnRsUGh2WGdIdHdHSENuSzNRem9xbk51QTFYNFcwenRXbUtWWUJqQlhZY2V3OWV0Wk5XMW12N21zZlZhaEwycndrdVF5dnpGUE9NSUQ1a01sNkxCV3dwSnh5blVpcVZwekJMZ1owM3lFRkpvNlJISHhmR3UwLWViM3I4bXJYYVZTSUFVV0JrRkRmU1dNd2ktbWVINGdmN3hBcWJBUWxRcmVIWjdodGxVMlY3cjY1Sjl0RUZBbFJQc2ZsWFVLNW53NTFnTnc",
+      "description": "Super El Niño: fenômeno deve atingir pico em dezembro de 2026 e afetar chuvas no Brasil - TNOnline &nbsp;&nbsp; TNOnline",
+      "imageUrl": null,
+      "source": "TNOnline",
+      "publishedAt": "2026-11-28T15:53:12.000Z",
+      "firstSeenAt": "2026-11-28T22:40:11.388Z",
+      "lastSeenAt": "2026-11-28T22:40:11.388Z"
+    },
+    {
       "id": "event-abb28a1f",
       "category": "brasil",
       "title": "STF marca para 11 de dezembro análise de súmula sobre pautas-bomba",
@@ -91,6 +211,18 @@
       "publishedAt": "2026-11-28T15:03:00.000Z",
       "firstSeenAt": "2026-11-28T16:55:50.121Z",
       "lastSeenAt": "2026-11-28T16:55:50.121Z"
+    },
+    {
+      "id": "event-ce51c8b5",
+      "category": "santa-catarina",
+      "title": "Chuva deve marcar o fim de semana em Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcU91VkFsdmk3TG5NMGVXSXpSWHpaSkphU29OUzdId1FQN1dSd1lucXhPMHU4cVpBbVF1WmJ4Q0FuNEZIMG5RZlkxMDExemtUS0ZRWnpsd2Y5NnhXbV9oT01WR2p5UHR0MDFrczRGQ0dlMWIzdXo0bU1lWThacVRBRGRwYUk3R1ZPQ0xNdk5BSzVYQQ",
+      "description": "Chuva deve marcar o fim de semana em Santa Catarina &nbsp;&nbsp; Jornal de Pomerode",
+      "imageUrl": null,
+      "source": "Jornal de Pomerode",
+      "publishedAt": "2026-11-28T14:46:37.000Z",
+      "firstSeenAt": "2026-11-28T22:40:11.388Z",
+      "lastSeenAt": "2026-11-28T22:40:11.388Z"
     },
     {
       "id": "event-3007f261",
@@ -138,7 +270,19 @@
       "source": "Mix Vale",
       "publishedAt": "2026-11-28T10:00:37.000Z",
       "firstSeenAt": "2026-11-28T16:55:50.121Z",
-      "lastSeenAt": "2026-11-28T16:55:50.121Z"
+      "lastSeenAt": "2026-11-28T22:40:11.388Z"
+    },
+    {
+      "id": "event-c60c224a",
+      "category": "clima",
+      "title": "El Niño deve 'fritar' o Brasil em dezembro e mudar padrão de chuvas; veja a primeira previsão para o Natal de 2026",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSlNNLWxwZ1ZrLTFZdEwxTGZOYnlsZjFnMGw5OHFic0drNGdVN2phbmJOdEpGYzNtYnUtR0UwSklXYW9Ib1JKOUZVRURxREhVX3RRdjVSVGs2VTQyUzRHelM1QkQyMWY0ZldGYnRBMkVJZC1tZzFCdXdRREFOX21Ba3RVWQ",
+      "description": "El Niño deve 'fritar' o Brasil em dezembro e mudar padrão de chuvas; veja a primeira previsão para o Natal de 2026 &nbsp;&nbsp; ND Mais",
+      "imageUrl": null,
+      "source": "ND Mais",
+      "publishedAt": "2026-11-28T10:00:03.000Z",
+      "firstSeenAt": "2026-11-28T22:40:11.388Z",
+      "lastSeenAt": "2026-11-28T22:40:11.388Z"
     },
     {
       "id": "event-22faaf78",
@@ -223,138 +367,6 @@
       "publishedAt": "2026-11-27T22:47:00.000Z",
       "firstSeenAt": "2026-11-28T00:20:05.054Z",
       "lastSeenAt": "2026-11-28T08:14:19.960Z"
-    },
-    {
-      "id": "event-8eab3ff5",
-      "category": "brasil",
-      "title": "Distribuidoras de energia oferecem descontos para renegociar dívidas",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/distribuidoras-de-energia-oferecem-descontos-para-renegociar-dividas",
-      "description": "As distribuidoras de energia elétrica iniciaram campanhas de renegociação de dívidas, com condições especiais para consumidores que buscam regularizar débitos com os recursos do décimo terceiro salário. A primeira parcela do benefício deve ser paga até a próxima segunda-feira (30). As campanhas oferecem condições de parcelamento e descontos, que variam conforme a empresa, e podem ajudar consumidores a evitar a negativação e até o corte de energia. O país tem mais de 40 distribuidoras, e as condições variam de acordo com a localidade, as características da dívida e o perfil do consumidor. Empresas participantes. Notícias relacionadas: Vendas do Tesouro Direto registram melhor outubro da história. Ferramenta gratuita reúne mudanças para MEIs e pequenos negócios. Contas do governo têm superávit de R$ 52,3 bilhões em outubro. A Enel Brasil iniciou a campanha nessa quinta-feira (26), com duração até 31 de dezembro, para clientes de São Paulo, Rio de Janeiro e Ceará com contas de energia vencidas há mais de 60 dias. A empresa oferece parcelamento em até 12 vezes, com entrada de 30% do valo",
-      "imageUrl": "https://imagens.ebc.com.br/TlJEAM6tT-XK-i55h38YlqEA1mU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/14/_rbr0188.jpg?itok=iEsEP_Sa",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-27T22:40:00.000Z",
-      "firstSeenAt": "2026-11-28T00:20:05.054Z",
-      "lastSeenAt": "2026-11-28T00:20:05.054Z"
-    },
-    {
-      "id": "event-5789b4c0",
-      "category": "brasil",
-      "title": "Com bandeira tarifária verde, energia não terá custo extra em dezembro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro",
-      "description": "O mês de dezembro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo terceiro mês seguido . Segundo a Aneel, a manutenção da bandeira verde reflete as condições favoráveis de geração de energia no país. Notícias relacionadas: Aneel mantém bandeira tarifária verde em novembro. \"Com o período chuvoso, os níveis dos reservatórios melhoraram, assim como as condições de geração das usinas hidrelétricas. Dessa forma, o acionamento de usinas termelétricas, que possuem energia mais cara, torna-se menos necessário\", explica a agência. Criado em 2015 pela Aneel, o sistema de bandeiras tarifárias reflete os custos variáveis da geração de energia elétrica. Divididas em cores, as bandeiras indicam quanto está custando para o SIN gerar a energia usada nas residências, em estabelecimentos comerciais e nas indústrias. As cores das bandeiras tarifárias são definidas a partir da previsão de variação do custo da energia em cada mês. Quando a conta de luz é calculada pela bandeira ve",
-      "imageUrl": "https://imagens.ebc.com.br/GRCjXn8KDR5wLXz2MKpOkE3WD-Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/966344-03072015-dsc_9767.jpg?itok=hOjVCISp",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-27T22:29:00.000Z",
-      "firstSeenAt": "2026-11-28T00:20:05.054Z",
-      "lastSeenAt": "2026-11-28T00:20:05.054Z"
-    },
-    {
-      "id": "event-7aeaa8ae",
-      "category": "brasil",
-      "title": "Inauguração da Árvore de Natal da Lagoa terá queima de fogos e drones",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/inauguracao-da-arvore-de-natal-da-lagoa-tera-queima-de-fogos-e-drones",
-      "description": "Uma operação especial foi montada para a inauguração da tradicional Árvore de Natal da Lagoa, na zona sul do Rio de Janeiro, que este ano está completando 30 anos. Para o lançamento neste sábado (28), a partir das 17h, no Complexo Lagoon, haverá um concerto da Orquestra Petrobras Sinfônica, às 18h30. A árvore será acesa às 20h, com fogos e um show. A orquestra continua a apresentação até as 21h. Os telões instalados no Parque dos Patins e Cantagalo garantirão que o público em diferentes pontos da Lagoa acompanhe o espetáculo. Notícias relacionadas: Mostra no Recife destaca diversidade de filmes de animação africanos. TV Brasil: Sem Censura reúne Adriana Calcanhotto e Arnaldo Antunes. Mulheres ganham espaço na animação, mas ainda são minoria. Uma das novidades desse ano é uma estrela em 3D no topo da árvore, com a ideia de criar um novo ponto de destaque para a edição comemorativa de 30 anos. Logística e inovação Por trás da leveza da árvore que flutua nas águas da Lagoa, há um complexo projeto de engenharia e logística desenvolvido e operado por uma equipe multidisciplinar. A estrutu",
-      "imageUrl": "https://imagens.ebc.com.br/gvxZe3T5wgegBc8SO_zMZhBoFCs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/ffraz_abr_060119_144653_1.jpg?itok=SwWZgAlF",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-27T21:50:00.000Z",
-      "firstSeenAt": "2026-11-28T00:20:05.054Z",
-      "lastSeenAt": "2026-11-28T00:20:05.054Z"
-    },
-    {
-      "id": "event-e241ea4f",
-      "category": "santa-catarina",
-      "title": "Ciclone pode ampliar temporais em SC a partir de sexta",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQREtXMEhxZDZrM2lranA3TUU5ZHAxY1RYaTQ2LVZyank4TFlkWGJLSjhXXzFJRzdkSmxSLWhLWllGSlo4Z2xxRG9rZE1xdG1EUzRHY29CTlR2d2UtRTdUVWU4UkZUX08tRXdoZXVhOW9qOE5sN2JrbXRLdmxPZTBGcmdKUnowU1d3elE",
-      "description": "Ciclone pode ampliar temporais em SC a partir de sexta &nbsp;&nbsp; Real News",
-      "imageUrl": null,
-      "source": "Real News",
-      "publishedAt": "2026-11-27T21:25:55.000Z",
-      "firstSeenAt": "2026-11-28T08:14:19.960Z",
-      "lastSeenAt": "2026-11-28T08:14:19.960Z"
-    },
-    {
-      "id": "event-7776109",
-      "category": "mundo",
-      "title": "Brasil é um dos dez maiores mercados da PepsiCo - Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPMlNzMU1fZXdZOWRIOTZoaVdRWEFyWjAwLTdOdk51SVNuY1NoVTlobmRabERDM3dOaWc1TUxSWU1KQmxUaDJHNkJreXAtS0tZMTV6X29vaTloVGUxN3FrSzh3R3N6dDY0RTd5TFVLeXNENktURUlGcl9nblRDajM5cE5HV01DdzFfUTVTbjBreFZ0eEFmUE12NXEyeTE2R1cwMnZ3ZXhNQ3ROekVxOUE1a1ZONURwQ0tXV3pIbzNFc1hkRUI0M3NxMHBRclN4NTU0U2hReDhmWE5OVGx4QUw0SFJnTDFGWkpYTGZEWlJ1NUVpSkZSUFluVldPWW95Qko3dzVVbUFuLVNCbWZuekZIYTVURG1JQzRoT2lJNDdEU05hOGxCYnYxX1kxQQ",
-      "description": "Brasil é um dos dez maiores mercados da PepsiCo - Times Brasil | CNBC &nbsp;&nbsp; Times Brasil | CNBC",
-      "imageUrl": null,
-      "source": "Times Brasil | CNBC",
-      "publishedAt": "2026-11-27T21:04:00.000Z",
-      "firstSeenAt": "2026-11-28T08:14:19.960Z",
-      "lastSeenAt": "2026-11-28T08:14:19.960Z"
-    },
-    {
-      "id": "event-36a32d48",
-      "category": "mundo",
-      "title": "Brasil quer aproximar Mercosul de mercados do Caribe e América Central",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-quer-aproximar-mercosul-de-mercados-do-caribe-e-america-central",
-      "description": "O governo brasileiro deve aproveitar a cúpula do Mercosul, em Montevideo, no Uruguai, para aproximar o bloco comercial dos mercados do Caribe e da América Central. A 69ª Cúpula do Mercosul, prevista para os dias 3 e 4 de dezembro, marca a transferência da presidência do bloco do Uruguai para a Argentina com a presença confirmada dos cinco presidentes dos países-membros: Brasil, Argentina, Uruguai, Paraguai e Bolívia. Notícias relacionadas: Milei enfrenta recessão, mas ganha fôlego com suspensão de primárias. Eleições na Espanha: por que são importantes e quem pode vencer. Governo avalia que novo tarifaço dos EUA busca proteger big techs. O encontro também servirá para o Mercosul ajustar a implementação do acordo com a União Europeia (UE), já em vigor. Antes da cúpula, ocorre o primeiro fórum empresarial Mercosul-UE, no dia 2 de dezembro, na cidade Uruguai de Punta del Este. O espaço também será usado pelo governo brasileiro para apresentar a visão de integração regional do presidente Luiz Inácio Lula da Silva para o 4º mandato, em meio a um cenário mundial com diversas crises e guerr",
-      "imageUrl": "https://imagens.ebc.com.br/e-HW_jQxJWGUlu1XQV164HH9Qvg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/forum-empresarial-mercosul_mcamgo_abr_27112023-8.jpg?itok=zHM31hjA",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-27T20:57:00.000Z",
-      "firstSeenAt": "2026-11-28T00:20:05.054Z",
-      "lastSeenAt": "2026-11-28T00:20:05.054Z"
-    },
-    {
-      "id": "event-3052e09e",
-      "category": "clima",
-      "title": "Escolas de Fortaleza terão uma hora a menos de aula por turno",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOS1mVDFoYWpoZm80NTlJZnFnZ055WGlFNkVHTmVnZE12N0xlTE56TklobURWcTV3a2hCV0ppelNnZUJJLTRBT05KRl82eVlGYWJsci1sVi03VFVRcExRekFrNm1UbTRKQ2x3bXREdDJVdjZnQkNfazBwSTZGbThsbnRhbzYyX1Yydkp5NHE0Q1dkZEpzVHpPSFdYbVcwTHQ0VUlnclUzQURfT1E",
-      "description": "Escolas de Fortaleza terão uma hora a menos de aula por turno &nbsp;&nbsp; Portal Tela",
-      "imageUrl": null,
-      "source": "Portal Tela",
-      "publishedAt": "2026-11-27T20:55:32.000Z",
-      "firstSeenAt": "2026-11-28T00:20:05.054Z",
-      "lastSeenAt": "2026-11-28T16:55:50.121Z"
-    },
-    {
-      "id": "event-a3407d47",
-      "category": "santa-catarina",
-      "title": "Fim de semana de chuva em Santa Catarina: veja as áreas de maior risco",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQjVNLVEtTFoxQjJNcmNNWHZZUFZzMmd1QTRPZG8tbzNqR0J1dWhQcDFzWFVVR0oxYXU4dGdGTjZGSV83WFNWaDc0N1dIeUpnbUpVVEdyN1o0T00xSjN4QVF5dk5XZzM3LTU5ZGdicXNmX3VaVnh4MmNyXy1BSWZQTUJyM3NCV1dvNGljcTI3Z0FBQ3labzVzNmlB",
-      "description": "Fim de semana de chuva em Santa Catarina: veja as áreas de maior risco &nbsp;&nbsp; TVBV ONLINE",
-      "imageUrl": null,
-      "source": "TVBV ONLINE",
-      "publishedAt": "2026-11-27T20:32:44.000Z",
-      "firstSeenAt": "2026-11-28T00:20:05.054Z",
-      "lastSeenAt": "2026-11-28T16:55:50.121Z"
-    },
-    {
-      "id": "event-33d7b3ef",
-      "category": "santa-catarina",
-      "title": "Chuva persistente deve atingir o Litoral Norte de SC até segunda-feira",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTl9tTncwNHlPc2N5VkZlUFJHbi1QU3RGeWgzdThvZEpNaUtSMU9qZHNocmZnaHBDQlBqcGFXNDJ2OGREQ183aWJZUGdkb3k1c1hyUEFoQ2syTGlVd3dsbXc3cEdBcGJnVG9RMWg1a3VqNUYwbGJwVUFwbi1hNExXR1d4VHd6aENabEhpSGtfSFBoYVFNRzVsVFk4WUJ0UEtoUzJlNWlrdUFCUG8",
-      "description": "Chuva persistente deve atingir o Litoral Norte de SC até segunda-feira &nbsp;&nbsp; No Ponto SC",
-      "imageUrl": null,
-      "source": "No Ponto SC",
-      "publishedAt": "2026-11-27T18:17:16.000Z",
-      "firstSeenAt": "2026-11-28T00:20:05.054Z",
-      "lastSeenAt": "2026-11-28T00:20:05.054Z"
-    },
-    {
-      "id": "event-2482ca52",
-      "category": "santa-catarina",
-      "title": "Chuva deve marcar o fim de semana em Santa Catarina",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSWdodXA1X2ozMmNmRkM4NFJraWtsZUtPRS1BZlRMQjZiejE1N1BtNWtFdldEYWVtYzh0LVp3WEZHQ2ZkazlIdXlheGxaeDR5R1VQQ1lGaUx2TkhUcjJsd2FXN0tIN0dnM2hNYkN6Nm5YWVZYUzdfdTk1SXE2bm9wXzNESkJhdw",
-      "description": "Chuva deve marcar o fim de semana em Santa Catarina &nbsp;&nbsp; Governo de Santa Catarina",
-      "imageUrl": null,
-      "source": "Governo de Santa Catarina",
-      "publishedAt": "2026-11-27T17:55:00.000Z",
-      "firstSeenAt": "2026-11-28T00:20:05.054Z",
-      "lastSeenAt": "2026-11-28T08:14:19.960Z"
-    },
-    {
-      "id": "event-659968bc",
-      "category": "africa",
-      "title": "Canal+ atinge 14 milhões de clientes em África - Notícias ao Minuto",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQy1LQ1hhZXljeHlpMEhWUF9BNXpZdDByUXFqaFFPcUVsVkRZd3k2MFVleDdFTXdDTk9PcVBxcVdjLWk4YlFaRjVlM2FPbWZWUHNNSVdTTW12dEMxWUhzNUJ5VXpQUG52SXdfcE9ZZnhZUVBWa0FQb0ZLeGhpYlo3RnJoYTRPajJ4YTV3SGhyN2loamFqbE5xUG5jNA",
-      "description": "Canal+ atinge 14 milhões de clientes em África &nbsp;&nbsp; Notícias ao Minuto",
-      "imageUrl": null,
-      "source": "Notícias ao Minuto",
-      "publishedAt": "2026-11-27T17:40:00.000Z",
-      "firstSeenAt": "2026-11-28T00:20:05.054Z",
-      "lastSeenAt": "2026-11-28T16:55:50.121Z"
     }
   ],
   "checks": [
@@ -410,14 +422,32 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-11-28T22:40:11.388Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 12,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "europa",
+        "asia",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
-  "checkCount": 3,
-  "lastSuccessfulAt": "2026-11-28T16:55:50.121Z",
+  "checkCount": 4,
+  "lastSuccessfulAt": "2026-11-28T22:40:11.388Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-11-28T16:55:50.121Z",
+      "checkedAt": "2026-11-28T22:40:11.388Z",
       "warnings": [
         {
           "id": "56526",
@@ -477,7 +507,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-11-28T16:55:50.121Z",
+      "checkedAt": "2026-11-28T22:40:11.388Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
