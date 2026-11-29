@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": "1.0",
-  "fetchedAt": "2026-11-28T22:40:11.388Z",
+  "fetchedAt": "2026-11-29T03:17:10.491Z",
   "priority": [
     "Brasil",
     "Santa Catarina",
@@ -22,36 +22,36 @@
       "label": "Brasil",
       "articles": [
         {
+          "title": "Palmeiras conquista pela quarta vez a Libertadores da América",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/palmeiras-conquista-pela-quarta-vez-libertadores-da-america",
+          "publishedAt": "2026-11-28T23:09:00.000Z",
+          "description": "Com um gol do paraguaio Ramón Sosa, aos 6 minutos do segundo tempo, o Palmeiras superou o Estudiantes de La Plata (Argentina) por 1 a 0 e sagrou-se tetracampeão da Libertadores (1999, 2020, 2021 e 2026). A conquista foi comemorada neste sábado (28), no Estádio Centenário, em Montevidéu, no Uruguai. Quem também brilhou na partida foi o goleiro Carlos Miguel, ao fazer defesas decisivas e evitar o empate que levaria a decisão para a prorrogação e, possivelmente, para os pênaltis. Com mais esta taça, o técnico português Abel Ferreira chega ao terceiro título do torneio mais importante da América do Sul. Na próxima semana, no domingo (6 de dezembro), o Verdão poderá dar nova volta olímpica, já que disputa a final da Copa do Brasil contra o Grêmio, na Arena Mané Garrincha, em Brasília. Jogadores do Palmeiras e do Estudiantes disputam a bola na final da Libertadores 2026 - REUTERS/Agustin Marcarian Primeira etapa Um primeiro tempo de emoções raras. Com mais posse de bola, o Palmeiras teve dificuldade para impor sua superioridade técnica. A melhor chance saiu dos pés de Lucas Evangelista, qu",
+          "source": "Agência Brasil",
+          "imageUrl": "https://imagens.ebc.com.br/3BecDhAgL5eRxxhf3PI6ecAOV6w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/palmeiras-libertadores1.jpg?itok=Y5R7NP7a"
+        },
+        {
+          "title": "Abel faz história no Palmeiras com 3º título da Libertadores",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXVub0o5LVVJZlp4dDc4dnd3RElJQng5WlplTlRGNXpfUE00VmlXaUM3ZURlZXNGeHVDM18wYk80Y1lYMFFsVGtPRFl5dVg5NDM1cS1oUjllY0VZS3VrSU1rMGxhMlg2TzVGTW80OUN6YnROMWhEVjZqd3YzZUtGY3llblcxOWhQU3UyTnRvNnZqblBLN0hVN3BIZ054dy1HMnVZ?oc=5",
+          "publishedAt": "2026-11-28T22:35:34.000Z",
+          "description": "Abel faz história no Palmeiras com 3º título da Libertadores &nbsp;&nbsp; SBT News",
+          "source": "SBT News",
+          "imageUrl": null
+        },
+        {
+          "title": "Libertadores: Abel usa \"fórmula mágica\" e faz história pelo Palmeiras",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTldabm1Gc2YwUm90aWJ4VXpVQ0lSVU5RZFpFWEttTUlyRlpXaHN6VFJsZ0JQekVqOXlHS2pwMjl2U09uSzNKTlRGaTZscHFmaXVKbjRxaG41T2NfazZSS0JwSXF2TzNSb2pyY0p3c1ZENGhMQ2trak44OWFCWGlIR0VyeExpbjZ6NWVqNTk1UU9pTU5oWXhXYTJvMnNPd1pWUW1wdVJ1TjB4SzFWZmZvMmU1T0RXQWdnUl9yRkw1ZTBFOEI1Q2gyZGF2TE9sYWdDMmM2N3FydnIyRU04OGc3TkpJT1RWcGNKd3VCUDhWbkk?oc=5",
+          "publishedAt": "2026-11-28T22:32:54.000Z",
+          "description": "Libertadores: Abel usa \"fórmula mágica\" e faz história pelo Palmeiras &nbsp;&nbsp; CNN Brasil",
+          "source": "CNN Brasil",
+          "imageUrl": null
+        },
+        {
           "title": "Pela 1ª vez na história, Brasil é o país com mais títulos da Libertadores",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQclA0ZUZGeWNBTWl0Yy16eE9kNTQ1U19LLW9MNmdRRjQtaWtFRkhtNmMxcTFmWVUwTERHQTR1WmZzak1nakJPbEs5NDUxOWxjOWdLZ3J5ZkxxUGtTQkt5MHVXMnNUc1RFc3BKVXVKSVN6LXBZLTBnaG8xQVdYckk2bmRnUnJDanJkNGVGa3ZHRm1vSHN3Nk1GOUducEV4aGRFMEFybWRKM2haQnBW?oc=5",
           "publishedAt": "2026-11-28T22:13:00.000Z",
           "description": "Pela 1ª vez na história, Brasil é o país com mais títulos da Libertadores &nbsp;&nbsp; Metrópoles",
           "source": "Metrópoles",
           "imageUrl": null
-        },
-        {
-          "title": "Conmebol homenageia Chapecoense na final da Libertadores",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNV0VxUzdtYXpFNFFNeHNHcUxETFZ6aVJqc3ZFZV9zOVc4cm5qOWhjNVRNY1FMVlZldTJZckJYZnh2YTlwVzZGYi1GZWFXT2t4RllMa1ZpUDY1QldVbnNuSGEtWi0tUUJscjdSb2FSQUpabDNXMFBwTUtvVEg1MThYVmZDQ2ZDWnY3ZDVMbnZ5c3ZTNDUya2U5eVFkRTBlYjF6LWlrMURYTVBCUFhOX0pCb2NfdkJWeXdzd1pCY3hGb3JCOEc3Z0FJZ0dDSnNVYi1CWjNxY3B3NDlkM2FpS2RUQkF6cw?oc=5",
-          "publishedAt": "2026-11-28T21:09:10.000Z",
-          "description": "Conmebol homenageia Chapecoense na final da Libertadores &nbsp;&nbsp; CNN Brasil",
-          "source": "CNN Brasil",
-          "imageUrl": null
-        },
-        {
-          "title": "Brasil de 70 é eleito o maior time da história, e Santos aparece no Top10",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOelF5cXdSbV9PckoxUnhTenVBUkk4UFR0RkJxanJTbzBCaDVkMTVhdHVOZDZhX3FsemZ5U0xLTXdHcTdldkZFRUdmdU5UblZpaEhZSFFRNFhvUWVyS3MyZWV4bUI5ZGc5T0lFSjlFMDVDTjFON1VMMzROY21fVzV6OUNKbXhVSmRheXJ0VG5yT0M1dWJ1dzNOU09KaGNMNEJQMFBXak55UzhwajB2UGlKSExyWVZLQVNiZXppVUhzWlg3M0YzQTN6d1FrcGJiY1pJdHhrZEJEWkd3ZGJlajZvVEZGRE90SGRWcXZZc3cwbWx2aU1UeTFaMnJYdWl1RFRrRG9vRA?oc=5",
-          "publishedAt": "2026-11-28T19:26:00.000Z",
-          "description": "Brasil de 70 é eleito o maior time da história, e Santos aparece no Top10 &nbsp;&nbsp; Terra",
-          "source": "Terra",
-          "imageUrl": null
-        },
-        {
-          "title": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
-          "publishedAt": "2026-11-28T19:02:00.000Z",
-          "description": "A organização humanitária Médicos Sem Fronteiras (MSF) manifestou indignação após um ataque com drone israelense ter matado dois de seus funcionários que trabalhavam como guardas do lado de fora de uma clínica médica em Gaza. \"Nossas instalações estavam claramente identificadas com os logotipos da MSF, e sua localização havia sido comunicada e era de conhecimento das Forças Armadas israelenses\", afirmou a organização. \"Exigimos que os responsáveis prestem contas.\" Notícias relacionadas: Exército israelense mata dois trabalhadores dos Médicos Sem Fronteiras. As Forças Armadas de Israel confirmaram o ataque dessa sexta-feira (27), mas afirmaram que os dois funcionários da MSF eram \"terroristas se passando por trabalhadores humanitários\". Não foram apresentadas provas para sustentar essa alegação. As Forças Armadas israelenses identificaram os dois como Ahmed Sufyan Muhammad Ali Abu Hasira e Moaz Yousef Alitsbach, membros do grupo islâmico palestino Hamas, afirmando que o último era comandante de uma célula de artilharia. O ataque eleva para 17 o número total de funcionários da MSF mort",
-          "source": "Agência Brasil",
-          "imageUrl": "https://imagens.ebc.com.br/wrDBock-dmmLwogTiGTnCDrcfIU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/2026-11-28t102629z_1279784742_rc2xwoadobdn_rtrmadp_3_israel-palestinians-gaza.jpg?itok=aBIy86g0"
         }
       ],
       "checked": true,
@@ -62,27 +62,27 @@
       "label": "Santa Catarina",
       "articles": [
         {
-          "title": "Domingo terá sol e calor, mas semana começa com aumento do risco de temporais em SC",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaVJ4MjhrT0d2Vkplb1VmeWdYWnQzczVkRXd3UW1MUXpsNzltU0FWdFpZTDlLNUc2bENSX3FEcklrQmk2QnA0aG1lTE91TkZDVVcwZzQ1RUgxWHdodUxxbzdSWmtuUVg4X0tKTzAyVDlhektqOGN5cXBrc3dZTXdTdzZRTDhnTDE2b1Jla1BmUUE2V1Jka3NsZnNpZC16NGlIODZwVmU0djdVbXpoaFVhTXNKNm5XNWRnWF9uYTNUMzVvYXdwNDMyWg?oc=5",
-          "publishedAt": "2026-11-28T20:37:13.000Z",
-          "description": "Domingo terá sol e calor, mas semana começa com aumento do risco de temporais em SC &nbsp;&nbsp; PortalRBV",
-          "source": "PortalRBV",
-          "imageUrl": null
-        },
-        {
-          "title": "Defesa Civil alerta para chuvas intensas em Santa Catarina neste fim de semana",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjNneHVVU3lPM01hVm5hcm0yUkxqYkU4TGNWZEk5aFpwc3RjQ3FlZXB2V0R3LVo2VDVYc2RQcFA5M1F1VXYxblMtam1RQmk0MndLcGUtVHBJWHFJWXVyVDN1QWNmaTVPSUV0My1EMkY0cWMzSlVnWnNhOWh5cXNseG1LWWxSVmVRVFVpbEJNUlBsSVlMcUptMjZRQ1BCNlNvZ0E0U0I4aHdqal9xZi1venVPOFB3Z9IBvgFBVV95cUxNbDR2VGhLUDZGdGp3WnI3WjEwQTg1dTQ2cU9jTWVNMklPTFhINnMzVXBDbTc5anA4SUpoNGIwVVpLQThIclNMak5Cd3JjY2pac25tbGZSVDFVdEhCemhQbXlkc3hmYUh2RWNMd2MxZ3dlWURib1FSajVDclpDQmlMOU5feXhhNllMa1BYMWJnbnBHdE0zbHdPVWRDRFpoSVZQUVRsX1BNR0ZxNm9sY3lvRXFUbXh2RmVocnlPbG13?oc=5",
-          "publishedAt": "2026-11-28T17:06:32.000Z",
-          "description": "Defesa Civil alerta para chuvas intensas em Santa Catarina neste fim de semana &nbsp;&nbsp; MAUÁ AGORA!",
-          "source": "MAUÁ AGORA!",
-          "imageUrl": null
-        },
-        {
           "title": "Chuva deve marcar o fim de semana em Santa Catarina",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcU91VkFsdmk3TG5NMGVXSXpSWHpaSkphU29OUzdId1FQN1dSd1lucXhPMHU4cVpBbVF1WmJ4Q0FuNEZIMG5RZlkxMDExemtUS0ZRWnpsd2Y5NnhXbV9oT01WR2p5UHR0MDFrczRGQ0dlMWIzdXo0bU1lWThacVRBRGRwYUk3R1ZPQ0xNdk5BSzVYQQ?oc=5",
           "publishedAt": "2026-11-28T14:46:37.000Z",
           "description": "Chuva deve marcar o fim de semana em Santa Catarina &nbsp;&nbsp; Jornal de Pomerode",
           "source": "Jornal de Pomerode",
+          "imageUrl": null
+        },
+        {
+          "title": "Chuva no fim de semana e calor acima da média no Verão: veja a previsão para SC",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX1VaLUt2amtoZXJHLVRNbDJtdEFWalR2Y1c4N2JybmtQMVNEUHlab0dOdEt0QWlpbERJRDZSa1IyYm1ESUlmS2J6MFRYbUFkcEt2N0lLNzVuQm1xeWVWSTFERFBmMVNQR00xZWhSOXRsQnlVYUlKQUNWSmowSkhZVG5DblE5NjBkMm80UQ?oc=5",
+          "publishedAt": "2026-11-28T14:21:32.000Z",
+          "description": "Chuva no fim de semana e calor acima da média no Verão: veja a previsão para SC &nbsp;&nbsp; Testo Notícias",
+          "source": "Testo Notícias",
+          "imageUrl": null
+        },
+        {
+          "title": "Chuva forte, raios e granizo coloca regiões de SP com 48 cidades em alerta após 6 avisos Defesa Civil durante a madrugada de sábado (28)",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlczNXdFMW1KM2RrdXljSUdOX3g5bC1rNmx3c25teWZjcnQwVk5rT0VGVVpSdlFSa2ppUk5XMHhuWWN2UEg5WFJWQzZRbmlVdk9HZ3ZCX09LNTNmdWxMM00tU0RaZ1N3My14NXpxSHdjTTdSbGRyWTVIVDFzTnlUOUIyb1VjVXBrOXRlUW11aGswdw?oc=5",
+          "publishedAt": "2026-11-28T14:05:59.000Z",
+          "description": "Chuva forte, raios e granizo coloca regiões de SP com 48 cidades em alerta após 6 avisos Defesa Civil durante a madrugada de sábado (28) &nbsp;&nbsp; ND Mais",
+          "source": "ND Mais",
           "imageUrl": null
         }
       ],
@@ -126,27 +126,27 @@
       "label": "Mundo",
       "articles": [
         {
-          "title": "Milhares de pessoas vão às ruas na Geórgia em marcha pró-europeia",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdS1HTUxONjlLc25wUWFEam4wSU4tQi01eEJCVkQ3RXZxbFllX3ZiZHZ1U1RQLUtpczhVXzZfZjFpcTJTaE1ZdHN1OFNxY0dadVQzUjI0dnJ3aFIyMk55Umw4OWtJSXJTbVpqQVI1aUo2Y3hEUWMwaE9LUkVUWVN3SFkwVTlTdHJOZDZ5cEgwSVJQeVJIMFVPRlRPSG9HTEk5NjVxZURQUTJlZFBVWk9mT3VZYThKRE9VejU4b05n0gHMAUFVX3lxTE1kd25QYS10UV8zOXdOZkpKb0JHQnVHU1RqT25mTElJVWpMd1VzZDBnRWp4cnVvSFRmLWx5bXJkTE5LaFEwLVlBYW8zQlp2NGphRUNyZXMweGJWeVphNElrd3FkZ3NwZk5PSG00eHNicHRDZW1kWDJyTzYtNHA0UW1nY1NZUzEwamo5UFNXbUpKajVtMUFzSFdnWnZMLWZiRU5LOEFEZm45dlpBdkJrTW5jWHdtdk01RHRpREtzRWJJbTdzZnRhLXpoenAyVg?oc=5",
-          "publishedAt": "2026-11-28T20:38:24.000Z",
-          "description": "Milhares de pessoas vão às ruas na Geórgia em marcha pró-europeia &nbsp;&nbsp; O GLOBO",
-          "source": "O GLOBO",
+          "title": "Netanyahu oferece ao rival a chance de governar Israel primeiro",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDlvNmZ1Vlp0NC1jMmN3QjllMktNTEZ3eDA0MnhuSkFBaV9xcGhxSkxpSTl4R1g5VXVTQlo4Q3RaYVVOUlhCUWhTMmgyM1lUY1kxNFlHVmlqT3hKcHVib3JKVXB0ZUd6Rl9WN3hPanA1WEFYVHE3Y2RjVGI1YnFQcDlRcDkxTmJMRUFVcGp1S2ZRZWdFU0lFRG81LXVhLVpMai1PNi1uamFHUTZXSG5BMzc2Q0J2QnljMVFiNjlwZ1ZRLVZCVHVoM2ZMeDI2V3paV2p2bw?oc=5",
+          "publishedAt": "2026-11-29T01:45:14.000Z",
+          "description": "Netanyahu oferece ao rival a chance de governar Israel primeiro &nbsp;&nbsp; UOL Notícias",
+          "source": "UOL Notícias",
           "imageUrl": null
         },
         {
-          "title": "Espanha vai às urnas em eleição legislativa que pode fortalecer a guinada à direita na Europa",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPbUNYUGU2eWpUSVRRM1FYZ2V5NFVsVkJwZzZqVUFtdE4wUVF2Zms4a1UzXzVWZ1NYNHVpS1AtRmhpQ2RBcXpNV0w0YTRsNUVScDR0c0RYQS0tazFyOHI0MldfeVU0NTRLbkRlVnh6c1Ryd2JXZk1MLTh0eERZeWFKWFp0eE5WcGUtRFJkbjlvcURHX29rTXp4OXo5VmgzTUpQb3RwbWJQa3M2RzJRVG85Yk1wYXdWa0pCbjMyRXU3OEZ6eU1yQnlrQmkyWEFZWVVmalUtLU15aHY2elp1SkFCMGtUNHJTYkk4QmtaUFI0bWFMaW1ldU1OamlWWXdnVUJfcTBqSk1maU9oQkljNlJnaENhQ0g?oc=5",
-          "publishedAt": "2026-11-28T20:21:00.000Z",
-          "description": "Espanha vai às urnas em eleição legislativa que pode fortalecer a guinada à direita na Europa &nbsp;&nbsp; Terra",
-          "source": "Terra",
+          "title": "Principais notícias do mundo na noite de hoje (28)",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRHRzLWhaZmxLQ1E0Vnk0S1QzQzlfTW92ZmVGZzIyTE5OUWpJM3E5OGVqVnVFb3MyZkl5Q2QzNUkyMG9USnJnRENGMjhpWTQ1SU1pekNnUUtfaktKYmVSZEg5TGlXcE5qbVBOcDc5Z3FvUm1LUWg0ell1WGRTTlVTMUFMTzJyWXVFVERIRmRkVUkyYUFjcjRfcjdNNGFPclFmVTRvWjBBbWRoMkZw?oc=5",
+          "publishedAt": "2026-11-29T00:15:34.000Z",
+          "description": "Principais notícias do mundo na noite de hoje (28) &nbsp;&nbsp; Tribuna do Sertão",
+          "source": "Tribuna do Sertão",
           "imageUrl": null
         },
         {
-          "title": "Terremoto de magnitude 5 atinge a Califórnia; ameaça de tsunami é descartada",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQV0dTZVpxdkU2ekNUN2ozRlRGRTZQRXhNXzlJNWRRVUp6TF9zRTFRX3JfbFhiWVgtMUdiOHVUSm45eURaYlR0dlVrU0lZTjNOZUowbXp0cVJzX2lRUEhoaXVNLXRLaGlHUGs0a21GeTJiMnBpdUw3bW1iWlJjSmYyOGFoY3JwZ1JnX1hlRUpVZzI2QnlVVjhtWU1aWmp5OHpPOXVTeHJWSFdzTWtDR1BKSVJUbnVmVEpDN001OU1scFREa2JGRDRDM1I2SUJ5UUFSRnp0eXZMSFNBbVgzT0o0V0paOEIwYU1BV1F2VXUwOVZtY1U?oc=5",
-          "publishedAt": "2026-11-28T19:58:00.000Z",
-          "description": "Terremoto de magnitude 5 atinge a Califórnia; ameaça de tsunami é descartada &nbsp;&nbsp; Terra",
-          "source": "Terra",
+          "title": "Palmeiras bate Estudiantes e é tetracampeão da Libertadores",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS0x1c05GbTF1SUdoREZFVmVWNHdma25ZVlFfczFSdHo1Q1dzb0NFa2MwbTJzeWlVeUxicFlTRlB4Y0hLcXZhM0RESTNRM096SFk5SnNFM1dOVThvOHNwS2trNTNxOHlianBZczhKbTdHWFdHZzRlQXRQUjM2LXVYd0ZHZjZUVXFK?oc=5",
+          "publishedAt": "2026-11-28T22:04:55.000Z",
+          "description": "Palmeiras bate Estudiantes e é tetracampeão da Libertadores &nbsp;&nbsp; SBT News",
+          "source": "SBT News",
           "imageUrl": null
         }
       ],
@@ -171,14 +171,6 @@
           "description": "Após perder o bonde da IA, Europa agora mira tecnologia quântica &nbsp;&nbsp; Startups",
           "source": "Startups",
           "imageUrl": null
-        },
-        {
-          "title": "Trump agora pede para Putin recuar de agressões na Europa - 26/11/2026 - Mundo - Folha de S.Paulo",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekUwMTZ2Z2VmSXpIX2kzajVWSXJWSUo0SFRna0dfN2dBWUduZHI3VVc5UGExemMyc0VPUngxZ2d1X2VtWEZ1b01RS293MnBPbkp4T0YxNFpESkJlalFmOXBnN1BIRjF0dlBsSW9ySUtNUWhod0dmMEk5VWV1cGlTVGhIZ0t1U0h4aUQyLXdsV25NZUhRSWtUVzUwdkl2Zmd3TTBiU0liVUtBSU0?oc=5",
-          "publishedAt": "2026-11-26T16:00:00.000Z",
-          "description": "Trump agora pede para Putin recuar de agressões na Europa - 26/11/2026 - Mundo &nbsp;&nbsp; Folha de S.Paulo",
-          "source": "Folha de S.Paulo",
-          "imageUrl": null
         }
       ],
       "checked": true,
@@ -187,32 +179,14 @@
     {
       "id": "asia",
       "label": "Ásia",
-      "articles": [
-        {
-          "title": "Frustração com empresas de IA derruba ações em índices asiáticos e americanos - Folha de S.Paulo",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSWtBaV9vNEFqaWxILV83REJSMWpZOWV2bFhaZS1EXy1sbkhxMGgwVi1EdUdZdXFBU0xoa3F3ek0tX0tEeTlvTkRBcC0tamY4amJYc1pKUnB1SWRzWVdteEJZek9vODFqbnV5VnRSS0NBUnZGWDBrVkVVVjJERFItZVc5a3RwenRXYkJtSkpya1pVWlJrS2lpZEM4WFpoWG9fMENNWUZneE5OOUE4QnVhZlNUUGZzTU5aS1NWM0VVYlhvaHdfS3dmeg?oc=5",
-          "publishedAt": "2026-11-25T23:36:00.000Z",
-          "description": "Frustração com empresas de IA derruba ações em índices asiáticos e americanos &nbsp;&nbsp; Folha de S.Paulo",
-          "source": "Folha de S.Paulo",
-          "imageUrl": null
-        }
-      ],
+      "articles": [],
       "checked": true,
       "error": null
     },
     {
       "id": "africa",
       "label": "África",
-      "articles": [
-        {
-          "title": "Canal+ atinge 14 milhões de clientes em África - Notícias ao Minuto",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQy1LQ1hhZXljeHlpMEhWUF9BNXpZdDByUXFqaFFPcUVsVkRZd3k2MFVleDdFTXdDTk9PcVBxcVdjLWk4YlFaRjVlM2FPbWZWUHNNSVdTTW12dEMxWUhzNUJ5VXpQUG52SXdfcE9ZZnhZUVBWa0FQb0ZLeGhpYlo3RnJoYTRPajJ4YTV3SGhyN2loamFqbE5xUG5jNA?oc=5",
-          "publishedAt": "2026-11-27T17:40:00.000Z",
-          "description": "Canal+ atinge 14 milhões de clientes em África &nbsp;&nbsp; Notícias ao Minuto",
-          "source": "Notícias ao Minuto",
-          "imageUrl": null
-        }
-      ],
+      "articles": [],
       "checked": true,
       "error": null
     },
@@ -235,19 +209,6 @@
     "checked": true,
     "warnings": [
       {
-        "id": "56526",
-        "title": "Acumulado de Chuva",
-        "severity": "Perigo",
-        "phase": "previsto",
-        "regions": [
-          "DE"
-        ],
-        "startsAt": "2026-11-29T00:00:00.000Z",
-        "endsAt": "2026-11-29T00:00:00.000Z",
-        "source": "INMET",
-        "url": "https://avisos.inmet.gov.br/"
-      },
-      {
         "id": "56533",
         "title": "Baixa Umidade",
         "severity": "Perigo Potencial",
@@ -257,20 +218,6 @@
         ],
         "startsAt": "2026-11-26T00:00:00.000Z",
         "endsAt": "2026-11-30T00:00:00.000Z",
-        "source": "INMET",
-        "url": "https://avisos.inmet.gov.br/"
-      },
-      {
-        "id": "56532",
-        "title": "Chuvas Intensas",
-        "severity": "Perigo Potencial",
-        "phase": "previsto",
-        "regions": [
-          "DO",
-          "DE"
-        ],
-        "startsAt": "2026-11-29T00:00:00.000Z",
-        "endsAt": "2026-11-29T00:00:00.000Z",
         "source": "INMET",
         "url": "https://avisos.inmet.gov.br/"
       },
