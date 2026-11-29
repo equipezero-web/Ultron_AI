@@ -4,10 +4,154 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-11-29T12:19:56.349Z",
-  "oldestEventAt": "2026-11-28T14:05:59.000Z",
-  "windowStartAt": "2026-11-28T12:19:56.349Z",
+  "updatedAt": "2026-11-29T20:45:37.413Z",
+  "oldestEventAt": "2026-11-28T21:09:10.000Z",
+  "windowStartAt": "2026-11-28T20:45:37.413Z",
   "events": [
+    {
+      "id": "event-d2ad2bb9",
+      "category": "brasil",
+      "title": "Tempestade coloca Juiz de Fora (MG) em alerta máximo",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/tempestade-coloca-juiz-de-fora-mg-em-alerta-maximo",
+      "description": "A cidade de Juiz de Fora, na Zona da Mata mineira, registrou na madrugada deste domingo (29) uma tempestade, que atingiu um acumulado de 17mm de chuva em apenas três horas. Com isso, a cidade entrou em alerta máximo para risco de deslizamentos. Até o início da tarde, a Defesa Civil contabilizava 186 ocorrências, sem registro de vítimas ou desabrigados. A previsão de novas chuvas mantém a cidade em alerta. Notícias relacionadas: Santarém tem 172 casos de intoxicação por fumaça e decreta emergência. Inmet emite alerta de chuvas e risco de alagamentos em 11 estados. Foram identificados alagamentos em pontos da cidade. Por volta das 14h de hoje, a maior parte dos alagamentos já havia escoado, conforme a prefeitura. Permaneciam alagadas algumas ruas do Bairro Industrial, na região do córrego Humaitá, e na Rua Senador Feliciano Pena, no Mariano Procópio. Nesses locais, o nível elevado do Rio Paraíbuna, que alcançou 4 metros de altura, não chegou a transbordar, mas ainda impede o escoamento das águas. No Jardim Esperança, onde a água já baixou, equipes da limpeza urbana iniciaram os serviço",
+      "imageUrl": "https://imagens.ebc.com.br/SU40Ff5KUFZlBnZqpB4GhIQ7NoY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/tempestade_coloca_juiz_de_fora_mg_em_alerta_maximo.jpg?itok=tbwTDqWX",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-11-29T19:57:00.000Z",
+      "firstSeenAt": "2026-11-29T20:45:37.413Z",
+      "lastSeenAt": "2026-11-29T20:45:37.413Z"
+    },
+    {
+      "id": "event-599c4d8f",
+      "category": "mundo",
+      "title": "Eleições na Espanha: PP, de centro-direita, lidera início da apuração",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR1hSSFNwVzFRaUxoMV9aQ29JWms5T3JCUXdSRUR6TjA3azk4dzZ3ZjBrRXdhVVZPMGlibWQ4NC05SDRGYV9QaU1iLVFERUtrYlFqQmc4dWV6clAxejhLX1l4UC0wZ09KWjBRNFROU05TY2NlNkkw0gGGAUFVX3lxTE9FakhnVmxTdS12cVkzQk0yUllsNTNia3hoNmI4UEt4YkFrN0hIUG5zWDEybG5Na0lTZWVVQzdfU1d3Q1VEVlJScFV6dkxoT3hUemotb2w4Nk5HX3RST213bmEyMjkzV1JKNW5PeGtpSUJjWTF0U2stZktPWEpRcG5lanpGU2tn",
+      "description": "Eleições na Espanha: PP, de centro-direita, lidera início da apuração &nbsp;&nbsp; G1",
+      "imageUrl": null,
+      "source": "G1",
+      "publishedAt": "2026-11-29T19:16:59.000Z",
+      "firstSeenAt": "2026-11-29T20:45:37.413Z",
+      "lastSeenAt": "2026-11-29T20:45:37.413Z"
+    },
+    {
+      "id": "event-5449675d",
+      "category": "santa-catarina",
+      "title": "Frente fria deve provocar temporais em Santa Catarina a partir de terça-feira",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmROblRVQVc2elpvU3l4Si1nNlZxRDVuSXhxRS1hWmw2UDBOMlZ1b1U3OVkwT0laRzJMYkFweWlkLUtoMWF2S0RKcTh4YktsZWhPcEtCRHlTdjFweElGdjhJVE9NOENhd1FpejEyOHlQbjF5akViTWNDWmpBRlBxSjFkOEp1bDFRWkVKVHgwcHdjRG51UWJXa0ZvSzhPNEk4SEJHVDdPZjRLWTFsbUJKQkdLZGp0d2pHc0dCZU5TaDA2VXlwRU92dA",
+      "description": "Frente fria deve provocar temporais em Santa Catarina a partir de terça-feira &nbsp;&nbsp; Santa Catarina em Pauta",
+      "imageUrl": null,
+      "source": "Santa Catarina em Pauta",
+      "publishedAt": "2026-11-29T19:10:00.000Z",
+      "firstSeenAt": "2026-11-29T20:45:37.413Z",
+      "lastSeenAt": "2026-11-29T20:45:37.413Z"
+    },
+    {
+      "id": "event-419bd4ec",
+      "category": "brasil",
+      "title": "Ministério da Segurança é chance de enfrentar crime, diz especialista",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-da-seguranca-e-chance-de-enfrentar-crime-diz-especialista",
+      "description": "A criação do Ministério da Segurança Pública é uma oportunidade de enfrentar o crime organizado no país e os estados devem aderir às novas políticas públicas. A avaliação é da diretora e fundadora do Instituto Fogo Cruzado, Cecília Olliveira. A organização não governamental monitora e divulga dados sobre violência armada e crime organizado no Brasil. Notícias relacionadas: Senado aprova PEC da Segurança Pública sem redução da maioridade penal. Lula vai criar Ministério da Segurança Pública com Medida Provisória. De acordo com Cecília, o novo ministério terá o desafio de coordenar políticas em diálogo com os governos estaduais, de diferentes espectros, e dissipar divergências. Para ela, os governadores precisam compreender que as novas políticas nacionais são uma chance de corrigir problemas históricos de cada território e melhorar a vida das pessoas mais atingidas pela violência. \"Isso não é uma redução do poder [dos estados, de governadores]\", afirmou. \"Isso [o ministério] é um trabalho conjunto para resolver os problemas nos estados, os nossos problemas juntos\", complementou a jorn",
+      "imageUrl": "https://imagens.ebc.com.br/jdV-K20OpqsYxbqw7qSQHjjzTVE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/22/img_4738.jpg?itok=SzjWq6Na",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-11-29T19:00:00.000Z",
+      "firstSeenAt": "2026-11-29T20:45:37.413Z",
+      "lastSeenAt": "2026-11-29T20:45:37.413Z"
+    },
+    {
+      "id": "event-cd57209b",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na tarde de hoje (29)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSlNqNmtVMUxSd3V3Y0ZhXzc2eUNjaDBBVWFfVlh4V3NEYjdaM01ySkY3OEtaVzNfRmZHLWZQdkZicVJJcmlidFhHWHdlbU1kakdGN09wazNBX3J1TEd3ZzJack5Xb19qSlR2c3RmY0x3V25yXzVQT3ZqTGNHcWJTaTFMNUFVQXRNU0JMWHFLc0NLdXlQM3VoMnFSblRQQ1NqdHFWeWFoejVKZk91",
+      "description": "Principais notícias do mundo na tarde de hoje (29) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-11-29T18:38:00.000Z",
+      "firstSeenAt": "2026-11-29T20:45:37.413Z",
+      "lastSeenAt": "2026-11-29T20:45:37.413Z"
+    },
+    {
+      "id": "event-c014e845",
+      "category": "brasil",
+      "title": "Pela 1ª vez na história, Brasil é o país com mais títulos da Libertadores",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRzdGZTc5MTBlZWdQUlF2TUxkazVNS0tXUm1zc1BIVHFaWjk3YUdSRnQySG1DNTJnX3lsRExrVFBTZmdSLWRBWnVRQkx1Vk0tcTBtLXUxVWVaeWhpOVhralF6OWJjVEgzN2RaMlMxOG4zaXYxLVhHOC1oVHl5TDV1OHpYby1Qa19QUThrRVVnN0VURzQ0aWhvN2JHc3JRYzI3V2dYQzFDMXR0WncwZ1lFakkzWlEwOEhzeEFNTDZxYmE",
+      "description": "Pela 1ª vez na história, Brasil é o país com mais títulos da Libertadores &nbsp;&nbsp; Achei Sudoeste",
+      "imageUrl": null,
+      "source": "Achei Sudoeste",
+      "publishedAt": "2026-11-29T18:30:14.000Z",
+      "firstSeenAt": "2026-11-29T20:45:37.413Z",
+      "lastSeenAt": "2026-11-29T20:45:37.413Z"
+    },
+    {
+      "id": "event-85915e03",
+      "category": "mundo",
+      "title": "Espanha registra mobilização recorde em eleição legislativa decisiva para Pedro Sánchez",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZHNwcHhrQkNYem12b1ZqWFMyckZJR2ZEM1NSbDB0LWlpbEZGYTZKV0plcWF4TlRlRGJYbnpfcXBqVUdMX2YxS3VWaWFQa041bUdHMGpCS3gtU1NMTDQtbmNLbVgtRHlSbWp3dlB4S0htQktyd25JdWI1b0d5bVIzdWJKWkJ1T3Q1OU44djVFRzZBYzBGbUppMzRjOGg0bnEzYWdBRl9ZYmZUSHdFeWt5UFBrbk9tOHJUR2xpMW16RlJPMXFYalFienpCNEZGVkhuMHRDVlA0RG9id09QZU9tM2lvR3daUVNUTGVGOVVNdFE5c0haT3JFblpISjR4YTM5WEVhNUpMZm9ITC1a",
+      "description": "Espanha registra mobilização recorde em eleição legislativa decisiva para Pedro Sánchez &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-11-29T18:26:00.000Z",
+      "firstSeenAt": "2026-11-29T20:45:37.413Z",
+      "lastSeenAt": "2026-11-29T20:45:37.413Z"
+    },
+    {
+      "id": "event-d7258e27",
+      "category": "brasil",
+      "title": "PF prende investigado em 11ª fase da Operação Compliance Zero",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pf-prende-investigado-em-11a-fase-da-operacao-compliance-zero",
+      "description": "A Polícia Federal cumpriu nesse sábado (28) um mandado de prisão preventiva durante a 11ª fase da Operação Compliance Zero, que investiga suspeitas de fraudes envolvendo o Banco Master. A medida foi autorizada pelo presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, após o descumprimento de determinações judiciais impostas ao investigado, que não teve o nome oficialmente divulgado. Segundo a PF e o STF, a prisão decorre da violação de medidas cautelares alternativas à prisão que haviam sido estabelecidas pelo Tribunal Regional Federal da 1ª Região (TRF1) em dezembro de 2025. Investigação em curso Notícias relacionadas: Fachin prorroga por 60 dias investigação da PF sobre filme Dark Horse. Presidente do Supremo mantém prisão de Vorcaro. GDF pede transferência de R$ 2,2 bilhões do pai de Vorcaro para BRB . A Operação Compliance Zero apura a suposta prática dos crimes de organização criminosa, lavagem de dinheiro e infrações contra o sistema financeiro nacional, no contexto de suspeitas de fraudes envolvendo o Banco Master. Em nota, o STF informou que as medidas determi",
+      "imageUrl": "https://imagens.ebc.com.br/9H6zpS3mZhkMUAjvGFGP_sFxigg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/780fa474-5854-41f4-9502-dc65d01e640a.jpeg?itok=c6rpw1AH",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-11-29T18:20:00.000Z",
+      "firstSeenAt": "2026-11-29T20:45:37.413Z",
+      "lastSeenAt": "2026-11-29T20:45:37.413Z"
+    },
+    {
+      "id": "event-d4ead639",
+      "category": "clima",
+      "title": "Dezembro terá chuva acima da média histórica, principalmente no centro-sul",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQXJGY1pKWnBOZ2lPekNXdmFwLXVHMUVIbEQ1bFJmSXJUcFFhWmdqQU1iOU9qTHBYTm5vbERBY3F0cVBvaVlUTTFhMEdkUnpFUzd6NWplb0U5bmxjX3BzOTBVcHhid25oc1oxSkVJby1pblRJb2l3X21MR3ROcEpldnk5QklaRkEzTG43U2RKb3Qyc3hSRU9qV0NtdFljcktLbGxPcXBoNG5HWVIxMUFCZ2F0aW4zV25RdURJ",
+      "description": "Dezembro terá chuva acima da média histórica, principalmente no centro-sul &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-11-29T15:37:50.000Z",
+      "firstSeenAt": "2026-11-29T20:45:37.413Z",
+      "lastSeenAt": "2026-11-29T20:45:37.413Z"
+    },
+    {
+      "id": "event-393710f6",
+      "category": "clima",
+      "title": "Super El Niño se aproxima do pico e coloca Brasil em alerta para calor acima de 40°C",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNWZIUXJUZnp2Q3E3czFpeDc4LW9tSmktaU5aLVFXcUtsTG94RlJLRVRtRHRqeEFKZ1VPOTVMOFpWLTNyS3FHdmx0bmRnQzRnUUt1Vjd2eG9FOGNhTmlpSWd4QndqckNrM1pNYjFjcXdaUkxWLWxMSmo3QzdFdFhBYUVhQWtSektkT2c1bXgyTV9VaDI1a0NHTHc2ZWJMckZpQmJBb3h3YXRRQlltcjktSVJ3TzFtVjFmY2c",
+      "description": "Super El Niño se aproxima do pico e coloca Brasil em alerta para calor acima de 40°C &nbsp;&nbsp; Agência GBC",
+      "imageUrl": null,
+      "source": "Agência GBC",
+      "publishedAt": "2026-11-29T14:53:26.000Z",
+      "firstSeenAt": "2026-11-29T20:45:37.413Z",
+      "lastSeenAt": "2026-11-29T20:45:37.413Z"
+    },
+    {
+      "id": "event-43d87d00",
+      "category": "santa-catarina",
+      "title": "Defesa Civil e equipes da Prefeitura atuam em diferentes frentes após temporal em Poços de Caldas",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQazlyNWdZX1BHZ3BZcTI0cW01RTRIWjlLUjJNbkJGNmRjMWxQcnB6RUx0VXU3cGNQa0hobGFtYnpDSkdpSnYtTmRuNHo3VlZfX3VGSFg2QjdhbmdXVDhpZ1VWclQzdmtHTzF3d19SOC1TOWU1MXBKdV9yZEVUeHVLVTBKekdpaDdLYmVOaU1xcEhqNG5jZkIzRGNXYWtUdjNBVUE2VHduUkxkaW84cmlnenJVVGhPTkVCWV8xcVdTQV90eG92UlBvNmI5R0t3aW9EQU44WXlB",
+      "description": "Defesa Civil e equipes da Prefeitura atuam em diferentes frentes após temporal em Poços de Caldas &nbsp;&nbsp; Prefeitura de Poços de Caldas",
+      "imageUrl": null,
+      "source": "Prefeitura de Poços de Caldas",
+      "publishedAt": "2026-11-29T14:36:01.000Z",
+      "firstSeenAt": "2026-11-29T20:45:37.413Z",
+      "lastSeenAt": "2026-11-29T20:45:37.413Z"
+    },
+    {
+      "id": "event-c811a120",
+      "category": "clima",
+      "title": "Inmet prevê chuva acima da média no Centro-Sul e temperatura mais de 2 °C acima no Nordeste",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkdOM2FTRGFfRUUyODRpOFNPSTlPanZMTEE3VmVfSUw5MGdaenMya1J6cm12cUxGLV8zejZBNEYwcWdLSVdrbnd0UmdVemYwbG9qSGxDaG1Fby1WWjhnSXYtd09zU0cwa1dkd2tuTm02SjMtLTRQRTdiQjJJckZScGJqaF9XdlZWb1BLQkVrdXZ3WUU2MUM5NVBCWk82cV9WcHZ3eTVyOTNBWkUtTXRLQXNsTjBVLUROMG5pWUlISDVJbmNqTjFjVg",
+      "description": "Inmet prevê chuva acima da média no Centro-Sul e temperatura mais de 2 °C acima no Nordeste &nbsp;&nbsp; Mix Vale",
+      "imageUrl": null,
+      "source": "Mix Vale",
+      "publishedAt": "2026-11-29T14:02:57.000Z",
+      "firstSeenAt": "2026-11-29T20:45:37.413Z",
+      "lastSeenAt": "2026-11-29T20:45:37.413Z"
+    },
     {
       "id": "event-37b84d10",
       "category": "santa-catarina",
@@ -18,7 +162,7 @@
       "source": "Folha do Oeste",
       "publishedAt": "2026-11-29T11:24:00.000Z",
       "firstSeenAt": "2026-11-29T12:19:56.349Z",
-      "lastSeenAt": "2026-11-29T12:19:56.349Z"
+      "lastSeenAt": "2026-11-29T20:45:37.413Z"
     },
     {
       "id": "event-753d0150",
@@ -223,242 +367,9 @@
       "publishedAt": "2026-11-28T21:09:10.000Z",
       "firstSeenAt": "2026-11-28T22:40:11.388Z",
       "lastSeenAt": "2026-11-28T22:40:11.388Z"
-    },
-    {
-      "id": "event-d7171b91",
-      "category": "mundo",
-      "title": "Milhares de pessoas vão às ruas na Geórgia em marcha pró-europeia",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdS1HTUxONjlLc25wUWFEam4wSU4tQi01eEJCVkQ3RXZxbFllX3ZiZHZ1U1RQLUtpczhVXzZfZjFpcTJTaE1ZdHN1OFNxY0dadVQzUjI0dnJ3aFIyMk55Umw4OWtJSXJTbVpqQVI1aUo2Y3hEUWMwaE9LUkVUWVN3SFkwVTlTdHJOZDZ5cEgwSVJQeVJIMFVPRlRPSG9HTEk5NjVxZURQUTJlZFBVWk9mT3VZYThKRE9VejU4b05n0gHMAUFVX3lxTE1kd25QYS10UV8zOXdOZkpKb0JHQnVHU1RqT25mTElJVWpMd1VzZDBnRWp4cnVvSFRmLWx5bXJkTE5LaFEwLVlBYW8zQlp2NGphRUNyZXMweGJWeVphNElrd3FkZ3NwZk5PSG00eHNicHRDZW1kWDJyTzYtNHA0UW1nY1NZUzEwamo5UFNXbUpKajVtMUFzSFdnWnZMLWZiRU5LOEFEZm45dlpBdkJrTW5jWHdtdk01RHRpREtzRWJJbTdzZnRhLXpoenAyVg",
-      "description": "Milhares de pessoas vão às ruas na Geórgia em marcha pró-europeia &nbsp;&nbsp; O GLOBO",
-      "imageUrl": null,
-      "source": "O GLOBO",
-      "publishedAt": "2026-11-28T20:38:24.000Z",
-      "firstSeenAt": "2026-11-28T22:40:11.388Z",
-      "lastSeenAt": "2026-11-28T22:40:11.388Z"
-    },
-    {
-      "id": "event-870075b",
-      "category": "santa-catarina",
-      "title": "Domingo terá sol e calor, mas semana começa com aumento do risco de temporais em SC",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaVJ4MjhrT0d2Vkplb1VmeWdYWnQzczVkRXd3UW1MUXpsNzltU0FWdFpZTDlLNUc2bENSX3FEcklrQmk2QnA0aG1lTE91TkZDVVcwZzQ1RUgxWHdodUxxbzdSWmtuUVg4X0tKTzAyVDlhektqOGN5cXBrc3dZTXdTdzZRTDhnTDE2b1Jla1BmUUE2V1Jka3NsZnNpZC16NGlIODZwVmU0djdVbXpoaFVhTXNKNm5XNWRnWF9uYTNUMzVvYXdwNDMyWg",
-      "description": "Domingo terá sol e calor, mas semana começa com aumento do risco de temporais em SC &nbsp;&nbsp; PortalRBV",
-      "imageUrl": null,
-      "source": "PortalRBV",
-      "publishedAt": "2026-11-28T20:37:13.000Z",
-      "firstSeenAt": "2026-11-28T22:40:11.388Z",
-      "lastSeenAt": "2026-11-28T22:40:11.388Z"
-    },
-    {
-      "id": "event-219196d0",
-      "category": "mundo",
-      "title": "Espanha vai às urnas em eleição legislativa que pode fortalecer a guinada à direita na Europa",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPbUNYUGU2eWpUSVRRM1FYZ2V5NFVsVkJwZzZqVUFtdE4wUVF2Zms4a1UzXzVWZ1NYNHVpS1AtRmhpQ2RBcXpNV0w0YTRsNUVScDR0c0RYQS0tazFyOHI0MldfeVU0NTRLbkRlVnh6c1Ryd2JXZk1MLTh0eERZeWFKWFp0eE5WcGUtRFJkbjlvcURHX29rTXp4OXo5VmgzTUpQb3RwbWJQa3M2RzJRVG85Yk1wYXdWa0pCbjMyRXU3OEZ6eU1yQnlrQmkyWEFZWVVmalUtLU15aHY2elp1SkFCMGtUNHJTYkk4QmtaUFI0bWFMaW1ldU1OamlWWXdnVUJfcTBqSk1maU9oQkljNlJnaENhQ0g",
-      "description": "Espanha vai às urnas em eleição legislativa que pode fortalecer a guinada à direita na Europa &nbsp;&nbsp; Terra",
-      "imageUrl": null,
-      "source": "Terra",
-      "publishedAt": "2026-11-28T20:21:00.000Z",
-      "firstSeenAt": "2026-11-28T22:40:11.388Z",
-      "lastSeenAt": "2026-11-28T22:40:11.388Z"
-    },
-    {
-      "id": "event-60814c17",
-      "category": "mundo",
-      "title": "Terremoto de magnitude 5 atinge a Califórnia; ameaça de tsunami é descartada",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQV0dTZVpxdkU2ekNUN2ozRlRGRTZQRXhNXzlJNWRRVUp6TF9zRTFRX3JfbFhiWVgtMUdiOHVUSm45eURaYlR0dlVrU0lZTjNOZUowbXp0cVJzX2lRUEhoaXVNLXRLaGlHUGs0a21GeTJiMnBpdUw3bW1iWlJjSmYyOGFoY3JwZ1JnX1hlRUpVZzI2QnlVVjhtWU1aWmp5OHpPOXVTeHJWSFdzTWtDR1BKSVJUbnVmVEpDN001OU1scFREa2JGRDRDM1I2SUJ5UUFSRnp0eXZMSFNBbVgzT0o0V0paOEIwYU1BV1F2VXUwOVZtY1U",
-      "description": "Terremoto de magnitude 5 atinge a Califórnia; ameaça de tsunami é descartada &nbsp;&nbsp; Terra",
-      "imageUrl": null,
-      "source": "Terra",
-      "publishedAt": "2026-11-28T19:58:00.000Z",
-      "firstSeenAt": "2026-11-28T22:40:11.388Z",
-      "lastSeenAt": "2026-11-28T22:40:11.388Z"
-    },
-    {
-      "id": "event-244d7913",
-      "category": "brasil",
-      "title": "Brasil de 70 é eleito o maior time da história, e Santos aparece no Top10",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOelF5cXdSbV9PckoxUnhTenVBUkk4UFR0RkJxanJTbzBCaDVkMTVhdHVOZDZhX3FsemZ5U0xLTXdHcTdldkZFRUdmdU5UblZpaEhZSFFRNFhvUWVyS3MyZWV4bUI5ZGc5T0lFSjlFMDVDTjFON1VMMzROY21fVzV6OUNKbXhVSmRheXJ0VG5yT0M1dWJ1dzNOU09KaGNMNEJQMFBXak55UzhwajB2UGlKSExyWVZLQVNiZXppVUhzWlg3M0YzQTN6d1FrcGJiY1pJdHhrZEJEWkd3ZGJlajZvVEZGRE90SGRWcXZZc3cwbWx2aU1UeTFaMnJYdWl1RFRrRG9vRA",
-      "description": "Brasil de 70 é eleito o maior time da história, e Santos aparece no Top10 &nbsp;&nbsp; Terra",
-      "imageUrl": null,
-      "source": "Terra",
-      "publishedAt": "2026-11-28T19:26:00.000Z",
-      "firstSeenAt": "2026-11-28T22:40:11.388Z",
-      "lastSeenAt": "2026-11-28T22:40:11.388Z"
-    },
-    {
-      "id": "event-ca32e3b4",
-      "category": "brasil",
-      "title": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
-      "description": "A organização humanitária Médicos Sem Fronteiras (MSF) manifestou indignação após um ataque com drone israelense ter matado dois de seus funcionários que trabalhavam como guardas do lado de fora de uma clínica médica em Gaza. \"Nossas instalações estavam claramente identificadas com os logotipos da MSF, e sua localização havia sido comunicada e era de conhecimento das Forças Armadas israelenses\", afirmou a organização. \"Exigimos que os responsáveis prestem contas.\" Notícias relacionadas: Exército israelense mata dois trabalhadores dos Médicos Sem Fronteiras. As Forças Armadas de Israel confirmaram o ataque dessa sexta-feira (27), mas afirmaram que os dois funcionários da MSF eram \"terroristas se passando por trabalhadores humanitários\". Não foram apresentadas provas para sustentar essa alegação. As Forças Armadas israelenses identificaram os dois como Ahmed Sufyan Muhammad Ali Abu Hasira e Moaz Yousef Alitsbach, membros do grupo islâmico palestino Hamas, afirmando que o último era comandante de uma célula de artilharia. O ataque eleva para 17 o número total de funcionários da MSF mort",
-      "imageUrl": "https://imagens.ebc.com.br/wrDBock-dmmLwogTiGTnCDrcfIU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/2026-11-28t102629z_1279784742_rc2xwoadobdn_rtrmadp_3_israel-palestinians-gaza.jpg?itok=aBIy86g0",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-28T19:02:00.000Z",
-      "firstSeenAt": "2026-11-28T22:40:11.388Z",
-      "lastSeenAt": "2026-11-28T22:40:11.388Z"
-    },
-    {
-      "id": "event-bd47aac8",
-      "category": "santa-catarina",
-      "title": "Defesa Civil alerta para chuvas intensas em Santa Catarina neste fim de semana",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjNneHVVU3lPM01hVm5hcm0yUkxqYkU4TGNWZEk5aFpwc3RjQ3FlZXB2V0R3LVo2VDVYc2RQcFA5M1F1VXYxblMtam1RQmk0MndLcGUtVHBJWHFJWXVyVDN1QWNmaTVPSUV0My1EMkY0cWMzSlVnWnNhOWh5cXNseG1LWWxSVmVRVFVpbEJNUlBsSVlMcUptMjZRQ1BCNlNvZ0E0U0I4aHdqal9xZi1venVPOFB3Z9IBvgFBVV95cUxNbDR2VGhLUDZGdGp3WnI3WjEwQTg1dTQ2cU9jTWVNMklPTFhINnMzVXBDbTc5anA4SUpoNGIwVVpLQThIclNMak5Cd3JjY2pac25tbGZSVDFVdEhCemhQbXlkc3hmYUh2RWNMd2MxZ3dlWURib1FSajVDclpDQmlMOU5feXhhNllMa1BYMWJnbnBHdE0zbHdPVWRDRFpoSVZQUVRsX1BNR0ZxNm9sY3lvRXFUbXh2RmVocnlPbG13",
-      "description": "Defesa Civil alerta para chuvas intensas em Santa Catarina neste fim de semana &nbsp;&nbsp; MAUÁ AGORA!",
-      "imageUrl": null,
-      "source": "MAUÁ AGORA!",
-      "publishedAt": "2026-11-28T17:06:32.000Z",
-      "firstSeenAt": "2026-11-28T22:40:11.388Z",
-      "lastSeenAt": "2026-11-28T22:40:11.388Z"
-    },
-    {
-      "id": "event-cafd2a6",
-      "category": "brasil",
-      "title": "Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso",
-      "description": "O presidente Luiz Inácio Lula da Silva pediu desculpas à família do ex-presidente Fernando Henrique Cardoso um dia depois de dizer que seu antecessor parecia “um morto-vivo”. FHC tem 95 anos e sofre de Alzheimer em estágio avançado. Notícias relacionadas: Saiba o que é a interdição judicial, medida adotada por família de FHC. Lula participou de uma live com estudantes e com o deputado federal André Janones neste sábado (28). Ele abriu a transmissão pedindo desculpas ao filho de FHC, Paulo Henrique. “Queria pedir desculpa ao Paulo Henrique, filho do Fernando Henrique Cardoso, em nome da família do FHC”, disse. “Quando eu estava no Rio de Janeiro fazendo um encontro com as pessoas idosas, porque eu quero criar uma política para cuidar dos idosos, na minha fala eu cometi uma gafe muito ruim”, acrescentou Lula. No evento de ontem (27), no Rio de Janeiro, Lula agradeceu aos idosos por terem ido votar nele , mesmo os que estão em condições de saúde delicadas e com dificuldade de locomoção. Em seguida, revelou sua vontade de construir um espaço de convivência para os idosos, para dar a eles",
-      "imageUrl": "https://imagens.ebc.com.br/TsMTV473V1BShoKFmCvQDvIZnOI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/live_lula_com_a_juventude03.jpg?itok=dG2PLXp5",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-28T16:19:00.000Z",
-      "firstSeenAt": "2026-11-28T16:55:50.121Z",
-      "lastSeenAt": "2026-11-28T16:55:50.121Z"
-    },
-    {
-      "id": "event-acbf2af4",
-      "category": "mundo",
-      "title": "Dois migrantes morrem e mais de 400 são resgatados em operações na costa da Grécia",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTzZuTzl3cFhZVnRaUWl0MVdrZXIzZ2hMcHQ4aFlPRzljS3NkOFZBUVlFUlI2TWYzU0VCWW9yMzJuUGZTUnJBdTJlVkR6Ym9hbDJ0QXYyRFZmbnVCUjZVTV9GVG1DOXExOFJLSi16TExRQ2MxTUhxbk5CQzBlRjRSV1paTlZITHc0WFF6RWxsOWd3Y0hmLWZZNk9ubG1xT09PZlFkZnBZdFVUODUwa0Z6VGI0T2d5Y0ZhUm83TVh3enRweklyYkdvOUdGbXM2ZkxCSDNybdIB4wFBVV95cUxNSWpHTnBGZ3ZkOFpvNnRpVWFua1J3bHU4a0k3SXQyMkZXOTVoS0lETlJNVlR4SlE5eHhHY3EwTXdRZ0RtRmJpQnY5eHBGbDQ0RzREeFRobXBSejBsUVluSFBVZXZFQ0RNeWg2TXBCeFRZaHJRNlpOSXVNTk55WllIUlZIZnhNUFRVWGYwWGc0M3NFZFVsZ1p2NEFYUUd3c3duc2JORDZPT2RqZnB4TllNNFRIMzRydldoR0RlXy05aVM1QXhEcjdCME5aT3d3MTdfV3NuakRaTi1TaTRnczlZcHMyTQ",
-      "description": "Dois migrantes morrem e mais de 400 são resgatados em operações na costa da Grécia &nbsp;&nbsp; O GLOBO",
-      "imageUrl": null,
-      "source": "O GLOBO",
-      "publishedAt": "2026-11-28T16:15:04.000Z",
-      "firstSeenAt": "2026-11-28T16:55:50.121Z",
-      "lastSeenAt": "2026-11-28T16:55:50.121Z"
-    },
-    {
-      "id": "event-6dbb2c07",
-      "category": "brasil",
-      "title": "Estados fazem Dia D contra dengue, zika e chikungunya",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya",
-      "description": "Dez estados e o Distrito Federal têm ações programadas neste sábado (28) para o Dia D de combate à dengue, zika e chikungunya, incluindo estratégias de prevenção e controle do mosquito Aedes aegypti. Para reforçar a mobilização, o Ministério da Saúde vai enviar mensagens personalizadas pelo whatsApp e pelo canal Gov.br para mais de 30 milhões de pessoas, com orientações sobre como evitar a proliferação do mosquito e prevenir as doenças. Notícias relacionadas: Prevenção da dengue deve começar agora, diz especialista. Especialistas alertam para risco de reinfecção da dengue. País pode chegar a 860 mil casos prováveis de dengue em 2027. Durante ação no Distrito Federal, o ministro da Saúde, Alexandre Padilha, avaliou que a proposta é ampliar o envolvimento da população no combate ao Aedes, sobretudo diante da aproximação do período de maior transmissão das arboviroses. “Estamos começando o trabalho em todo o Brasil antes dos casos de dengue começarem a ter um grande crescimento”, disse, ao se referir ao período de fevereiro a maio como “crítico” de casos de dengue. Padilha lembrou que a",
-      "imageUrl": "https://imagens.ebc.com.br/pIXOsEWPv_MhV_sHAXyue7lQOaI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/pzzb1547.jpg?itok=2V-0uW8c",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-28T16:07:00.000Z",
-      "firstSeenAt": "2026-11-28T16:55:50.121Z",
-      "lastSeenAt": "2026-11-28T16:55:50.121Z"
-    },
-    {
-      "id": "event-c9ea94d7",
-      "category": "clima",
-      "title": "Super El Niño: fenômeno deve atingir pico em dezembro de 2026 e afetar chuvas no Brasil - TNOnline",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMEtNMC1tNXFQMG00elhsVHhPRjdQVnpyTVJfTG52Q0NSRXpic2pPN08yZHZxZm14WHd6WGI4MzFSQ2p0aHQxVzROOS1hWWROYkd2c3BQQWRjN2FHVjV0aFRrNzQyd0RTMUtoeEZtY0lqWG53Um15WmFOV2JNM0x6LUNXMl9QeWt0b2twTVdKS0pLMkF1LW5UTGZtTE1mbFJvTlEzb3p2dWtRR1RGd3N4RUI4dE9GNHBqUG1nWVY5SFdVYmx3NUZGUEh1YllkcGJQOXAyMtIB3wFBVV95cUxPeHh0M01jeGQ4dEpudXhqbWNPYXZ0bFBodlhnSHR3R0hDbkszUXpvcW5OdUExWDRXMHp0V21LVllCakJYWWNldzlldFpOVzFtdjdtc2ZWYWhMMnJ3a3VReXZ6RlBPTUlENWtNbDZMQld3cEp4eW5VaXFWcHpCTGdaMDN5RUZKbzZSSEh4Zkd1MC1lYjNyOG1yWGFWU0lBVVdCa0ZEZlNXTXdpLW1lSDRnZjd4QXFiQVFsUXJlSFo3aHRsVTJWN3I2NUo5dEVGQWxSUHNmbFhVSzVudzUxZ053",
-      "description": "Super El Niño: fenômeno deve atingir pico em dezembro de 2026 e afetar chuvas no Brasil - TNOnline &nbsp;&nbsp; TNOnline",
-      "imageUrl": null,
-      "source": "TNOnline",
-      "publishedAt": "2026-11-28T15:53:12.000Z",
-      "firstSeenAt": "2026-11-28T16:55:50.121Z",
-      "lastSeenAt": "2026-11-29T12:19:56.349Z"
-    },
-    {
-      "id": "event-3d5a5fd2",
-      "category": "clima",
-      "title": "Super El Niño: fenômeno deve atingir pico em dezembro de 2026 e afetar chuvas no Brasil - TNOnline",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeHh0M01jeGQ4dEpudXhqbWNPYXZ0bFBodlhnSHR3R0hDbkszUXpvcW5OdUExWDRXMHp0V21LVllCakJYWWNldzlldFpOVzFtdjdtc2ZWYWhMMnJ3a3VReXZ6RlBPTUlENWtNbDZMQld3cEp4eW5VaXFWcHpCTGdaMDN5RUZKbzZSSEh4Zkd1MC1lYjNyOG1yWGFWU0lBVVdCa0ZEZlNXTXdpLW1lSDRnZjd4QXFiQVFsUXJlSFo3aHRsVTJWN3I2NUo5dEVGQWxSUHNmbFhVSzVudzUxZ0530gHfAUFVX3lxTE94eHQzTWN4ZDh0Sm51eGptY09hdnRsUGh2WGdIdHdHSENuSzNRem9xbk51QTFYNFcwenRXbUtWWUJqQlhZY2V3OWV0Wk5XMW12N21zZlZhaEwycndrdVF5dnpGUE9NSUQ1a01sNkxCV3dwSnh5blVpcVZwekJMZ1owM3lFRkpvNlJISHhmR3UwLWViM3I4bXJYYVZTSUFVV0JrRkRmU1dNd2ktbWVINGdmN3hBcWJBUWxRcmVIWjdodGxVMlY3cjY1Sjl0RUZBbFJQc2ZsWFVLNW53NTFnTnc",
-      "description": "Super El Niño: fenômeno deve atingir pico em dezembro de 2026 e afetar chuvas no Brasil - TNOnline &nbsp;&nbsp; TNOnline",
-      "imageUrl": null,
-      "source": "TNOnline",
-      "publishedAt": "2026-11-28T15:53:12.000Z",
-      "firstSeenAt": "2026-11-28T22:40:11.388Z",
-      "lastSeenAt": "2026-11-29T03:17:10.491Z"
-    },
-    {
-      "id": "event-abb28a1f",
-      "category": "brasil",
-      "title": "STF marca para 11 de dezembro análise de súmula sobre pautas-bomba",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba",
-      "description": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, pautou para o dia 11 de dezembro o início do julgamento sobre a proposta do ministro Gilmar Mendes para barrar a aprovação de pautas-bomba pelo Congresso. Em junho, Mendes propôs que o STF estabeleça uma Súmula Vinculante para deixar claro a inconstitucionalidade de projetos de lei que impliquem renúncia de receita ou concedam benefícios fiscais sem compensação financeira. Notícias relacionadas: Gilmar Mendes propõe súmula para conter pautas-bomba no Congresso . Durigan e ministros do STF discutem pautas-bomba do Congresso. Nos últimos anos, esse tipo de proposta legislativa ganhou a fama de bomba fiscal, por comprometer o orçamento da União e o equilíbrio das contas públicas. A edição de uma súmula sobre o assunto foi proposta após o ministro da Fazenda, Dario Durigan , ao se reunir com Fachin e Mendes e demonstrar preocupação com a aprovação de matérias de grande impacto fiscal pelo Congresso. O julgamento da proposta de súmula vinculante sobre o tema está marcado para começar às 11h de 11 de dezembro no plenári",
-      "imageUrl": "https://imagens.ebc.com.br/kScZImAJx1yttMFiP8F9QAFDgb0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mca_abr_161019893.jpg?itok=HNZVWKoe",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-28T15:33:00.000Z",
-      "firstSeenAt": "2026-11-28T16:55:50.121Z",
-      "lastSeenAt": "2026-11-28T16:55:50.121Z"
-    },
-    {
-      "id": "event-57e9ba43",
-      "category": "brasil",
-      "title": "Decoração de Natal da cidade de São Paulo é alvo de críticas",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/iluminacao-de-natal-da-cidade-de-sao-paulo-e-alvo-de-criticas",
-      "description": "Quem circula por vias movimentadas de São Paulo, como a Avenida Paulista, o Viaduto do Chá e a Avenida 23 de Maio, encontra postes decorados com painéis ilustrados com velas, presentes, guirlandas e papais noéis. Mas as peças que integram a programação do Natal Iluminado 2026, promovida pela prefeitura, provocaram uma onda de críticas nas ruas e redes sociais. Um vídeo publicado terça-feira (24) na rede social X, pelo jornalista William De Lucca, ganhou ampla repercussão. Na gravação, que ultrapassou 64 mil visualizações, ele ironiza o padrão visual dos adereços. Notícias relacionadas: Inauguração da Árvore de Natal da Lagoa terá queima de fogos e drones. Temporada de réveillon do Rio começa antes do Natal e vai até dia 3. “Chegando à 23 de Maio agora, a gente tá vendo essa maravilha estética que são esses arranjos, enfeites de Natal. Veja só como a crise é estética”, ironizou. No vídeo, o jornalista afirma que a gestão municipal teria gasto mais de R$ 7 milhões especificamente nessas peças, informação replicada por outros perfis, mas contestada pela administração . Segundo a prefeit",
-      "imageUrl": "https://imagens.ebc.com.br/eZ63P22_n3kvAwpMnVJgrKz43eA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/decoracao_natal_sp02-2.jpg?itok=Ck0ShMUP",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-28T15:11:00.000Z",
-      "firstSeenAt": "2026-11-28T16:55:50.121Z",
-      "lastSeenAt": "2026-11-28T16:55:50.121Z"
-    },
-    {
-      "id": "event-ebfdc4fd",
-      "category": "mundo",
-      "title": "Startups de Santa Cruz participam de um dos maiores eventos de inovação do mundo",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNjJyS0FzZzFOQXBfUnNSZjFrSHlLWDlSTm5TWGt5eVhzTnBHbzJqbkpycEdQdllRcnFfaF9EaHJjSHM1WFBqSUJuZkhmQTNzS3JNQkpsSG9JS0xvMlBXaXBlLUxKcEpNTkhnTXpRUmtvUTdlM1p0QV9TY2JMTXJKdndtZVhhMG5GTU5jUnhlTmpDa0xJMTkyOE9jS2ZJdGxwcFg3YURBdUh1NXVSME1MWnBydnNoVWlBQk96cw",
-      "description": "Startups de Santa Cruz participam de um dos maiores eventos de inovação do mundo &nbsp;&nbsp; Portal Arauto",
-      "imageUrl": null,
-      "source": "Portal Arauto",
-      "publishedAt": "2026-11-28T15:03:00.000Z",
-      "firstSeenAt": "2026-11-28T16:55:50.121Z",
-      "lastSeenAt": "2026-11-28T16:55:50.121Z"
-    },
-    {
-      "id": "event-ce51c8b5",
-      "category": "santa-catarina",
-      "title": "Chuva deve marcar o fim de semana em Santa Catarina",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcU91VkFsdmk3TG5NMGVXSXpSWHpaSkphU29OUzdId1FQN1dSd1lucXhPMHU4cVpBbVF1WmJ4Q0FuNEZIMG5RZlkxMDExemtUS0ZRWnpsd2Y5NnhXbV9oT01WR2p5UHR0MDFrczRGQ0dlMWIzdXo0bU1lWThacVRBRGRwYUk3R1ZPQ0xNdk5BSzVYQQ",
-      "description": "Chuva deve marcar o fim de semana em Santa Catarina &nbsp;&nbsp; Jornal de Pomerode",
-      "imageUrl": null,
-      "source": "Jornal de Pomerode",
-      "publishedAt": "2026-11-28T14:46:37.000Z",
-      "firstSeenAt": "2026-11-28T22:40:11.388Z",
-      "lastSeenAt": "2026-11-29T03:17:10.491Z"
-    },
-    {
-      "id": "event-3007f261",
-      "category": "santa-catarina",
-      "title": "Chuva no fim de semana e calor acima da média no Verão: veja a previsão para SC",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX1VaLUt2amtoZXJHLVRNbDJtdEFWalR2Y1c4N2JybmtQMVNEUHlab0dOdEt0QWlpbERJRDZSa1IyYm1ESUlmS2J6MFRYbUFkcEt2N0lLNzVuQm1xeWVWSTFERFBmMVNQR00xZWhSOXRsQnlVYUlKQUNWSmowSkhZVG5DblE5NjBkMm80UQ",
-      "description": "Chuva no fim de semana e calor acima da média no Verão: veja a previsão para SC &nbsp;&nbsp; Testo Notícias",
-      "imageUrl": null,
-      "source": "Testo Notícias",
-      "publishedAt": "2026-11-28T14:21:32.000Z",
-      "firstSeenAt": "2026-11-28T16:55:50.121Z",
-      "lastSeenAt": "2026-11-29T03:17:10.491Z"
-    },
-    {
-      "id": "event-dd7e1783",
-      "category": "santa-catarina",
-      "title": "Chuva forte, raios e granizo coloca regiões de SP com 48 cidades em alerta após 6 avisos Defesa Civil durante a madrugada de sábado (28)",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlczNXdFMW1KM2RrdXljSUdOX3g5bC1rNmx3c25teWZjcnQwVk5rT0VGVVpSdlFSa2ppUk5XMHhuWWN2UEg5WFJWQzZRbmlVdk9HZ3ZCX09LNTNmdWxMM00tU0RaZ1N3My14NXpxSHdjTTdSbGRyWTVIVDFzTnlUOUIyb1VjVXBrOXRlUW11aGswdw",
-      "description": "Chuva forte, raios e granizo coloca regiões de SP com 48 cidades em alerta após 6 avisos Defesa Civil durante a madrugada de sábado (28) &nbsp;&nbsp; ND Mais",
-      "imageUrl": null,
-      "source": "ND Mais",
-      "publishedAt": "2026-11-28T14:05:59.000Z",
-      "firstSeenAt": "2026-11-29T03:17:10.491Z",
-      "lastSeenAt": "2026-11-29T03:17:10.491Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-11-28T16:55:50.121Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 14,
-      "newArticles": 11,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "europa",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-11-28T22:40:11.388Z",
       "ok": true,
@@ -508,14 +419,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-11-29T20:45:37.413Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 12,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-11-29T12:19:56.349Z",
+  "lastSuccessfulAt": "2026-11-29T20:45:37.413Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-11-29T12:19:56.349Z",
+      "checkedAt": "2026-11-29T20:45:37.413Z",
       "warnings": [
         {
           "id": "56536",
@@ -531,8 +458,22 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56527",
+          "id": "56546",
           "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO"
+          ],
+          "startsAt": "2026-12-01T00:00:00.000Z",
+          "endsAt": "2026-12-01T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56542",
+          "title": "Chuvas Intensas",
           "severity": "Perigo Potencial",
           "phase": "previsto",
           "regions": [
@@ -543,12 +484,53 @@
           "endsAt": "2026-11-30T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56541",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-11-30T00:00:00.000Z",
+          "endsAt": "2026-11-30T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56544",
+          "title": "Baixa Umidade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-11-30T00:00:00.000Z",
+          "endsAt": "2026-11-30T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56545",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-01T00:00:00.000Z",
+          "endsAt": "2026-12-01T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-11-29T12:19:56.349Z",
+      "checkedAt": "2026-11-29T20:45:37.413Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
