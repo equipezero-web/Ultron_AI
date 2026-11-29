@@ -4,10 +4,130 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-11-29T03:17:10.491Z",
-  "oldestEventAt": "2026-11-28T10:00:03.000Z",
-  "windowStartAt": "2026-11-28T03:17:10.491Z",
+  "updatedAt": "2026-11-29T12:19:56.349Z",
+  "oldestEventAt": "2026-11-28T14:05:59.000Z",
+  "windowStartAt": "2026-11-28T12:19:56.349Z",
   "events": [
+    {
+      "id": "event-37b84d10",
+      "category": "santa-catarina",
+      "title": "Próximos três meses terão chuvas frequentes e temperaturas mais altas",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONk1Tb3Jnb2ZJclNjSXJDd0tJSDVWY1RsU05qMkxldWJGR2NPdURVLUxadGxpeTZsS1k5T0NOS0xfaUdvTmpYU0xNUTk1RXE5TFlveTZ6OWVWbUNOa2o2ZDVVVG5PVUJmZ1hrVlRlN0pGajdGdm1WbkRHVGFQLUlncjlRWjNrZG4tOWNwcE9pNlROVFdqTFk3T3FaSHF4UVhZOTl4clA5ai1NQ3Bjd2luSWpvWU1JQQ",
+      "description": "Próximos três meses terão chuvas frequentes e temperaturas mais altas &nbsp;&nbsp; Folha do Oeste",
+      "imageUrl": null,
+      "source": "Folha do Oeste",
+      "publishedAt": "2026-11-29T11:24:00.000Z",
+      "firstSeenAt": "2026-11-29T12:19:56.349Z",
+      "lastSeenAt": "2026-11-29T12:19:56.349Z"
+    },
+    {
+      "id": "event-753d0150",
+      "category": "santa-catarina",
+      "title": "Dezembro começa com calor, frente fria e risco de temporais intensos em SC",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEc5a3htY3RuQWVTMUZFMnpNbExNSV9zcWhBbTRCYUs1ZXExdkpIdFE1a0xsTmE5bXV1eXRfVWt0eWdDMzNkcmFTcFJ6dWNoa1lqODEzMHp3d1FyeEdnTGxlYjB1U2JVd0hseEdqckZEMDRUUnJtUFZ5RkdHOTZNRFFucGR4aEFwb2c3SDk3aWpaZ0FqTUU0WFRIb1lSVENrNkl1QWVfVzRqUHdTbWhmcUd3",
+      "description": "Dezembro começa com calor, frente fria e risco de temporais intensos em SC &nbsp;&nbsp; 4oito",
+      "imageUrl": null,
+      "source": "4oito",
+      "publishedAt": "2026-11-29T11:19:00.000Z",
+      "firstSeenAt": "2026-11-29T12:19:56.349Z",
+      "lastSeenAt": "2026-11-29T12:19:56.349Z"
+    },
+    {
+      "id": "event-5b5efb96",
+      "category": "brasil",
+      "title": "Rádio Nacional transmite Coritiba x Flamengo pelo Brasileirão",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/radio-nacional-transmite-coritiba-x-flamengo-pelo-brasileirao",
+      "description": "A Rádio Nacional leva ao ar neste domingo (29) o jogo Coritiba x Flamengo válido pela 37ª rodada da Série A do Brasileirão 2026. A disputa será disputada no estádio Couto Pereira, em Curitiba, com transmissão ao vivo na emissora pública às 16h. O Rubro-negro carioca chega para o duelo em primeiro lugar no campeonato, com 80 pontos. Já o time do Coritiba é o 12° colocado, somando 45 pontos na tabela do torneio. A transmissão da Rádio Nacional tem início às 15h30, com a faixa Show de Bola Nacional, e conta com equipe completa para levar ao público todas as informações do confronto. A partida terá narração de André Luiz Mendes e comentários de Mário Silva. Marcelo Smigol e Rodrigo Ricardo comandam a reportagem da rodada. O jogo entra no ar para parte da rede em AM e OC, além da FM no Rio de Janeiro, no Alto Solimões e parceiros da Rede Nacional de Comunicação Pública (RNCP). A Nacional FM nas demais praças segue com o conteúdo musical. O ouvinte pode ficar ligado nas produções preferidas pelo dial, no app e no site da emissora. Os áudios ainda estão disponíveis em tempo real por streami",
+      "imageUrl": "https://imagens.ebc.com.br/Wd28axWTcJue6--hz43Xpm3wBxg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/20/2026-08-20t010931z_1710105408_up1em8k037u34_rtrmadp_3_soccer-libertadores-fla-cru.jpg?itok=LWHtFtxv",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-11-29T11:14:00.000Z",
+      "firstSeenAt": "2026-11-29T12:19:56.349Z",
+      "lastSeenAt": "2026-11-29T12:19:56.349Z"
+    },
+    {
+      "id": "event-bf815f17",
+      "category": "brasil",
+      "title": "“A Odisseia”: confira os maiores feitos do longa após chegada ao streaming",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWc4YjVsZFRZWVdvV2xMOFpBWlppeVdHU1FBWklBRXFwNVVveVlJeXFKRzd3ZHBhOE5mUGVEY3F5TGpFMDRNNU5DQkVtVG0zaUI3T3NoQ3J2V1pEbTRLNWZqb0E3YXhrZ19BMDJEbWNWbS01SjVIMVk5bHgyaF92aVJ0c09WUXBVNEktSXBnb1JjZ3lvaUVBN3dFc0hzT2EyeTFnOTlnTEtZNGRjclpIb0lR",
+      "description": "“A Odisseia”: confira os maiores feitos do longa após chegada ao streaming &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-11-29T10:15:27.000Z",
+      "firstSeenAt": "2026-11-29T12:19:56.349Z",
+      "lastSeenAt": "2026-11-29T12:19:56.349Z"
+    },
+    {
+      "id": "event-4f4ee763",
+      "category": "brasil",
+      "title": "Futebol de botão sobrevive na era digital",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/futebol-de-botao-sobrevive-na-era-digital",
+      "description": "O crítico literário Antonio Candido (1918-2017) escreveu que as crônicas não podem ser escritas da perspectiva de quem escreve do alto da montanha. Em vez disso, são feitas por quem está no “simples rés-do-chão”. Ou seja, as crônicas narram cenas banais e corriqueiras do dia a dia. Os enredos rentes ao solo, no entanto, são tratados com olhar poético, crítico e bem-humorado de escritores de uma corrente literária brasileira que une de José de Alencar a Gregório Duvivier, passando por Paulo Mendes Campos, Clarice Lispector e Luis Fernando Veríssimo, entre muitos cronistas. Primeiro manual com regras do futebol de botão, de autoria de Geraldo Cardoso Décourt - Foto: Federação Paulista de Futebol de Mesa/Divulgação Notícias relacionadas: Mulheres ganham espaço na animação, mas ainda são minoria. Cocos do Nordeste são reconhecidos como patrimônio cultural do país. Caixa Cultural em Fortaleza recebe exposição com nomes do modernismo. Bem antes da era digital, à altura das calçadas de rua ou do pavimento térreo dos edifícios, também ficava o lugar onde as crianças brasileiras se divertiam.",
+      "imageUrl": "https://imagens.ebc.com.br/ByEJ2UJ-8gsKbfrSJrxfx1RO3O0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/23/futbotao01.jpg?itok=hGlXUkin",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-11-29T10:12:00.000Z",
+      "firstSeenAt": "2026-11-29T12:19:56.349Z",
+      "lastSeenAt": "2026-11-29T12:19:56.349Z"
+    },
+    {
+      "id": "event-12ff61c1",
+      "category": "santa-catarina",
+      "title": "Frente fria traz temporais com granizo a SC na terça; risco é moderado a alto",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU1NyNl9NbTEtVFdkMGxGeEUwN3hhYm1iQjdFNmhjZUt3WlpjM3dTRVlUVmFsY3BzbzdZNWphc25xQ243U1dsMnotVkdzRnF3dS1xaEh0VzIwRTZrdjdxNjVxNUxJYUJsT0JnX1dKQ1F5d0tYM0FUMWktR3Mtdk9OM3ZvM2tabUhzYnhwc19NNUVaMlluM1NJZllIWVlpV0hZUTdtS2owQnYtSDZkd2t2c05CQQ",
+      "description": "Frente fria traz temporais com granizo a SC na terça; risco é moderado a alto &nbsp;&nbsp; TopElegance",
+      "imageUrl": null,
+      "source": "TopElegance",
+      "publishedAt": "2026-11-29T09:55:00.000Z",
+      "firstSeenAt": "2026-11-29T12:19:56.349Z",
+      "lastSeenAt": "2026-11-29T12:19:56.349Z"
+    },
+    {
+      "id": "event-5a18f1f9",
+      "category": "mundo",
+      "title": "Salvador é único destino brasileiro entre os 25 recomendados pela National Geographic para 2027",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUWtIZmhOM3pIT2hQMVp6OENKRmZKREhuNG0wOFQ1UlE4Q1FvVXdSY0pJam1fNVFSbzl3SGpnTXVLSlpnQUIwbDhoQU9xVTJ2UTdjdlZ1VUI3VDdISWVwUU9tNndwc20ybDBydkotMWZCRHZ2NWxyRW9BcmkzdE9fSDlWZUFCeHItOV9XZmEtOU0zSGdVNjQ2RmpPaVBMTHEzbUJnVnlhcFA4OFQzdDlrbGdqZFBSak5LX05YM1FCTlI2UEVOTzAyU2RfVGxvTjFoeXFB",
+      "description": "Salvador é único destino brasileiro entre os 25 recomendados pela National Geographic para 2027 &nbsp;&nbsp; Jornal Grande Bahia",
+      "imageUrl": null,
+      "source": "Jornal Grande Bahia",
+      "publishedAt": "2026-11-29T09:30:19.000Z",
+      "firstSeenAt": "2026-11-29T12:19:56.349Z",
+      "lastSeenAt": "2026-11-29T12:19:56.349Z"
+    },
+    {
+      "id": "event-1eaa9301",
+      "category": "brasil",
+      "title": "Palmeiras vai jogar Intercontinental no Qatar 3 dias após Copa do Brasil",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQclotcjZoUDVnbmYxZkJBcm05OVlIalRzUG9QWnc4aVJMY2Zlck1NTmpnWDZsY1ZtSEZvbVZmR3piRG00dkdLZDloc205RmhXbmVGb1V1S1VYa1M3WmRDUUxKM0pETk14azNmVTFEcklaOVJaN1BETkN6M1pSOU93NV9RMXR1U3dWSFV2X0V4MHNsdF90ZmlDZWFRMTlFTzlrdnZqQVRsd0ZnQU5KUHZMOHR3",
+      "description": "Palmeiras vai jogar Intercontinental no Qatar 3 dias após Copa do Brasil &nbsp;&nbsp; UOL",
+      "imageUrl": null,
+      "source": "UOL",
+      "publishedAt": "2026-11-29T09:06:37.000Z",
+      "firstSeenAt": "2026-11-29T12:19:56.349Z",
+      "lastSeenAt": "2026-11-29T12:19:56.349Z"
+    },
+    {
+      "id": "event-f4f9e2b4",
+      "category": "mundo",
+      "title": "Espanha vai às urnas e aliado de Lula corre risco de perder",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVUpKOE5DaEZzbHh1OThoZ1U0QnN1QkVqOTlJcHF1Mm9kV2FnOGhHLTdNNXdKWGlMVk9MblVMV055Ni1NaVVSdFFGX3U0X3JuMHQ5eVd4cDJDOTNtYmF2b19XUzBjYlZCZDRaNTNoZWNfVXUybExtT0FsQ3VZZFRXUTBUeTVyU0pOdl9SNks1c2N5ajk3UkI1dm9OSlBPdnFYTFE",
+      "description": "Espanha vai às urnas e aliado de Lula corre risco de perder &nbsp;&nbsp; SBT News",
+      "imageUrl": null,
+      "source": "SBT News",
+      "publishedAt": "2026-11-29T09:00:00.000Z",
+      "firstSeenAt": "2026-11-29T12:19:56.349Z",
+      "lastSeenAt": "2026-11-29T12:19:56.349Z"
+    },
+    {
+      "id": "event-2406fa05",
+      "category": "mundo",
+      "title": "Opinião: Na Espanha, ultradireita avança entre jovens saudosos da ditadura que não viveram",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU1N5cXpZdDBBWnJYVXlfV2czdnJnSktkcnFwN09pTGxuQ29zZDk5S2FmS0dGdzVueHk3Y2NlYUVCLUhHMS1ILXNGX1dQNm5vQllqR1VHRDlUMHk2ZDJYOXRmUzBnV3haTDA4ZzQ1RUw1M0tiOENxeFBMSDg4VFBReGhJVW9rR1ZRRUtyNHVULUN0X1JRMGtkTDFGMjh2WWZyQTN2Z1lsOHVmRjlXRVJYYjZWUi15djU1QjFVWHluS2JRLUhjSWlOcGln",
+      "description": "Opinião: Na Espanha, ultradireita avança entre jovens saudosos da ditadura que não viveram &nbsp;&nbsp; Folha de S.Paulo",
+      "imageUrl": null,
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-11-29T07:00:00.000Z",
+      "firstSeenAt": "2026-11-29T12:19:56.349Z",
+      "lastSeenAt": "2026-11-29T12:19:56.349Z"
+    },
     {
       "id": "event-3f0a39e9",
       "category": "mundo",
@@ -234,7 +354,7 @@
       "source": "TNOnline",
       "publishedAt": "2026-11-28T15:53:12.000Z",
       "firstSeenAt": "2026-11-28T16:55:50.121Z",
-      "lastSeenAt": "2026-11-28T16:55:50.121Z"
+      "lastSeenAt": "2026-11-29T12:19:56.349Z"
     },
     {
       "id": "event-3d5a5fd2",
@@ -319,75 +439,9 @@
       "publishedAt": "2026-11-28T14:05:59.000Z",
       "firstSeenAt": "2026-11-29T03:17:10.491Z",
       "lastSeenAt": "2026-11-29T03:17:10.491Z"
-    },
-    {
-      "id": "event-4ccd9aad",
-      "category": "mundo",
-      "title": "Confira os principais destaques do Jornal O Dia deste sábado (28) e domingo (29)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMDdBQWpoWjFURkUxRjF0RHBiaE5JZ2ZPd2hkVnFuZzVwWkRkV3VITnlWYUtCX0RVYnRzOGlmUFRXNmJyZlVOcnN6blFVUFJPcDh0VkpGUnlIeldsWG5TM1NNOGRsc3MzcW5HNzE3WVVXOHFrcWpCOE1vMGdNeHlHeVNxZnVLMHl5dnMtQXNQd1FyUlY5S0pnNnJfS3RrM1dKQmxYN1FzWEpJUi1sdEc1cENQdUNIcGdzdmZUbXRlNi1NR3dvdWU5WQ",
-      "description": "Confira os principais destaques do Jornal O Dia deste sábado (28) e domingo (29) &nbsp;&nbsp; Portal O Dia",
-      "imageUrl": null,
-      "source": "Portal O Dia",
-      "publishedAt": "2026-11-28T11:01:23.000Z",
-      "firstSeenAt": "2026-11-28T16:55:50.121Z",
-      "lastSeenAt": "2026-11-28T16:55:50.121Z"
-    },
-    {
-      "id": "event-e1687468",
-      "category": "santa-catarina",
-      "title": "Chuva forte em SC: veja quais regiões têm maior risco de alagamentos neste fim de semana",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVndLaWRuQTJ3TmtRNUw0Z2NMVU8xVERfekpSY19TV3FEWW13clhnM19HLURHQnFkU0dlbmE2MkJmVW9uMGt4ZUNTcU93QjhvZDlNZWo4WE1HZklFbUJuMTY1aDlmdnptOUp5NmRxeTBzUGZzRnhMWWV5UTFlNmNoSWFacGhyVzFfZXRuS2JjbGxuZVd2OElFRENNcUpXZlN6YXZYa2ZEX2pfMDBGcGpOUlp4ZWg",
-      "description": "Chuva forte em SC: veja quais regiões têm maior risco de alagamentos neste fim de semana &nbsp;&nbsp; sctododia",
-      "imageUrl": null,
-      "source": "sctododia",
-      "publishedAt": "2026-11-28T10:02:37.000Z",
-      "firstSeenAt": "2026-11-28T16:55:50.121Z",
-      "lastSeenAt": "2026-11-28T16:55:50.121Z"
-    },
-    {
-      "id": "event-ba704de",
-      "category": "clima",
-      "title": "Guarulhos tem alerta amarelo do Inmet para chuva intensa neste sábado",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObHBDbWZwYkdmV2J3UmtGNXhPVDBraEVqYU5JVTBDYzF1OG1pRXFJa3BCeEVma1BSTFJFVlNEbHdHWHdQeklhUVoteTAzNy1QVVZlWldFSUZzbks1aUI1QktzbTVWY1pUVk1ueVVhajZMLUplOUYza1ItcUIyV29yY3N0Qm5admdobUVjdzVBdHQ2dHVpWjl5NFlCdGtYVVZFTU5pM1BXUzg1U0xy",
-      "description": "Guarulhos tem alerta amarelo do Inmet para chuva intensa neste sábado &nbsp;&nbsp; Mix Vale",
-      "imageUrl": null,
-      "source": "Mix Vale",
-      "publishedAt": "2026-11-28T10:00:37.000Z",
-      "firstSeenAt": "2026-11-28T16:55:50.121Z",
-      "lastSeenAt": "2026-11-29T03:17:10.491Z"
-    },
-    {
-      "id": "event-c60c224a",
-      "category": "clima",
-      "title": "El Niño deve 'fritar' o Brasil em dezembro e mudar padrão de chuvas; veja a primeira previsão para o Natal de 2026",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSlNNLWxwZ1ZrLTFZdEwxTGZOYnlsZjFnMGw5OHFic0drNGdVN2phbmJOdEpGYzNtYnUtR0UwSklXYW9Ib1JKOUZVRURxREhVX3RRdjVSVGs2VTQyUzRHelM1QkQyMWY0ZldGYnRBMkVJZC1tZzFCdXdRREFOX21Ba3RVWQ",
-      "description": "El Niño deve 'fritar' o Brasil em dezembro e mudar padrão de chuvas; veja a primeira previsão para o Natal de 2026 &nbsp;&nbsp; ND Mais",
-      "imageUrl": null,
-      "source": "ND Mais",
-      "publishedAt": "2026-11-28T10:00:03.000Z",
-      "firstSeenAt": "2026-11-28T22:40:11.388Z",
-      "lastSeenAt": "2026-11-29T03:17:10.491Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-11-28T08:14:19.960Z",
-      "ok": true,
-      "partial": true,
-      "observedArticles": 14,
-      "newArticles": 6,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "europa",
-        "africa",
-        "oriente-medio"
-      ],
-      "inmetChecked": false,
-      "ensoChecked": true
-    },
     {
       "at": "2026-11-28T16:55:50.121Z",
       "ok": true,
@@ -438,24 +492,40 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-11-29T12:19:56.349Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 11,
+      "newArticles": 10,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "europa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-11-29T03:17:10.491Z",
+  "lastSuccessfulAt": "2026-11-29T12:19:56.349Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-11-29T03:17:10.491Z",
+      "checkedAt": "2026-11-29T12:19:56.349Z",
       "warnings": [
         {
-          "id": "56533",
-          "title": "Baixa Umidade",
-          "severity": "Perigo Potencial",
+          "id": "56536",
+          "title": "Acumulado de Chuva",
+          "severity": "Perigo",
           "phase": "vigente",
           "regions": [
-            "DO"
+            "DE"
           ],
-          "startsAt": "2026-11-26T00:00:00.000Z",
+          "startsAt": "2026-11-29T00:00:00.000Z",
           "endsAt": "2026-11-30T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
@@ -478,7 +548,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-11-29T03:17:10.491Z",
+      "checkedAt": "2026-11-29T12:19:56.349Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
