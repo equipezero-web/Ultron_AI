@@ -1,4 +1,5 @@
 import {handleProviderProbe} from "./provider-active-probe.js";
+import {runStageBOneShotVerification,loadStageBOneShotVerification} from "./one-shot-provider-verification.js";
 import {isJarvisProjectOpinion,JARVIS_PROJECT_OPINION} from "./jarvis-project-opinion.js";
 import {clockAnswer} from "./jarvis-time-intent.js";
 import {isProviderDiagnosticsIntent,providerDiagnosticsAnswer} from "./provider-diagnostics.js";
@@ -1040,7 +1041,13 @@ async function handleAi(request, env) {
   if(isProviderDiagnosticsIntent(originalBody?.message)){
     const persistent=await loadPersistentProviderDiagnostics(env);
     const diagnostic=providerDiagnosticsAnswer(providerCircuitBreaker,undefined,persistent);
-    return json({...diagnostic,backendVersion:BACKEND_VERSION,
+    const verification=await loadStageBOneShotVerification(env);
+    const verificationText=verification.ready
+      ? "\\nVerificação pontual autorizada da Etapa B: "+verification.providers
+        .map(item=>item.provider+": "+item.state).join("; ")+"."
+      : "\\nVerificação pontual autorizada da Etapa B: sem resultado persistido confirmado.";
+    return json({...diagnostic,text:diagnostic.text+verificationText,
+      oneShotVerification:verification,backendVersion:BACKEND_VERSION,
       performance:{aiMs:0,researchMs:0,aiPasses:0,voiceMs:0,
         totalMs:Date.now()-startedAt}},200);
   }
@@ -2132,6 +2139,9 @@ export default {
   },
 
   async scheduled(controller, env, ctx) {
+    // One-time, D1-guarded two-provider verification authorized by operator.
+    // No public trigger and no recurring checks after the campaign is recorded.
+    ctx.waitUntil(runStageBOneShotVerification(env));
     ctx.waitUntil(processDueAutomations(env, { limit: 50 }));
     ctx.waitUntil(pollWeatherMonitor(env).catch(error=>console.warn("JARVIS weather monitor unavailable",String(error?.message||error))));
     ctx.waitUntil(pollWorldNewsMonitor(env).catch(error=>
