@@ -4,10 +4,154 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-11-30T02:23:43.362Z",
-  "oldestEventAt": "2026-11-29T07:00:00.000Z",
-  "windowStartAt": "2026-11-29T02:23:43.362Z",
+  "updatedAt": "2026-11-30T11:59:59.016Z",
+  "oldestEventAt": "2026-11-29T14:02:57.000Z",
+  "windowStartAt": "2026-11-29T11:59:59.016Z",
   "events": [
+    {
+      "id": "event-f86a9242",
+      "category": "brasil",
+      "title": "Insegura e com raiva de Carminha, Ágata terá cúmplice em Avenida Brasil 2",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXItOFV4dnZ4NXE3dmdVUk1yQUFGNjg3VW9BZDNKOVdvNE1NWTVTcWdfN2YwUHZoLThadEMzQUVEY29qb25nSDNzaU5KVWFtWTZvT0tReEl3MWdXZHRqVGZfNWlBV0dySzB5bUo3Y1ItYlQ4b2tCbF9tYklqOWh4dHp2RUNYWTZTMEpPLUtpOW9BdU12Vi1FSlZaVlJhZWkzOS0xVzd3WEZqZnY2OGQ1WldUa3JOeVVBY0xEMklzMDZsOEtnS1HSAdQBQVVfeXFMTk54RFRsNWo1U09SLXZvUVVVRW1Gc0hybXRXRllwak1qYl92UFJYbmd2Y29JelFvalQzQlJqVXM3U1RpLW81UklpRTM4TGJxX01KTXQ3SzBCY1RGTHZqSHE0Z04wRjlJS1dpRFNIVWt2MlJtU082c1FNRWlBX1RSbk5OZThRS09OSWx5Yno3dGtrSXVJNjIxVkdRSEM4SVMzX3pYRU02S0tlcTBqM1dOZ25ySVhjcVNhNGUyNjNzcE42U05vd3Y4ajhrTEFFdHlBek5tUVM",
+      "description": "Insegura e com raiva de Carminha, Ágata terá cúmplice em Avenida Brasil 2 &nbsp;&nbsp; Notícias da TV",
+      "imageUrl": null,
+      "source": "Notícias da TV",
+      "publishedAt": "2026-11-30T11:47:00.000Z",
+      "firstSeenAt": "2026-11-30T11:59:59.016Z",
+      "lastSeenAt": "2026-11-30T11:59:59.016Z"
+    },
+    {
+      "id": "event-2c90e231",
+      "category": "mundo",
+      "title": "Alison dos Santos é eleito melhor atleta do mundo em 2026 pela World Athletics",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEMycnhVUnhkYTdHeUFBS3hhREJjaF9FbUZ2Q1U2bkNsM0o4cGJ3WE1fV3pBYWdxMVN0STJTV0RVTUNfVjZIdlBlSnp2ZjhiRS1kbmxoUU83SGV1QlNWTVdycGtRdkJ3YnhoT0xzSzhSaklPX1hmU3BkUjl0LWtqZg",
+      "description": "Alison dos Santos é eleito melhor atleta do mundo em 2026 pela World Athletics &nbsp;&nbsp; Jornal da Orla",
+      "imageUrl": null,
+      "source": "Jornal da Orla",
+      "publishedAt": "2026-11-30T11:45:00.000Z",
+      "firstSeenAt": "2026-11-30T11:59:59.016Z",
+      "lastSeenAt": "2026-11-30T11:59:59.016Z"
+    },
+    {
+      "id": "event-2e622044",
+      "category": "santa-catarina",
+      "title": "Frente fria coloca SC em alerta para temporais",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZVZSQjJNZTdGTW9wLWthNlJzbHVHOVN6S2hEdWFoYUxUbk9QdGFkd0gxaEdMTUdDQTZEeXphdEd5bHZIdzVrR0k1WHlYQWJuMWl4UnlvalVzeXgtQWRacVlaMmF3TUJLN1gxeFp5S0FDZVdkYlk4QXgtcTNYOFFCdi1PX2lPd04yZDBKSDJHUFgwUQ",
+      "description": "Frente fria coloca SC em alerta para temporais &nbsp;&nbsp; Imagem da Ilha",
+      "imageUrl": null,
+      "source": "Imagem da Ilha",
+      "publishedAt": "2026-11-30T11:43:00.000Z",
+      "firstSeenAt": "2026-11-30T11:59:59.016Z",
+      "lastSeenAt": "2026-11-30T11:59:59.016Z"
+    },
+    {
+      "id": "event-c18e051e",
+      "category": "clima",
+      "title": "Previsão de chuvas acima da ‘normalidade climática’ até fevereiro no RS",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNczlub3pvbkFmc0lMaFFTSjEzSGF0WUdHZzN3VzVOZnRRTEtkdEp1WEZxU1FlYnNseGJfS0xsbTBSdVVUVGpldUhJTGFxbU5iazVEWHc3S2ZWZFhuNTdZQWRrZGcxOHpLbTNNWkNaNGJjd3hyZzhZbFRObUp6b3FkaFJlSkswQV9TY3ZyRzVhOXNubTRYWlpocGY1T0JaMkJuV3NJU0tESHdGUG9BU3FZclU1aEw3ekdGaEotNUtrME9WeG05WTBNWE5TMHU",
+      "description": "Previsão de chuvas acima da ‘normalidade climática’ até fevereiro no RS &nbsp;&nbsp; Correio do Povo",
+      "imageUrl": null,
+      "source": "Correio do Povo",
+      "publishedAt": "2026-11-30T11:41:22.000Z",
+      "firstSeenAt": "2026-11-30T11:59:59.016Z",
+      "lastSeenAt": "2026-11-30T11:59:59.016Z"
+    },
+    {
+      "id": "event-269cd305",
+      "category": "brasil",
+      "title": "Última rodada define classificados às quartas da Copinha F Petrobras",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/ultima-rodada-define-classificados-quartas-da-copinha-f-petrobras",
+      "description": "A última rodada da primeira fase da Copinha F Petrobras decide sete dos oito classificados às quartas de final do torneio sub-20, disputado em São Paulo. Por enquanto, a Ferroviária é o único time garantido na etapa final da competição. A TV Brasil transmite duas partidas ao vivo. Nesta segunda-feira (30), às 21h (horário de Brasília), Palmeiras e Flamengo medem forças no Canindé. Na terça (1º), no mesmo horário, a bola rola para Santos e Botafogo, que duelam no Centro Esportivo, Recreativo e Educativo do Trabalhador (Ceret). Notícias relacionadas: Brasileirão: Corinthians encaminha permanência e gaúchos fazem contas. Flamengo empata com Coritiba e Pedro vira artilheiro do Brasileirão. Tragédia aérea da Chapecoense faz dez anos: \"Pra sempre lembrados\". Na primeira fase, os 20 participantes estão divididos em cinco grupos de quatro times, cada um disputado em um estádio. O vencedor de cada chave e os três melhores segundos colocados avançam às quartas de final. Rubro-Negro na boa No Grupo A-Masp, sediado no Canindé, a situação do Flamengo é a mais favorável, após as atuais campeãs ven",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-11-30T11:20:00.000Z",
+      "firstSeenAt": "2026-11-30T11:59:59.016Z",
+      "lastSeenAt": "2026-11-30T11:59:59.016Z"
+    },
+    {
+      "id": "event-8d5358a",
+      "category": "brasil",
+      "title": "Brasileirão: Corinthians encaminha permanência e gaúchos fazem contas",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/brasileirao-corinthians-encaminha-permanencia-e-gauchos-fazem-contas",
+      "description": "A 37ª e penúltima rodada do Campeonato Brasileiro terminou com um novo cenário na luta contra o rebaixamento à Série B. De um lado, Corinthians e Mirassol deram passo importante pela permanência. De outro, Botafogo, Grêmio e Internacional - apesar da vitória colorada - fazem contas para não ter o mesmo destino de Remo e Chapecoense, que já tiveram a queda decretada. Os quatro últimos colocados integram a zona de rebaixamento (o Z-4). Os sete primeiros estão no grupo que se classifica à próxima Libertadores (o G-7). Glorioso depende de si Notícias relacionadas: Tragédia aérea da Chapecoense faz dez anos: \"Pra sempre lembrados\". Flamengo empata com Coritiba e Pedro vira artilheiro do Brasileirão. O Botafogo teve a chance de respirar aliviado no sábado (28), mas não aproveitou o fator-casa e perdeu do Bahia por 2 a 1 no Estádio Nilton Santos. Os meias Michel Araújo e Rodrigo Nestor marcaram para o Esquadrão de Aço, que foi a 57 pontos e manteve o sexto lugar, garantindo vaga à Libertadores. O Glorioso, com 43 pontos, é o primeiro time fora do Z-4. Os cariocas ainda dependem de si para s",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-11-30T11:03:00.000Z",
+      "firstSeenAt": "2026-11-30T11:59:59.016Z",
+      "lastSeenAt": "2026-11-30T11:59:59.016Z"
+    },
+    {
+      "id": "event-e22c4d8c",
+      "category": "mundo",
+      "title": "Confira os principais destaques do Jornal O Dia desta segunda (30)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeHkwc3NOaDU5TlZrYnJ5NnZUVHIxREdyQ1VraWRZVmZLOWMtdXp0VXg3dnJhN3hkdFBiSG9TRXFJVTlnTnBHSy1vY05KMmZsby11YXpFLXJuM0FqUmpYelhyWlk4UV9xN0hERVg3bXZEdk1BWnNnQ09QZzkxRThOUzNLbHRtV3lIOE1HMVl4UFBzbWRWMndSSWYxNjFJODhNLXh4LTliXzUxd1VoZ0hpX2VnOGRnUjNw",
+      "description": "Confira os principais destaques do Jornal O Dia desta segunda (30) &nbsp;&nbsp; Portal O Dia",
+      "imageUrl": null,
+      "source": "Portal O Dia",
+      "publishedAt": "2026-11-30T10:50:17.000Z",
+      "firstSeenAt": "2026-11-30T11:59:59.016Z",
+      "lastSeenAt": "2026-11-30T11:59:59.016Z"
+    },
+    {
+      "id": "event-9cc74448",
+      "category": "brasil",
+      "title": "Empresas têm até esta segunda para pagar 1ª parcela do décimo terceiro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-esta-segunda-para-pagar-1a-parcela-do-decimo-terceiro",
+      "description": "Empresas e órgãos públicos têm até esta segunda-feira (30) para pagar a primeira parcela do décimo terceiro salário de 2026 a 99,7 milhões de trabalhadores com direito ao benefício. A gratificação natalina pode ser antecipada, mas não deve ultrapassar o prazo previsto na legislação. Segundo o Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese), o salário extra injetará R$ 399,1 bilhões na economia neste ano. Em média, cada trabalhador deverá receber R$ 3.720, somadas as duas parcelas. Notícias relacionadas: Receita paga nesta segunda lote da malha fina do Imposto de Renda. INSS começa a pagar décimo terceiro salário nesta terça-feira (24). O pagamento pode ser feito em duas parcelas. A primeira corresponde, em regra, a 50% do valor total estimado do benefício, sem descontos de contribuição previdenciária ou Imposto de Renda. Já a segunda parcela deve ser depositada até 20 de dezembro, com todos os descontos devidos. Neste ano, porém, o prazo final da segunda parcela cai em um domingo. Por isso, o pagamento deve ser antecipado para sexta-feira, 18 de dezembro,",
+      "imageUrl": "https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-11-30T10:47:00.000Z",
+      "firstSeenAt": "2026-11-30T11:59:59.016Z",
+      "lastSeenAt": "2026-11-30T11:59:59.016Z"
+    },
+    {
+      "id": "event-d801f234",
+      "category": "santa-catarina",
+      "title": "Temporais podem atingir Santa Catarina entre segunda e terça-feira",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS2hfYXpNdjQ3U2lhaFFsdHNlTzZ4OEJhRkZWY3Jyenk3YkFXaVJFV2l1M1BzQWRESFVQX1Z6UWtSdlZWZjF5OFNmRnAwNGh6YmR5eGJOa0I1SklWcFJJWG1IX1d4dGVvZkotSXJwLWpMaGhHX2I1aGtLT19DVXhCTkVGa001THdTT2tLT1hUYk9yOWlpNnloaVpCQXcwN2pfZ29TVVd3aGJNVHZUM1p2dHo3Ym5lM2ZpY3A0",
+      "description": "Temporais podem atingir Santa Catarina entre segunda e terça-feira &nbsp;&nbsp; Oeste SC Notícias",
+      "imageUrl": null,
+      "source": "Oeste SC Notícias",
+      "publishedAt": "2026-11-30T10:39:00.000Z",
+      "firstSeenAt": "2026-11-30T11:59:59.016Z",
+      "lastSeenAt": "2026-11-30T11:59:59.016Z"
+    },
+    {
+      "id": "event-30daa661",
+      "category": "mundo",
+      "title": "Parece 'Avatar', mas é real: elevador mais alto e rápido do mundo leva ao topo das montanhas chinesas que teriam inspirado filme; VÍDEO",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVm5iMFdkV0o3M1RBdm9XV2ZCaTlmNnM0Q1RIbEtjWGdiN1lrR2VrMzRuQUNFLWVlMThHOFFBckdBYUlIYkdSeDlwc2FKS1E0Vm5SWHE0cW1zVjlyOHFqeGhOVXlFT2IzTjllYkt1c3J3WGlEa0FIRjcxeEhUNHhLYXl4UjlyNDFtSFdMRE1MMEFpRXVGeGhaa1JZS0RYc3BfSmNjb1hsYWhrb0thUFZsMmdtc1k2eUtqX1ZKcGZpZXZxb3BnbkRNMjYyRkxxSGwyTlIyckxqdWFiUVAybmlONmNYMkxuYnJBdlRZMjd2SWJjX0lVQVM2V2tnTlJyZFZUY2d5bmVnM01oSEJ3d2xiT29vMHZNZ9IBpAJBVV95cUxNUXdMdG1YZkxQd25aWHM4NUtIdVhHdHgxWUFKOTZmNGgxQjVWNEJBSzAwa3VqTFhiQmRHWlhIV0prREotVVh1MkstS3RfcnBBMEd5S1U4al9SUFltZm9TcklfcUpmRTc1a1ZrNFNOX05IUzAwclFGMGlTRUtiMHB0MDhIUkdUSWxvaWpjLW5DZTdYS0FMOFZwVzNYY2dQRFI1dXhlQmstTldPeUZmdkJMRFd6Yk9YMWNsSXA4RGg2dk5qbGpQSzFUM0otcVNUSVN3bzdka2UtVVBqSVpsc1lqeElBYnVhVzdnRmJIeWlnRXpWUnNQNm5iNXNFTFlZNTFER1dkMVZyVk5JRmhmWVhUMXBNYnkwQlBOeXFXdGo4elFsbWtJ",
+      "description": "Parece 'Avatar', mas é real: elevador mais alto e rápido do mundo leva ao topo das montanhas chinesas que teriam inspirado filme; VÍDEO &nbsp;&nbsp; G1",
+      "imageUrl": null,
+      "source": "G1",
+      "publishedAt": "2026-11-30T10:02:36.000Z",
+      "firstSeenAt": "2026-11-30T11:59:59.016Z",
+      "lastSeenAt": "2026-11-30T11:59:59.016Z"
+    },
+    {
+      "id": "event-8fad1f6c",
+      "category": "santa-catarina",
+      "title": "Frente fria deve provocar temporais com granizo e ventos fortes em Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZTJmalBfTmJHRGtZOGI4bnIxV2tPN1dNX2loN3A1bkFiZHBPNlZkUDB3OC1HcWh3bUk5NnM3cVdRazItZjQtMHdfVUpYUkVlRkVVeFpwMzItbG1iRDZpYWZrNzRNcXo3OW9KbkxsVnk2T0NwYmVOLWVsbGRkeHdlY2J1MnBMS2VxYjVYOE5MZWwxY19WNnV2YWtOWDQ3bWxaRXNkTjl3ckZ6bEdUNzluVGJEWkd6U1Bf",
+      "description": "Frente fria deve provocar temporais com granizo e ventos fortes em Santa Catarina &nbsp;&nbsp; Sul. Agora",
+      "imageUrl": null,
+      "source": "Sul. Agora",
+      "publishedAt": "2026-11-30T09:15:00.000Z",
+      "firstSeenAt": "2026-11-30T11:59:59.016Z",
+      "lastSeenAt": "2026-11-30T11:59:59.016Z"
+    },
+    {
+      "id": "event-d0c4b1a8",
+      "category": "clima",
+      "title": "Fortes chuvas avançam pelo Brasil nesta segunda (30), provocam acumulados de até 50 mm e colocam mais de 2 mil cidades em alerta",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVDI5YVREOEhZb04tU1htTkh6eVJpNWNQT3hxR1JCd242SGlBZ3h4UDNvOWRGMVcwUUt5NHhHajI5cHZad09nNUV6TG5MSFMwd3ZiVnhYd0NPMXpVWmo5SXZlRWRwdXNKVTcydkdkX21janZPajlfeTNZYXRoRVc2OUxWNEJvWHRaVlMyNm0zdk9UQXNpdFRWbnJCb1lxNEw0TDVhNkpNVEVGUlRCU0VV",
+      "description": "Fortes chuvas avançam pelo Brasil nesta segunda (30), provocam acumulados de até 50 mm e colocam mais de 2 mil cidades em alerta &nbsp;&nbsp; ND Mais",
+      "imageUrl": null,
+      "source": "ND Mais",
+      "publishedAt": "2026-11-30T09:05:12.000Z",
+      "firstSeenAt": "2026-11-30T11:59:59.016Z",
+      "lastSeenAt": "2026-11-30T11:59:59.016Z"
+    },
     {
       "id": "event-a97b2c3a",
       "category": "brasil",
@@ -198,7 +342,7 @@
       "source": "CNN Brasil",
       "publishedAt": "2026-11-29T15:37:50.000Z",
       "firstSeenAt": "2026-11-29T20:45:37.413Z",
-      "lastSeenAt": "2026-11-30T02:23:43.362Z"
+      "lastSeenAt": "2026-11-30T11:59:59.016Z"
     },
     {
       "id": "event-393710f6",
@@ -235,145 +379,9 @@
       "publishedAt": "2026-11-29T14:02:57.000Z",
       "firstSeenAt": "2026-11-29T20:45:37.413Z",
       "lastSeenAt": "2026-11-30T02:23:43.362Z"
-    },
-    {
-      "id": "event-37b84d10",
-      "category": "santa-catarina",
-      "title": "Próximos três meses terão chuvas frequentes e temperaturas mais altas",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONk1Tb3Jnb2ZJclNjSXJDd0tJSDVWY1RsU05qMkxldWJGR2NPdURVLUxadGxpeTZsS1k5T0NOS0xfaUdvTmpYU0xNUTk1RXE5TFlveTZ6OWVWbUNOa2o2ZDVVVG5PVUJmZ1hrVlRlN0pGajdGdm1WbkRHVGFQLUlncjlRWjNrZG4tOWNwcE9pNlROVFdqTFk3T3FaSHF4UVhZOTl4clA5ai1NQ3Bjd2luSWpvWU1JQQ",
-      "description": "Próximos três meses terão chuvas frequentes e temperaturas mais altas &nbsp;&nbsp; Folha do Oeste",
-      "imageUrl": null,
-      "source": "Folha do Oeste",
-      "publishedAt": "2026-11-29T11:24:00.000Z",
-      "firstSeenAt": "2026-11-29T12:19:56.349Z",
-      "lastSeenAt": "2026-11-29T20:45:37.413Z"
-    },
-    {
-      "id": "event-753d0150",
-      "category": "santa-catarina",
-      "title": "Dezembro começa com calor, frente fria e risco de temporais intensos em SC",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEc5a3htY3RuQWVTMUZFMnpNbExNSV9zcWhBbTRCYUs1ZXExdkpIdFE1a0xsTmE5bXV1eXRfVWt0eWdDMzNkcmFTcFJ6dWNoa1lqODEzMHp3d1FyeEdnTGxlYjB1U2JVd0hseEdqckZEMDRUUnJtUFZ5RkdHOTZNRFFucGR4aEFwb2c3SDk3aWpaZ0FqTUU0WFRIb1lSVENrNkl1QWVfVzRqUHdTbWhmcUd3",
-      "description": "Dezembro começa com calor, frente fria e risco de temporais intensos em SC &nbsp;&nbsp; 4oito",
-      "imageUrl": null,
-      "source": "4oito",
-      "publishedAt": "2026-11-29T11:19:00.000Z",
-      "firstSeenAt": "2026-11-29T12:19:56.349Z",
-      "lastSeenAt": "2026-11-29T12:19:56.349Z"
-    },
-    {
-      "id": "event-5b5efb96",
-      "category": "brasil",
-      "title": "Rádio Nacional transmite Coritiba x Flamengo pelo Brasileirão",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/radio-nacional-transmite-coritiba-x-flamengo-pelo-brasileirao",
-      "description": "A Rádio Nacional leva ao ar neste domingo (29) o jogo Coritiba x Flamengo válido pela 37ª rodada da Série A do Brasileirão 2026. A disputa será disputada no estádio Couto Pereira, em Curitiba, com transmissão ao vivo na emissora pública às 16h. O Rubro-negro carioca chega para o duelo em primeiro lugar no campeonato, com 80 pontos. Já o time do Coritiba é o 12° colocado, somando 45 pontos na tabela do torneio. A transmissão da Rádio Nacional tem início às 15h30, com a faixa Show de Bola Nacional, e conta com equipe completa para levar ao público todas as informações do confronto. A partida terá narração de André Luiz Mendes e comentários de Mário Silva. Marcelo Smigol e Rodrigo Ricardo comandam a reportagem da rodada. O jogo entra no ar para parte da rede em AM e OC, além da FM no Rio de Janeiro, no Alto Solimões e parceiros da Rede Nacional de Comunicação Pública (RNCP). A Nacional FM nas demais praças segue com o conteúdo musical. O ouvinte pode ficar ligado nas produções preferidas pelo dial, no app e no site da emissora. Os áudios ainda estão disponíveis em tempo real por streami",
-      "imageUrl": "https://imagens.ebc.com.br/Wd28axWTcJue6--hz43Xpm3wBxg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/20/2026-08-20t010931z_1710105408_up1em8k037u34_rtrmadp_3_soccer-libertadores-fla-cru.jpg?itok=LWHtFtxv",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-29T11:14:00.000Z",
-      "firstSeenAt": "2026-11-29T12:19:56.349Z",
-      "lastSeenAt": "2026-11-29T12:19:56.349Z"
-    },
-    {
-      "id": "event-bf815f17",
-      "category": "brasil",
-      "title": "“A Odisseia”: confira os maiores feitos do longa após chegada ao streaming",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWc4YjVsZFRZWVdvV2xMOFpBWlppeVdHU1FBWklBRXFwNVVveVlJeXFKRzd3ZHBhOE5mUGVEY3F5TGpFMDRNNU5DQkVtVG0zaUI3T3NoQ3J2V1pEbTRLNWZqb0E3YXhrZ19BMDJEbWNWbS01SjVIMVk5bHgyaF92aVJ0c09WUXBVNEktSXBnb1JjZ3lvaUVBN3dFc0hzT2EyeTFnOTlnTEtZNGRjclpIb0lR",
-      "description": "“A Odisseia”: confira os maiores feitos do longa após chegada ao streaming &nbsp;&nbsp; CNN Brasil",
-      "imageUrl": null,
-      "source": "CNN Brasil",
-      "publishedAt": "2026-11-29T10:15:27.000Z",
-      "firstSeenAt": "2026-11-29T12:19:56.349Z",
-      "lastSeenAt": "2026-11-29T12:19:56.349Z"
-    },
-    {
-      "id": "event-4f4ee763",
-      "category": "brasil",
-      "title": "Futebol de botão sobrevive na era digital",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/futebol-de-botao-sobrevive-na-era-digital",
-      "description": "O crítico literário Antonio Candido (1918-2017) escreveu que as crônicas não podem ser escritas da perspectiva de quem escreve do alto da montanha. Em vez disso, são feitas por quem está no “simples rés-do-chão”. Ou seja, as crônicas narram cenas banais e corriqueiras do dia a dia. Os enredos rentes ao solo, no entanto, são tratados com olhar poético, crítico e bem-humorado de escritores de uma corrente literária brasileira que une de José de Alencar a Gregório Duvivier, passando por Paulo Mendes Campos, Clarice Lispector e Luis Fernando Veríssimo, entre muitos cronistas. Primeiro manual com regras do futebol de botão, de autoria de Geraldo Cardoso Décourt - Foto: Federação Paulista de Futebol de Mesa/Divulgação Notícias relacionadas: Mulheres ganham espaço na animação, mas ainda são minoria. Cocos do Nordeste são reconhecidos como patrimônio cultural do país. Caixa Cultural em Fortaleza recebe exposição com nomes do modernismo. Bem antes da era digital, à altura das calçadas de rua ou do pavimento térreo dos edifícios, também ficava o lugar onde as crianças brasileiras se divertiam.",
-      "imageUrl": "https://imagens.ebc.com.br/ByEJ2UJ-8gsKbfrSJrxfx1RO3O0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/23/futbotao01.jpg?itok=hGlXUkin",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-29T10:12:00.000Z",
-      "firstSeenAt": "2026-11-29T12:19:56.349Z",
-      "lastSeenAt": "2026-11-29T12:19:56.349Z"
-    },
-    {
-      "id": "event-12ff61c1",
-      "category": "santa-catarina",
-      "title": "Frente fria traz temporais com granizo a SC na terça; risco é moderado a alto",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU1NyNl9NbTEtVFdkMGxGeEUwN3hhYm1iQjdFNmhjZUt3WlpjM3dTRVlUVmFsY3BzbzdZNWphc25xQ243U1dsMnotVkdzRnF3dS1xaEh0VzIwRTZrdjdxNjVxNUxJYUJsT0JnX1dKQ1F5d0tYM0FUMWktR3Mtdk9OM3ZvM2tabUhzYnhwc19NNUVaMlluM1NJZllIWVlpV0hZUTdtS2owQnYtSDZkd2t2c05CQQ",
-      "description": "Frente fria traz temporais com granizo a SC na terça; risco é moderado a alto &nbsp;&nbsp; TopElegance",
-      "imageUrl": null,
-      "source": "TopElegance",
-      "publishedAt": "2026-11-29T09:55:00.000Z",
-      "firstSeenAt": "2026-11-29T12:19:56.349Z",
-      "lastSeenAt": "2026-11-29T12:19:56.349Z"
-    },
-    {
-      "id": "event-5a18f1f9",
-      "category": "mundo",
-      "title": "Salvador é único destino brasileiro entre os 25 recomendados pela National Geographic para 2027",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUWtIZmhOM3pIT2hQMVp6OENKRmZKREhuNG0wOFQ1UlE4Q1FvVXdSY0pJam1fNVFSbzl3SGpnTXVLSlpnQUIwbDhoQU9xVTJ2UTdjdlZ1VUI3VDdISWVwUU9tNndwc20ybDBydkotMWZCRHZ2NWxyRW9BcmkzdE9fSDlWZUFCeHItOV9XZmEtOU0zSGdVNjQ2RmpPaVBMTHEzbUJnVnlhcFA4OFQzdDlrbGdqZFBSak5LX05YM1FCTlI2UEVOTzAyU2RfVGxvTjFoeXFB",
-      "description": "Salvador é único destino brasileiro entre os 25 recomendados pela National Geographic para 2027 &nbsp;&nbsp; Jornal Grande Bahia",
-      "imageUrl": null,
-      "source": "Jornal Grande Bahia",
-      "publishedAt": "2026-11-29T09:30:19.000Z",
-      "firstSeenAt": "2026-11-29T12:19:56.349Z",
-      "lastSeenAt": "2026-11-29T12:19:56.349Z"
-    },
-    {
-      "id": "event-1eaa9301",
-      "category": "brasil",
-      "title": "Palmeiras vai jogar Intercontinental no Qatar 3 dias após Copa do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQclotcjZoUDVnbmYxZkJBcm05OVlIalRzUG9QWnc4aVJMY2Zlck1NTmpnWDZsY1ZtSEZvbVZmR3piRG00dkdLZDloc205RmhXbmVGb1V1S1VYa1M3WmRDUUxKM0pETk14azNmVTFEcklaOVJaN1BETkN6M1pSOU93NV9RMXR1U3dWSFV2X0V4MHNsdF90ZmlDZWFRMTlFTzlrdnZqQVRsd0ZnQU5KUHZMOHR3",
-      "description": "Palmeiras vai jogar Intercontinental no Qatar 3 dias após Copa do Brasil &nbsp;&nbsp; UOL",
-      "imageUrl": null,
-      "source": "UOL",
-      "publishedAt": "2026-11-29T09:06:37.000Z",
-      "firstSeenAt": "2026-11-29T12:19:56.349Z",
-      "lastSeenAt": "2026-11-29T12:19:56.349Z"
-    },
-    {
-      "id": "event-f4f9e2b4",
-      "category": "mundo",
-      "title": "Espanha vai às urnas e aliado de Lula corre risco de perder",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVUpKOE5DaEZzbHh1OThoZ1U0QnN1QkVqOTlJcHF1Mm9kV2FnOGhHLTdNNXdKWGlMVk9MblVMV055Ni1NaVVSdFFGX3U0X3JuMHQ5eVd4cDJDOTNtYmF2b19XUzBjYlZCZDRaNTNoZWNfVXUybExtT0FsQ3VZZFRXUTBUeTVyU0pOdl9SNks1c2N5ajk3UkI1dm9OSlBPdnFYTFE",
-      "description": "Espanha vai às urnas e aliado de Lula corre risco de perder &nbsp;&nbsp; SBT News",
-      "imageUrl": null,
-      "source": "SBT News",
-      "publishedAt": "2026-11-29T09:00:00.000Z",
-      "firstSeenAt": "2026-11-29T12:19:56.349Z",
-      "lastSeenAt": "2026-11-29T12:19:56.349Z"
-    },
-    {
-      "id": "event-2406fa05",
-      "category": "mundo",
-      "title": "Opinião: Na Espanha, ultradireita avança entre jovens saudosos da ditadura que não viveram",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU1N5cXpZdDBBWnJYVXlfV2czdnJnSktkcnFwN09pTGxuQ29zZDk5S2FmS0dGdzVueHk3Y2NlYUVCLUhHMS1ILXNGX1dQNm5vQllqR1VHRDlUMHk2ZDJYOXRmUzBnV3haTDA4ZzQ1RUw1M0tiOENxeFBMSDg4VFBReGhJVW9rR1ZRRUtyNHVULUN0X1JRMGtkTDFGMjh2WWZyQTN2Z1lsOHVmRjlXRVJYYjZWUi15djU1QjFVWHluS2JRLUhjSWlOcGln",
-      "description": "Opinião: Na Espanha, ultradireita avança entre jovens saudosos da ditadura que não viveram &nbsp;&nbsp; Folha de S.Paulo",
-      "imageUrl": null,
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-11-29T07:00:00.000Z",
-      "firstSeenAt": "2026-11-29T12:19:56.349Z",
-      "lastSeenAt": "2026-11-29T12:19:56.349Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-11-29T03:17:10.491Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 7,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "europa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-11-29T12:19:56.349Z",
       "ok": true,
@@ -421,14 +429,29 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-11-30T11:59:59.016Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 12,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-11-30T02:23:43.362Z",
+  "lastSuccessfulAt": "2026-11-30T11:59:59.016Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-11-30T02:23:43.362Z",
+      "checkedAt": "2026-11-30T11:59:59.016Z",
       "warnings": [
         {
           "id": "56546",
@@ -439,6 +462,17 @@
             "DO",
             "DO"
           ],
+          "startsAt": "2026-12-01T00:00:00.000Z",
+          "endsAt": "2026-12-01T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56551",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [],
           "startsAt": "2026-12-01T00:00:00.000Z",
           "endsAt": "2026-12-01T00:00:00.000Z",
           "source": "INMET",
@@ -463,7 +497,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-11-30T02:23:43.362Z",
+      "checkedAt": "2026-11-30T11:59:59.016Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
