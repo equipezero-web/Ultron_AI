@@ -30,6 +30,8 @@ jobs:
         run: node tests/jarvis-production-proof-unit.mjs
       - name: Read-only public production probe
         run: node scripts/jarvis-production-proof-runner.mjs
+      - name: Read one-shot Stage B provider evidence from D1 diagnostics
+        run: node scripts/jarvis-stage-b-one-shot-observation.mjs
       - name: Save public deployment proof for audit
         if: always()
         uses: actions/upload-artifact@v4
