@@ -4,10 +4,166 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-01T01:45:20.984Z",
-  "oldestEventAt": "2026-11-30T09:05:12.000Z",
-  "windowStartAt": "2026-11-30T01:45:20.984Z",
+  "updatedAt": "2026-12-01T18:29:28.874Z",
+  "oldestEventAt": "2026-11-30T19:32:40.000Z",
+  "windowStartAt": "2026-11-30T18:29:28.874Z",
   "events": [
+    {
+      "id": "event-81d25839",
+      "category": "clima",
+      "title": "Defesa Civil alerta para tempestades em 8 estados no início de dezembro; El Niño pode impactar chuvas em SP",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWhBWHZ2UERneW1nd1hRZGdaWU9Qa1FYWDkyQ0NwMmhMaTFnS05DaVdmdVJKZE95T2NocVlKY1BENVQxRVVocXc4RTR1SnE1YzhhUWZTUFJ6UURVcDJqMjlRWWtteEpBc2Y0emxnVU90RUVmVzdLTjlFcEdTbnVjUG5feG1TRWVKNW1mVDJnQVFiVk80ZC1vX2hSNzlWbU12RTlqQWJiXzI3eUk3UDBLbnNibw",
+      "description": "Defesa Civil alerta para tempestades em 8 estados no início de dezembro; El Niño pode impactar chuvas em SP &nbsp;&nbsp; ND Mais",
+      "imageUrl": null,
+      "source": "ND Mais",
+      "publishedAt": "2026-12-01T18:23:45.000Z",
+      "firstSeenAt": "2026-12-01T18:29:28.874Z",
+      "lastSeenAt": "2026-12-01T18:29:28.874Z"
+    },
+    {
+      "id": "event-7241db54",
+      "category": "brasil",
+      "title": "UOL lidera em notícias no YouTube Brasil pelo 7º mês seguido",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSENoY081a291c25nR1R6ZjVDXzE1am5obk5BQUozdFV3cFZVQ0xjOXZWaEVLYWtSbi1JNmpGc0podWNIcmJ4WHRNVW5Sb2wtZS15QzZhTk5LMTUxRnpGR0MxUHRxTE8tcG5vWGMzM1Bfa1pKenJGVE11QUktNG8yUVMzbVpNUUd1OGhKaE9BRjlwS2NEYTZVT2RDZ1publZuSlRMd2ZwbUNVRUdEeUVtODFzNmk4QUppNFdGMzlGcXYxbDY1eXZv",
+      "description": "UOL lidera em notícias no YouTube Brasil pelo 7º mês seguido &nbsp;&nbsp; UOL Notícias",
+      "imageUrl": null,
+      "source": "UOL Notícias",
+      "publishedAt": "2026-12-01T18:15:21.000Z",
+      "firstSeenAt": "2026-12-01T18:29:28.874Z",
+      "lastSeenAt": "2026-12-01T18:29:28.874Z"
+    },
+    {
+      "id": "event-a9665cb5",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na tarde de hoje (1º)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPajA5OVF6LXhYNExJWm9PQjJtSVQ0N0l1YTZXRGp1OFF0bW1nLUJYalIzWF91X1hCOUFZRWtWTUZ4cGlYZC1hSno1VjZpM3dhX285S2JNVGh3TFRMdXJ2dElNMXFHU1VzZDFVODFGX2VvLV9lVjFKSzZPdEtxeUFNVENMMGxTQ2JneXlVQ0VhbGdzYzktcFNMYU8yUm90YkJyREFiSEx4MVg5ajlw",
+      "description": "Principais notícias do mundo na tarde de hoje (1º) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-01T18:03:01.000Z",
+      "firstSeenAt": "2026-12-01T18:29:28.874Z",
+      "lastSeenAt": "2026-12-01T18:29:28.874Z"
+    },
+    {
+      "id": "event-5e25385d",
+      "category": "mundo",
+      "title": "Com maiúsculas nas palavras principais e minúsculas em artigos e preposições: Ler o Mundo para Transformá-lo: Educação pelo Fim da Violência contra as Mulheres - Sind-UTE/MG",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcFdWQU9sUFF1enhSOUtCQ1lpblpRVUprSHZnUDdCOFZVSnV0SW9fcnFNS3Bmc1k5TkdOSXpQY2VZeWhfUG1CaUNMamFPRDNfN2pkVXc5RXNqVk1QLVNMaEJ1X2d3Z2VuWEZvYnhxQm5GbW1rNm53YzBTbm5qbVg1SXhaVmNiSTRiS3ljbm9sdDQwRGpFT0tLeWZJV0V3RWU2ZVB5V2tiVmJ4cGpLZUJXNnlycnJxQWl0WkllLWw3RzkyQmh6OElCVkpmTENlMlE0bURoX0l0TzVORGtqMXZ2SE1iMEI3NlhXN2lMTnduclNBdEtJTHBWTldGaEpZSXZiNHpONHFvbjU1bF8tSzNId0VWal9GZGN5SnVEbA",
+      "description": "Com maiúsculas nas palavras principais e minúsculas em artigos e preposições: Ler o Mundo para Transformá-lo: Educação pelo Fim da Violência contra as Mulheres &nbsp;&nbsp; Sind-UTE/MG",
+      "imageUrl": null,
+      "source": "Sind-UTE/MG",
+      "publishedAt": "2026-12-01T17:59:40.000Z",
+      "firstSeenAt": "2026-12-01T18:29:28.874Z",
+      "lastSeenAt": "2026-12-01T18:29:28.874Z"
+    },
+    {
+      "id": "event-c99beec7",
+      "category": "mundo",
+      "title": "‘NINGUÉM CONVERSAVA COMIGO’ | Neymar desabafou sobre o processo preparativo para a Copa do Mundo de 2026. O camisa 10 do Santos afirmou que faltou “carinho” por parte de Carlo Ance",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWQVd6QzNMZm95SDRkdkYzVDNQbDVsRVJrUlVGQVMtRnhEeWJhdHB3Z054eUxSSlR4VnpVNUZfNkdhSWVOamxod1ZMbUNaMFJNelplZ29R",
+      "description": "‘NINGUÉM CONVERSAVA COMIGO’ | Neymar desabafou sobre o processo preparativo para a Copa do Mundo de 2026. O camisa 10 do Santos afirmou que faltou “carinho” por parte de Carlo Ancelotti e da direção da seleção brasileira nos meses que antec &nbsp;&nbsp; Instagram",
+      "imageUrl": null,
+      "source": "Instagram",
+      "publishedAt": "2026-12-01T17:54:45.000Z",
+      "firstSeenAt": "2026-12-01T18:29:28.874Z",
+      "lastSeenAt": "2026-12-01T18:29:28.874Z"
+    },
+    {
+      "id": "event-233f4db4",
+      "category": "brasil",
+      "title": "Focos de incêndio voltam a deixar cidades cobertas de fumaça no Pará",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/focos-de-incendio-voltam-deixar-cidades-cobertas-de-fumaca-no-para",
+      "description": "Os focos de incêndios florestais no oeste do Pará voltaram a deixar cidades cobertas de fumaça nas últimas 48 horas. A plataforma Queimadas , do Instituto Nacional de Pesquisas Espaciais (Inpe), indica que mais 1,1 mil pontos de fogo foram identificados por satélites nessa segunda-feira (30). Ao longo do mês de novembro de 2026, foram registrados no estado do Pará mais de 14,5 mil focos, número que só foi superado uma vez, em 2004, ao longo da série histórica iniciada em 1998. Notícias relacionadas: Ecoturismo contribui para conservação natural no Mato Grosso do Sul. Pesca do camarão é proibida nos estados de Pernambuco, Alagoas e Bahia. Inmet mantém aviso de grande perigo para tempestades na Região Sul. O Índice de Qualidade do Ar (IQAr) medido em estações nas cidades de Santarém, Itaituba, Juruti e Oriximiná, permanece próximo a 200, considerado insalubre, segundo a plataforma IQAir. Com a fumaça encobrindo as cidades, a Universidade Federal do Oeste do Pará (Ufopa) acionou nesta terça-feira (1º) um protocolo institucional de emergência que suspendeu as atividades no Campus Santaré",
+      "imageUrl": "https://imagens.ebc.com.br/tHgZIGHjliYc1doAZWkCk8ldYCk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/01/img_2980-2-2.jpg?itok=DO_bt2MD",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-01T17:47:00.000Z",
+      "firstSeenAt": "2026-12-01T18:29:28.874Z",
+      "lastSeenAt": "2026-12-01T18:29:28.874Z"
+    },
+    {
+      "id": "event-50df6a29",
+      "category": "brasil",
+      "title": "Taxa de aids cai na maioria dos estados brasileiros",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/taxa-de-aids-cai-na-maioria-dos-estados-brasileiros",
+      "description": "A taxa de aids registrou queda em 16 estados brasileiros. As maiores reduções ocorreram em Roraima (-24%), Santa Catarina (-8,7%), Paraíba (-8,5%) e São Paulo (-8,1%). Outros 11 estados registraram aumento na taxa. As altas mais significativas foram identificadas no Amapá (20,6%), Espírito Santo (14,6%) e Pará (11,6%). Os dados foram divulgados nesta terça-feira (1°) pelo Ministério da Saúde em razão do Dia Mundial de Luta contra a Aids. O balanço mostra ainda que a mortalidade por aids no Brasil caiu 35% em dez anos, passando de 5,3 mortes a cada grupo de 100 mil habitantes em 2015 para 3,44 a cada grupo de 100 mil habitantes em 2025. Notícias relacionadas: Aids: em 40 anos, Brasil registra queda em infecções, casos e mortes . Morre Paulo Roberto Teixeira, referência no combate à aids no Brasil. Pessoas com HIV e aids falam de sua marginalização na sociedade. Em entrevista coletiva, o ministro da Saúde, Alexandre Padilha, lembrou que, em 2025, o Brasil foi certificado como o maior país do mundo a eliminar a transmissão vertical do HIV, que acontece quando o vírus é transmitido pela",
+      "imageUrl": "https://imagens.ebc.com.br/mLQZGGH_yysq2kM66x9Z0uBz1Zc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/01/boletim-hiv-mc_abr_26112026-3.jpg?itok=mXoayz8q",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-01T16:49:00.000Z",
+      "firstSeenAt": "2026-12-01T18:29:28.874Z",
+      "lastSeenAt": "2026-12-01T18:29:28.874Z"
+    },
+    {
+      "id": "event-e1eb1e6a",
+      "category": "brasil",
+      "title": "Brasil 247 lança IA para facilitar o acesso às notícias e enriquecer a leitura",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1prUmc0Vms5QUt3ZXVGeGVwSUx6WGo1SXhjVFQxYjdjVTlLcWVhRnVPOFFpUTB1MWpnMy1hRV9ITlNYUEoxSmF5WjQxdm9lY3YzWFBNV1I2REpUc2drRGdkdkF2ZEZKQ3BaX0Q2SzJHb0tieFZYSENONW9KQnBiTXVWVFBPWDAwWkpEMS1IaWhlWG1rVnlfY256YVRGLUc0WDFnOUFCWjlMalBGSEVwVA",
+      "description": "Brasil 247 lança IA para facilitar o acesso às notícias e enriquecer a leitura &nbsp;&nbsp; Brasil 247",
+      "imageUrl": null,
+      "source": "Brasil 247",
+      "publishedAt": "2026-12-01T16:30:59.000Z",
+      "firstSeenAt": "2026-12-01T18:29:28.874Z",
+      "lastSeenAt": "2026-12-01T18:29:28.874Z"
+    },
+    {
+      "id": "event-7c8ca5c9",
+      "category": "santa-catarina",
+      "title": "El Niño mantém atenção para temporais e chuva intensa em Tubarão durante dezembro",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYi1ULWg0Wl9Wd2pKb1ZvWEpwemtxZmYzdjIxTzRaX2l0ak1ORWZfRWlXR2RWZ2gyRHo3aHJkMmdOQzg3Zkp6V2puQXVESEJGVF9hQ2NHN3VmNTZEam5XU1F4cUFwLUdiYjlHSEdRRm1QVWV0b1RPNEtTTkJTMi1iZFRkTldDdkpSSnFQal9xQnVRQ293M0Fla3JpeFQ5Y09MSXB4LWFNRmVFZTdHcWc",
+      "description": "El Niño mantém atenção para temporais e chuva intensa em Tubarão durante dezembro &nbsp;&nbsp; UNITV",
+      "imageUrl": null,
+      "source": "UNITV",
+      "publishedAt": "2026-12-01T16:22:21.000Z",
+      "firstSeenAt": "2026-12-01T18:29:28.874Z",
+      "lastSeenAt": "2026-12-01T18:29:28.874Z"
+    },
+    {
+      "id": "event-8b381e96",
+      "category": "clima",
+      "title": "El Niño pode atingir intensidade histórica em dezembro e influenciar o clima no Brasil em 2027",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUE1mRGxMcDJJbVhsN2tmVUtfM21xZXJrUEswdVgtUGlILTRrdldubThGOV9UYU10bF9nX08tNHJhYmdKd0h1WjBxRlhuMklyMkNnd2lGMzU0cnNNREhLZS1GNk5SOS1yeUJVSjA4TWgwckJSRHRZTjNjVHVYVGVILXVfeS1IQWQ0QnQzWlNLWlNUZXVmYmg2UFdMRDdpNk53Q2RYV2JkM3dnNjYwVGJ3Y2gzNVg0YVlYa3h5aXE5SC1XWERJalpYcmlCdzFIN0syOUt3dw",
+      "description": "El Niño pode atingir intensidade histórica em dezembro e influenciar o clima no Brasil em 2027 &nbsp;&nbsp; Impactto News",
+      "imageUrl": null,
+      "source": "Impactto News",
+      "publishedAt": "2026-12-01T14:22:03.000Z",
+      "firstSeenAt": "2026-12-01T18:29:28.874Z",
+      "lastSeenAt": "2026-12-01T18:29:28.874Z"
+    },
+    {
+      "id": "event-5b947782",
+      "category": "santa-catarina",
+      "title": "Temporais devem ganhar força em Santa Catarina com chegada de frente fria, alerta Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeWp2cURBbnlIUGFibngzZWFUYlA3S0E2dUllWG93R2MxcjczTzhYY2hCVUdvOFl4UDJmYWN5OFdPaldUNXFqMVBDbERYWWlvc1FLNEhEakhvMF9TSmFERExUbVg0U1ZnUlgxZ254Vnp5V0FLYlc0OGxRSHRLbHZIWWNiMFN3NU9hMlJscW1Jak5iREl6NVEyLWs0ZndQTWw0YndqVDRtYS1xSF9hbGtKNzFaY1ZNemtsazZwejQtZXAxOG5zM01zUw",
+      "description": "Temporais devem ganhar força em Santa Catarina com chegada de frente fria, alerta Defesa Civil &nbsp;&nbsp; Jornal Extra SC",
+      "imageUrl": null,
+      "source": "Jornal Extra SC",
+      "publishedAt": "2026-12-01T13:50:18.000Z",
+      "firstSeenAt": "2026-12-01T18:29:28.874Z",
+      "lastSeenAt": "2026-12-01T18:29:28.874Z"
+    },
+    {
+      "id": "event-e7ea3645",
+      "category": "clima",
+      "title": "El Niño perto do pico: o que muda no clima do Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNkk1endoX1dmZGdfZk1NWFRGeWdqWlVIczdCZ0Fpb1NvNUhhZGp2WWNFV2hiMFFsYlNOOV9VQXJQSDdoa3lFbmlxUTRsNVgtVnhYVk9HS29UYlI4ZlFhbDNrblZOWUhtUkw4ZnlyUEZWYzhqb0NIeF9KblEtTkRIYXlmWnpqQV9OWEpVOU5tSS1oSXktbGtTSE81alV4enBPMnBXWnRTVS1oMXpkZWdn",
+      "description": "El Niño perto do pico: o que muda no clima do Brasil &nbsp;&nbsp; jornaldebarueri.com.br",
+      "imageUrl": null,
+      "source": "jornaldebarueri.com.br",
+      "publishedAt": "2026-12-01T11:27:00.000Z",
+      "firstSeenAt": "2026-12-01T18:29:28.874Z",
+      "lastSeenAt": "2026-12-01T18:29:28.874Z"
+    },
+    {
+      "id": "event-e0d90a21",
+      "category": "santa-catarina",
+      "title": "El Niño mantém alerta para temporais e chuva intensa em dezembro em Tubarão",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeGRiYUpLNFNDbVh1TWxDSVJ3Z3VTQi1YemJXdEstSmJNelp3Vm9MSTFlMmJ0bjNTbno0UTBnQWJFN3ZXVWhhMkY0TmpBdUhnNVpDUC1SWkc2YlphS0tDSFBldWhfSTFaNDg3cmFTQ3dkLVpwdWgyelRvOVJMVTZKOHN3YnJqRm9kbnJwQnNHNm91YThSLXFsVkxuaWhkUDNXcnZpQ1Mwdkl6NGM0QUJzcXBXbw",
+      "description": "El Niño mantém alerta para temporais e chuva intensa em dezembro em Tubarão &nbsp;&nbsp; Hora Hiper",
+      "imageUrl": null,
+      "source": "Hora Hiper",
+      "publishedAt": "2026-12-01T11:19:00.000Z",
+      "firstSeenAt": "2026-12-01T18:29:28.874Z",
+      "lastSeenAt": "2026-12-01T18:29:28.874Z"
+    },
     {
       "id": "event-7f6afcb8",
       "category": "mundo",
@@ -127,220 +283,9 @@
       "publishedAt": "2026-11-30T19:32:40.000Z",
       "firstSeenAt": "2026-12-01T01:45:20.984Z",
       "lastSeenAt": "2026-12-01T01:45:20.984Z"
-    },
-    {
-      "id": "event-f745db49",
-      "category": "clima",
-      "title": "A capital brasileira com mais árvores nas ruas que vira refúgio de sombra no calor do Super El Niño",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSjFrVEhGenhNelBQbjU4Y2FmZzVfWHA0Znlra2pxN0FhUUcyY0FaemR1TmdWMnFwSEtKLVlTMS1Ud0poQ3ppQlR3VnUzWWl5V0VOY2dQV2pNTHg4T3pJd2dhU2RBSHROTkhhOW5FMnJRaGthVG1mQVlqTUlQOEttb2tGYWY0c1FURUUzbUhqM3BRNWpIUEc3NTk3elZ6N2JnZlBIUldiVUZXWFN0WGMzTmpEVWVVbmF4N0F6RUg3T3E1akc0MlRMSVpOTWJxR0I2aHdZaF8tbXJPc19QbTlJdVlWem4",
-      "description": "A capital brasileira com mais árvores nas ruas que vira refúgio de sombra no calor do Super El Niño &nbsp;&nbsp; O Antagonista",
-      "imageUrl": null,
-      "source": "O Antagonista",
-      "publishedAt": "2026-11-30T17:43:00.000Z",
-      "firstSeenAt": "2026-12-01T01:45:20.984Z",
-      "lastSeenAt": "2026-12-01T01:45:20.984Z"
-    },
-    {
-      "id": "event-4c784812",
-      "category": "clima",
-      "title": "Previsão de chuvas acima da ‘normalidade climática’ até fevereiro no RS",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWY0dklfWDhQWjF0SU9QNV9hcllKZHdmZ0NVNmxJMVl1MU03V2JhV1puUDlFOERkVlYxeHVzeG9NZTA3bWtHeURaNFhsRHRPVUo3SHdhZ1NTclVEWVlsbV92ZTlsMlROb2FZVFFzQ1hWU3FRazNzRFN4RTlDUjFBQkxpSkFMNEZv",
-      "description": "Previsão de chuvas acima da ‘normalidade climática’ até fevereiro no RS &nbsp;&nbsp; www.rafaelnemitz.com",
-      "imageUrl": null,
-      "source": "www.rafaelnemitz.com",
-      "publishedAt": "2026-11-30T16:40:00.000Z",
-      "firstSeenAt": "2026-12-01T01:45:20.984Z",
-      "lastSeenAt": "2026-12-01T01:45:20.984Z"
-    },
-    {
-      "id": "event-af7765b7",
-      "category": "clima",
-      "title": "Com El Niño muito forte, Rio ativa gabinete para monitorar temporais",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcjJPNV9DZnhpVm9ad0N2X2pGRnJta0JrRHp1LXRUOFhZeDl3ZXdpaU1rRHpDUTh5Q2V4Q1JiNGVZTEY2enJoWjZaZ3BxdEhxQ3RJdkkzV2d6S2k2V19mWVdsSDc5bHgyT0oybGFGX1otUUt2OXZSTFpRaHNUYVptVE1JaUpzcl8wa3J4WDNfbHEyWEVKYzBGZUpxejJ0OExYSk5yYVhyRUc",
-      "description": "Com El Niño muito forte, Rio ativa gabinete para monitorar temporais &nbsp;&nbsp; A Tribuna RJ",
-      "imageUrl": null,
-      "source": "A Tribuna RJ",
-      "publishedAt": "2026-11-30T15:11:00.000Z",
-      "firstSeenAt": "2026-12-01T01:45:20.984Z",
-      "lastSeenAt": "2026-12-01T01:45:20.984Z"
-    },
-    {
-      "id": "event-f86a9242",
-      "category": "brasil",
-      "title": "Insegura e com raiva de Carminha, Ágata terá cúmplice em Avenida Brasil 2",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXItOFV4dnZ4NXE3dmdVUk1yQUFGNjg3VW9BZDNKOVdvNE1NWTVTcWdfN2YwUHZoLThadEMzQUVEY29qb25nSDNzaU5KVWFtWTZvT0tReEl3MWdXZHRqVGZfNWlBV0dySzB5bUo3Y1ItYlQ4b2tCbF9tYklqOWh4dHp2RUNYWTZTMEpPLUtpOW9BdU12Vi1FSlZaVlJhZWkzOS0xVzd3WEZqZnY2OGQ1WldUa3JOeVVBY0xEMklzMDZsOEtnS1HSAdQBQVVfeXFMTk54RFRsNWo1U09SLXZvUVVVRW1Gc0hybXRXRllwak1qYl92UFJYbmd2Y29JelFvalQzQlJqVXM3U1RpLW81UklpRTM4TGJxX01KTXQ3SzBCY1RGTHZqSHE0Z04wRjlJS1dpRFNIVWt2MlJtU082c1FNRWlBX1RSbk5OZThRS09OSWx5Yno3dGtrSXVJNjIxVkdRSEM4SVMzX3pYRU02S0tlcTBqM1dOZ25ySVhjcVNhNGUyNjNzcE42U05vd3Y4ajhrTEFFdHlBek5tUVM",
-      "description": "Insegura e com raiva de Carminha, Ágata terá cúmplice em Avenida Brasil 2 &nbsp;&nbsp; Notícias da TV",
-      "imageUrl": null,
-      "source": "Notícias da TV",
-      "publishedAt": "2026-11-30T11:47:00.000Z",
-      "firstSeenAt": "2026-11-30T11:59:59.016Z",
-      "lastSeenAt": "2026-11-30T11:59:59.016Z"
-    },
-    {
-      "id": "event-2c90e231",
-      "category": "mundo",
-      "title": "Alison dos Santos é eleito melhor atleta do mundo em 2026 pela World Athletics",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEMycnhVUnhkYTdHeUFBS3hhREJjaF9FbUZ2Q1U2bkNsM0o4cGJ3WE1fV3pBYWdxMVN0STJTV0RVTUNfVjZIdlBlSnp2ZjhiRS1kbmxoUU83SGV1QlNWTVdycGtRdkJ3YnhoT0xzSzhSaklPX1hmU3BkUjl0LWtqZg",
-      "description": "Alison dos Santos é eleito melhor atleta do mundo em 2026 pela World Athletics &nbsp;&nbsp; Jornal da Orla",
-      "imageUrl": null,
-      "source": "Jornal da Orla",
-      "publishedAt": "2026-11-30T11:45:00.000Z",
-      "firstSeenAt": "2026-11-30T11:59:59.016Z",
-      "lastSeenAt": "2026-11-30T11:59:59.016Z"
-    },
-    {
-      "id": "event-2e622044",
-      "category": "santa-catarina",
-      "title": "Frente fria coloca SC em alerta para temporais",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZVZSQjJNZTdGTW9wLWthNlJzbHVHOVN6S2hEdWFoYUxUbk9QdGFkd0gxaEdMTUdDQTZEeXphdEd5bHZIdzVrR0k1WHlYQWJuMWl4UnlvalVzeXgtQWRacVlaMmF3TUJLN1gxeFp5S0FDZVdkYlk4QXgtcTNYOFFCdi1PX2lPd04yZDBKSDJHUFgwUQ",
-      "description": "Frente fria coloca SC em alerta para temporais &nbsp;&nbsp; Imagem da Ilha",
-      "imageUrl": null,
-      "source": "Imagem da Ilha",
-      "publishedAt": "2026-11-30T11:43:00.000Z",
-      "firstSeenAt": "2026-11-30T11:59:59.016Z",
-      "lastSeenAt": "2026-11-30T11:59:59.016Z"
-    },
-    {
-      "id": "event-c18e051e",
-      "category": "clima",
-      "title": "Previsão de chuvas acima da ‘normalidade climática’ até fevereiro no RS",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNczlub3pvbkFmc0lMaFFTSjEzSGF0WUdHZzN3VzVOZnRRTEtkdEp1WEZxU1FlYnNseGJfS0xsbTBSdVVUVGpldUhJTGFxbU5iazVEWHc3S2ZWZFhuNTdZQWRrZGcxOHpLbTNNWkNaNGJjd3hyZzhZbFRObUp6b3FkaFJlSkswQV9TY3ZyRzVhOXNubTRYWlpocGY1T0JaMkJuV3NJU0tESHdGUG9BU3FZclU1aEw3ekdGaEotNUtrME9WeG05WTBNWE5TMHU",
-      "description": "Previsão de chuvas acima da ‘normalidade climática’ até fevereiro no RS &nbsp;&nbsp; Correio do Povo",
-      "imageUrl": null,
-      "source": "Correio do Povo",
-      "publishedAt": "2026-11-30T11:41:22.000Z",
-      "firstSeenAt": "2026-11-30T11:59:59.016Z",
-      "lastSeenAt": "2026-11-30T11:59:59.016Z"
-    },
-    {
-      "id": "event-269cd305",
-      "category": "brasil",
-      "title": "Última rodada define classificados às quartas da Copinha F Petrobras",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/ultima-rodada-define-classificados-quartas-da-copinha-f-petrobras",
-      "description": "A última rodada da primeira fase da Copinha F Petrobras decide sete dos oito classificados às quartas de final do torneio sub-20, disputado em São Paulo. Por enquanto, a Ferroviária é o único time garantido na etapa final da competição. A TV Brasil transmite duas partidas ao vivo. Nesta segunda-feira (30), às 21h (horário de Brasília), Palmeiras e Flamengo medem forças no Canindé. Na terça (1º), no mesmo horário, a bola rola para Santos e Botafogo, que duelam no Centro Esportivo, Recreativo e Educativo do Trabalhador (Ceret). Notícias relacionadas: Brasileirão: Corinthians encaminha permanência e gaúchos fazem contas. Flamengo empata com Coritiba e Pedro vira artilheiro do Brasileirão. Tragédia aérea da Chapecoense faz dez anos: \"Pra sempre lembrados\". Na primeira fase, os 20 participantes estão divididos em cinco grupos de quatro times, cada um disputado em um estádio. O vencedor de cada chave e os três melhores segundos colocados avançam às quartas de final. Rubro-Negro na boa No Grupo A-Masp, sediado no Canindé, a situação do Flamengo é a mais favorável, após as atuais campeãs ven",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-30T11:20:00.000Z",
-      "firstSeenAt": "2026-11-30T11:59:59.016Z",
-      "lastSeenAt": "2026-11-30T11:59:59.016Z"
-    },
-    {
-      "id": "event-8d5358a",
-      "category": "brasil",
-      "title": "Brasileirão: Corinthians encaminha permanência e gaúchos fazem contas",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/brasileirao-corinthians-encaminha-permanencia-e-gauchos-fazem-contas",
-      "description": "A 37ª e penúltima rodada do Campeonato Brasileiro terminou com um novo cenário na luta contra o rebaixamento à Série B. De um lado, Corinthians e Mirassol deram passo importante pela permanência. De outro, Botafogo, Grêmio e Internacional - apesar da vitória colorada - fazem contas para não ter o mesmo destino de Remo e Chapecoense, que já tiveram a queda decretada. Os quatro últimos colocados integram a zona de rebaixamento (o Z-4). Os sete primeiros estão no grupo que se classifica à próxima Libertadores (o G-7). Glorioso depende de si Notícias relacionadas: Tragédia aérea da Chapecoense faz dez anos: \"Pra sempre lembrados\". Flamengo empata com Coritiba e Pedro vira artilheiro do Brasileirão. O Botafogo teve a chance de respirar aliviado no sábado (28), mas não aproveitou o fator-casa e perdeu do Bahia por 2 a 1 no Estádio Nilton Santos. Os meias Michel Araújo e Rodrigo Nestor marcaram para o Esquadrão de Aço, que foi a 57 pontos e manteve o sexto lugar, garantindo vaga à Libertadores. O Glorioso, com 43 pontos, é o primeiro time fora do Z-4. Os cariocas ainda dependem de si para s",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-30T11:03:00.000Z",
-      "firstSeenAt": "2026-11-30T11:59:59.016Z",
-      "lastSeenAt": "2026-11-30T11:59:59.016Z"
-    },
-    {
-      "id": "event-e22c4d8c",
-      "category": "mundo",
-      "title": "Confira os principais destaques do Jornal O Dia desta segunda (30)",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeHkwc3NOaDU5TlZrYnJ5NnZUVHIxREdyQ1VraWRZVmZLOWMtdXp0VXg3dnJhN3hkdFBiSG9TRXFJVTlnTnBHSy1vY05KMmZsby11YXpFLXJuM0FqUmpYelhyWlk4UV9xN0hERVg3bXZEdk1BWnNnQ09QZzkxRThOUzNLbHRtV3lIOE1HMVl4UFBzbWRWMndSSWYxNjFJODhNLXh4LTliXzUxd1VoZ0hpX2VnOGRnUjNw",
-      "description": "Confira os principais destaques do Jornal O Dia desta segunda (30) &nbsp;&nbsp; Portal O Dia",
-      "imageUrl": null,
-      "source": "Portal O Dia",
-      "publishedAt": "2026-11-30T10:50:17.000Z",
-      "firstSeenAt": "2026-11-30T11:59:59.016Z",
-      "lastSeenAt": "2026-11-30T11:59:59.016Z"
-    },
-    {
-      "id": "event-9cc74448",
-      "category": "brasil",
-      "title": "Empresas têm até esta segunda para pagar 1ª parcela do décimo terceiro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-esta-segunda-para-pagar-1a-parcela-do-decimo-terceiro",
-      "description": "Empresas e órgãos públicos têm até esta segunda-feira (30) para pagar a primeira parcela do décimo terceiro salário de 2026 a 99,7 milhões de trabalhadores com direito ao benefício. A gratificação natalina pode ser antecipada, mas não deve ultrapassar o prazo previsto na legislação. Segundo o Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese), o salário extra injetará R$ 399,1 bilhões na economia neste ano. Em média, cada trabalhador deverá receber R$ 3.720, somadas as duas parcelas. Notícias relacionadas: Receita paga nesta segunda lote da malha fina do Imposto de Renda. INSS começa a pagar décimo terceiro salário nesta terça-feira (24). O pagamento pode ser feito em duas parcelas. A primeira corresponde, em regra, a 50% do valor total estimado do benefício, sem descontos de contribuição previdenciária ou Imposto de Renda. Já a segunda parcela deve ser depositada até 20 de dezembro, com todos os descontos devidos. Neste ano, porém, o prazo final da segunda parcela cai em um domingo. Por isso, o pagamento deve ser antecipado para sexta-feira, 18 de dezembro,",
-      "imageUrl": "https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-30T10:47:00.000Z",
-      "firstSeenAt": "2026-11-30T11:59:59.016Z",
-      "lastSeenAt": "2026-11-30T11:59:59.016Z"
-    },
-    {
-      "id": "event-d801f234",
-      "category": "santa-catarina",
-      "title": "Temporais podem atingir Santa Catarina entre segunda e terça-feira",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS2hfYXpNdjQ3U2lhaFFsdHNlTzZ4OEJhRkZWY3Jyenk3YkFXaVJFV2l1M1BzQWRESFVQX1Z6UWtSdlZWZjF5OFNmRnAwNGh6YmR5eGJOa0I1SklWcFJJWG1IX1d4dGVvZkotSXJwLWpMaGhHX2I1aGtLT19DVXhCTkVGa001THdTT2tLT1hUYk9yOWlpNnloaVpCQXcwN2pfZ29TVVd3aGJNVHZUM1p2dHo3Ym5lM2ZpY3A0",
-      "description": "Temporais podem atingir Santa Catarina entre segunda e terça-feira &nbsp;&nbsp; Oeste SC Notícias",
-      "imageUrl": null,
-      "source": "Oeste SC Notícias",
-      "publishedAt": "2026-11-30T10:39:00.000Z",
-      "firstSeenAt": "2026-11-30T11:59:59.016Z",
-      "lastSeenAt": "2026-11-30T11:59:59.016Z"
-    },
-    {
-      "id": "event-30daa661",
-      "category": "mundo",
-      "title": "Parece 'Avatar', mas é real: elevador mais alto e rápido do mundo leva ao topo das montanhas chinesas que teriam inspirado filme; VÍDEO",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVm5iMFdkV0o3M1RBdm9XV2ZCaTlmNnM0Q1RIbEtjWGdiN1lrR2VrMzRuQUNFLWVlMThHOFFBckdBYUlIYkdSeDlwc2FKS1E0Vm5SWHE0cW1zVjlyOHFqeGhOVXlFT2IzTjllYkt1c3J3WGlEa0FIRjcxeEhUNHhLYXl4UjlyNDFtSFdMRE1MMEFpRXVGeGhaa1JZS0RYc3BfSmNjb1hsYWhrb0thUFZsMmdtc1k2eUtqX1ZKcGZpZXZxb3BnbkRNMjYyRkxxSGwyTlIyckxqdWFiUVAybmlONmNYMkxuYnJBdlRZMjd2SWJjX0lVQVM2V2tnTlJyZFZUY2d5bmVnM01oSEJ3d2xiT29vMHZNZ9IBpAJBVV95cUxNUXdMdG1YZkxQd25aWHM4NUtIdVhHdHgxWUFKOTZmNGgxQjVWNEJBSzAwa3VqTFhiQmRHWlhIV0prREotVVh1MkstS3RfcnBBMEd5S1U4al9SUFltZm9TcklfcUpmRTc1a1ZrNFNOX05IUzAwclFGMGlTRUtiMHB0MDhIUkdUSWxvaWpjLW5DZTdYS0FMOFZwVzNYY2dQRFI1dXhlQmstTldPeUZmdkJMRFd6Yk9YMWNsSXA4RGg2dk5qbGpQSzFUM0otcVNUSVN3bzdka2UtVVBqSVpsc1lqeElBYnVhVzdnRmJIeWlnRXpWUnNQNm5iNXNFTFlZNTFER1dkMVZyVk5JRmhmWVhUMXBNYnkwQlBOeXFXdGo4elFsbWtJ",
-      "description": "Parece 'Avatar', mas é real: elevador mais alto e rápido do mundo leva ao topo das montanhas chinesas que teriam inspirado filme; VÍDEO &nbsp;&nbsp; G1",
-      "imageUrl": null,
-      "source": "G1",
-      "publishedAt": "2026-11-30T10:02:36.000Z",
-      "firstSeenAt": "2026-11-30T11:59:59.016Z",
-      "lastSeenAt": "2026-11-30T11:59:59.016Z"
-    },
-    {
-      "id": "event-8fad1f6c",
-      "category": "santa-catarina",
-      "title": "Frente fria deve provocar temporais com granizo e ventos fortes em Santa Catarina",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZTJmalBfTmJHRGtZOGI4bnIxV2tPN1dNX2loN3A1bkFiZHBPNlZkUDB3OC1HcWh3bUk5NnM3cVdRazItZjQtMHdfVUpYUkVlRkVVeFpwMzItbG1iRDZpYWZrNzRNcXo3OW9KbkxsVnk2T0NwYmVOLWVsbGRkeHdlY2J1MnBMS2VxYjVYOE5MZWwxY19WNnV2YWtOWDQ3bWxaRXNkTjl3ckZ6bEdUNzluVGJEWkd6U1Bf",
-      "description": "Frente fria deve provocar temporais com granizo e ventos fortes em Santa Catarina &nbsp;&nbsp; Sul. Agora",
-      "imageUrl": null,
-      "source": "Sul. Agora",
-      "publishedAt": "2026-11-30T09:15:00.000Z",
-      "firstSeenAt": "2026-11-30T11:59:59.016Z",
-      "lastSeenAt": "2026-11-30T11:59:59.016Z"
-    },
-    {
-      "id": "event-d0c4b1a8",
-      "category": "clima",
-      "title": "Fortes chuvas avançam pelo Brasil nesta segunda (30), provocam acumulados de até 50 mm e colocam mais de 2 mil cidades em alerta",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVDI5YVREOEhZb04tU1htTkh6eVJpNWNQT3hxR1JCd242SGlBZ3h4UDNvOWRGMVcwUUt5NHhHajI5cHZad09nNUV6TG5MSFMwd3ZiVnhYd0NPMXpVWmo5SXZlRWRwdXNKVTcydkdkX21janZPajlfeTNZYXRoRVc2OUxWNEJvWHRaVlMyNm0zdk9UQXNpdFRWbnJCb1lxNEw0TDVhNkpNVEVGUlRCU0VV",
-      "description": "Fortes chuvas avançam pelo Brasil nesta segunda (30), provocam acumulados de até 50 mm e colocam mais de 2 mil cidades em alerta &nbsp;&nbsp; ND Mais",
-      "imageUrl": null,
-      "source": "ND Mais",
-      "publishedAt": "2026-11-30T09:05:12.000Z",
-      "firstSeenAt": "2026-11-30T11:59:59.016Z",
-      "lastSeenAt": "2026-11-30T11:59:59.016Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-11-30T02:23:43.362Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 7,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
-    {
-      "at": "2026-11-30T11:59:59.016Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 12,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-01T01:45:20.984Z",
       "ok": true,
@@ -355,17 +300,71 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-01T18:29:28.874Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 13,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
-  "checkCount": 3,
-  "lastSuccessfulAt": "2026-12-01T01:45:20.984Z",
+  "checkCount": 2,
+  "lastSuccessfulAt": "2026-12-01T18:29:28.874Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-01T01:45:20.984Z",
+      "checkedAt": "2026-12-01T18:29:28.874Z",
       "warnings": [
         {
-          "id": "56554",
+          "id": "56566",
+          "title": "Ventos Costeiros",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-02T00:00:00.000Z",
+          "endsAt": "2026-12-03T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56567",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-02T00:00:00.000Z",
+          "endsAt": "2026-12-02T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56568",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-02T00:00:00.000Z",
+          "endsAt": "2026-12-02T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56563",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
@@ -378,12 +377,26 @@
           "endsAt": "2026-12-02T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56565",
+          "title": "Chuvas Intensas",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-03T00:00:00.000Z",
+          "endsAt": "2026-12-03T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-01T01:45:20.984Z",
+      "checkedAt": "2026-12-01T18:29:28.874Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
