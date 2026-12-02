@@ -4,10 +4,166 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-01T18:29:28.874Z",
-  "oldestEventAt": "2026-11-30T19:32:40.000Z",
-  "windowStartAt": "2026-11-30T18:29:28.874Z",
+  "updatedAt": "2026-12-02T15:16:05.974Z",
+  "oldestEventAt": "2026-12-01T16:22:21.000Z",
+  "windowStartAt": "2026-12-01T15:16:05.974Z",
   "events": [
+    {
+      "id": "event-a70a6e8c",
+      "category": "clima",
+      "title": "El Niño 1+2 bate recorde histórico e chega a 5,2 °C, aponta Inmet",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYy1VVmRtQ2dObGEwblpxUTlYcHpuN19tVFdXZVpMcG5SNE5EQ3dtcm9lOTBpR2kxdVdBY1VhMFRkcmJrYTY2aWhaZXR6NHVTcGlNQ0NyWDlMTEY5RlZaaEFFekpNekFHWVdvMm9TY0FZT1NUbzBYZ3lwaVMtLThaVFpBUUFDV0ZTaXFOWTdra3oteG1wMndWalFJMk9wTkhNazF1bUw0Wmd2Y1ZrREkwdkM1a0I",
+      "description": "El Niño 1+2 bate recorde histórico e chega a 5,2 °C, aponta Inmet &nbsp;&nbsp; Agrolink",
+      "imageUrl": null,
+      "source": "Agrolink",
+      "publishedAt": "2026-12-02T14:59:00.000Z",
+      "firstSeenAt": "2026-12-02T15:16:05.974Z",
+      "lastSeenAt": "2026-12-02T15:16:05.974Z"
+    },
+    {
+      "id": "event-d734b494",
+      "category": "mundo",
+      "title": "Réveillon Celebration aposta em expertise de grandes festivais para elevar padrão de produção e sustentabilidade",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNU24zN2tEbXBnY1Utc3JwWkhyRXFrcHl4eVVyTm55dFNjMzNuRVFvU0xvaHk4SVpvQXlITi1oRzk1Q2hpS1czaFA0cTZ3MVlKS1VCUE11Qk9GNkdxYWxNSTJLcmRyQXoyOWVPT1d3OFBPRE9WcnJYc1lvZHczdlU0d2RIdXVnbWhicGNVVXhPci1BRHU1U3FtLVRYTmU2YlltQ0tUcXpQZzVaZWptS1V3SXY5c0lvdF9Rd1phUDl5NnEtSm9aN2x1ZUs3U2xKVkVmTm9ZVUdLSEd4enBXb2N4cE9ZUlROMUR6Tmoteg",
+      "description": "Réveillon Celebration aposta em expertise de grandes festivais para elevar padrão de produção e sustentabilidade &nbsp;&nbsp; al1.com.br",
+      "imageUrl": null,
+      "source": "al1.com.br",
+      "publishedAt": "2026-12-02T14:48:45.000Z",
+      "firstSeenAt": "2026-12-02T15:16:05.974Z",
+      "lastSeenAt": "2026-12-02T15:16:05.974Z"
+    },
+    {
+      "id": "event-18f01b03",
+      "category": "brasil",
+      "title": "Manual orienta mercado de turismo para receber animais de estimação",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/manual-orienta-mercado-de-turismo-para-receber-animais-de-estimacao",
+      "description": "O Ministério do Turismo lançou nesta quarta-feira (2) o Manual de Boas Práticas para o Turismo Pet Friendly . A publicação reúne orientações e regulamentos para que o setor de turismo se prepare para receber viajantes acompanhados de seus animais de estimação . O Brasil é o terceiro país em tamanho de população de animais de estimação, com cerca de 150 milhões de cães, gatos, aves e peixes ornamentais, segundo dados de 2024 da Associação Brasileira da Indústria de Produtos para Animais de Estimação (Abinpet). Notícias relacionadas: Lei define guarda compartilhada de pets; veja detalhes. Férias chegam e trazem um dilema: viajar ou não com os pets? . Governo anuncia novas regras para transporte aéreo de pets . Ao mesmo tempo, um diagnóstico nacional inédito divulgado junto com o manual pelo Ministério do Turismo mostra que 93,7% dos tutores levam em conta a oferta de hospedagem que aceita animais ao planejarem suas viagens. Para o ministro do Turismo, Gustavo Feliciano, o setor precisa acompanhar essa demanda e se adaptar com profissionalismo para garantir a competitividade. “O empreen",
+      "imageUrl": "https://imagens.ebc.com.br/6k5mkqBYWAhGZZWbETM2XXpta2Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/30/pets_doacao_25.jpg?itok=ZF846JCW",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-02T14:34:00.000Z",
+      "firstSeenAt": "2026-12-02T15:16:05.974Z",
+      "lastSeenAt": "2026-12-02T15:16:05.974Z"
+    },
+    {
+      "id": "event-e3fb33d5",
+      "category": "mundo",
+      "title": "Nvidia vai cooperar com investigações, afirma Rubio",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2lQLVFWT0R3S3ZMeU1NQkpUOWpTR1lwYzdqRXJsekVDX2xHSWo2Q08wRG01eFVmZEYxbXROeDVkWlM3TVBLc0xHZDlDLTFDR1FBdWJWVFcybzF3X0diQzdUTHhMUjhnRHBISWpFZEZlc0pST2liSFNKNmMzdjRITjNmZ1U5Ukh4LUU5a0NCYTRUcE5CQmc",
+      "description": "Nvidia vai cooperar com investigações, afirma Rubio &nbsp;&nbsp; SBT News",
+      "imageUrl": null,
+      "source": "SBT News",
+      "publishedAt": "2026-12-02T13:54:37.000Z",
+      "firstSeenAt": "2026-12-02T15:16:05.974Z",
+      "lastSeenAt": "2026-12-02T15:16:05.974Z"
+    },
+    {
+      "id": "event-8ea954a2",
+      "category": "clima",
+      "title": "Aquecimento do Pacífico atinge recorde histórico",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFdQOVVLM0UybjJVZFVnMC1ZMDNUVlVLaFhzNU5FS1M3YVRhZV9MRHRXNU1LOGVfMHpJN21fNUhUUWxsVEFGVHpPcW01WnY2b2R6YkMtNld2SWdRN0lOUXpPY2JXdWpKQ2tNNlhOaWJaX0FpdGxzem9MYXREeUhyWXRwVzhQMXZsMUN0dW9JVnJMUQ",
+      "description": "Aquecimento do Pacífico atinge recorde histórico &nbsp;&nbsp; Revista Cultivar",
+      "imageUrl": null,
+      "source": "Revista Cultivar",
+      "publishedAt": "2026-12-02T13:26:28.000Z",
+      "firstSeenAt": "2026-12-02T15:16:05.974Z",
+      "lastSeenAt": "2026-12-02T15:16:05.974Z"
+    },
+    {
+      "id": "event-54de8d2b",
+      "category": "brasil",
+      "title": "Papa Leão critica ataques “racistas” contra igrejas palestinas",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-critica-ataques-racistas-contra-igrejas-palestinas",
+      "description": "O papa Leão condenou, nesta quarta-feira (2), o que chamou de ataques incendiários “racistas” perpetrados por colonos israelenses contra igrejas cristãs palestinas na Cisjordânia ocupada. Ele defendeu a liberdade religiosa e o direito de todos os palestinos de viverem em paz. “Desejo expressar minha especial proximidade às comunidades cristãs palestinas, cujos locais de culto foram, nos últimos dias, alvos de profanação e de ataques racistas e anticristãos”, disse o papa ao final de sua audiência semanal com peregrinos no Vaticano. Notícias relacionadas: Papa condena exploração da Amazônia e assassinato de líderes indígenas. Papa Leão chama fracasso da COP31 de “preocupante” . “Apelo aos cristãos e a todos os palestinos para que seja reconhecida e garantida a liberdade religiosa, bem como o direito de viver em paz e dignidade em sua própria terra”, declarou Leão. Militantes israelenses incendiaram, nesta semana, uma igreja católica e o carro de um padre e atacaram, nessa terça-feira (1º), um mosteiro do século 4 na Cisjordânia, na mais recente onda de violência por parte dos colonos.",
+      "imageUrl": "https://imagens.ebc.com.br/R9LJXR4d4JM056HF0aG0gdljdXQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/03/2026-11-03t172843z_1_lynxnpema21mp_rtroptp_4_pope-latam-health.jpg?itok=WIdrS-5g",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-02T13:18:00.000Z",
+      "firstSeenAt": "2026-12-02T15:16:05.974Z",
+      "lastSeenAt": "2026-12-02T15:16:05.974Z"
+    },
+    {
+      "id": "event-fa99bfff",
+      "category": "brasil",
+      "title": "Levy Gasparian e Sapucaia são as mais afetadas por cheia do Paraibuna",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/levy-gasparian-e-sapucaia-sao-mais-afetadas-por-cheia-do-paraibuna",
+      "description": "O secretário de Defesa Civil do estado do Rio de Janeiro , coronel Tarciso Salles visitou os municípios de Comendador Levy Gasparian e Sapucaia para acompanhar de perto a situação das regiões afetadas pela cheia dos rios Paraibuna e Paraíba do Sul. Os dois municípios são os mais atingidos pelas fortes chuvas que atingem a região desde domingo (29). Salles esteve nessa terça-feira (1°) na área conhecida como Monserrat, onde a rodovia RJ-151 teve parte destruída pelas águas do Rio Paraibuna. Notícias relacionadas: Governo do Rio ativa gabinete de crise para monitorar chuvas fortes. Petrópolis teve em novembro volume de chuva 90% superior ao esperado. Dezembro terá chuvas e calor acima da média em grande parte do país. “Estamos trabalhando articulado com as secretarias estaduais e com o Departamento de Estradas de Rodagem para contenção das margens da rodovia que foram destruídas pela força do rio que transbordou e ainda não baixou o nível.” A Defesa Civil do Rio segue mobilizada no monitoramento das condições e no apoio às ações de resposta, com foco na segurança da população. Risco O",
+      "imageUrl": "https://imagens.ebc.com.br/rbuE4lTctZuXdvQqzyBG92d2DZ8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/02/calamidade-publica-em-levy_04-1536x1020.jpg?itok=INHkxbfp",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-02T12:57:00.000Z",
+      "firstSeenAt": "2026-12-02T15:16:05.974Z",
+      "lastSeenAt": "2026-12-02T15:16:05.974Z"
+    },
+    {
+      "id": "event-becb05a6",
+      "category": "brasil",
+      "title": "MGI autoriza nomeação adicional de 124 aprovados no CPNU 2",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mgi-autoriza-nomeacao-adicional-de-124-aprovados-no-cpnu-2",
+      "description": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) autorizou a nomeação de 124 candidatos aprovados na segunda edição do Concurso Público Nacional Unificado (CPNU 2) . As vagas são destinadas igualmente aos cargos de Analista Técnico de Desenvolvimento Socioeconômico (ATDS) e Analista Técnico de Justiça e Defesa do ministério (ATJD). ​De acordo com portaria publicada na edição desta quarta-feira (2) do Diário Oficial da União , esses participantes foram aprovados no concurso promovido pela Escola Nacional de Administração Pública (Enap), mas não estavam classificados dentro do quantitativo de vagas originalmente previsto no edital. Cargo Escolaridade Quantitativo Analista Técnico de Desenvolvimento Socioeconômico Nível superior 62 Analista Técnico de Justiça e Defesa Nível superior 62 Total - 124 Condicionantes Notícias relacionadas: Governo estuda novo modelo para concurso público unificado em 2027. A efetivação das nomeações dependerá da existência de vagas disponíveis na data da convocação e da comprovação de adequação orçamentária e financeira das despesas decorrente",
+      "imageUrl": "https://imagens.ebc.com.br/0NUi_m2DhUz95aFRIJoEtAmeCds=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/05/toms8664.jpg?itok=4merl2n5",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-02T12:54:00.000Z",
+      "firstSeenAt": "2026-12-02T15:16:05.974Z",
+      "lastSeenAt": "2026-12-02T15:16:05.974Z"
+    },
+    {
+      "id": "event-b3c1e588",
+      "category": "clima",
+      "title": "Recorde no El Niño 1+2",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15bkFuMS1WOG15aGtSOEd5Q01iNzBMNVYzRWFNbGhuQlJwcFQ0VzJWeFVJOVROMXVEaVdibkNFRDUtbWNvbzIwNW9jeDl1VEl3ZEpNcHhqZEpab1p5ZVhPUEtMUHdoaUdMRENfZzB0dmVlQQ",
+      "description": "Recorde no El Niño 1+2 &nbsp;&nbsp; INMET",
+      "imageUrl": null,
+      "source": "INMET",
+      "publishedAt": "2026-12-02T12:51:00.000Z",
+      "firstSeenAt": "2026-12-02T15:16:05.974Z",
+      "lastSeenAt": "2026-12-02T15:16:05.974Z"
+    },
+    {
+      "id": "event-650d53fb",
+      "category": "santa-catarina",
+      "title": "Mar agitado e temporais exigem atenção em SC",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYS1Vek5iUmhtSlptUVV5VjQzUzZZeGVka0V5eTJqOFVxMDBUTHlrUGRuMWhIMXdHR1FOZUtzcHF6YzhJdHJZMmFDdWZEWURLeE41R1Z5bTA4Y0Jyc1lNZmRodkJIQUc4ZVEtcFk2VEpTbUtubENEd3dFS0NJeXBiRnlVeFZHVU5wUktFd29YVQ",
+      "description": "Mar agitado e temporais exigem atenção em SC &nbsp;&nbsp; Imagem da Ilha",
+      "imageUrl": null,
+      "source": "Imagem da Ilha",
+      "publishedAt": "2026-12-02T11:36:00.000Z",
+      "firstSeenAt": "2026-12-02T15:16:05.974Z",
+      "lastSeenAt": "2026-12-02T15:16:05.974Z"
+    },
+    {
+      "id": "event-ce9a913f",
+      "category": "santa-catarina",
+      "title": "Frente fria mantém instabilidade em Santa Catarina; Cunha Porã pode registrar pancadas de chuva nesta quarta-feira",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSURwNUNKRXV2Um5ITUpmVW53WTBHQzNiTkw0RkgtMk1UWHlnTUlWLTYxYzkwMW52SjhOdjBXNVlRdm4zVGwxZ3V1c3A3WjVoVDZlcm9qTjRQSjNmTXJsSG1pekcyNjJsN2dMaV9EOVJyZ19WUmp4eGJ6TzJ4Wm5aNmt1QTQ5YzJKT0lYS09ydWx1U1gzUllxM2lsbm5YWmhrdnBBWDE4elU0SGZ5X2k1cE1lalowX0x2b1BjclVvbnZJWEdFQk1qMUJmRDZrTTNLMGljWTBIQTF1cEpQU0xrdGE1MTVTWVVhSnJXSjFwR0lkckNkVzRWZmpZYw",
+      "description": "Frente fria mantém instabilidade em Santa Catarina; Cunha Porã pode registrar pancadas de chuva nesta quarta-feira &nbsp;&nbsp; Oeste SC Notícias",
+      "imageUrl": null,
+      "source": "Oeste SC Notícias",
+      "publishedAt": "2026-12-02T10:29:00.000Z",
+      "firstSeenAt": "2026-12-02T15:16:05.974Z",
+      "lastSeenAt": "2026-12-02T15:16:05.974Z"
+    },
+    {
+      "id": "event-94c06553",
+      "category": "santa-catarina",
+      "title": "Frente fria mantém instabilidade nesta quarta-feira e provoca queda nas temperaturas em SC",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaDNkX1FHbWVUbnVuRm9wVW41ZWQtS2tfUjZNSHZuWjhpTXoxRHowemlTOEVRLXpYMkpNd3hHRl9aVVRfZ0JpUHpLVzU5ODVheC1ZM2E4OW55WW9taXZyZmt0cFlQVXF3dTh4VjZwYl9KX1pkeDg3bFNQeVRUZEh4YzYyVmhwOENhY2ktU3hpZnFxcnVHM1I2dkRoZnA1TFZubEtMaVJaSW5lWGNQRFRydGpnMVN2WmNqRjBtVVdfOFQ1dG1sT0E",
+      "description": "Frente fria mantém instabilidade nesta quarta-feira e provoca queda nas temperaturas em SC &nbsp;&nbsp; No Ponto SC",
+      "imageUrl": null,
+      "source": "No Ponto SC",
+      "publishedAt": "2026-12-02T09:25:35.000Z",
+      "firstSeenAt": "2026-12-02T15:16:05.974Z",
+      "lastSeenAt": "2026-12-02T15:16:05.974Z"
+    },
+    {
+      "id": "event-69a2a0c1",
+      "category": "america-latina",
+      "title": "Comissão aprova programa de apoio a trabalhadoras informais afetadas por desastres - Agora ES",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTm84Q191Q2RoMkIwWUZMNjI4TVQ1QzlQNTdZdDJQbU5wYTFKUDFLMTIzSEx0Y1YyOGJNUVdwaFZyNUF6aTU4WEFqNHVxWXFPa1N2dkc2VWs2SnZZdXYzeERoWFZ3T1pIU3JJYVBrRWJFQ3d4RE1WR1lNb2NEbWRwdW0tRndlOHAtVy16ZHJrVkhmQWl3SlhfOXR1bWNHWS01M0w2dEhOSWMzdEdWOU4wQ2h4NDJrcDRUM0RV",
+      "description": "Comissão aprova programa de apoio a trabalhadoras informais afetadas por desastres &nbsp;&nbsp; Agora ES",
+      "imageUrl": null,
+      "source": "Agora ES",
+      "publishedAt": "2026-12-01T21:52:07.000Z",
+      "firstSeenAt": "2026-12-02T15:16:05.974Z",
+      "lastSeenAt": "2026-12-02T15:16:05.974Z"
+    },
     {
       "id": "event-81d25839",
       "category": "clima",
@@ -115,192 +271,9 @@
       "publishedAt": "2026-12-01T16:22:21.000Z",
       "firstSeenAt": "2026-12-01T18:29:28.874Z",
       "lastSeenAt": "2026-12-01T18:29:28.874Z"
-    },
-    {
-      "id": "event-8b381e96",
-      "category": "clima",
-      "title": "El Niño pode atingir intensidade histórica em dezembro e influenciar o clima no Brasil em 2027",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUE1mRGxMcDJJbVhsN2tmVUtfM21xZXJrUEswdVgtUGlILTRrdldubThGOV9UYU10bF9nX08tNHJhYmdKd0h1WjBxRlhuMklyMkNnd2lGMzU0cnNNREhLZS1GNk5SOS1yeUJVSjA4TWgwckJSRHRZTjNjVHVYVGVILXVfeS1IQWQ0QnQzWlNLWlNUZXVmYmg2UFdMRDdpNk53Q2RYV2JkM3dnNjYwVGJ3Y2gzNVg0YVlYa3h5aXE5SC1XWERJalpYcmlCdzFIN0syOUt3dw",
-      "description": "El Niño pode atingir intensidade histórica em dezembro e influenciar o clima no Brasil em 2027 &nbsp;&nbsp; Impactto News",
-      "imageUrl": null,
-      "source": "Impactto News",
-      "publishedAt": "2026-12-01T14:22:03.000Z",
-      "firstSeenAt": "2026-12-01T18:29:28.874Z",
-      "lastSeenAt": "2026-12-01T18:29:28.874Z"
-    },
-    {
-      "id": "event-5b947782",
-      "category": "santa-catarina",
-      "title": "Temporais devem ganhar força em Santa Catarina com chegada de frente fria, alerta Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeWp2cURBbnlIUGFibngzZWFUYlA3S0E2dUllWG93R2MxcjczTzhYY2hCVUdvOFl4UDJmYWN5OFdPaldUNXFqMVBDbERYWWlvc1FLNEhEakhvMF9TSmFERExUbVg0U1ZnUlgxZ254Vnp5V0FLYlc0OGxRSHRLbHZIWWNiMFN3NU9hMlJscW1Jak5iREl6NVEyLWs0ZndQTWw0YndqVDRtYS1xSF9hbGtKNzFaY1ZNemtsazZwejQtZXAxOG5zM01zUw",
-      "description": "Temporais devem ganhar força em Santa Catarina com chegada de frente fria, alerta Defesa Civil &nbsp;&nbsp; Jornal Extra SC",
-      "imageUrl": null,
-      "source": "Jornal Extra SC",
-      "publishedAt": "2026-12-01T13:50:18.000Z",
-      "firstSeenAt": "2026-12-01T18:29:28.874Z",
-      "lastSeenAt": "2026-12-01T18:29:28.874Z"
-    },
-    {
-      "id": "event-e7ea3645",
-      "category": "clima",
-      "title": "El Niño perto do pico: o que muda no clima do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNkk1endoX1dmZGdfZk1NWFRGeWdqWlVIczdCZ0Fpb1NvNUhhZGp2WWNFV2hiMFFsYlNOOV9VQXJQSDdoa3lFbmlxUTRsNVgtVnhYVk9HS29UYlI4ZlFhbDNrblZOWUhtUkw4ZnlyUEZWYzhqb0NIeF9KblEtTkRIYXlmWnpqQV9OWEpVOU5tSS1oSXktbGtTSE81alV4enBPMnBXWnRTVS1oMXpkZWdn",
-      "description": "El Niño perto do pico: o que muda no clima do Brasil &nbsp;&nbsp; jornaldebarueri.com.br",
-      "imageUrl": null,
-      "source": "jornaldebarueri.com.br",
-      "publishedAt": "2026-12-01T11:27:00.000Z",
-      "firstSeenAt": "2026-12-01T18:29:28.874Z",
-      "lastSeenAt": "2026-12-01T18:29:28.874Z"
-    },
-    {
-      "id": "event-e0d90a21",
-      "category": "santa-catarina",
-      "title": "El Niño mantém alerta para temporais e chuva intensa em dezembro em Tubarão",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeGRiYUpLNFNDbVh1TWxDSVJ3Z3VTQi1YemJXdEstSmJNelp3Vm9MSTFlMmJ0bjNTbno0UTBnQWJFN3ZXVWhhMkY0TmpBdUhnNVpDUC1SWkc2YlphS0tDSFBldWhfSTFaNDg3cmFTQ3dkLVpwdWgyelRvOVJMVTZKOHN3YnJqRm9kbnJwQnNHNm91YThSLXFsVkxuaWhkUDNXcnZpQ1Mwdkl6NGM0QUJzcXBXbw",
-      "description": "El Niño mantém alerta para temporais e chuva intensa em dezembro em Tubarão &nbsp;&nbsp; Hora Hiper",
-      "imageUrl": null,
-      "source": "Hora Hiper",
-      "publishedAt": "2026-12-01T11:19:00.000Z",
-      "firstSeenAt": "2026-12-01T18:29:28.874Z",
-      "lastSeenAt": "2026-12-01T18:29:28.874Z"
-    },
-    {
-      "id": "event-7f6afcb8",
-      "category": "mundo",
-      "title": "Acer em 2026: relembre os grandes destaques da marca neste ano",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdV80andWUmlwT0pTOXJ5V3FWMl9sZmloUGFkV1prU0w4a0lMbGtJYVJWQTktREt2OTJGa3M2UFNtTlIzbk1hZ0w4Wlk5VHgxdXl3RjliU0lHNWNmQkVKY0tCakFzdnRtQ0ltanpfVG81cXpDa2NpbDNPZUFWVVA0eEE5X3ZGU0Q3UXA4NEFCTDlCa05YdjA2TllwMDRSTzRlM3NVV3dETlRzZFVwWUtXY0lTY1o1Z9IBuwFBVV95cUxPZTRNekFLWDF3cHg4Vk5YbjR0YjdhakxVd0ZtQ2k4Y2hrWS1QV1NFX3dmQVFMWWNKdjNWeGt6UGhYUldyblg2N3BUaXdxdGxCblp3WURJM1hJZkJ2TmgtZ3dLNkdZT1ZubG9XSHdVSXpOMzVLaTBLa1NuT0dhWWxOZENoOGptcFNQM21sS242dU9oczZGV0lpVGVEa0hqQ3VTTWJPV2dYdzZYREJseF9XNDQ2T0NPMXVhcEtJ",
-      "description": "Acer em 2026: relembre os grandes destaques da marca neste ano &nbsp;&nbsp; Estadão",
-      "imageUrl": null,
-      "source": "Estadão",
-      "publishedAt": "2026-12-01T01:03:09.000Z",
-      "firstSeenAt": "2026-12-01T01:45:20.984Z",
-      "lastSeenAt": "2026-12-01T01:45:20.984Z"
-    },
-    {
-      "id": "event-dc245706",
-      "category": "brasil",
-      "title": "Comitiva de ministros vai ao Pará reforçar combate a incêndios",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/comitiva-de-ministros-vai-ao-para-reforcar-combate-incendios",
-      "description": "Uma comitiva interministerial estará nesta terça-feira (1º) em Santarém (PA) para fortalecer as ações de combate aos incêndios florestais e prestar apoio às comunidades atingidas no Amazonas, Pará e Amapá. A agenda inclui sobrevoo nas áreas afetadas, reunião com autoridades locais e encontro com representantes da sociedade civil. De acordo com nota divulgada nesta segunda-feira pela Secretaria de Comunicação Social da Presidência da República, a programação começa às 10h, com o sobrevoo. Às 13h, está prevista uma coletiva de imprensa na Gerência Regional do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio). Notícias relacionadas: Governo autoriza prorrogação de contratos temporários de brigadistas . Dino dá cinco dias para governo reforçar combate a queimadas no Pará. Santarém tem 172 casos de intoxicação por fumaça e decreta emergência. Às 15h30, os ministros se reunirão com representantes da sociedade civil na Universidade Federal do Oeste do Pará (Ufopa). Integram a comitiva o ministro do Meio Ambiente e Mudança do Clima, João Paulo Capobianco; a ministra dos Direit",
-      "imageUrl": "https://imagens.ebc.com.br/ZfzehCSPuyRoFGV52Iz_Uy-yWPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/santarem_encoberta_por_densa_camada_de_fumaca.jpg?itok=Dk32D3XD",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-01T00:46:00.000Z",
-      "firstSeenAt": "2026-12-01T01:45:20.984Z",
-      "lastSeenAt": "2026-12-01T01:45:20.984Z"
-    },
-    {
-      "id": "event-28c4d53a",
-      "category": "brasil",
-      "title": "Governo autoriza prorrogação de contratos temporários de brigadistas",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/governo-autoriza-prorrogacao-de-contratos-temporarios-de-brigadistas",
-      "description": "O presidente Luiz Inácio Lula da Silva editou uma medida provisória que permite prorrogar por até dois anos contratos temporários de brigadistas, profissionais dedicados ao combate a emergências ambientais. A MP 1.401/2026 foi publicada em edição extra do Diário Oficial da União desta segunda-feira (30). A medida altera a Lei nº 8.745/1993 e busca garantir a continuidade das ações de prevenção e combate a incêndios florestais, além de fortalecer a capacidade de resposta dos órgãos ambientais federais. Notícias relacionadas: Santarém tem 172 casos de intoxicação por fumaça e decreta emergência. Dezembro terá chuvas e calor acima da média em grande parte do país. Manaus suspende atividades em parques após piora na qualidade do ar. A iniciativa ocorre em meio à persistência de incêndios florestais na Região Norte, onde a fumaça das queimadas tem afetado a qualidade do ar e a saúde da população. O governo também aponta a intensificação e o prolongamento de eventos climáticos extremos associados à mudança do clima como fatores que reforçam a necessidade de manutenção das equipes. A MP man",
-      "imageUrl": "https://imagens.ebc.com.br/DqznaLp41rmOyyQhFYUFK5uBNdQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/06/30/kalungas-no-pantanal_mcamgo_abr_30062024-21.jpg?itok=KKibk1Zv",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-01T00:08:00.000Z",
-      "firstSeenAt": "2026-12-01T01:45:20.984Z",
-      "lastSeenAt": "2026-12-01T01:45:20.984Z"
-    },
-    {
-      "id": "event-47162fba",
-      "category": "brasil",
-      "title": "MASTER — Escândalo financeiro sem precedentes na história do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVRHSTVnXzdqbWhubnB4VW4zM1hFS3l2NjNKWXhBTFVWUUo0QUVIZHh3UzZ2QnBkSkxLTTliU1ZoaFdUcHZFcVFlQ0prOV9oMVpSWkZZUlJJXzlkNFpaeXNFdHBZa0tnUnNiZnhPM0dKLVUyc1B6SWd6blgwd2tJenpONExfSmx2dUtWVXpoRGxtcnVYbklIZEpPcGY",
-      "description": "MASTER — Escândalo financeiro sem precedentes na história do Brasil &nbsp;&nbsp; J3News",
-      "imageUrl": null,
-      "source": "J3News",
-      "publishedAt": "2026-11-30T23:45:29.000Z",
-      "firstSeenAt": "2026-12-01T01:45:20.984Z",
-      "lastSeenAt": "2026-12-01T01:45:20.984Z"
-    },
-    {
-      "id": "event-ae24070c",
-      "category": "mundo",
-      "title": "Brasileiro Conquista Prêmio Inédito de Melhor Atleta do Mundo e Faz História no Atletismo",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNUsyTDBJVVZ5Nmhqd2tfb25qNkhkMmFqNTFiLTFnOWhXeW94X0ttMGc2blV5NmJidVg5SWtYVVd1TjVGTnE1S0RtU0hkZnZoQlhrdzBBZ2JneW9lQng4ZnRuaWpWUUFzUlMtQXZRMld2LU9aejRYd1RFbGg1andYWURaSHU1ZnZUaV9Zejh6bHlaQzhvMF9BUTFWd0RaQUloaDl4MlBzMzFUOW5VVTFYZmdMRFhJc3FtUkxkcldXUnd2SXZrYlFUTGc2YVB1US03ZUlFMzc5Q3dfZUlnVnJDV2YwemFKRFh1dFhhV3lMaHkyWmhRbUVBNldDaFRiQWhvYkpyajV4UnJ6Sk5nOTBsVQ",
-      "description": "Brasileiro Conquista Prêmio Inédito de Melhor Atleta do Mundo e Faz História no Atletismo &nbsp;&nbsp; Terra",
-      "imageUrl": null,
-      "source": "Terra",
-      "publishedAt": "2026-11-30T23:33:00.000Z",
-      "firstSeenAt": "2026-12-01T01:45:20.984Z",
-      "lastSeenAt": "2026-12-01T01:45:20.984Z"
-    },
-    {
-      "id": "event-d6b7807b",
-      "category": "mundo",
-      "title": "Principais notícias do mundo na noite de hoje (30)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRWZ4aGtFN19LZXh1M2QyWFhVYTVVOWJ0N3JGVk03cktLQXFXS1JSWFl2SG5uQnE3b2lKYV83SkdFNjlhemtZWjdpY1R5cHhvVEo5Y0ExYU01bXJ1MGVDc1dWcTJFYUJTZGhuXzEyMExWNjdZeFp0aVd3Uk5tNFpIMTQ0cXlwV3JLUlo5RTNoZ0J5UHdMcFNWZFRrM1hSc1lRNmZfMFhVaDVxbXlC",
-      "description": "Principais notícias do mundo na noite de hoje (30) &nbsp;&nbsp; Tribuna do Sertão",
-      "imageUrl": null,
-      "source": "Tribuna do Sertão",
-      "publishedAt": "2026-11-30T23:31:58.000Z",
-      "firstSeenAt": "2026-12-01T01:45:20.984Z",
-      "lastSeenAt": "2026-12-01T01:45:20.984Z"
-    },
-    {
-      "id": "event-3969bc25",
-      "category": "brasil",
-      "title": "Fachin defende responsabilidade no debate sobre salário de ministros",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-defende-responsabilidade-no-debate-sobre-salario-de-ministros",
-      "description": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou que qualquer discussão sobre o salário de ministros da Corte deve ser feito à luz da viabilidade dos cofres públicos do país. “Está sobre a mesa essa discussão e também deve ser considerada diante das responsabilidades fiscais do país. Toda essa discussão deve ser feita com os pés no chão”, disse o magistrado em entrevista à imprensa durante viagem a Fortaleza nesta segunda (30). Notícias relacionadas: STF marca para 11 de dezembro análise de súmula sobre pautas-bomba. Fachin negou haver discussão para aumento de salário dos ministros do Supremo, e afirmou se tratar de uma “racionalização de vencimentos” , incluindo o de servidores públicos dos poderes Legislativo e Executivo. O salário pago aos ministros do STF é o teto constitucional de todo o funcionalismo público do Brasil. “Não há, nesse momento, e não haverá a depender da percepção do Supremo Tribunal Federal e do Conselho Nacional de Justiça, nenhum projeto para aumentar vencimentos. O que está em discussão é a questão remuneratória como um todo, qu",
-      "imageUrl": "https://imagens.ebc.com.br/AlX9vWil1_65mCLPkDUsuDKBRVs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/03/55157256334_6416585a1d_o.jpg?itok=cE5uduWx",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-30T22:54:00.000Z",
-      "firstSeenAt": "2026-12-01T01:45:20.984Z",
-      "lastSeenAt": "2026-12-01T01:45:20.984Z"
-    },
-    {
-      "id": "event-9e8f9284",
-      "category": "santa-catarina",
-      "title": "Temporais devem ganhar intensidade em SC com aproximação de frente fria, alerta Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdzhDcUtRQ3I2ZUlDVU9DSHlHcjBrbHdSaTMxRVNDc3NHbm9EcVhManpaT2c5LU15eTY1aHEwLVlJcXhlSFZybXFKUjhBeFoyQmVjdzhKUVB2TnF5V3I4dlhFaFdPd0JKb2tTdlIwd2NpX3dFT1lCcURGRVdFYUdqakwta3gzOG5aNTJBSDd1T0RtVFZoNXM5dEthYkpPVEhOMm9rbW5jQkRndXVEYlVsNNIBsAFBVV95cUxOdzhDcUtRQ3I2ZUlDVU9DSHlHcjBrbHdSaTMxRVNDc3NHbm9EcVhManpaT2c5LU15eTY1aHEwLVlJcXhlSFZybXFKUjhBeFoyQmVjdzhKUVB2TnF5V3I4dlhFaFdPd0JKb2tTdlIwd2NpX3dFT1lCcURGRVdFYUdqakwta3gzOG5aNTJBSDd1T0RtVFZoNXM5dEthYkpPVEhOMm9rbW5jQkRndXVEYlVsNA",
-      "description": "Temporais devem ganhar intensidade em SC com aproximação de frente fria, alerta Defesa Civil &nbsp;&nbsp; G1",
-      "imageUrl": null,
-      "source": "G1",
-      "publishedAt": "2026-11-30T21:29:57.000Z",
-      "firstSeenAt": "2026-12-01T01:45:20.984Z",
-      "lastSeenAt": "2026-12-01T01:45:20.984Z"
-    },
-    {
-      "id": "event-408da6d5",
-      "category": "santa-catarina",
-      "title": "Dezembro começa com calor acima dos 30°C e previsão de temporais em Santa Catarina",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaVFMQ0QyT1hKS3NqTHVhLURkWGlrV1JORGJ4cVViMUNFbTV6MDIxTFBKXzNTbmZQN3pkTFl1YjlxeUlYeFZTV25xTG1LUlFMNlJxSUtwVnpHY2VuUDlaS2FXUDYta0l0S3JvNlNMZkRNQ2xTQ0NzaldhV0JIZjkwWnhMdi10dUZ0NXNRTi1RSFdWZ1dwMk9hUm5qdGVMNUt4YXk4Q0tjSFhjdXBkbUlUWkRPdXpfb2h4Y2c",
-      "description": "Dezembro começa com calor acima dos 30°C e previsão de temporais em Santa Catarina &nbsp;&nbsp; No Ponto SC",
-      "imageUrl": null,
-      "source": "No Ponto SC",
-      "publishedAt": "2026-11-30T20:46:42.000Z",
-      "firstSeenAt": "2026-12-01T01:45:20.984Z",
-      "lastSeenAt": "2026-12-01T01:45:20.984Z"
-    },
-    {
-      "id": "event-f29d4a43",
-      "category": "santa-catarina",
-      "title": "Novo ciclone extratropical coloca 4 estados do Brasil em alerta para chuva e ventos de até 100 km/h",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa1N3LWlVNjBiWmpNcFJ4LVNhWFZRQjVndEo4MEZQLU0yYVhFRUxMS2lfMmFSb0JNSmhvanpQdGtPMTFzLU1nQ0tqcFRQUWlDZ1p4OVVyOHEyUWR1QUNMTUhRdFpBXzNaSWh4NFdlQm1hbzBJN05sSE1WRjI0M3plelFTeGg4cHJIYkJ0VGJwSVk5SmZNWkd5R0s0UnFlZ0h3TDdNMjV5R2pRQ2t4TFlwTkhwdkZZcFczWl83WXJuXzRYVWhPM18tWDNuNHZWZw",
-      "description": "Novo ciclone extratropical coloca 4 estados do Brasil em alerta para chuva e ventos de até 100 km/h &nbsp;&nbsp; NSC Total",
-      "imageUrl": null,
-      "source": "NSC Total",
-      "publishedAt": "2026-11-30T19:32:40.000Z",
-      "firstSeenAt": "2026-12-01T01:45:20.984Z",
-      "lastSeenAt": "2026-12-01T01:45:20.984Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-01T01:45:20.984Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 13,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-01T18:29:28.874Z",
       "ok": true,
@@ -315,72 +288,47 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-02T15:16:05.974Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 13,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 2,
-  "lastSuccessfulAt": "2026-12-01T18:29:28.874Z",
+  "lastSuccessfulAt": "2026-12-02T15:16:05.974Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-01T18:29:28.874Z",
+      "checkedAt": "2026-12-02T15:16:05.974Z",
       "warnings": [
         {
-          "id": "56566",
-          "title": "Ventos Costeiros",
+          "id": "56578",
+          "title": "Tempestade",
           "severity": "Perigo",
           "phase": "previsto",
           "regions": [
-            "DO"
+            "DE"
           ],
-          "startsAt": "2026-12-02T00:00:00.000Z",
+          "startsAt": "2026-12-03T00:00:00.000Z",
           "endsAt": "2026-12-03T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56567",
+          "id": "56576",
           "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-02T00:00:00.000Z",
-          "endsAt": "2026-12-02T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56568",
-          "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-02T00:00:00.000Z",
-          "endsAt": "2026-12-02T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56563",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-02T00:00:00.000Z",
-          "endsAt": "2026-12-02T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56565",
-          "title": "Chuvas Intensas",
           "severity": "Perigo Potencial",
           "phase": "previsto",
           "regions": [
@@ -391,12 +339,26 @@
           "endsAt": "2026-12-03T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56579",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-04T00:00:00.000Z",
+          "endsAt": "2026-12-04T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-01T18:29:28.874Z",
+      "checkedAt": "2026-12-02T15:16:05.974Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
