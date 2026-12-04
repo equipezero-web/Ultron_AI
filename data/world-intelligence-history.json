@@ -4,10 +4,106 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-04T09:13:56.372Z",
-  "oldestEventAt": "2026-12-03T09:30:00.000Z",
-  "windowStartAt": "2026-12-03T09:13:56.372Z",
+  "updatedAt": "2026-12-04T18:01:47.191Z",
+  "oldestEventAt": "2026-12-03T18:26:00.000Z",
+  "windowStartAt": "2026-12-03T18:01:47.191Z",
   "events": [
+    {
+      "id": "event-76a199dd",
+      "category": "santa-catarina",
+      "title": "Defesa Civil prevê chuva e aumento da instabilidade no Litoral Norte de SC nos próximos dias",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMGNFUHhmVGJicHZlWXJwNGFPbFBKR3BkcUgtWjlkbzFDOThuMlNIOVpKM0l6MGxyQnhFTVJQRW9ja00zMEJkeHYtTTVvZ1lIY0tIa0lCRXhkM0YxSldKQlR0RVA5cklKZEVIbmV6NmRvWmtsTnZUR3ZzZUE0cUpydjF5R1diSlJxN0ZWRUd5Ry01SkI2aGFCUGlaT0dnejIwUXpSRnhOcUZzelAtUDBMczFMT2pxeTYxQzdhZmF5V1V3Vng0dFVn",
+      "description": "Defesa Civil prevê chuva e aumento da instabilidade no Litoral Norte de SC nos próximos dias &nbsp;&nbsp; Jornal do Comércio",
+      "imageUrl": null,
+      "source": "Jornal do Comércio",
+      "publishedAt": "2026-12-04T17:39:06.000Z",
+      "firstSeenAt": "2026-12-04T18:01:47.191Z",
+      "lastSeenAt": "2026-12-04T18:01:47.191Z"
+    },
+    {
+      "id": "event-b1fd3f35",
+      "category": "santa-catarina",
+      "title": "Fim de semana começa com calor e termina com temporais em SC",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzBFSnlkbnI1ODd6dlF5SnNjOS1zdFdfZVIxUjFsU3hWVXBKc2xyMU9ycmhNbHRKcTdSUXYydVpOZ3JZWWdIV000czVRODl3d29nYTFqYktITS1CZEJaX2tJVTNUZlE3eVdQb0xNVGRuemM0QkdLOVozTE5tVGJXdldiZ21ZV3k3QTZaYUFrR1lRUQ",
+      "description": "Fim de semana começa com calor e termina com temporais em SC &nbsp;&nbsp; Governo de Santa Catarina",
+      "imageUrl": null,
+      "source": "Governo de Santa Catarina",
+      "publishedAt": "2026-12-04T17:33:00.000Z",
+      "firstSeenAt": "2026-12-04T18:01:47.191Z",
+      "lastSeenAt": "2026-12-04T18:01:47.191Z"
+    },
+    {
+      "id": "event-2714a9cb",
+      "category": "santa-catarina",
+      "title": "Temporais voltam a Santa Catarina e acendem alerta no litoral",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV2VQd1htdmV5UUl2V1R0a0EzWUlRMTlacHl3dzQ5aXh6N1dZUk1DT2l6Z01QejZsT3lkNnJUNGJFTmpqMzVxZjR4cnc3eHF6Z0tDemdyUi1HUWJqdUxWdlZtWmhuVnctOTNkQXNsLVVGUGVRbjlwb0Z6d0JHdXc2UXU2TS1TUWJsWjVXT2pqMGdWQQ",
+      "description": "Temporais voltam a Santa Catarina e acendem alerta no litoral &nbsp;&nbsp; sctododia",
+      "imageUrl": null,
+      "source": "sctododia",
+      "publishedAt": "2026-12-04T16:56:00.000Z",
+      "firstSeenAt": "2026-12-04T18:01:47.191Z",
+      "lastSeenAt": "2026-12-04T18:01:47.191Z"
+    },
+    {
+      "id": "event-376374f4",
+      "category": "brasil",
+      "title": "Comitê Gestor da Internet no Brasil: regular redes sociais é \"urgente\"",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/comite-gestor-da-internet-no-brasil-regular-redes-sociais-e-urgente",
+      "description": "O Comitê Gestor da Internet no Brasil (CGI.Br) defende a regulamentação \"geral e robusta\" das plataformas de redes sociais como forma de garantir a proteção dos direitos dos cidadãos e promover ambiente digital seguro e confiável, além de favorecer a liberdade de expressão e o ambiente de inovações, enquanto preserva a soberania digital do país. Segundo o comitê, o processo eleitoral deste ano reforça a necessidade de amadurecer o debate, avançando para a criação de mecanismos permanentes de acompanhamento, fiscalização e responsabilização. Notícias relacionadas: Em dez anos, população do país se tornou mais feminina, urbana e idosa. Armadilha identifica 30 mil ataques hackers a “falsa” Itaipu em 24h. Porto de Santos: sistemas seguem afetados após ataque cibernético. “A ausência de procedimentos, de regras, de mecanismos que permitam ao Estado definir um órgão regulador para acompanhar a implementação, fiscalizar, torna muito mais complexa a garantia de que essas empresas estão de fato cumprindo com regras que são estabelecidas”, ressalta Renata Mielli, coordenadora do CGI.Br, jornal",
+      "imageUrl": "https://imagens.ebc.com.br/vfDhv_olcE7NVWwagaWg2iV6WLE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/14/2026-08-14t143350z_1_lynxmpem7d1a5_rtroptp_4_france-socialmedia.jpg?itok=RuqYtwnj",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-04T16:40:00.000Z",
+      "firstSeenAt": "2026-12-04T18:01:47.191Z",
+      "lastSeenAt": "2026-12-04T18:01:47.191Z"
+    },
+    {
+      "id": "event-628f48f6",
+      "category": "brasil",
+      "title": "Antes do capítulo 1 de Avenida Brasil 2, 5 acontecimentos mudam a vida dos protagonistas",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbmFnQWlPT3Ytb01MWXp6X19BcTV2RUNUcnRlYTNKaHhPYVV3a21naDRjNjRiejExU293WUtJV0tkbU9VVjF6ZFp1MU9JNHJSc2tORmdlT25JZEtDdW5EbHBaUmlHb1prRDNZdjV1ME50RFRMc09fb2NUazQ4MjZOLTMzc1dSNlV1REVjVjFrRHpXLU1yX0gyeklENEFuOTRyNDVnOF92Wmd1dWtSQWltbzFyV2dscktGY3Nuc29fTlhwSDdva2JuZHdaeTNVWEFYOUxsSnhSdTBVck45",
+      "description": "Antes do capítulo 1 de Avenida Brasil 2, 5 acontecimentos mudam a vida dos protagonistas &nbsp;&nbsp; O Tempo",
+      "imageUrl": null,
+      "source": "O Tempo",
+      "publishedAt": "2026-12-04T16:29:17.000Z",
+      "firstSeenAt": "2026-12-04T18:01:47.191Z",
+      "lastSeenAt": "2026-12-04T18:01:47.191Z"
+    },
+    {
+      "id": "event-dd7f9a9a",
+      "category": "brasil",
+      "title": "Brasil retira 3,4 milhões da pobreza em 2025; taxa cai a 24,8%, menor da série",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13RFR0SDZ4elp5M2VlX0pYYURfMVhJaFQ1N0pObjJGUjMxVkI1bV9jWlZPNHczTHlaZUt5VF9FSFdULTkxTmxoWl9kSHowYmVkVS1Nb0NIRjYzdTk4azRkMG0xZ2taZkdlbVd2T2ljd2d5ZGc",
+      "description": "Brasil retira 3,4 milhões da pobreza em 2025; taxa cai a 24,8%, menor da série &nbsp;&nbsp; Espaço do Povo",
+      "imageUrl": null,
+      "source": "Espaço do Povo",
+      "publishedAt": "2026-12-04T14:47:43.000Z",
+      "firstSeenAt": "2026-12-04T18:01:47.191Z",
+      "lastSeenAt": "2026-12-04T18:01:47.191Z"
+    },
+    {
+      "id": "event-ba7d7aa8",
+      "category": "brasil",
+      "title": "Pobreza cai ao menor nível da História no Brasil, aponta IBGE",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRTJPRW45c3NQRGs1Wng4QmdmWjRxVU9Wb3k1TVVGUEczVlYzWlNTdEpQRDgzcVhCSWJyN00yd0dRc1ZfNS1odjZBVnd0d2VwN3Fad0hES185d1RtbDNFZFVvNmsydFBUdVM3aE1fUml0S1FrdDVULWdNeU1wN1gwbUVmYnFkXzhKdW9zTmpQcUFqUmNUUjVIcG0tSTU3dXBpbW1xRFBfaw",
+      "description": "Pobreza cai ao menor nível da História no Brasil, aponta IBGE &nbsp;&nbsp; Instituto Lula",
+      "imageUrl": null,
+      "source": "Instituto Lula",
+      "publishedAt": "2026-12-04T14:36:32.000Z",
+      "firstSeenAt": "2026-12-04T18:01:47.191Z",
+      "lastSeenAt": "2026-12-04T18:01:47.191Z"
+    },
+    {
+      "id": "event-58c2b829",
+      "category": "clima",
+      "title": "El Niño vai acabar? Veja o que os meteorologistas preveem para os próximos meses no Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMkNyamRxT0Nja0dic01XWDNCdXJxcjIyWWhvWmlraUtkSlk1WU1sWVVUZWNBTzMydkp0Vmx2dTdoSnp6UVhZVC1wVl9ndHZya2FzczNmVTVvVU9GYjF3ME45VTRJXzNKVUxsaDVKY0djSlQ5OFFTOG9Cb1F3MElTZHhTd0JnNGcySlNTU184dm5YYjkzQTMyb19QZDJzbF83dHdCLVcyamxZNE90VW9ibEgwRl9kUQ",
+      "description": "El Niño vai acabar? Veja o que os meteorologistas preveem para os próximos meses no Brasil &nbsp;&nbsp; BossaNews Brasil",
+      "imageUrl": null,
+      "source": "BossaNews Brasil",
+      "publishedAt": "2026-12-04T10:00:15.000Z",
+      "firstSeenAt": "2026-12-04T18:01:47.191Z",
+      "lastSeenAt": "2026-12-04T18:01:47.191Z"
+    },
     {
       "id": "event-27889e03",
       "category": "mundo",
@@ -93,192 +189,19 @@
       "lastSeenAt": "2026-12-04T09:13:56.372Z"
     },
     {
-      "id": "event-de66cf85",
-      "category": "brasil",
-      "title": "Lula assina medida provisória que cria Ministério da Segurança Pública",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-medida-provisoria-que-cria-ministerio-da-seguranca-publico",
-      "description": "O presidente Luiz Inácio Lula da Silva assinou, nesta quinta-feira (3), medida provisória (MP) que cria o Ministério da Segurança Pública. A assinatura ocorreu logo após a promulgação da Emenda Constitucional nº 142 , que altera o pacto federativo para combater o crime organizado no Brasil. O governo vinha condicionando a criação do novo ministério à promulgação da emenda, que teve origem na Proposta de Emenda à Constituição 18 de 2025, chamada de PEC da Segurança, de autoria do Executivo. Notícias relacionadas: Congresso promulga Emenda com novo pacto federativo para a segurança. PEC da reparação é prioridade da bancada negra em 2027. Novo parecer do PL das big techs limita alcance de fiscalização. A decisão de assinar a criação do ministério foi informada hoje (3), durante a promulgação da Emenda, ao presidente do Congresso Nacional, Davi Alcolumbre (União-AP), que agradeceu ao presidente Lula por realizar esse ato no plenário do Senado. Luiz Inácio Lual da Silva e Davi Alcolumbre. Foto: Lula Marques/Agência Brasil. “Fui informado agora por ele [Lula] e gostaria de, em nome do Sena",
-      "imageUrl": "https://imagens.ebc.com.br/Unb93wEBpLAKx9uHCxt7izzLVP0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/maioridade-5_0.jpg?itok=FLCahaGV",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-03T16:38:00.000Z",
-      "firstSeenAt": "2026-12-03T17:24:24.021Z",
-      "lastSeenAt": "2026-12-03T17:24:24.021Z"
-    },
-    {
-      "id": "event-6b4db9cd",
-      "category": "santa-catarina",
-      "title": "El Niño bate recordes e eleva temperatura global a nível sem precedentes: o que esperar no Brasil nos próximos meses",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wN2FBRFRtVnI4ZVFxbnh3cm9RREhTdG0xdnBFb0tJbTNtYl9tMWJjTGtaNHpUR1NfMF9UWTRyakE3U2Y5WkwyRUEtaFY4LVJ1YV9NeWw4ZXpvdDBqeW5peU1fUdIBaEFVX3lxTE9icTU3QVpITnZ1U2VoTG43Q2wwMlF4RU41SVBlMURacFYyNkhJMkwzQk5FMjJVbHpHR1NvZmI2dURrNFJkUVZJSkNnYzI2QnBGRHI0eWlackNsanVNX1o3TlJKekwzeVhO",
-      "description": "El Niño bate recordes e eleva temperatura global a nível sem precedentes: o que esperar no Brasil nos próximos meses &nbsp;&nbsp; BBC",
-      "imageUrl": null,
-      "source": "BBC",
-      "publishedAt": "2026-12-03T16:21:12.000Z",
-      "firstSeenAt": "2026-12-04T09:13:56.372Z",
-      "lastSeenAt": "2026-12-04T09:13:56.372Z"
-    },
-    {
-      "id": "event-f2365760",
-      "category": "brasil",
-      "title": "MEC lança curso de educação digital para alunos do ensino básico",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-lanca-curso-de-educacao-digital-para-alunos-da-ensino-basico",
-      "description": "Estudantes dos anos finais do ensino fundamental já podem se inscrever no Acampamídia, curso online de educação midiática, lançado na última terça-feira (1) pelo Ministério da Educação. As inscrições são gratuitas e estão disponíveis na plataforma Avamec , que recebe pela primeira vez a iniciativa direcionada aos alunos da rede básica. O anúncio ocorreu durante a programação da Digital Learning Week Brasil, no Museu de Arte do Rio, no Rio de Janeiro. Notícias relacionadas: IA: riscos ligados à privacidade lideram preocupações de brasileiros . Mais de 9 milhões de estudantes negros estão em escolas sem saneamento. O Acampamídia tem como objetivo capacitar adolescentes e prepará-los para produzir e analisar criticamente conteúdos online diversos. Com carga horária de 40 horas, é um curso autoinstrucional, oferece certificado e está disponível no portal da Avamec . Para engajar o público, o curso permite que os participantes avancem por etapas, cumpram desafios e conquistem selos ao concluir as atividades. A partir da interatividade, a formação aborda temas que vão da história do audiov",
-      "imageUrl": "https://imagens.ebc.com.br/znr6hRwUId44Ct6U33HeAxR8ooo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/15/2026-07-14t114051z_1313620900_mt1zuma000k094kv_rtrmadp_3_zuma.jpg?itok=9PvFIWQy",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-03T16:12:00.000Z",
-      "firstSeenAt": "2026-12-03T17:24:24.021Z",
-      "lastSeenAt": "2026-12-03T17:24:24.021Z"
-    },
-    {
-      "id": "event-a08831dd",
-      "category": "brasil",
-      "title": "Ritual indígena Yaokwa é declarado Patrimônio da Humanidade",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ritual-indigena-yaokwa-e-declarado-patrimonio-da-humanidade",
-      "description": "O ritual Yaokwa, do povo Enawenê Nawê, de Mato Grosso, foi declarado Patrimônio Cultural Imaterial da Humanidade pela Unesco, a Organização das Nações Unidas para a Educação, a Ciência e a Cultura. A decisão do Comitê foi tomada durante a madrugada em Xiamen, na China. Ela ocorre um dia depois de outra manifestação cultural brasileira, o Maracatu Nação, também ter sido incluído na lista de patrimônios da humanidade. O representante do povo Enawenê Nawê, Holikiyali, comemorou a inclusão do ritual como patrimônio da humanidade e pediu apoio do governo brasileiro e instituições internacionais para ajudar o povo a manter viva a tradição. Segundo ele, a comunidade indígena dos Enawenê Nawê tem sofrido os impactos das mudanças climáticas, que diminuíram a quantidade de peixes nos rios da região e colocam em risco a existência do ritual. Notícias relacionadas: Maracatu Nação, que enfrenta racismo, vira patrimônio da humanidade. Maracatu Cambinda Brasileira celebra 108 anos. “O governo precisa preservar a natureza, os rios e assegurar que não invadam o nosso território”, disse. O presidente",
-      "imageUrl": "https://imagens.ebc.com.br/WBopmmmbF8WxMVMtg7Wa2whuDyM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/ritual_indigena_yaokwa.jpg?itok=tugBPPXf",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-03T16:06:00.000Z",
-      "firstSeenAt": "2026-12-03T17:24:24.021Z",
-      "lastSeenAt": "2026-12-03T17:24:24.021Z"
-    },
-    {
-      "id": "event-623175b8",
-      "category": "brasil",
-      "title": "Congresso promulga Emenda com novo pacto federativo para a segurança",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca",
-      "description": "O Congresso Nacional promulgou, nesta quinta-feira (3), a Emenda Constitucional nº 142 que cria um novo pacto entre municípios, estados, Distrito Federal e União para combater o crime organizado. A mudança ainda endurece regras para chefes de facções e milícias. De autoria do Executivo, a mudança é uma das apostas do governo federal para melhorar a segurança pública. Notícias relacionadas: Ministério da Segurança é chance de fazer direito, diz especialista. Procurador defende asfixia financeira no combate ao crime organizado. Lula envia ao Congresso PL sobre empresas ligadas a facções criminosas. A nova Emenda alterou, entre outros dispositivos, o Artigo 144 da Constituição Federal que estabelece que a segurança é dever do Estado, consolidando o Sistema Único de Segurança Pública (SUSP), que articula o combate ao crime entre todos as unidades da federação. O presidente Luiz Inácio Lula da Silva compareceu à cerimônia e assinou a criação do novo ministério da Segurança Pública, que será conduzido pelo vice-presidente Geraldo Alckmin , também presente na promulgação de hoje. Lula condi",
-      "imageUrl": "https://imagens.ebc.com.br/NowryN7zHPrDchyEOCeJVcJBpQk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/maioridade.jpg?itok=IGwod6lh",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-03T16:04:00.000Z",
-      "firstSeenAt": "2026-12-03T17:24:24.021Z",
-      "lastSeenAt": "2026-12-03T17:24:24.021Z"
-    },
-    {
-      "id": "event-b76f5c66",
-      "category": "santa-catarina",
-      "title": "Mar segue agitado em SC e frente fria traz chuva e temporais no domingo e segunda",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSlpMNUpsRWxDajRQRG1KOXY0N0FTbzBjSi0xVlVtN2FYZF94eWRrRVlVdk9FM1Jkb3JEWXRTWlNqRlVyeWFTWWpyZmtpNUluTEYzUE9HSjJROXA0RnhwWHh0cXZmc3k0UWxXbWg5Znc2cGZHeVBXOGpoNjFhYUZGd0tyNkU0bXJpTGZDYUZLemIyNVV4VjdSckFMVlZGRzlhX21GdGpZZVAtSlNYeU1UNV9Wc0MxWVdOM0E",
-      "description": "Mar segue agitado em SC e frente fria traz chuva e temporais no domingo e segunda &nbsp;&nbsp; TopElegance",
-      "imageUrl": null,
-      "source": "TopElegance",
-      "publishedAt": "2026-12-03T15:55:00.000Z",
-      "firstSeenAt": "2026-12-03T17:24:24.021Z",
-      "lastSeenAt": "2026-12-04T09:13:56.372Z"
-    },
-    {
-      "id": "event-8ecb238c",
-      "category": "santa-catarina",
-      "title": "INMET emite alerta laranja de tempestade para Juiz de Fora; veja",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdGpCNnEtUzItQXV0ekluN2RkZnBDckpVUEVSNExieURzMVN2Q3hpdFpDZmZqanJHVUxnZHZXYTJObTRFdEhZZEYtSWtGUnM3YVhMOFh5OFpuSVRoLTNqdmZjVGpVLXNSLU5qRzhUbTNhUFA1V2l2SWlwN0pqSEpmeEM5c0ppRHFZcFhMRnNHdjN5QWtSVExidjNRTV8",
-      "description": "INMET emite alerta laranja de tempestade para Juiz de Fora; veja &nbsp;&nbsp; RCWTV",
-      "imageUrl": null,
-      "source": "RCWTV",
-      "publishedAt": "2026-12-03T15:34:00.000Z",
-      "firstSeenAt": "2026-12-04T09:13:56.372Z",
-      "lastSeenAt": "2026-12-04T09:13:56.372Z"
-    },
-    {
-      "id": "event-7ee1cb94",
+      "id": "event-dde15349",
       "category": "mundo",
-      "title": "# 218 Igreja em Notícias — 04/12/2026",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTEFuenRTLWxaRl9fYnk1VXVWQlgtUHp5UzBwcHhyeWVKZ0Q3WDg2UE95OFI4UjNDN2hoUnJxUXhYLWlqaXQ2emh5cVBtUy00OFI2cHg2eEZLOFM5eWJKdzJBSzF4UjJ5U2NRdERHdFhKd0JjVVE4Z01GN1k3RjhsQldn",
-      "description": "# 218 Igreja em Notícias — 04/12/2026 &nbsp;&nbsp; Arquidiocese de Mariana",
-      "imageUrl": null,
-      "source": "Arquidiocese de Mariana",
-      "publishedAt": "2026-12-03T14:11:52.000Z",
-      "firstSeenAt": "2026-12-03T17:24:24.021Z",
-      "lastSeenAt": "2026-12-03T17:24:24.021Z"
-    },
-    {
-      "id": "event-a6b7d4f3",
-      "category": "mundo",
-      "title": "Brasil 2027 bate recorde de venda de ingressos da Copa do Mundo Feminina",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS1VUdFZXV0djRDRnVFhKaC1LOXRuMm1DbEdkRE1RRDdmREN5MFVBQnFqREwtckVNYUZGb0Rqd3pnNk1TQVpuWk5TdHpPdUhPeDVVdnFlQzhhaGxDd0JwNmdOb2J0bzVzb0t2M3BUT2VfSEVlMVdWT0NmV2FEVEF1SGNvSzZsQjdSb2tEdmxRaWFuYzg5blFKV3ZXUVNjMEFCb1VJTXhlc3NpWjls",
-      "description": "Brasil 2027 bate recorde de venda de ingressos da Copa do Mundo Feminina &nbsp;&nbsp; Surto Olímpico",
-      "imageUrl": null,
-      "source": "Surto Olímpico",
-      "publishedAt": "2026-12-03T14:02:34.000Z",
-      "firstSeenAt": "2026-12-03T17:24:24.021Z",
-      "lastSeenAt": "2026-12-03T17:24:24.021Z"
-    },
-    {
-      "id": "event-5bf83f24",
-      "category": "mundo",
-      "title": "O que as calças do Príncipe William em eventos oficiais dizem sobre o futuro da monarquia",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNcmVwbEdzQnJBNmptVnRxMnAxaXphbUNzU1FJSWFyTnpoTUdUWTFQR1dudzlpUjY0TXU4Y2JfSTFnVHdUZ2x3MVFkY1FWYWk2NVRkczhnYmRhSmtDUko0ckFzRVdyVWlfNndHVnc5NF9yVmRMZFU3Mi1WUzMwWWhxRnd4ZGhYZC1iMURXYlJSOVliaUtYQVA4bk5CdjdqUFZCeWFaeFdxb2FLektmM1RWNWw2ZHJnMUx5Y0tCc1d3TDZ6UHc3OHNhWXBQRFBycWNna3J6WDEyY29DRHJTZE9tdzdEYnpiaWItVk4ySWhpbWhKTk1IS1R4Snh0QktXUkMwd2E4dF9B",
-      "description": "O que as calças do Príncipe William em eventos oficiais dizem sobre o futuro da monarquia &nbsp;&nbsp; Terra",
-      "imageUrl": null,
-      "source": "Terra",
-      "publishedAt": "2026-12-03T13:44:00.000Z",
-      "firstSeenAt": "2026-12-03T17:24:24.021Z",
-      "lastSeenAt": "2026-12-03T17:24:24.021Z"
-    },
-    {
-      "id": "event-48afabfe",
-      "category": "clima",
-      "title": "Índice do El Niño bate novo recorde histórico no Oceano Pacífico e atinge marca inédita desde 1981 às vésperas do pico do fenômeno",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWDVqXzMyajUzaHFqSDVfX0dvRXJJQVhoM09YTG5nd2U5TVJMY05rRDJZdlROLThrNk1Nc2lOckF1eGxwUGNkZ3FaOU1nTFpzVWlmMkY2Y3ZScnJqRW90T254dTN4SnhpdHZyb0lzeG5LZzZGeUNFd2x6WmJhSzBqY0tmdXUxVVZ5Q3dQVGhGekxVVU5GbVh5YQ",
-      "description": "Índice do El Niño bate novo recorde histórico no Oceano Pacífico e atinge marca inédita desde 1981 às vésperas do pico do fenômeno &nbsp;&nbsp; ND Mais",
-      "imageUrl": null,
-      "source": "ND Mais",
-      "publishedAt": "2026-12-03T13:21:24.000Z",
-      "firstSeenAt": "2026-12-03T17:24:24.021Z",
-      "lastSeenAt": "2026-12-04T09:13:56.372Z"
-    },
-    {
-      "id": "event-39cf8a46",
-      "category": "santa-catarina",
-      "title": "Ciclone extratropical favorece temporais em SP, RJ e MG; veja a previsão para o Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWFVFREJOVlBLUEtDTGdwcjdXZkh6cWN4cFZWWmd5cXVjTjc5ZjU1RDBTSG82TG5rcHUxZzdGdURZTGJicWtJZmdtTTUzYWZNemFrakluSWkxNVNDYWhkR05DTGJOSHVxd09lZl9fX3lWYVBzSW9MUElyVXFWVkNtYm90YVk5YzRxeXVGVm1RNVpSTEJoMHNvb1RyRVZ0RU9vUUJzQ1dtSVo4RnJzbUVuYnpfaTltRXItUjRzMlJvZUhQc1EtRTdYb2thNzdHOUlt",
-      "description": "Ciclone extratropical favorece temporais em SP, RJ e MG; veja a previsão para o Brasil &nbsp;&nbsp; Mercado e Eventos",
-      "imageUrl": null,
-      "source": "Mercado e Eventos",
-      "publishedAt": "2026-12-03T12:47:23.000Z",
-      "firstSeenAt": "2026-12-03T17:24:24.021Z",
-      "lastSeenAt": "2026-12-03T17:24:24.021Z"
-    },
-    {
-      "id": "event-88ee3355",
-      "category": "santa-catarina",
-      "title": "Tempo fica mais estável nesta quinta-feira em Santa Catarina, mas litoral ainda pode ter chuva fraca",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX2JjZGhCdE1TczZKTGIyMjZYVUloTG9LVXNnd0FjSEw0c3NCWmZ6OEdEd3ByZVFUVEVkejdrYnB6OTJxeTBhN1BpQnRKay05bGJlUGhid184NHhQSHpwWjVxQVBWTTdRd01RdUYxZmxJYTVMRllIZ1o4S2h0UHR4UXBhdmZvM05tQ09OWnVaU2JWZG1VVXl5aWQ0VjhaR2UyZ3NleHkxcWRfQ3N0ZEJDUS1KSEpkNG1lZHpKaE9iWFBOZzVxNUJ2cGhMX09KdW9EOHc",
-      "description": "Tempo fica mais estável nesta quinta-feira em Santa Catarina, mas litoral ainda pode ter chuva fraca &nbsp;&nbsp; No Ponto SC",
-      "imageUrl": null,
-      "source": "No Ponto SC",
-      "publishedAt": "2026-12-03T09:38:57.000Z",
-      "firstSeenAt": "2026-12-03T17:24:24.021Z",
-      "lastSeenAt": "2026-12-03T17:24:24.021Z"
-    },
-    {
-      "id": "event-486717e1",
-      "category": "clima",
-      "title": "El Niño se intensifica, aquece águas do Pacífico a 5,2 °C acima da média e bate recorde histórico desde 1981",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQkRuTnNSZTRxV2VwYl95ektiXzhXdkt4YUpuQjlXcGNvYW1YOXRNNjZ3OFhKMExBZzFlSVVNd0xkcThzTkdENDFrX3RGMVBYZ0xMSnczNkM4OHVwWlAxeVJmWXdNdHViXzlUcUZQbHJzSlh2Qkdlel84YzF0Rkw1REQ1Q1p6b3JOV2dzNEQ2TXZ3RndFaXZGVG0xREhmY0l4MVlnaXFFUldGR0lrN0RndVVOeVZhTzRqZDhyMXNzeDFVb2ZQT3JiWkc0NkRVc0pNMnZDUjdn",
-      "description": "El Niño se intensifica, aquece águas do Pacífico a 5,2 °C acima da média e bate recorde histórico desde 1981 &nbsp;&nbsp; NSC Total",
-      "imageUrl": null,
-      "source": "NSC Total",
-      "publishedAt": "2026-12-03T09:30:00.000Z",
-      "firstSeenAt": "2026-12-03T17:24:24.021Z",
-      "lastSeenAt": "2026-12-04T09:13:56.372Z"
+      "title": "Lula embarca para Montevidéu nesta tarde para 69ª Cúpula do Mercosul",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul",
+      "description": "O presidente Luiz Inácio Lula da Silva embarca às 18h desta quinta-feira (3) para Montevidéu, no Uruguai, onde participará da 69ª Cúpula de Chefes de Estado do Mercosul e Estados Associados. A cúpula ocorre hoje e sexta-feira (4) na capital uruguaia. Nesta quinta-feira são realizadas reuniões do Conselho do Mercado Comum e do Conselho de Comércio Mercosul-União Europeia. A cúpula de chefes de Estado, já com a presença de Lula, ocorre amanhã. Notícias relacionadas: Ações da China se consolidam; setor de chips impulsiona tecnologia. Papa Leão critica ataques “racistas” contra igrejas palestinas. IDH global em 2025 teve pior desempenho excluídos os anos de pandemia. O evento marca a transferência da presidência do bloco do Uruguai para a Argentina, com a presença confirmada dos cinco presidentes dos países-membros: Brasil, Argentina, Uruguai, Paraguai e Bolívia. O espaço também será usado pelo governo brasileiro para apresentar a visão de integração regional do presidente Lula para o 4º mandato, em meio a um cenário mundial com diversas crises e guerras simultâneas. União Europeia e Arg",
+      "imageUrl": "https://imagens.ebc.com.br/A-IpkskoGRR5tQIy0LWQSw3MfEA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/30/pzzb2022.jpg?itok=k5wZNz1-",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-03T18:26:00.000Z",
+      "firstSeenAt": "2026-12-04T18:01:47.191Z",
+      "lastSeenAt": "2026-12-04T18:01:47.191Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-03T17:24:24.021Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 13,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-04T09:13:56.372Z",
       "ok": true,
@@ -295,17 +218,85 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-04T18:01:47.191Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 9,
+      "newArticles": 9,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 2,
-  "lastSuccessfulAt": "2026-12-04T09:13:56.372Z",
+  "lastSuccessfulAt": "2026-12-04T18:01:47.191Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-04T09:13:56.372Z",
+      "checkedAt": "2026-12-04T18:01:47.191Z",
       "warnings": [
         {
-          "id": "56588",
+          "id": "56597",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-05T00:00:00.000Z",
+          "endsAt": "2026-12-05T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56603",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-06T00:00:00.000Z",
+          "endsAt": "2026-12-06T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56601",
+          "title": "Chuvas Intensas",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [],
+          "startsAt": "2026-12-05T00:00:00.000Z",
+          "endsAt": "2026-12-05T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56605",
+          "title": "Baixa Umidade",
+          "severity": "Perigo Potencial",
+          "phase": "vigente",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-04T00:00:00.000Z",
+          "endsAt": "2026-12-05T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56596",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
@@ -317,12 +308,25 @@
           "endsAt": "2026-12-05T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56599",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-05T00:00:00.000Z",
+          "endsAt": "2026-12-05T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-04T09:13:56.372Z",
+      "checkedAt": "2026-12-04T18:01:47.191Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
