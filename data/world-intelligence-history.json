@@ -4,10 +4,94 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-05T00:55:14.709Z",
-  "oldestEventAt": "2026-12-04T01:03:29.000Z",
-  "windowStartAt": "2026-12-04T00:55:14.709Z",
+  "updatedAt": "2026-12-05T08:43:36.296Z",
+  "oldestEventAt": "2026-12-04T09:00:16.000Z",
+  "windowStartAt": "2026-12-04T08:43:36.296Z",
   "events": [
+    {
+      "id": "event-94cd99ba",
+      "category": "mundo",
+      "title": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – sábado (05/12/2026)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVlySU1jRmlQNzZZWm5ZTzh2QWE3b3hVb3VvSjg2Z3I5anRvMHhaTDgzcUdQVHhCeEtaT2ZpWXlodmszd3hVT3RtbXNMSExZdmJsd3NYdWdSaF9EcHIwWWNZYnl0ejk2X3NWVGJJcmVSWnZQcVo0VUpyM2syTGtwOGlpR2JtZUdCNjh0SEZmeWdZNC1vQ3hfUjhxdDRNeTBOZ3QxTUtYSGhVQjB1aVFYY2lNTHg0WHE2QlVHWQ",
+      "description": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – sábado (05/12/2026) &nbsp;&nbsp; LANCE!",
+      "imageUrl": null,
+      "source": "LANCE!",
+      "publishedAt": "2026-12-05T07:30:00.000Z",
+      "firstSeenAt": "2026-12-05T08:43:36.296Z",
+      "lastSeenAt": "2026-12-05T08:43:36.296Z"
+    },
+    {
+      "id": "event-e3dda613",
+      "category": "mundo",
+      "title": "Miami encerra ano histórico com mais dois grandes eventos internacionais em dezembro",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa3Qtc3NhTGpSQThodlNWeGpXSlRsZ2s4akhORWUySy1oOGl6UTlVUlUyUmM3R0g5UFNuaFdEa25vY1dfcWQtZ1JrMHBaUVBsMFBjdjRYM1pKeGN4c3ZZWkZHSEtGQmZ6RWthOUxycllabFc3SVJGYTVlYnllTS1LVjRnMUNoZG5IZXZSckpid1VOd0xSQUJmOGs1bk0tcXNWeXVYNFR5LV9tV1NfR3puSk9Vd0hxV2Zjb1N6S254VzlsMnpMbjd0Ym9YNnA2Qjg",
+      "description": "Miami encerra ano histórico com mais dois grandes eventos internacionais em dezembro &nbsp;&nbsp; Sala da Notícia",
+      "imageUrl": null,
+      "source": "Sala da Notícia",
+      "publishedAt": "2026-12-05T06:51:16.000Z",
+      "firstSeenAt": "2026-12-05T08:43:36.296Z",
+      "lastSeenAt": "2026-12-05T08:43:36.296Z"
+    },
+    {
+      "id": "event-a3892349",
+      "category": "mundo",
+      "title": "Eleição de Lula e penta do Brasil: a segunda década do Roda Viva",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTTVJYjIwQW5fYW9ZaFZZeC1mVG01V3Q4TUJ2TzhmYXZMcDhMeURyZVZoQ2ZndGQtUThOLVB0NkFnYmtsZng3M2IzNGF4UjhJdF9oMzBNT0poVDVlemdrWTZhbWRRX1A5RU1KRXRwckVMb1JSOWxiR1hCcjB5RElfNllGbFFrbDFGS2p5Y2ZkLXo1Z1NlWFBLazFjeHhqM0tKSFVUYTlXLUxHQVE0TGMzMTJCVENMZHVuT0pZTFNCdGxwZzdhRmc",
+      "description": "Eleição de Lula e penta do Brasil: a segunda década do Roda Viva &nbsp;&nbsp; TV Cultura",
+      "imageUrl": null,
+      "source": "TV Cultura",
+      "publishedAt": "2026-12-05T06:17:00.000Z",
+      "firstSeenAt": "2026-12-05T08:43:36.296Z",
+      "lastSeenAt": "2026-12-05T08:43:36.296Z"
+    },
+    {
+      "id": "event-18a8661e",
+      "category": "brasil",
+      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 05-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHlnY1d0MWRKb2VncXpBRkFwVzY0VEMzWnQzTVJ1NDRXNFlla3RSc29ZUlZ5UW40QktCQnhzSzFoYVRZTFByRHRleDJyWXJLWjFHZnRPWVk3cWlndmZ5SVdkUEpSNjVkTE1MMVlRalFONzFVa1hLTmRMRTZFWVRjMkFTRU1HUjltUFZVYlMyQk1WNm1MV1pqQXVSU3F5emxKTjFFM0hwclJPSlM2eWxib1dfeEpWWUlMSFZOdThsT1JkMjA",
+      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 05-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-05T03:03:54.000Z",
+      "firstSeenAt": "2026-12-05T08:43:36.296Z",
+      "lastSeenAt": "2026-12-05T08:43:36.296Z"
+    },
+    {
+      "id": "event-a638f2eb",
+      "category": "brasil",
+      "title": "Pobreza no Brasil é a menor da história, afirma IBGE",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkMyRjJvUDF1SnJ3UURaRGo3RUg2Qjd0dk92a1dYaHRkeVV5dm0wbXMwSjJaMUVuR1hncEdBb2JOUGNZQmEyd2p0NFBLRXpUNWNaWk1NdEZGLWhCX2xHbDNkaThIYlE2M0VJY2JxUUtvZGgxbnhKVnVyZ0xPX3hiRW5xTnlqamFFTktuSDRYcWpBMHppcUVWSnhNejd4QTAzU0NFbGdNYUZmc0FqVU5GbkUzZ9IBwgFBVV95cUxONzhGWUdYdTZENmliaVZOY3VocXB0cUJRdFBPUkJNcmFDRlVtb3cwRkNUOHRXb29XM3pHMDFnZzZxQ1pkb01zTHBoekczRzVVUGFPZnE3bkhpUmpHSWY1YmpiTDlQeTNZd0hwNV9FX2cyMlBwSXFxXzZuN1A1bHBZQ3BWVlBiWDB6VHRvRjMzaWN1WUtYU3B5ckRZcThhVmdLTGtJVVFGb29iUDAyQnZ5UjlPM1JKQ29EWDFqR1B5R1dTZw",
+      "description": "Pobreza no Brasil é a menor da história, afirma IBGE &nbsp;&nbsp; G1",
+      "imageUrl": null,
+      "source": "G1",
+      "publishedAt": "2026-12-05T00:44:25.000Z",
+      "firstSeenAt": "2026-12-05T08:43:36.296Z",
+      "lastSeenAt": "2026-12-05T08:43:36.296Z"
+    },
+    {
+      "id": "event-ce66e400",
+      "category": "brasil",
+      "title": "Governo amplia ações contra queimadas na Região Norte",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-amplia-acoes-contra-queimadas-na-regiao-norte",
+      "description": "Em meio às queimadas que atingem a Região Norte, o governo federal anunciou uma série de medidas para reforçar o combate aos incêndios florestais e ampliar a assistência às populações afetadas. As ações envolvem investimentos na saúde, contratação de brigadistas, envio de aeronaves, apoio às comunidades indígenas e operações de segurança pública. Notícias relacionadas: Justiça determina que PF investigue incêndios criminosos no Pará. Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus. Queimadas: Amazônia tem o pior mês de novembro em 22 anos. Entre as iniciativas estão a mobilização de equipes de emergência, a distribuição de alimentos e a destinação de recursos para prevenção e combate ao fogo em unidades de conservação da Amazônia Legal. Reforço na saúde Em Santarém (PA), foi inaugurada a Unidade Básica de Saúde (UBS) Ipanema/Cambuquira , construída com investimento federal de R$ 1,9 milhão. A unidade conta com equipes de Saúde da Família e Saúde Bucal, consultórios, sala de vacinação e farmácia básica, incluindo atendimento à população indígena Warao. A estrutura int",
+      "imageUrl": "https://imagens.ebc.com.br/lJqFu5YKrw84THTMElLatCFs980=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/22/whatsapp_image_2019-09-16_at_18.34.09_copy.jpg?itok=ygGXV0C8",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-05T00:33:00.000Z",
+      "firstSeenAt": "2026-12-05T08:43:36.296Z",
+      "lastSeenAt": "2026-12-05T08:43:36.296Z"
+    },
+    {
+      "id": "event-6e04caa9",
+      "category": "brasil",
+      "title": "Brasil e Bolívia negociam corredores para escoar produção",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNFBKMmMyUnl6MWtZRTZhM3NMVmV2VDZ6SURmSWlNbDlKTDU5YnZ6Z19qeklBUWYtMFI0RkhubzF5enN5eGEtbkYtQmgyZ1plcVBjSXVPVGxUV0JUWWhaMVd4SjJkdzNGRjNUV3JtU204eDJQMExCVmNqWUtQRWhCMURNZDJpTGZmUFFrYVZNNDdWV2xZVjFPTEZHNnR2N0lL",
+      "description": "Brasil e Bolívia negociam corredores para escoar produção &nbsp;&nbsp; CartaCapital",
+      "imageUrl": null,
+      "source": "CartaCapital",
+      "publishedAt": "2026-12-05T00:15:00.000Z",
+      "firstSeenAt": "2026-12-05T08:43:36.296Z",
+      "lastSeenAt": "2026-12-05T08:43:36.296Z"
+    },
     {
       "id": "event-5ef6abc0",
       "category": "brasil",
@@ -102,7 +186,7 @@
       "source": "NSC Total",
       "publishedAt": "2026-12-04T20:35:54.000Z",
       "firstSeenAt": "2026-12-05T00:55:14.709Z",
-      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+      "lastSeenAt": "2026-12-05T08:43:36.296Z"
     },
     {
       "id": "event-83087d86",
@@ -114,7 +198,7 @@
       "source": "AJ Notícias",
       "publishedAt": "2026-12-04T18:55:13.000Z",
       "firstSeenAt": "2026-12-05T00:55:14.709Z",
-      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+      "lastSeenAt": "2026-12-05T08:43:36.296Z"
     },
     {
       "id": "event-5dfbda4b",
@@ -126,7 +210,7 @@
       "source": "Santa Catarina em Pauta",
       "publishedAt": "2026-12-04T18:38:00.000Z",
       "firstSeenAt": "2026-12-05T00:55:14.709Z",
-      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+      "lastSeenAt": "2026-12-05T08:43:36.296Z"
     },
     {
       "id": "event-76a199dd",
@@ -222,7 +306,7 @@
       "source": "BossaNews Brasil",
       "publishedAt": "2026-12-04T10:00:15.000Z",
       "firstSeenAt": "2026-12-04T18:01:47.191Z",
-      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+      "lastSeenAt": "2026-12-05T08:43:36.296Z"
     },
     {
       "id": "event-27889e03",
@@ -233,30 +317,6 @@
       "imageUrl": null,
       "source": "Diário do Nordeste",
       "publishedAt": "2026-12-04T09:00:16.000Z",
-      "firstSeenAt": "2026-12-04T09:13:56.372Z",
-      "lastSeenAt": "2026-12-04T09:13:56.372Z"
-    },
-    {
-      "id": "event-96a22f07",
-      "category": "mundo",
-      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 04-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdi1ZZE0yeEZGQTl1MU5tZENhU0x1UnlMWU9KdzRfdkVraHVkOWJONUVMY05PRm1aTlVOTWQxcDVDWEVXQ3lWTlRuTFJaZHZfN0JIc2xvZVFzeW1OVFRWTkRzNlJqQjBDTlVoMVctcEJFMEVVNUVuRlNQMk42T0NWZlhETDBXSEN1dXRCV2tTY0h5aS1pR09ZR184b00yb2FuNlpPbXVndVFLYlFIWlJiVkxTTUVJcUhjQUkydGdnY1p0T0k",
-      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 04-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-04T03:04:00.000Z",
-      "firstSeenAt": "2026-12-04T09:13:56.372Z",
-      "lastSeenAt": "2026-12-04T09:13:56.372Z"
-    },
-    {
-      "id": "event-50ea62d1",
-      "category": "mundo",
-      "title": "A celebração dos 20 anos do Bahia Notícias (@bahianoticias) e dos cinco anos do BN Hall foi marcada por lembranças e reflexões sobre a trajetória dos veículos. Durante a festa real",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LN3lKU3lHTjg1MWgzNHJCdmotQWh6Y3AtN19JbVpUbHF0NW1iVVRaY1BHQm1YNnZkMG1waUVQSlBIcnVxcHBHYUhRZ0hjNHNVVUIyZnFB",
-      "description": "A celebração dos 20 anos do Bahia Notícias (@bahianoticias) e dos cinco anos do BN Hall foi marcada por lembranças e reflexões sobre a trajetória dos veículos. Durante a festa realizada na Casa Pia (@casapiacerimonial), em #Salvador, nesta quinta-feira &nbsp;&nbsp; Instagram",
-      "imageUrl": null,
-      "source": "Instagram",
-      "publishedAt": "2026-12-04T01:03:29.000Z",
       "firstSeenAt": "2026-12-04T09:13:56.372Z",
       "lastSeenAt": "2026-12-04T09:13:56.372Z"
     }
@@ -310,14 +370,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-05T08:43:36.296Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 11,
+      "newArticles": 7,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
-  "checkCount": 3,
-  "lastSuccessfulAt": "2026-12-05T00:55:14.709Z",
+  "checkCount": 4,
+  "lastSuccessfulAt": "2026-12-05T08:43:36.296Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-05T00:55:14.709Z",
+      "checkedAt": "2026-12-05T08:43:36.296Z",
       "warnings": [
         {
           "id": "56603",
@@ -377,7 +453,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-05T00:55:14.709Z",
+      "checkedAt": "2026-12-05T08:43:36.296Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
