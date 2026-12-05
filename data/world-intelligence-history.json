@@ -4,10 +4,142 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-05T08:43:36.296Z",
-  "oldestEventAt": "2026-12-04T09:00:16.000Z",
-  "windowStartAt": "2026-12-04T08:43:36.296Z",
+  "updatedAt": "2026-12-05T17:31:15.182Z",
+  "oldestEventAt": "2026-12-04T17:33:00.000Z",
+  "windowStartAt": "2026-12-04T17:31:15.182Z",
   "events": [
+    {
+      "id": "event-fb890973",
+      "category": "brasil",
+      "title": "Edital oferece bolsas de até R$ 14 mil para pesquisadores da Caatinga",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/edital-oferece-bolsas-de-ate-r-14-mil-para-pesquisadores-da-caatinga",
+      "description": "Um edital do Instituto Relva oferece, até a próxima quinta-feira (10), inscrições para concorrer a bolsas para pesquisadores que queiram integrar uma equipe multidisciplinar de estudos de restauração e desenvolvimento sustentável da Caatinga. O apoio financeiro ofertado varia de R$10 mil a R$ 14mil mensais. A iniciativa, em parceria com o Instituto Imbuzeiro, é parte de um trabalho de estudos aplicáveis de conservação e recuperação do bioma, com duração de 12 meses, e possibilidade de renovação. Entre as atividades estão a realização de workshops com grupos de interesse e a articulação com comunidades da Caatinga. Notícias relacionadas: Usinas solares avançam sobre a vegetação nativa da Caatinga. Destruição da Caatinga pode desertificar o país, alerta ministro. São duas vagas destinadas a profissionais com mestrado em ciências naturais ou em áreas correlatas e interdisciplinares, que tenham origem na Região Nordeste ou com experiência profissional com o bioma, em instituições de ensino, pesquisa e extensão ou organizações da sociedade civil sediadas na região. Segundo o coordenador c",
+      "imageUrl": "https://imagens.ebc.com.br/rPOwFeEe5WPo_AGSE1XgcjXVIHw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/bioma_caatinga_-_estacao_ecologica_raso_da_catarina_0.jpg?itok=62fWoPkQ",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-05T15:24:00.000Z",
+      "firstSeenAt": "2026-12-05T17:31:15.182Z",
+      "lastSeenAt": "2026-12-05T17:31:15.182Z"
+    },
+    {
+      "id": "event-b897a9d0",
+      "category": "brasil",
+      "title": "Seguindo relator, Nunes Marques vota a favor da Lei da Dosimetria",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/seguindo-relator-nunes-marques-vota-favor-da-lei-da-dosimetria",
+      "description": "O ministro do Supremo Tribunal Federal (STF) Kassio Nunes Marques votou, neste sábado (5), votou a favor da Lei da Dosimetria. Seguindo o relator, ministro Alexandre de Moraes, Nunes Marques considerou a improcedência das quatro ações diretas de inconstitucionalidade (ADIs 7966, 7967, 7968 e 7969) e declarou integralmente como constitucional a Lei 15.402/2026 , conhecida como a Lei da Dosimetria. Notícias relacionadas: Responsáveis por contratos de decoração de Natal em SP são afastados. Operação no Rio mira lavagem de dinheiro pelo Comando Vermelho. MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile. A legislação em questão alterou a Lei de Execução Penal e o Código Penal para abrandar critérios de cálculo de pena, de progressão de regime e abatimento da pena (remição) dos condenados por crimes contra a democracia. No voto, o ministro Nunes Marques citou a separação de Poderes da República e reforçou que cabe ao Supremo Tribunal Federal realizar o controle dos limites definidos pela Constituição Federal de 1988. \"O reconhecimento da inconstitucionalidade das norm",
+      "imageUrl": "https://imagens.ebc.com.br/Y0MdHLowVhQ7hfF8kYU46OeB2TU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_supremo_tribunal_federal250620213574.jpg?itok=pYUuoiCA",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-05T15:17:00.000Z",
+      "firstSeenAt": "2026-12-05T17:31:15.182Z",
+      "lastSeenAt": "2026-12-05T17:31:15.182Z"
+    },
+    {
+      "id": "event-8ed5c137",
+      "category": "brasil",
+      "title": "MPSP estabelece recomendações ambientais para data centers até janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mpsp-estabelece-recomendacoes-ambientais-para-data-centers-ate-janeiro",
+      "description": "O Ministério Público do Estado de São Paulo (MPSP) deve definir, até janeiro, um conjunto de recomendações ambientais para orientar a implantação de data centers no estado. O documento também indicará quais órgãos públicos precisarão assumir uma atuação mais direta na fiscalização desses empreendimentos. A medida é conduzida pelo Grupo de Atuação Especial de Defesa do Meio Ambiente (Gaema), que criou uma frente dedicada ao tema em novembro. O objetivo é agir de forma preventiva, acompanhando desde o planejamento dos projetos até a sua adequação às leis ambientais, além de monitorar os impactos sobre os biomas e a população local. Notícias relacionadas: Senado aprova projeto que cria incentivos para data centers no Brasil. Organizações criticam incentivo fiscal para data centers no Brasil. Segundo o órgão, a força-tarefa foi motivada pela dificuldade das promotorias em fiscalizar a instalação dessas estruturas devido à falta de regras e limites claros estabelecidos pelo Poder Executivo. O estado de São Paulo detém o maior número de data centers no país. Levantamento do Centro Regional",
+      "imageUrl": "https://imagens.ebc.com.br/g9EL2CEID30ld7xm-cJi6YNX86I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/27/image-1200-7b1750e9ddf236b8ed5b32b5197a5316.jpeg?itok=ogpjHs-q",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-05T15:15:00.000Z",
+      "firstSeenAt": "2026-12-05T17:31:15.182Z",
+      "lastSeenAt": "2026-12-05T17:31:15.182Z"
+    },
+    {
+      "id": "event-62220131",
+      "category": "brasil",
+      "title": "Políticas integradas são fundamentais para formar gestores escolares",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/politicas-integradas-sao-fundamentais-para-formar-gestores-escolares",
+      "description": "A falta de articulação entre carreira, formação, apoio no serviço e avaliação é um entrave para que o Brasil avance de forma sustentada no desenvolvimento de diretores escolares, mesmo diante da ampliação de cursos e normas nacionais. O diagnóstico está no documento Coerência sistêmica é chave para políticas de desenvolvimento profissional de gestores escolares , lançado pelo Instituto Unibanco, nesta semana. Notícias relacionadas: Prêmio Educador Nota 10 cria nova categoria para gestor escolar. Baseado em um estudo elaborado em parceria com a Universidad Diego Portales (CPCE/UDP), do Chile, que compara os dados do Brasil aos de outros oito sistemas educacionais internacionais de referência (Singapura, Ontário, Austrália, Alemanha, Finlândia, Estônia, Chile e Colômbia), o documento conclui que o sucesso dos sistemas educacionais não depende da quantidade de cursos ofertados ou do volume de recursos, mas da articulação entre todas as etapas da carreira diretiva sob uma visão comum de liderança. De acordo com o superintendente executivo do Instituto Unibanco, Ricardo Henriques, a falta",
+      "imageUrl": "https://imagens.ebc.com.br/eG7He4CToBmpa209XoTCeL0iVlQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/11/centro-patio-colegio-cruzeiro.jpg?itok=lexCKcry",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-05T14:32:00.000Z",
+      "firstSeenAt": "2026-12-05T17:31:15.182Z",
+      "lastSeenAt": "2026-12-05T17:31:15.182Z"
+    },
+    {
+      "id": "event-affe96a0",
+      "category": "mundo",
+      "title": "Saiba quem é Gorila Albino, o fisiculturista de 28 anos que está em coma induzido após sofrer AVC",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMzBYb2ZaM1E5S0NVUENrUWlfb1NJVUFjVlpnaTJDa1M1QTRmdWcwUnA4M0dNNjFSUkFyRF85UGhvZTJ0SGR3N1lVam5tNlc3OE9SQUdvYzNWZnBHZG9lU3BkV216b2ZXLVJWSmpxaHI1Q3RhZFU1elJXdGVuT09DX2tyRkEzS1BPckloM2k1Y3Y2R3lvUXVNYV9aSkJHUzdYeDctbnFKLUNvTl9FdUxvZWllR3JxZ0Q2LS1XM0hFaGZJS1ExaGQtNUduSGZSYUtoUG0zSDZtQzdIYk1qMnNEZFR4VFpJRmJLeXo00gH6AUFVX3lxTE83Q3JNSG5FSWpMNkNUSnB2WV9yLURVWjhEb0k0eFQyN1kyZDJqT1d6M0pHOFFHTDVCNDZPSjNzRUNsanBjaWJjQVlCV0I4dkVWSS0yYU1ZRFVSN1Q1M09aLXF0MTJjd0Q2MzN4WVVKb3hYekp0bE9WV1UtQUlaT3QtdDVaQXNJU3BDQ3RsZVVQVTRnd2VURnJ1UGlIWUhXZUNEWXM5OHB3TWFzVGMtT2htc21xQzdZZVZLTkZtam9PRno2MTBjQThNbUlzUnZMU3JLNEdma19yeHA2VDg1dnBPWnZzOFd0WDNPanVaMHZoQ3pTVW93bldQUUE",
+      "description": "Saiba quem é Gorila Albino, o fisiculturista de 28 anos que está em coma induzido após sofrer AVC &nbsp;&nbsp; G1",
+      "imageUrl": null,
+      "source": "G1",
+      "publishedAt": "2026-12-05T14:22:46.000Z",
+      "firstSeenAt": "2026-12-05T17:31:15.182Z",
+      "lastSeenAt": "2026-12-05T17:31:15.182Z"
+    },
+    {
+      "id": "event-703cb5c5",
+      "category": "clima",
+      "title": "Granizo em pleno verão parece contradição, mas é o calor que forma as pedras: o ar quente sobe a mais de 10 km de altura, onde a água congela antes de cair",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPdzh5NDlVTFpDazdlVEN0djQxNm15UnczY1FfS0hyY1hibVluSWkxQzI1emF4MDc0Y2Q4SW5sT0tNNXBpcnhMQlR5ODRLXzhuWTlLTWZMNExRdHBLd3JMZmJzRUdDeUd2MGFWRnZhLUxFVGE4UUJwMHYzUmV2ZVctTVlac241VW83Umdfdkl4U0xkTFFqdVA2Q3RLTjc4T3QyblJFZlVTTkZReGhaV3duX21OSHlxcVZITUYwZWZJVl9QM0p5QUNVNF9FdWlVS0I0UVM3T0pnQTh1cVNia3Fnc3FHTnhFYWE1RXg3eWN6WXZNbzl3WmE4TEM1RDkyNDRaRExNQlVtdy00TWNjSm4ySlFENFBYZ3NIOVptemthR0tuWTlIZkNna3JJUlF0UQ",
+      "description": "Granizo em pleno verão parece contradição, mas é o calor que forma as pedras: o ar quente sobe a mais de 10 km de altura, onde a água congela antes de cair &nbsp;&nbsp; Olhar Digital",
+      "imageUrl": null,
+      "source": "Olhar Digital",
+      "publishedAt": "2026-12-05T14:07:00.000Z",
+      "firstSeenAt": "2026-12-05T17:31:15.182Z",
+      "lastSeenAt": "2026-12-05T17:31:15.182Z"
+    },
+    {
+      "id": "event-caad8f97",
+      "category": "santa-catarina",
+      "title": "Calor marca o sábado em Santa Catarina, mas temporais devem retornar no domingo",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa1RrUXliLTlMeHVaR0FWNlAzQkwySVNUQk9sYldpLWh2UmxNQnFHVUtJaUNxWmpOMy15Mm5mRmdSa2FQZWk2NmIwYzhnb1VxNFpZRUFYbHpnOU9KSXFuX1BfUEtRMTFfY0N0SUc4TVotaWRtcW1pVGszdWJVcFBhWjNjRzdHMUVOVzVPQWJZRllTM19Xd1lBdmNYdlVqMXV1blpTM1RyVzBPeDUxUUpHRjJR",
+      "description": "Calor marca o sábado em Santa Catarina, mas temporais devem retornar no domingo &nbsp;&nbsp; rco.com.br",
+      "imageUrl": null,
+      "source": "rco.com.br",
+      "publishedAt": "2026-12-05T12:26:04.000Z",
+      "firstSeenAt": "2026-12-05T17:31:15.182Z",
+      "lastSeenAt": "2026-12-05T17:31:15.182Z"
+    },
+    {
+      "id": "event-6f84298",
+      "category": "mundo",
+      "title": "Confira os principais destaques do Jornal O Dia deste sábado (05) e domingo (06)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSGYxVG5hNHJiZnh6WVJ6b253UllxYTVBYXEyclhjNy1QdWdOdjB4cDFWcFJZM21PS3JCNERoRTgyWkhZTUszb2liQVE3VHhRQks2MmFHMDhrYWxYc0RVdmpGNVhWV050LXdYYW5EdzR3U2ZwblUxVS0ydi1MaVhoN1B5Y2d6QXhtZVlNakVCNnJ5WS01N0pqd08zUzJxRHlZN3NJdzJMQnl5M0ZfMEFzd2xKVGVYUDlFcjJsdVNwQS1xVEk3aEFGZw",
+      "description": "Confira os principais destaques do Jornal O Dia deste sábado (05) e domingo (06) &nbsp;&nbsp; Portal O Dia",
+      "imageUrl": null,
+      "source": "Portal O Dia",
+      "publishedAt": "2026-12-05T11:08:17.000Z",
+      "firstSeenAt": "2026-12-05T17:31:15.182Z",
+      "lastSeenAt": "2026-12-05T17:31:15.182Z"
+    },
+    {
+      "id": "event-598747d9",
+      "category": "santa-catarina",
+      "title": "Sol, temperaturas agradáveis e chuva: veja como fica o tempo neste fim de semana em Pomerode e região",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQUtFdFREek5kUHV4M0VyVzFSd3pqc2hxODM5cFZNQWVxOUl5M2dpUUtueXQxNHBvT3ZrcWp2MFFhWVFIWEE2UEpiX3l6Qkx1bkhNaEJTSXloYXhBZ1ZpZTJheVVBTWpLNENmWkNfb09ZZ2F0MVlqa2dXdGxvOUJlRUtLQXpOMmpmTlptMDd3NHM",
+      "description": "Sol, temperaturas agradáveis e chuva: veja como fica o tempo neste fim de semana em Pomerode e região &nbsp;&nbsp; Testo Notícias",
+      "imageUrl": null,
+      "source": "Testo Notícias",
+      "publishedAt": "2026-12-05T11:01:58.000Z",
+      "firstSeenAt": "2026-12-05T17:31:15.182Z",
+      "lastSeenAt": "2026-12-05T17:31:15.182Z"
+    },
+    {
+      "id": "event-ab298b45",
+      "category": "santa-catarina",
+      "title": "Chuva forte no domingo à noite eleva risco de alagamentos no Litoral de SC",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTmNsdGplZldEZ0lNQUtjaGVNWGlaLUJlZnNUVkFFR2pOU1F1VkNYNjRwUjdYeXowcWtGMWx0eXIyRnJKX3BFczNFZXptaEgtZUxIOERMMUxBU3hDMVUwVFowbzQydnJBdGhvNGxUdlU3TkdJaXF5RlBNVUpGelRJdGgtNFo2WW5XdjJUalRtYkpRWGZLZmJwZzVsWjNtRFJoZThWTkc3UUpic0hrRTJLMw",
+      "description": "Chuva forte no domingo à noite eleva risco de alagamentos no Litoral de SC &nbsp;&nbsp; TopElegance",
+      "imageUrl": null,
+      "source": "TopElegance",
+      "publishedAt": "2026-12-05T09:56:00.000Z",
+      "firstSeenAt": "2026-12-05T17:31:15.182Z",
+      "lastSeenAt": "2026-12-05T17:31:15.182Z"
+    },
+    {
+      "id": "event-5d9c764a",
+      "category": "mundo",
+      "title": "Negociações entre EUA e Irã terminam sem acordo; equipes deixam o Paquistão",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHNtQjJtekdrZlI4NHE5NHR5WVFrbDEwaWFUVm41dEotZzFEQzg0ckVEcDVuUnBRVWNpWFY2U3pacWZJLUlJTFo0NVdtZUNHeFJHMW91VkQ0NkIyekNmeDZQaFItUnUwOE9Ba3Z0bXUzNXpwV3REZGxxX1ZYMmlaN2hCYmo5SXlsRVRJVzZIV0I4ZHFhenBXZkpnWHk1U3FrMUlyNnFTWGRSOERZZ1lBS0REWUZHdmlDaEE",
+      "description": "Negociações entre EUA e Irã terminam sem acordo; equipes deixam o Paquistão &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-05T08:54:45.000Z",
+      "firstSeenAt": "2026-12-05T17:31:15.182Z",
+      "lastSeenAt": "2026-12-05T17:31:15.182Z"
+    },
     {
       "id": "event-94cd99ba",
       "category": "mundo",
@@ -235,110 +367,9 @@
       "publishedAt": "2026-12-04T17:33:00.000Z",
       "firstSeenAt": "2026-12-04T18:01:47.191Z",
       "lastSeenAt": "2026-12-04T18:01:47.191Z"
-    },
-    {
-      "id": "event-2714a9cb",
-      "category": "santa-catarina",
-      "title": "Temporais voltam a Santa Catarina e acendem alerta no litoral",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV2VQd1htdmV5UUl2V1R0a0EzWUlRMTlacHl3dzQ5aXh6N1dZUk1DT2l6Z01QejZsT3lkNnJUNGJFTmpqMzVxZjR4cnc3eHF6Z0tDemdyUi1HUWJqdUxWdlZtWmhuVnctOTNkQXNsLVVGUGVRbjlwb0Z6d0JHdXc2UXU2TS1TUWJsWjVXT2pqMGdWQQ",
-      "description": "Temporais voltam a Santa Catarina e acendem alerta no litoral &nbsp;&nbsp; sctododia",
-      "imageUrl": null,
-      "source": "sctododia",
-      "publishedAt": "2026-12-04T16:56:00.000Z",
-      "firstSeenAt": "2026-12-04T18:01:47.191Z",
-      "lastSeenAt": "2026-12-04T18:01:47.191Z"
-    },
-    {
-      "id": "event-376374f4",
-      "category": "brasil",
-      "title": "Comitê Gestor da Internet no Brasil: regular redes sociais é \"urgente\"",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/comite-gestor-da-internet-no-brasil-regular-redes-sociais-e-urgente",
-      "description": "O Comitê Gestor da Internet no Brasil (CGI.Br) defende a regulamentação \"geral e robusta\" das plataformas de redes sociais como forma de garantir a proteção dos direitos dos cidadãos e promover ambiente digital seguro e confiável, além de favorecer a liberdade de expressão e o ambiente de inovações, enquanto preserva a soberania digital do país. Segundo o comitê, o processo eleitoral deste ano reforça a necessidade de amadurecer o debate, avançando para a criação de mecanismos permanentes de acompanhamento, fiscalização e responsabilização. Notícias relacionadas: Em dez anos, população do país se tornou mais feminina, urbana e idosa. Armadilha identifica 30 mil ataques hackers a “falsa” Itaipu em 24h. Porto de Santos: sistemas seguem afetados após ataque cibernético. “A ausência de procedimentos, de regras, de mecanismos que permitam ao Estado definir um órgão regulador para acompanhar a implementação, fiscalizar, torna muito mais complexa a garantia de que essas empresas estão de fato cumprindo com regras que são estabelecidas”, ressalta Renata Mielli, coordenadora do CGI.Br, jornal",
-      "imageUrl": "https://imagens.ebc.com.br/vfDhv_olcE7NVWwagaWg2iV6WLE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/14/2026-08-14t143350z_1_lynxmpem7d1a5_rtroptp_4_france-socialmedia.jpg?itok=RuqYtwnj",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-04T16:40:00.000Z",
-      "firstSeenAt": "2026-12-04T18:01:47.191Z",
-      "lastSeenAt": "2026-12-04T18:01:47.191Z"
-    },
-    {
-      "id": "event-628f48f6",
-      "category": "brasil",
-      "title": "Antes do capítulo 1 de Avenida Brasil 2, 5 acontecimentos mudam a vida dos protagonistas",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbmFnQWlPT3Ytb01MWXp6X19BcTV2RUNUcnRlYTNKaHhPYVV3a21naDRjNjRiejExU293WUtJV0tkbU9VVjF6ZFp1MU9JNHJSc2tORmdlT25JZEtDdW5EbHBaUmlHb1prRDNZdjV1ME50RFRMc09fb2NUazQ4MjZOLTMzc1dSNlV1REVjVjFrRHpXLU1yX0gyeklENEFuOTRyNDVnOF92Wmd1dWtSQWltbzFyV2dscktGY3Nuc29fTlhwSDdva2JuZHdaeTNVWEFYOUxsSnhSdTBVck45",
-      "description": "Antes do capítulo 1 de Avenida Brasil 2, 5 acontecimentos mudam a vida dos protagonistas &nbsp;&nbsp; O Tempo",
-      "imageUrl": null,
-      "source": "O Tempo",
-      "publishedAt": "2026-12-04T16:29:17.000Z",
-      "firstSeenAt": "2026-12-04T18:01:47.191Z",
-      "lastSeenAt": "2026-12-04T18:01:47.191Z"
-    },
-    {
-      "id": "event-dd7f9a9a",
-      "category": "brasil",
-      "title": "Brasil retira 3,4 milhões da pobreza em 2025; taxa cai a 24,8%, menor da série",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13RFR0SDZ4elp5M2VlX0pYYURfMVhJaFQ1N0pObjJGUjMxVkI1bV9jWlZPNHczTHlaZUt5VF9FSFdULTkxTmxoWl9kSHowYmVkVS1Nb0NIRjYzdTk4azRkMG0xZ2taZkdlbVd2T2ljd2d5ZGc",
-      "description": "Brasil retira 3,4 milhões da pobreza em 2025; taxa cai a 24,8%, menor da série &nbsp;&nbsp; Espaço do Povo",
-      "imageUrl": null,
-      "source": "Espaço do Povo",
-      "publishedAt": "2026-12-04T14:47:43.000Z",
-      "firstSeenAt": "2026-12-04T18:01:47.191Z",
-      "lastSeenAt": "2026-12-04T18:01:47.191Z"
-    },
-    {
-      "id": "event-ba7d7aa8",
-      "category": "brasil",
-      "title": "Pobreza cai ao menor nível da História no Brasil, aponta IBGE",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRTJPRW45c3NQRGs1Wng4QmdmWjRxVU9Wb3k1TVVGUEczVlYzWlNTdEpQRDgzcVhCSWJyN00yd0dRc1ZfNS1odjZBVnd0d2VwN3Fad0hES185d1RtbDNFZFVvNmsydFBUdVM3aE1fUml0S1FrdDVULWdNeU1wN1gwbUVmYnFkXzhKdW9zTmpQcUFqUmNUUjVIcG0tSTU3dXBpbW1xRFBfaw",
-      "description": "Pobreza cai ao menor nível da História no Brasil, aponta IBGE &nbsp;&nbsp; Instituto Lula",
-      "imageUrl": null,
-      "source": "Instituto Lula",
-      "publishedAt": "2026-12-04T14:36:32.000Z",
-      "firstSeenAt": "2026-12-04T18:01:47.191Z",
-      "lastSeenAt": "2026-12-04T18:01:47.191Z"
-    },
-    {
-      "id": "event-58c2b829",
-      "category": "clima",
-      "title": "El Niño vai acabar? Veja o que os meteorologistas preveem para os próximos meses no Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMkNyamRxT0Nja0dic01XWDNCdXJxcjIyWWhvWmlraUtkSlk1WU1sWVVUZWNBTzMydkp0Vmx2dTdoSnp6UVhZVC1wVl9ndHZya2FzczNmVTVvVU9GYjF3ME45VTRJXzNKVUxsaDVKY0djSlQ5OFFTOG9Cb1F3MElTZHhTd0JnNGcySlNTU184dm5YYjkzQTMyb19QZDJzbF83dHdCLVcyamxZNE90VW9ibEgwRl9kUQ",
-      "description": "El Niño vai acabar? Veja o que os meteorologistas preveem para os próximos meses no Brasil &nbsp;&nbsp; BossaNews Brasil",
-      "imageUrl": null,
-      "source": "BossaNews Brasil",
-      "publishedAt": "2026-12-04T10:00:15.000Z",
-      "firstSeenAt": "2026-12-04T18:01:47.191Z",
-      "lastSeenAt": "2026-12-05T08:43:36.296Z"
-    },
-    {
-      "id": "event-27889e03",
-      "category": "mundo",
-      "title": "Principais eventos astronômicos de dezembro são visíveis sem telescópio; veja lista",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxObDlPVXZTcGdSM0pyQ2FibW1pWHlGZ1RUNlNTQWFvcVlLaGFZb1RpS3BGOHM1NnAtZVNfVHlrMF8zT2puWDhGaDcwZXVtZDFYdXdyaWtsMGgxVmhMMGladnR6U3ZHd3BlVzd1ck9jcXQ0ekg2M004WmUxWHlwelhrOFdzQzlZTU91WmNoR3B2MnZvNnR6RVJxZmlTMkdjWTRTRHJpaDc2TWlNOTFpdlY1TGF1a3NDemJ1cU1FVWhOQmZwWVJ4UTNkUGhhT0J2d21tNmYzNTdvTlpwcjRPMVVYbkZaaVF6UkZ1aTN4TFhsd21UNVZsSXpUaEs5TGZncXdPb09V",
-      "description": "Principais eventos astronômicos de dezembro são visíveis sem telescópio; veja lista &nbsp;&nbsp; Diário do Nordeste",
-      "imageUrl": null,
-      "source": "Diário do Nordeste",
-      "publishedAt": "2026-12-04T09:00:16.000Z",
-      "firstSeenAt": "2026-12-04T09:13:56.372Z",
-      "lastSeenAt": "2026-12-04T09:13:56.372Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-04T09:13:56.372Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 12,
-      "newArticles": 9,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-04T18:01:47.191Z",
       "ok": true,
@@ -386,14 +417,29 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-05T17:31:15.182Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 11,
+      "newArticles": 11,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-05T08:43:36.296Z",
+  "lastSuccessfulAt": "2026-12-05T17:31:15.182Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-05T08:43:36.296Z",
+      "checkedAt": "2026-12-05T17:31:15.182Z",
       "warnings": [
         {
           "id": "56603",
@@ -404,17 +450,6 @@
             "DO",
             "DE"
           ],
-          "startsAt": "2026-12-06T00:00:00.000Z",
-          "endsAt": "2026-12-06T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56604",
-          "title": "Acumulado de Chuva",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
           "startsAt": "2026-12-06T00:00:00.000Z",
           "endsAt": "2026-12-06T00:00:00.000Z",
           "source": "INMET",
@@ -448,12 +483,25 @@
           "endsAt": "2026-12-07T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56611",
+          "title": "Baixa Umidade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-06T00:00:00.000Z",
+          "endsAt": "2026-12-06T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-05T08:43:36.296Z",
+      "checkedAt": "2026-12-05T17:31:15.182Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
