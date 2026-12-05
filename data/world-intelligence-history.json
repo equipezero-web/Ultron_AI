@@ -4,10 +4,118 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-05T17:31:15.182Z",
-  "oldestEventAt": "2026-12-04T17:33:00.000Z",
-  "windowStartAt": "2026-12-04T17:31:15.182Z",
+  "updatedAt": "2026-12-05T23:27:52.807Z",
+  "oldestEventAt": "2026-12-04T23:30:00.000Z",
+  "windowStartAt": "2026-12-04T23:27:52.807Z",
   "events": [
+    {
+      "id": "event-45a6609d",
+      "category": "brasil",
+      "title": "Rússia reconhece novo status sanitário do Brasil e amplia caminho para exportações do agro",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR0VmeFIzM09oOENaeGtpRzVSZzlvdzhTcHJvSnd2YXREVkdKQm94Ti1RMG1RelRKWnM2X0NHLUdSSXpNQVlhclljY1p2aGdhVmVORFltV1RVU1NWQnA1ODVVQjdiRDk1UlpzbFh5UnhRUEZGM2paLXdoUV9RMVU5QndTZWpqVEFTOVRjMVAzb01aN2diVC16NkdwSk5CUFVPM05EOXpudHBSYmZnTTkzUXljN204M09NWTNJdVdmMWxrYjN1UUk2dDZFbS0ySk01eE84UEc0YkNqTVRNZFZCQ2puS3RjYXBERjAyWmgzcEd3Z9IB9wFBVV95cUxOQkFZcEt2NGNOc2VkZ3EzVVhLSnpGNkF0VEp4cnA2Y3VjQnZSOGVqSnZyeDFpM01HSUc1ZTYtTWtxdm9Pb0NCRWFXTHlPeExnWWhsZHFBb0FSU1JBWEczQVNVdjR0YXdJOW54VUVCcDRhdks0WDk1Zjg0S0lPXzBrc0dFeDNaeUJWNUhnTXcwS1RIOE5VZEJzaHAyUWlfWmsyaWlVdUJuMC05TmhXYlY4cndBRkpEeGhGaFROZ2ZDNkRHYk84X1d0Zkl4c0tGZVdkSktmNkxWTXhFZm1DeHVock5tN2pqNFctaDRJT0NucG1lZ3RVdnAw",
+      "description": "Rússia reconhece novo status sanitário do Brasil e amplia caminho para exportações do agro &nbsp;&nbsp; Notícias Agrícolas",
+      "imageUrl": null,
+      "source": "Notícias Agrícolas",
+      "publishedAt": "2026-12-05T21:58:47.000Z",
+      "firstSeenAt": "2026-12-05T23:27:52.807Z",
+      "lastSeenAt": "2026-12-05T23:27:52.807Z"
+    },
+    {
+      "id": "event-eb7a88d8",
+      "category": "brasil",
+      "title": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeUNfSHp5TlhSNE1VVTNUb2tPVEVDTEl5bDF5NHJ6OFdHRU93OHllNnlpXy1iT2ttVzdFc2xLbEpKeXNFV2pTN3FET2swcTItU3JqRFlqZmZpQUV1ckoyVVR5bmc5ZmFaS2ZtR1dPOVRLR296Y1lWMEJjaWFFeERmWkZRcVBIRUtJeXlRY05IWWl3b0pzWkJNdGZLcGZibWRhbUh0UmRVRUJRYjU0anp0UVkxczBJUDY5eEwzdktzNWFNWmxKLW1mRUxMbEg",
+      "description": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça &nbsp;&nbsp; Agência Brasil",
+      "imageUrl": null,
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-05T21:47:00.000Z",
+      "firstSeenAt": "2026-12-05T23:27:52.807Z",
+      "lastSeenAt": "2026-12-05T23:27:52.807Z"
+    },
+    {
+      "id": "event-d47d7909",
+      "category": "brasil",
+      "title": "Shows na Central do Brasil iniciam comemoração do Trem do Samba",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/shows-na-central-do-brasil-iniciam-comemoracao-do-trem-do-samba",
+      "description": "No palco montado na estação Central do Brasil, no centro do Rio de Janeiro, shows de Marquinhos de Oswaldo Cruz e das velhas guardas da Vila Isabel, Salgueiro, Mangueira e Império Serrano iniciaram na tarde de sábado (5) as comemorações da 31ª edição do Trem do Samba , tradicional evento em comemoração ao Dia Nacional do Samba, celebrado no último dia 2. Trem do Samba na Estação Central do Brasil traz shows com músicos da Velha Guarda das Escolas de Samba e parte rumo a Oswaldo Cruz. Foto - Fernando Frazão/Agência Brasil Para a partida, os trens contarão com rodas de samba que vão animar a viagem. As composições sairão da plataforma 2 da Central do Brasil e seguem direto até Oswaldo Cruz, sem fazer parada nas demais estações. Notícias relacionadas: Arte de Mundano reivindica regularização da profissão de brigadista. Conceição Evaristo: especial multimídia celebra 80 anos da escritora. Planalto confirma Roger Waters na cerimônia de posse de Lula . Os trens especiais que saem da Central do Brasil para Oswaldo Cruz partem às 18h24, 18h44, 19h04 e 19h24. Nesta edição, o evento terá o pal",
+      "imageUrl": "https://imagens.ebc.com.br/JUZCBP7EvkjqiAAxsDye6WjQqYE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/05/1000016947.jpg?itok=xOJErbTE",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-05T21:19:00.000Z",
+      "firstSeenAt": "2026-12-05T23:27:52.807Z",
+      "lastSeenAt": "2026-12-05T23:27:52.807Z"
+    },
+    {
+      "id": "event-98cc9903",
+      "category": "brasil",
+      "title": "Santarém registra 434 casos de intoxicação por fumaça em 2026",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-registra-434-casos-de-intoxicacao-por-fumaca-em-2026",
+      "description": "A prefeitura de Santarém (PA) informou neste sábado (5) que a rede municipal de saúde atendeu 42 casos de intoxicação por fumaça (exógena), nas últimas 24 horas, sendo que a maior parte (28), são pessoas de 20 a 59 anos. Em 2026, os casos já somam 434 casos notificados pela secretaria de saúde local. Há também o registro de um paciente internado. Qualidade do Ar De acordo com o Boletim Diário de Monitoramento de Queimadas do Instituto Nacional de Pesquisas Espaciais (Inpe), em Santarém, o Índice de Qualidade do Ar (IQAr) no município está em 99, nível considerado \"ruim\". Notícias relacionadas: Tempestades atingem Sudeste, Centro-Oeste e Sul neste fim de semana. Atlas mapeia manguezais do Pará e orienta preservação ambiental. Edital oferece bolsas de até R$ 14 mil para pesquisadores da Caatinga. Mas, melhor do que na quinta-feira (3), quando o mesmo índice foi de 216,42, que indica um nível péssimo, conforme dados do Projeto Lambda (Laboratório de Agrometeorologia com Modelagem da Bioeconomia e Diagnóstico Ambiental) da Universidade Federal do Oeste do Pará (Ufopa). A qualidade do ar",
+      "imageUrl": "https://imagens.ebc.com.br/BOgHHJzoKjRTRkEgUC735RdqtJ8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/img_6712.jpg?itok=_Ih6Hki8",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-05T21:05:00.000Z",
+      "firstSeenAt": "2026-12-05T23:27:52.807Z",
+      "lastSeenAt": "2026-12-05T23:27:52.807Z"
+    },
+    {
+      "id": "event-809719dc",
+      "category": "mundo",
+      "title": "Del Rio faz história para Andorra no Sprint da etapa de Trondheim da Copa do Mundo de esqui cross country",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ0VVSC1MWFdwV0ttekZ5NmE1ZS04TWtrVmotaDNIazZicDhRdlBudVRkbXhsVEd4aEkwTGxqeE5BdXpoMElXOHc1a0I0eWtCMS1sME5tMUFsOUxCbHFyaG5sQmpubV84YUVlemh1bUtkQzN6WHJCRnYtOElJbWpVT2RlTWtxOEtsRnRlOVZidnVmdVJmdWZST1N3T0EzTnlYVVNB",
+      "description": "Del Rio faz história para Andorra no Sprint da etapa de Trondheim da Copa do Mundo de esqui cross country &nbsp;&nbsp; Surto Olímpico",
+      "imageUrl": null,
+      "source": "Surto Olímpico",
+      "publishedAt": "2026-12-05T21:00:00.000Z",
+      "firstSeenAt": "2026-12-05T23:27:52.807Z",
+      "lastSeenAt": "2026-12-05T23:27:52.807Z"
+    },
+    {
+      "id": "event-aa6cb797",
+      "category": "mundo",
+      "title": "Denílson analisa Seleção Brasileira e vê chance de título na Copa do Mundo Feminina",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaGZGUGViMzVJdGd6eDRmY1hNT2Viak83WDAyU3llMjBkaEpKT0xybEo1SGFoakZRODdZWVhTa0p4OVpxNy01cjR0eFdJQ2twQldkZ0J1MXAzS2l5V2VjOHV5Z0NTVDVzMHkzcnNsZUttME1wNFRpM1YwTmxKSXg5UTI2NmhmT3REQ0JLTFdnTmZZQ3RWeXhyUThQa3duNWVVeHZZVXZPWVEzV3FYY1A5OUk3ZzRZeUxDblJJWGVkZkRmOGhESk1HbGhn",
+      "description": "Denílson analisa Seleção Brasileira e vê chance de título na Copa do Mundo Feminina &nbsp;&nbsp; LANCE!",
+      "imageUrl": null,
+      "source": "LANCE!",
+      "publishedAt": "2026-12-05T20:32:28.000Z",
+      "firstSeenAt": "2026-12-05T23:27:52.807Z",
+      "lastSeenAt": "2026-12-05T23:27:52.807Z"
+    },
+    {
+      "id": "event-7a5402ab",
+      "category": "mundo",
+      "title": "World Tour Finals vem para Niterói: o mundo do 3x3 no Caminho Niemeyer",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTl3QzRLZWVqRzlfLXMwa3lYaDVENG9vUjZZV2NTREplVldtSS1DUDlqVVl3MzNQR3VoVFFRSlpnYUdScGF4czFfREFsUnpINUVpaE1WLV9CTWI1c19zcTRuR2VvMndqUHdhbEdiX1ZhMGthWVR0VVd1Q2lDaXR3Xzk5VmZ3V3ZDUDNlMXQyRmdkdURWaTMtQlJFS2NqclFWYzU4",
+      "description": "World Tour Finals vem para Niterói: o mundo do 3x3 no Caminho Niemeyer &nbsp;&nbsp; Confederação Brasileira de Basketball | CBB",
+      "imageUrl": null,
+      "source": "Confederação Brasileira de Basketball | CBB",
+      "publishedAt": "2026-12-05T19:52:47.000Z",
+      "firstSeenAt": "2026-12-05T23:27:52.807Z",
+      "lastSeenAt": "2026-12-05T23:27:52.807Z"
+    },
+    {
+      "id": "event-482e2d7a",
+      "category": "santa-catarina",
+      "title": "Calorão e chuva: entenda como o super El Niño vai mexer com o verão no Rio Grande do Sul",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ3JYN2Riblhlcm1EeWlFMmFqUTkyU0p1dTZ1OTItQVVSZDc2dkNBVDRoNnFyVmd6dlZDQTl5YWNTa1hXaEdaZ05SVU9kY3pPQjR1RUZsT3ZncnQ1S2lEWVlkdGdWOW5BUEFGNnlpT20ycVhNamI5WGNKVWdPRjIyVjdmYkhhM0JkWk9LaUhfSlNCMjNkX1Vwam5xQ2g3b1VXV3M3anh3QkxDYmEyM0d0V0R0ZC11RWFPajBJeGo0OEEyV0E",
+      "description": "Calorão e chuva: entenda como o super El Niño vai mexer com o verão no Rio Grande do Sul &nbsp;&nbsp; Paralelo 29",
+      "imageUrl": null,
+      "source": "Paralelo 29",
+      "publishedAt": "2026-12-05T19:28:00.000Z",
+      "firstSeenAt": "2026-12-05T23:27:52.807Z",
+      "lastSeenAt": "2026-12-05T23:27:52.807Z"
+    },
+    {
+      "id": "event-8b931c4d",
+      "category": "santa-catarina",
+      "title": "Fim de semana terá chuva forte e risco de temporais em várias regiões do país",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY3kxNEc1LWhaaE5tME1TQkUzaGszQWF2OEhVWnBMVFh3WlYyWUo0dENUbUdreVhGMm9CUkRXc243VjdPbm11cExSUGgwVlVoN3ZoOUJKS1E3b2U5VGRSYkltN08wazJjLVAtelJNcTlYWGM5WTh3NzhjaDBCODBYc0tMVDZjYkw2MlNESEN1QXkwOEFyOEdzNUJaX0Z2YWdTQWNBWmhKTkVLbnVmeGc",
+      "description": "Fim de semana terá chuva forte e risco de temporais em várias regiões do país &nbsp;&nbsp; Notícia Toda Hora",
+      "imageUrl": null,
+      "source": "Notícia Toda Hora",
+      "publishedAt": "2026-12-05T19:00:00.000Z",
+      "firstSeenAt": "2026-12-05T23:27:52.807Z",
+      "lastSeenAt": "2026-12-05T23:27:52.807Z"
+    },
     {
       "id": "event-fb890973",
       "category": "brasil",
@@ -78,19 +186,19 @@
       "source": "Olhar Digital",
       "publishedAt": "2026-12-05T14:07:00.000Z",
       "firstSeenAt": "2026-12-05T17:31:15.182Z",
-      "lastSeenAt": "2026-12-05T17:31:15.182Z"
+      "lastSeenAt": "2026-12-05T23:27:52.807Z"
     },
     {
       "id": "event-caad8f97",
       "category": "santa-catarina",
       "title": "Calor marca o sábado em Santa Catarina, mas temporais devem retornar no domingo",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa1RrUXliLTlMeHVaR0FWNlAzQkwySVNUQk9sYldpLWh2UmxNQnFHVUtJaUNxWmpOMy15Mm5mRmdSa2FQZWk2NmIwYzhnb1VxNFpZRUFYbHpnOU9KSXFuX1BfUEtRMTFfY0N0SUc4TVotaWRtcW1pVGszdWJVcFBhWjNjRzdHMUVOVzVPQWJZRllTM19Xd1lBdmNYdlVqMXV1blpTM1RyVzBPeDUxUUpHRjJR",
-      "description": "Calor marca o sábado em Santa Catarina, mas temporais devem retornar no domingo &nbsp;&nbsp; rco.com.br",
+      "description": "Calor marca o sábado em Santa Catarina, mas temporais devem retornar no domingo &nbsp;&nbsp; Rádio Centro Oeste",
       "imageUrl": null,
       "source": "rco.com.br",
       "publishedAt": "2026-12-05T12:26:04.000Z",
       "firstSeenAt": "2026-12-05T17:31:15.182Z",
-      "lastSeenAt": "2026-12-05T17:31:15.182Z"
+      "lastSeenAt": "2026-12-05T23:27:52.807Z"
     },
     {
       "id": "event-6f84298",
@@ -283,109 +391,9 @@
       "publishedAt": "2026-12-04T23:30:00.000Z",
       "firstSeenAt": "2026-12-05T00:55:14.709Z",
       "lastSeenAt": "2026-12-05T00:55:14.709Z"
-    },
-    {
-      "id": "event-a5450ec3",
-      "category": "mundo",
-      "title": "Alemanha goleia o Peru por 10 a 0 em amistoso no Rio antes da Copa do Mundo de 2027",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWU9sQXA3VkU2VlA2QU1XZGJqR2h1RENBblNINXlqdGlUa2hxQTVhZDAtb1F5Y0g2UnpZQVlLTWo3T2VTOHROdHVmTlVGbGZxaS1ETS1BUkhGVWtPdVJEaXBEUERyOXpyU19kcXM3MEEwQkh2TXAzTzJ6bjBOQmxhZkRINEZ1QjBnSUdKVzhKUmd5QXlDVzlTakZZNHlUc3pPZ25ZN0pLSUxnVm1YMzRqNFMyYnNtMFI3SmhtQTdGS0F2Q1JXbl9HVW1R",
-      "description": "Alemanha goleia o Peru por 10 a 0 em amistoso no Rio antes da Copa do Mundo de 2027 &nbsp;&nbsp; LANCE!",
-      "imageUrl": null,
-      "source": "LANCE!",
-      "publishedAt": "2026-12-04T23:15:05.000Z",
-      "firstSeenAt": "2026-12-05T00:55:14.709Z",
-      "lastSeenAt": "2026-12-05T00:55:14.709Z"
-    },
-    {
-      "id": "event-4b0f93f6",
-      "category": "brasil",
-      "title": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
-      "description": "O plenário do Tribunal Superior Eleitoral (TSE) aprovou as contas da campanha de reeleição do presidente Luiz Inácio Lula da Silva. A aprovação se deu sem ressalvas. O julgamento ocorreu em ambiente virtual e o voto do relator, ministro Dias Toffoli, foi seguido pelos ministros Sebastião Reis Júnior, Estela Aranha, Floriano de Azevedo Marques, Ricardo Villas Bôas Cueva, André Mendonça e Nunes Marques. Notícias relacionadas: Brasil e Bolívia querem abrir rotas para escoamento de produção. Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita. Resolução prevê etapas para criar Plano Nacional de Minerais Críticos. A aprovação das contas da chapa reeleita é necessária para que possa acontecer a diplomação dos eleitos. Segundo o relatório de Toffoli, a campanha de Lula e Alckmin arrecadou R$ 138,2 milhões. Em parecer anexado ao processo, o vice-procurador geral eleitoral, Alexandre Espinosa Bravo Barbosa, se manifestou pela aprovação das contas com ressalvas. A ressalva se deu em razão de uso de recursos do Fundo Especial de Financiamento de Campanha (FEFC) para impulsionamen",
-      "imageUrl": "https://imagens.ebc.com.br/dzJNL6hblvrerwIrTrpbLNxFdr0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/09/_mg_9753-7.jpg?itok=tql-TLGM",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-04T23:06:00.000Z",
-      "firstSeenAt": "2026-12-05T00:55:14.709Z",
-      "lastSeenAt": "2026-12-05T00:55:14.709Z"
-    },
-    {
-      "id": "event-2e0ba554",
-      "category": "santa-catarina",
-      "title": "Nova frente fria e ciclone provocam reviravolta no tempo em mais de mil cidades do Sul do país",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZmRYejllTjJCWTU4NFVCLVoxWWVTeWRFMmFEblFJbWNqVV9MeVFNSUhFMVpFUVRuTnlwY2w0cXlKZ2RGZk9KNFNjLVp0MkhRUXlnRURlOTVLS0RHRF9Cc09mZzV2OW92UnBoTWduMnFrLWQyellZcUZKeWJqX09XN2MxNmRFSF81c1BQUzZSaTJOMC0zOU9DWDFIakpQTE54dE83eDQ0X1JvQUZodVhmSlBiQ09Cc2xYV3Jabzh6TkFHTDhhNUNj",
-      "description": "Nova frente fria e ciclone provocam reviravolta no tempo em mais de mil cidades do Sul do país &nbsp;&nbsp; NSC Total",
-      "imageUrl": null,
-      "source": "NSC Total",
-      "publishedAt": "2026-12-04T20:35:54.000Z",
-      "firstSeenAt": "2026-12-05T00:55:14.709Z",
-      "lastSeenAt": "2026-12-05T08:43:36.296Z"
-    },
-    {
-      "id": "event-83087d86",
-      "category": "santa-catarina",
-      "title": "SC terá sábado de calor e domingo com risco de temporais e alagamentos, aponta Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON3VmSXJlYUFsWnJ1ZEJlNERpMk5rRmVLdVhPQU5JaGRhSV9jWGptMkVoaHFvdF9IR2hIOFYxTm96TENBYm0wQ2R6X3FGNHN6THA4SU1FUzV2V1g1ejJsWWFUTERxdldiVzE0a25fTVU1bUNYRFFaV1ltLWVXSVJLbDNibU1HZ3hFUDRpRlhYMUxDdlVZWkREMEk3eE9Dd3VMaXNQcERpSVduY29DRG45LS01NG5xTEx2UGRGSkFvaldaMTczTVQtZnZ3",
-      "description": "SC terá sábado de calor e domingo com risco de temporais e alagamentos, aponta Defesa Civil &nbsp;&nbsp; AJ Notícias",
-      "imageUrl": null,
-      "source": "AJ Notícias",
-      "publishedAt": "2026-12-04T18:55:13.000Z",
-      "firstSeenAt": "2026-12-05T00:55:14.709Z",
-      "lastSeenAt": "2026-12-05T08:43:36.296Z"
-    },
-    {
-      "id": "event-5dfbda4b",
-      "category": "santa-catarina",
-      "title": "Defesa Civil prevê temporais isolados em SC entre domingo e segunda-feira",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWJSWHN1alBKQ0xCNU4xb0dLZk5GUW93QjVQMXU3SklxQ1dxZGhZOTRvWEhLOV9LUkN0MlVlUFdqNkZYckFhM2tLMkpGMWdHbGl2LXdXdWdZeEVXTkhkeld3dUFyVG0xN1JSa21zLV9GdnZQT2ZMZkk1VDFEVUxhMl91eV82NmdlZTZBdmp6T3NwZFJtNC1GM2dKejY5QUVrN1ZxeUV3Vjh2MUFBaURGeWNjb3hRV1ROdElFV3NWVUVYdG8",
-      "description": "Defesa Civil prevê temporais isolados em SC entre domingo e segunda-feira &nbsp;&nbsp; Santa Catarina em Pauta",
-      "imageUrl": null,
-      "source": "Santa Catarina em Pauta",
-      "publishedAt": "2026-12-04T18:38:00.000Z",
-      "firstSeenAt": "2026-12-05T00:55:14.709Z",
-      "lastSeenAt": "2026-12-05T08:43:36.296Z"
-    },
-    {
-      "id": "event-76a199dd",
-      "category": "santa-catarina",
-      "title": "Defesa Civil prevê chuva e aumento da instabilidade no Litoral Norte de SC nos próximos dias",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMGNFUHhmVGJicHZlWXJwNGFPbFBKR3BkcUgtWjlkbzFDOThuMlNIOVpKM0l6MGxyQnhFTVJQRW9ja00zMEJkeHYtTTVvZ1lIY0tIa0lCRXhkM0YxSldKQlR0RVA5cklKZEVIbmV6NmRvWmtsTnZUR3ZzZUE0cUpydjF5R1diSlJxN0ZWRUd5Ry01SkI2aGFCUGlaT0dnejIwUXpSRnhOcUZzelAtUDBMczFMT2pxeTYxQzdhZmF5V1V3Vng0dFVn",
-      "description": "Defesa Civil prevê chuva e aumento da instabilidade no Litoral Norte de SC nos próximos dias &nbsp;&nbsp; Jornal do Comércio",
-      "imageUrl": null,
-      "source": "Jornal do Comércio",
-      "publishedAt": "2026-12-04T17:39:06.000Z",
-      "firstSeenAt": "2026-12-04T18:01:47.191Z",
-      "lastSeenAt": "2026-12-04T18:01:47.191Z"
-    },
-    {
-      "id": "event-b1fd3f35",
-      "category": "santa-catarina",
-      "title": "Fim de semana começa com calor e termina com temporais em SC",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzBFSnlkbnI1ODd6dlF5SnNjOS1zdFdfZVIxUjFsU3hWVXBKc2xyMU9ycmhNbHRKcTdSUXYydVpOZ3JZWWdIV000czVRODl3d29nYTFqYktITS1CZEJaX2tJVTNUZlE3eVdQb0xNVGRuemM0QkdLOVozTE5tVGJXdldiZ21ZV3k3QTZaYUFrR1lRUQ",
-      "description": "Fim de semana começa com calor e termina com temporais em SC &nbsp;&nbsp; Governo de Santa Catarina",
-      "imageUrl": null,
-      "source": "Governo de Santa Catarina",
-      "publishedAt": "2026-12-04T17:33:00.000Z",
-      "firstSeenAt": "2026-12-04T18:01:47.191Z",
-      "lastSeenAt": "2026-12-04T18:01:47.191Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-04T18:01:47.191Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 9,
-      "newArticles": 9,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-05T00:55:14.709Z",
       "ok": true,
@@ -432,14 +440,29 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-05T23:27:52.807Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 11,
+      "newArticles": 9,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-05T17:31:15.182Z",
+  "lastSuccessfulAt": "2026-12-05T23:27:52.807Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-05T17:31:15.182Z",
+      "checkedAt": "2026-12-05T23:27:52.807Z",
       "warnings": [
         {
           "id": "56603",
@@ -501,7 +524,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-05T17:31:15.182Z",
+      "checkedAt": "2026-12-05T23:27:52.807Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
