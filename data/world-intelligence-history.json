@@ -4,10 +4,130 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-04T18:01:47.191Z",
-  "oldestEventAt": "2026-12-03T18:26:00.000Z",
-  "windowStartAt": "2026-12-03T18:01:47.191Z",
+  "updatedAt": "2026-12-05T00:55:14.709Z",
+  "oldestEventAt": "2026-12-04T01:03:29.000Z",
+  "windowStartAt": "2026-12-04T00:55:14.709Z",
   "events": [
+    {
+      "id": "event-5ef6abc0",
+      "category": "brasil",
+      "title": "Vigilante é morto por PM após ser rendido por homem armado em SP",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilante-e-morto-por-pm-apos-ser-rendido-por-homem-armado",
+      "description": "Um vigilante de uma empresa na capital paulista foi morto por um policial militar (PM) na última quarta-feira (4), após o trabalhador ter sido rendido por um homem armado. O vigilante pode ter sido confundido com o assaltante pelo PM. Segundo o boletim de ocorrência, a Polícia Militar foi acionada para verificar uma denúncia de tentativa de roubo a uma empresa na Vila Maria, na zona norte de São Paulo. Um policial entrou no imóvel, viu dois homens na guarita, para onde o funcionário foi levado após ser rendido por um homem armado. Ainda de acordo o boletim de ocorrência, o policial afirmou que deu \"ordens verbais\" antes de atirar, ao ver uma arma de fogo apontada em sua direção. O vigilante de 51 anos morreu no local. O suspeito, de 38 anos, também foi atingido, socorrido e preso em flagrante – ele foi indiciado por tentativa de roubo e corrupção de menores e permanece internado sob escolta policial. Segundo a Secretaria de Segurança Pública do Estado de São Paulo (SSP-SP), duas armas encontradas na guarita e o fuzil do policial foram apreendidos para perícia. Um carro furtado, usado",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-04T23:58:00.000Z",
+      "firstSeenAt": "2026-12-05T00:55:14.709Z",
+      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+    },
+    {
+      "id": "event-8e685f84",
+      "category": "brasil",
+      "title": "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
+      "description": "O presidente Luiz Inácio Lula da Silva se encontrou, nesta sexta-feira (4), com o presidente do Uruguai, Yamandú Orsi. O encontro bilateral entre os chefes de Estado foi no Uruguai, onde ocorria a 69ª Cúpula do Mercosul. Lula reforçou o compromisso do Brasil em construir uma nova ponte sobre o Rio Jaguarão, ligando o Rio Grande do Sul ao Uruguai. Notícias relacionadas: Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita. Lula e presidente do Paraguai dão prioridade a acordo de Itaipu. Lula acusa países do Mercosul de violar acordo e ameaça revisar regras. Já existe uma ponte, é a Barão de Mauá, que liga a cidade de Jaguarão, no lado brasileiro, à cidade de Río Branco, no Uruguai. O governo uruguaio já concluiu os estudos para a construção de uma nova ponte, considerada necessária para distribuir o intenso fluxo de veículos na região. Lula e Orsi também conversaram sobre geopolítica e atuação dos dois países na Organização dos Estados Americanos (OEA) e concordaram com a criação de um grupo conjunto de coordenação e reflexão para tratar da agenda bilateral. O presidente",
+      "imageUrl": "https://imagens.ebc.com.br/04QSCH9BLwr5KQ-_Hwj9VM0wSVU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/04/55690119038_ebe3b80a63_o.jpg?itok=eKs2TIPN",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-04T23:51:00.000Z",
+      "firstSeenAt": "2026-12-05T00:55:14.709Z",
+      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+    },
+    {
+      "id": "event-7abf6fa",
+      "category": "mundo",
+      "title": "OPINIÃO | Warren Buffett, um dos maiores investidores da história, faleceu na última terça feira (1º), aos 96 anos. Ele escreveu em uma carta datada de 18 de setembro de 2026, uma",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56YmxBTGxfblNTenhlMkZCMTh5TmNxMGpiQTNfUWpZZ0RmcjBUVlhkc3ROSW5lWDRjMDFjdHlhVnIzT19DZE9EMFBqSlNmZkE2eUE",
+      "description": "OPINIÃO | Warren Buffett, um dos maiores investidores da história, faleceu na última terça feira (1º), aos 96 anos. Ele escreveu em uma carta datada de 18 de setembro de 2026, uma frase que me chamou a atenção: “O tempo sempre vence.” Curiosamente, o &nbsp;&nbsp; Instagram",
+      "imageUrl": null,
+      "source": "Instagram",
+      "publishedAt": "2026-12-04T23:50:34.000Z",
+      "firstSeenAt": "2026-12-05T00:55:14.709Z",
+      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+    },
+    {
+      "id": "event-d7e66658",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na noite de hoje (4)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2ptdnFjRDQ0WG9fa0tEM005azl5YVJJZlNPaEQwbUYyd25KbDR5UEd6YXlwWW9rcGsyZ1FqWFhuQVA3bkxwQ3Z5UlpPMF9Zc2lqcHQ4VzM3dHE2dkNxZVNVRVgxMG9xMzJWaFBhV0NONEREQ3lFdWpjQVVSMV9zaUE1ZzJLTERVSEZUdUt1djQtSXBBZ2ExdUd6R21ubExaU0NaYWtqYmpBaWs",
+      "description": "Principais notícias do mundo na noite de hoje (4) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-04T23:32:01.000Z",
+      "firstSeenAt": "2026-12-05T00:55:14.709Z",
+      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+    },
+    {
+      "id": "event-c3f9d353",
+      "category": "brasil",
+      "title": "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mp-aciona-academicos-de-niteroi-por-discriminacao-religiosa-em-desfile",
+      "description": "O Ministério Público do Estado do Rio de Janeiro (MPRJ) ajuizou ação civil pública contra o Grêmio Recreativo Escola de Samba Acadêmicos de Niterói pela suposta prática de discriminação religiosa contra evangélicos em uma das alas da escola durante o desfile realizado na Marquês de Sapucaí, em 15 de fevereiro de 2026. A Promotoria de Justiça pede a responsabilização por danos morais coletivos e o pagamento de indenização de R$ 2,15 milhões. Segundo a ação, a ala denominada Neoconservadores em Conserva associou grupos religiosos evangélicos a segmentos identificados como defensores da ditadura militar, utilizando fantasias que reproduziam latas de conserva com personagens caracterizados como militares, em uma representação de conotação depreciativa. Notícias relacionadas: PGE: desfile de carnaval sobre Lula não foi propaganda antecipada. De acordo com a Promotoria de Justiça, a representação submeteu uma coletividade identificada por sua condição religiosa a uma caracterização estigmatizada e simplificada, atribuindo-lhe, de forma generalizada, uma identidade política e moral associad",
+      "imageUrl": "https://imagens.ebc.com.br/Q2mPPcwqVhUIE96DPnoh_PQ-w8Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/04/academicos_de_niteroi.jpg?itok=wQshZjjC",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-04T23:30:00.000Z",
+      "firstSeenAt": "2026-12-05T00:55:14.709Z",
+      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+    },
+    {
+      "id": "event-a5450ec3",
+      "category": "mundo",
+      "title": "Alemanha goleia o Peru por 10 a 0 em amistoso no Rio antes da Copa do Mundo de 2027",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWU9sQXA3VkU2VlA2QU1XZGJqR2h1RENBblNINXlqdGlUa2hxQTVhZDAtb1F5Y0g2UnpZQVlLTWo3T2VTOHROdHVmTlVGbGZxaS1ETS1BUkhGVWtPdVJEaXBEUERyOXpyU19kcXM3MEEwQkh2TXAzTzJ6bjBOQmxhZkRINEZ1QjBnSUdKVzhKUmd5QXlDVzlTakZZNHlUc3pPZ25ZN0pLSUxnVm1YMzRqNFMyYnNtMFI3SmhtQTdGS0F2Q1JXbl9HVW1R",
+      "description": "Alemanha goleia o Peru por 10 a 0 em amistoso no Rio antes da Copa do Mundo de 2027 &nbsp;&nbsp; LANCE!",
+      "imageUrl": null,
+      "source": "LANCE!",
+      "publishedAt": "2026-12-04T23:15:05.000Z",
+      "firstSeenAt": "2026-12-05T00:55:14.709Z",
+      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+    },
+    {
+      "id": "event-4b0f93f6",
+      "category": "brasil",
+      "title": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
+      "description": "O plenário do Tribunal Superior Eleitoral (TSE) aprovou as contas da campanha de reeleição do presidente Luiz Inácio Lula da Silva. A aprovação se deu sem ressalvas. O julgamento ocorreu em ambiente virtual e o voto do relator, ministro Dias Toffoli, foi seguido pelos ministros Sebastião Reis Júnior, Estela Aranha, Floriano de Azevedo Marques, Ricardo Villas Bôas Cueva, André Mendonça e Nunes Marques. Notícias relacionadas: Brasil e Bolívia querem abrir rotas para escoamento de produção. Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita. Resolução prevê etapas para criar Plano Nacional de Minerais Críticos. A aprovação das contas da chapa reeleita é necessária para que possa acontecer a diplomação dos eleitos. Segundo o relatório de Toffoli, a campanha de Lula e Alckmin arrecadou R$ 138,2 milhões. Em parecer anexado ao processo, o vice-procurador geral eleitoral, Alexandre Espinosa Bravo Barbosa, se manifestou pela aprovação das contas com ressalvas. A ressalva se deu em razão de uso de recursos do Fundo Especial de Financiamento de Campanha (FEFC) para impulsionamen",
+      "imageUrl": "https://imagens.ebc.com.br/dzJNL6hblvrerwIrTrpbLNxFdr0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/09/_mg_9753-7.jpg?itok=tql-TLGM",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-04T23:06:00.000Z",
+      "firstSeenAt": "2026-12-05T00:55:14.709Z",
+      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+    },
+    {
+      "id": "event-2e0ba554",
+      "category": "santa-catarina",
+      "title": "Nova frente fria e ciclone provocam reviravolta no tempo em mais de mil cidades do Sul do país",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZmRYejllTjJCWTU4NFVCLVoxWWVTeWRFMmFEblFJbWNqVV9MeVFNSUhFMVpFUVRuTnlwY2w0cXlKZ2RGZk9KNFNjLVp0MkhRUXlnRURlOTVLS0RHRF9Cc09mZzV2OW92UnBoTWduMnFrLWQyellZcUZKeWJqX09XN2MxNmRFSF81c1BQUzZSaTJOMC0zOU9DWDFIakpQTE54dE83eDQ0X1JvQUZodVhmSlBiQ09Cc2xYV3Jabzh6TkFHTDhhNUNj",
+      "description": "Nova frente fria e ciclone provocam reviravolta no tempo em mais de mil cidades do Sul do país &nbsp;&nbsp; NSC Total",
+      "imageUrl": null,
+      "source": "NSC Total",
+      "publishedAt": "2026-12-04T20:35:54.000Z",
+      "firstSeenAt": "2026-12-05T00:55:14.709Z",
+      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+    },
+    {
+      "id": "event-83087d86",
+      "category": "santa-catarina",
+      "title": "SC terá sábado de calor e domingo com risco de temporais e alagamentos, aponta Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON3VmSXJlYUFsWnJ1ZEJlNERpMk5rRmVLdVhPQU5JaGRhSV9jWGptMkVoaHFvdF9IR2hIOFYxTm96TENBYm0wQ2R6X3FGNHN6THA4SU1FUzV2V1g1ejJsWWFUTERxdldiVzE0a25fTVU1bUNYRFFaV1ltLWVXSVJLbDNibU1HZ3hFUDRpRlhYMUxDdlVZWkREMEk3eE9Dd3VMaXNQcERpSVduY29DRG45LS01NG5xTEx2UGRGSkFvaldaMTczTVQtZnZ3",
+      "description": "SC terá sábado de calor e domingo com risco de temporais e alagamentos, aponta Defesa Civil &nbsp;&nbsp; AJ Notícias",
+      "imageUrl": null,
+      "source": "AJ Notícias",
+      "publishedAt": "2026-12-04T18:55:13.000Z",
+      "firstSeenAt": "2026-12-05T00:55:14.709Z",
+      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+    },
+    {
+      "id": "event-5dfbda4b",
+      "category": "santa-catarina",
+      "title": "Defesa Civil prevê temporais isolados em SC entre domingo e segunda-feira",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWJSWHN1alBKQ0xCNU4xb0dLZk5GUW93QjVQMXU3SklxQ1dxZGhZOTRvWEhLOV9LUkN0MlVlUFdqNkZYckFhM2tLMkpGMWdHbGl2LXdXdWdZeEVXTkhkeld3dUFyVG0xN1JSa21zLV9GdnZQT2ZMZkk1VDFEVUxhMl91eV82NmdlZTZBdmp6T3NwZFJtNC1GM2dKejY5QUVrN1ZxeUV3Vjh2MUFBaURGeWNjb3hRV1ROdElFV3NWVUVYdG8",
+      "description": "Defesa Civil prevê temporais isolados em SC entre domingo e segunda-feira &nbsp;&nbsp; Santa Catarina em Pauta",
+      "imageUrl": null,
+      "source": "Santa Catarina em Pauta",
+      "publishedAt": "2026-12-04T18:38:00.000Z",
+      "firstSeenAt": "2026-12-05T00:55:14.709Z",
+      "lastSeenAt": "2026-12-05T00:55:14.709Z"
+    },
     {
       "id": "event-76a199dd",
       "category": "santa-catarina",
@@ -102,7 +222,7 @@
       "source": "BossaNews Brasil",
       "publishedAt": "2026-12-04T10:00:15.000Z",
       "firstSeenAt": "2026-12-04T18:01:47.191Z",
-      "lastSeenAt": "2026-12-04T18:01:47.191Z"
+      "lastSeenAt": "2026-12-05T00:55:14.709Z"
     },
     {
       "id": "event-27889e03",
@@ -139,66 +259,6 @@
       "publishedAt": "2026-12-04T01:03:29.000Z",
       "firstSeenAt": "2026-12-04T09:13:56.372Z",
       "lastSeenAt": "2026-12-04T09:13:56.372Z"
-    },
-    {
-      "id": "event-838273f7",
-      "category": "brasil",
-      "title": "ONU alerta que há 80% de probabilidade de que o El Niño mais forte da história dure até maio de 2027",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPd2JSa2hDb19mUFg4UGt2ZUk5NHQ0N2RZYU5Dd0ltbDkyVVVHbVJJVTZaNU5ubUQ0MUNvbGVZWnplb2hNOTR5ZnpzQWFHUXdBcm1keUU5OXNtYk9iVDN2dWNVOVlwME9MZGkzZUZWZFdqQzl6VGdOT2ROdlpxY3A2cVh4emRrZmdGdW9QWGw1bEpwYTZWZm5zUUFLNXFlaTFDc3JYd3lWWV9aWTBIenJ2b1dNTEJFMDgxYllJRmNYM21vWk1QTGRXQURfWkZoNF9tWE1mSWREbkpqLUF0LVd1VHYwX1ZlNi1KbXJ3UDAzWkM0dmVycUFXM08xTFjSAYsCQVVfeXFMUE53by1tTlpyVFB6T1NqUDZwUlB0Z3NlY3QwRjZNMndva25ibUVnakg2X05MTXltWnVMUHdQaF9GNTJzcjBrdTRkYjJYRVFNdGlnYXE1d3hMemY4RklLQl9xaUJoS0J5ZmQ2Wmt5LXlBVmZ6bzRSWFZMRlVKUTlkcE9RZkRWQVZoVkk0Y01NdVgxV0dtelRSUUc2M3A2WWw1Ung5UnF5clRvV05zd0NVUmlQYi1pQXN3SW5GVDhMSXBod1doNThHV0NSVGZiNzExOHZPMjVUUmlfcUw5aDJKcEktTV9veVB6MWVGYlZPN0xKejhxZDIwMzdCczZLZW40dk85Rnl2a1NjREFv",
-      "description": "ONU alerta que há 80% de probabilidade de que o El Niño mais forte da história dure até maio de 2027 &nbsp;&nbsp; G1",
-      "imageUrl": null,
-      "source": "G1",
-      "publishedAt": "2026-12-04T00:47:47.000Z",
-      "firstSeenAt": "2026-12-04T09:13:56.372Z",
-      "lastSeenAt": "2026-12-04T09:13:56.372Z"
-    },
-    {
-      "id": "event-6f01058f",
-      "category": "brasil",
-      "title": "Mega-Sena acumula para R$ 130 milhões; confira os números sorteados",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados",
-      "description": "Nenhum apostador acertou as seis dezenas do Concurso 3.094 da Mega-Sena, realizado nesta quinta-feira (3). O prêmio acumulou e está estimado em R$ 130 milhões para o próximo sorteio. Os números sorteados foram: 01 - 09 - 17 - 22 - 28 - 53 98 apostas acertaram cinco dezenas e irão receber R$ 20.333,05 cada 5.748 apostas acertaram quatro dezenas e irão receber R$ 495,23 cada Apostas Notícias relacionadas: Mega da Virada: Caixa anuncia que prêmio deve superar R$ 1 bilhão. O próximo concurso será realizado no domingo (6), às 11h. As apostas podem ser feitas até às 22h de sábado (5) em qualquer lotérica do país ou pela internet, no site ou aplicativo da Caixa. A aposta simples, com seis dezenas, custa R$ 6.",
-      "imageUrl": "https://imagens.ebc.com.br/FHmy3erv9J18ISJ-_eyiD5qmOhw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcamg_abr_08052019_8678_1.jpg?itok=TnVYABtq",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-04T00:42:00.000Z",
-      "firstSeenAt": "2026-12-04T09:13:56.372Z",
-      "lastSeenAt": "2026-12-04T09:13:56.372Z"
-    },
-    {
-      "id": "event-ae7f4a5c",
-      "category": "brasil",
-      "title": "Professor André Aires, espancado no Rio, deixa a CTI após 18 dias",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias",
-      "description": "O professor, ator e escritor André Luís Oliveira, conhecido como André Aires, deixou nesta quinta-feira (3), o Centro de Tratamento Intensivo (CTI) do Hospital Miguel Couto, na Gávea, zona sul do Rio e já está na enfermaria. Ele ficou internado em estado grave por 18 dias no CTI com traumatismo craniano, perfuração no pulmão, fraturas no rosto, uma costela quebrada e várias escoriações pelo corpo. Notícias relacionadas: Manifestantes reúnem-se na Lapa para cobrar justiça por André Aires. Acusado de espancar professor André Aires no centro do Rio vira réu. Polícia do Rio prende mais dois envolvidos em agressões a professor. André foi espancado no dia 15 de novembro , quando passeava com o namorado e os cachorros. Ao ver um homem gritando e arrastando uma mulher pela rua, acionou a Polícia Militar. A patrulha esteve no local por alguns minutos e foi embora. Com a saída da polícia, começou o espancamento. Os bombeiros foram acionados e levaram o professor André Aires para o Hospital Miguel Couto em estado grave, onde ficou em coma induzido e precisou ser submetido a uma traqueostomia. A",
-      "imageUrl": "https://imagens.ebc.com.br/fOhIlzb-o-YcS03LB9d41CfJGWo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/1000013965.jpg?itok=rP0sveT4",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-04T00:25:00.000Z",
-      "firstSeenAt": "2026-12-04T09:13:56.372Z",
-      "lastSeenAt": "2026-12-04T09:13:56.372Z"
-    },
-    {
-      "id": "event-f3be1857",
-      "category": "brasil",
-      "title": "PR: Cimi denuncia violência policial contra indígenas em reintegração",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pr-cimi-denuncia-violencia-policial-contra-indigenas-em-reintegracao",
-      "description": "O Conselho Indigenista Missionário (Cimi) denunciou nesta quinta-feira (3) que o cumprimento de uma ordem de reintegração de posse contra indígenas do povo Avá Guarani, no interior do Paraná, foi realizada de forma violenta, com relatos de feridos e uso de armas de fogo. A operação ocorreu na retomada Yakaju, localizada na Fazenda São Paulo, no município de Terra Roxa, região oeste do estado. Notícias relacionadas: No Dia dos Povos Indígenas, organizações cobram demarcações e proteção. Acordo garante reparação às comunidades indígenas Avá-Guarani. De acordo com a entidade, \"policiais avançaram com armas de fogo e tratores sobre a comunidade, destruindo barracos, moradias e pertences das famílias indígenas\". A retomada Yakaju, conforme o relato do Cimi, está situada no interior da Terra Indígena Tekoha Guasu Guavirá , território tradicional do povo Avá Guarani já delimitada pela Fundação Nacional dos Povos Indígenas (Funai). As áreas de retomada são territórios que uma comunidade indígena volta a ocupar, reivindicando o direito de viver em uma terra que considera tradicionalmente sua,",
-      "imageUrl": "https://imagens.ebc.com.br/k3eXVSmw8IeVRl11YTIygeu1Ei8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/policiais_destroem_moradias_de_familias_ava_guarani01.jpg?itok=nFcDQDQ3",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-04T00:07:00.000Z",
-      "firstSeenAt": "2026-12-04T09:13:56.372Z",
-      "lastSeenAt": "2026-12-04T09:13:56.372Z"
-    },
-    {
-      "id": "event-dde15349",
-      "category": "mundo",
-      "title": "Lula embarca para Montevidéu nesta tarde para 69ª Cúpula do Mercosul",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul",
-      "description": "O presidente Luiz Inácio Lula da Silva embarca às 18h desta quinta-feira (3) para Montevidéu, no Uruguai, onde participará da 69ª Cúpula de Chefes de Estado do Mercosul e Estados Associados. A cúpula ocorre hoje e sexta-feira (4) na capital uruguaia. Nesta quinta-feira são realizadas reuniões do Conselho do Mercado Comum e do Conselho de Comércio Mercosul-União Europeia. A cúpula de chefes de Estado, já com a presença de Lula, ocorre amanhã. Notícias relacionadas: Ações da China se consolidam; setor de chips impulsiona tecnologia. Papa Leão critica ataques “racistas” contra igrejas palestinas. IDH global em 2025 teve pior desempenho excluídos os anos de pandemia. O evento marca a transferência da presidência do bloco do Uruguai para a Argentina, com a presença confirmada dos cinco presidentes dos países-membros: Brasil, Argentina, Uruguai, Paraguai e Bolívia. O espaço também será usado pelo governo brasileiro para apresentar a visão de integração regional do presidente Lula para o 4º mandato, em meio a um cenário mundial com diversas crises e guerras simultâneas. União Europeia e Arg",
-      "imageUrl": "https://imagens.ebc.com.br/A-IpkskoGRR5tQIy0LWQSw3MfEA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/30/pzzb2022.jpg?itok=k5wZNz1-",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-03T18:26:00.000Z",
-      "firstSeenAt": "2026-12-04T18:01:47.191Z",
-      "lastSeenAt": "2026-12-04T18:01:47.191Z"
     }
   ],
   "checks": [
@@ -234,29 +294,31 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-05T00:55:14.709Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 11,
+      "newArticles": 10,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
-  "checkCount": 2,
-  "lastSuccessfulAt": "2026-12-04T18:01:47.191Z",
+  "checkCount": 3,
+  "lastSuccessfulAt": "2026-12-05T00:55:14.709Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-04T18:01:47.191Z",
+      "checkedAt": "2026-12-05T00:55:14.709Z",
       "warnings": [
-        {
-          "id": "56597",
-          "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-05T00:00:00.000Z",
-          "endsAt": "2026-12-05T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
         {
           "id": "56603",
           "title": "Tempestade",
@@ -272,31 +334,33 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56601",
-          "title": "Chuvas Intensas",
-          "severity": "Perigo",
+          "id": "56604",
+          "title": "Acumulado de Chuva",
+          "severity": "Perigo Potencial",
           "phase": "previsto",
           "regions": [],
-          "startsAt": "2026-12-05T00:00:00.000Z",
-          "endsAt": "2026-12-05T00:00:00.000Z",
+          "startsAt": "2026-12-06T00:00:00.000Z",
+          "endsAt": "2026-12-06T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56605",
-          "title": "Baixa Umidade",
+          "id": "56602",
+          "title": "Tempestade",
           "severity": "Perigo Potencial",
-          "phase": "vigente",
+          "phase": "previsto",
           "regions": [
-            "DO"
+            "DO",
+            "DO",
+            "DE"
           ],
-          "startsAt": "2026-12-04T00:00:00.000Z",
-          "endsAt": "2026-12-05T00:00:00.000Z",
+          "startsAt": "2026-12-06T00:00:00.000Z",
+          "endsAt": "2026-12-06T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56596",
+          "id": "56606",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
@@ -304,21 +368,8 @@
             "DO",
             "DE"
           ],
-          "startsAt": "2026-12-05T00:00:00.000Z",
-          "endsAt": "2026-12-05T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56599",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-05T00:00:00.000Z",
-          "endsAt": "2026-12-05T00:00:00.000Z",
+          "startsAt": "2026-12-07T00:00:00.000Z",
+          "endsAt": "2026-12-07T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         }
@@ -326,7 +377,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-04T18:01:47.191Z",
+      "checkedAt": "2026-12-05T00:55:14.709Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
