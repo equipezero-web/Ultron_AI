@@ -4,10 +4,34 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-05T23:27:52.807Z",
-  "oldestEventAt": "2026-12-04T23:30:00.000Z",
-  "windowStartAt": "2026-12-04T23:27:52.807Z",
+  "updatedAt": "2026-12-06T04:11:12.839Z",
+  "oldestEventAt": "2026-12-05T06:17:00.000Z",
+  "windowStartAt": "2026-12-05T04:11:12.839Z",
   "events": [
+    {
+      "id": "event-27183abb",
+      "category": "brasil",
+      "title": "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj",
+      "description": "Liderada pelo bicampeão olímpico Robert Scheidt, a seleção brasileira avançou às quartas de final da Copa do Mundo de Vela (SSL Gold Cup, em inglês),disputada na Baía de Guanabara, no Rio de Janeiro. Na regata deste sábado (5), o time canarinho chegou em terceiro lugar, resultado suficiente para selar a classificação em segundo lugar no Grupo B, com14 pontos, atrás apenas da Malásia, que soma 17. Apenas os dois primeiros colocados na chave arremataram vaga nas quartas, que começam na próxima segunda (7). O Brasil enfrentará as seleções da Espanha e da Itália, e o vencedor do Grupo D (França, Argentina ou Uruguai). A competição tem transmissão ao vivo no canal oficial da Star Sailors League (SSL) no YouTube. Notícias relacionadas: Portugal estreia com vitória de virada na Copa do Mundo de vela no RJ. Seleção feminina sofre virada do Japão em último compromisso do ano . Brasil conhece adversários no Mundial de vôlei masculino de 2027. Adversária direta do Brasil na luta pela classificação, a Polônia cruzou a linha de chegada na quarta posição e acabou eliminada, com oito pontos. Embora",
+      "imageUrl": "https://imagens.ebc.com.br/86zv62sMaDz5FY9RVKZdhiTTbPQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/05/brasil_vai_as_qurtas_mundial_de_vela_2026.jpg?itok=mmf4Xpwy",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-05T23:33:00.000Z",
+      "firstSeenAt": "2026-12-06T04:11:12.839Z",
+      "lastSeenAt": "2026-12-06T04:11:12.839Z"
+    },
+    {
+      "id": "event-64146980",
+      "category": "brasil",
+      "title": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
+      "description": "O presidente Luiz Inácio Lula da Silva passou por dois procedimentos médicos neste sábado (5), em São Paulo: a retirada de uma lesão basocelular no braço direito e uma blefaroplastia bilateral inferior (cirurgia plástica nas pálpebras inferiores). De acordo com boletim médico divulgado pelo Hospital Sírio-Libanês, os procedimentos ocorreram sem intercorrências. A previsão é que Lula retome as atividades habituais na segunda-feira (7). Notícias relacionadas: Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel. TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin. Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita. O presidente seguirá sob acompanhamento das equipes lideradas pelos médicos Roberto Kalil Filho e Ana Helena Germoglio. Segundo o Palácio do Planalto, Lula já está retornando para Brasília.",
+      "imageUrl": "https://imagens.ebc.com.br/mygTahgZqPEh0N9wkn7yYb9uZGs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/30/pzzb2031.jpg?itok=PUtGI5cX",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-05T22:05:00.000Z",
+      "firstSeenAt": "2026-12-06T04:11:12.839Z",
+      "lastSeenAt": "2026-12-06T04:11:12.839Z"
+    },
     {
       "id": "event-45a6609d",
       "category": "brasil",
@@ -33,6 +57,18 @@
       "lastSeenAt": "2026-12-05T23:27:52.807Z"
     },
     {
+      "id": "event-26b174cd",
+      "category": "brasil",
+      "title": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca",
+      "description": "O governo do Amazonas apresentou ao Supremo Tribunal Federal (STF) uma manifestação com detalhamento das ações de enfrentamento aos incêndios florestais e na proteção da população afetada pela fumaça, após questionamento apresentado pelo ministro Flávio Dino . No documento, o governo representado pela Procuradoria Geral do Estado (PGE-AM) contesta a atribuição ao Amazonas da responsabilidade pela persistência da crise da fumaça. Notícias relacionadas: Santarém registra 434 casos de intoxicação por fumaça em 2026. Tempestades atingem Sudeste, Centro-Oeste e Sul neste fim de semana. Atlas mapeia manguezais do Pará e orienta preservação ambiental. “A qualidade do ar observada em Manaus não pode ser utilizada como indicador isolado da efetividade das políticas de prevenção e combate aos incêndios implementadas pelo Estado do Amazonas, uma vez que sofre influência de fenômenos atmosféricos e de fontes emissoras que extrapolam seus limites territoriais e suas competências administrativas”, destaca o documento. Segundo nota emitida pela Secretaria de Comunicação do Amazonas à imprensa, um l",
+      "imageUrl": "https://imagens.ebc.com.br/-5qk1plmMPghRjPnBbX7ig8YnWE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/11/fumaca_de_queimadas_em_santarem.jpg?itok=HXg1dCbG",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-05T21:47:00.000Z",
+      "firstSeenAt": "2026-12-06T04:11:12.839Z",
+      "lastSeenAt": "2026-12-06T04:11:12.839Z"
+    },
+    {
       "id": "event-d47d7909",
       "category": "brasil",
       "title": "Shows na Central do Brasil iniciam comemoração do Trem do Samba",
@@ -42,7 +78,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-05T21:19:00.000Z",
       "firstSeenAt": "2026-12-05T23:27:52.807Z",
-      "lastSeenAt": "2026-12-05T23:27:52.807Z"
+      "lastSeenAt": "2026-12-06T04:11:12.839Z"
     },
     {
       "id": "event-98cc9903",
@@ -283,133 +319,9 @@
       "publishedAt": "2026-12-05T06:17:00.000Z",
       "firstSeenAt": "2026-12-05T08:43:36.296Z",
       "lastSeenAt": "2026-12-05T08:43:36.296Z"
-    },
-    {
-      "id": "event-18a8661e",
-      "category": "brasil",
-      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 05-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHlnY1d0MWRKb2VncXpBRkFwVzY0VEMzWnQzTVJ1NDRXNFlla3RSc29ZUlZ5UW40QktCQnhzSzFoYVRZTFByRHRleDJyWXJLWjFHZnRPWVk3cWlndmZ5SVdkUEpSNjVkTE1MMVlRalFONzFVa1hLTmRMRTZFWVRjMkFTRU1HUjltUFZVYlMyQk1WNm1MV1pqQXVSU3F5emxKTjFFM0hwclJPSlM2eWxib1dfeEpWWUlMSFZOdThsT1JkMjA",
-      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 05-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-05T03:03:54.000Z",
-      "firstSeenAt": "2026-12-05T08:43:36.296Z",
-      "lastSeenAt": "2026-12-05T08:43:36.296Z"
-    },
-    {
-      "id": "event-a638f2eb",
-      "category": "brasil",
-      "title": "Pobreza no Brasil é a menor da história, afirma IBGE",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkMyRjJvUDF1SnJ3UURaRGo3RUg2Qjd0dk92a1dYaHRkeVV5dm0wbXMwSjJaMUVuR1hncEdBb2JOUGNZQmEyd2p0NFBLRXpUNWNaWk1NdEZGLWhCX2xHbDNkaThIYlE2M0VJY2JxUUtvZGgxbnhKVnVyZ0xPX3hiRW5xTnlqamFFTktuSDRYcWpBMHppcUVWSnhNejd4QTAzU0NFbGdNYUZmc0FqVU5GbkUzZ9IBwgFBVV95cUxONzhGWUdYdTZENmliaVZOY3VocXB0cUJRdFBPUkJNcmFDRlVtb3cwRkNUOHRXb29XM3pHMDFnZzZxQ1pkb01zTHBoekczRzVVUGFPZnE3bkhpUmpHSWY1YmpiTDlQeTNZd0hwNV9FX2cyMlBwSXFxXzZuN1A1bHBZQ3BWVlBiWDB6VHRvRjMzaWN1WUtYU3B5ckRZcThhVmdLTGtJVVFGb29iUDAyQnZ5UjlPM1JKQ29EWDFqR1B5R1dTZw",
-      "description": "Pobreza no Brasil é a menor da história, afirma IBGE &nbsp;&nbsp; G1",
-      "imageUrl": null,
-      "source": "G1",
-      "publishedAt": "2026-12-05T00:44:25.000Z",
-      "firstSeenAt": "2026-12-05T08:43:36.296Z",
-      "lastSeenAt": "2026-12-05T08:43:36.296Z"
-    },
-    {
-      "id": "event-ce66e400",
-      "category": "brasil",
-      "title": "Governo amplia ações contra queimadas na Região Norte",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-amplia-acoes-contra-queimadas-na-regiao-norte",
-      "description": "Em meio às queimadas que atingem a Região Norte, o governo federal anunciou uma série de medidas para reforçar o combate aos incêndios florestais e ampliar a assistência às populações afetadas. As ações envolvem investimentos na saúde, contratação de brigadistas, envio de aeronaves, apoio às comunidades indígenas e operações de segurança pública. Notícias relacionadas: Justiça determina que PF investigue incêndios criminosos no Pará. Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus. Queimadas: Amazônia tem o pior mês de novembro em 22 anos. Entre as iniciativas estão a mobilização de equipes de emergência, a distribuição de alimentos e a destinação de recursos para prevenção e combate ao fogo em unidades de conservação da Amazônia Legal. Reforço na saúde Em Santarém (PA), foi inaugurada a Unidade Básica de Saúde (UBS) Ipanema/Cambuquira , construída com investimento federal de R$ 1,9 milhão. A unidade conta com equipes de Saúde da Família e Saúde Bucal, consultórios, sala de vacinação e farmácia básica, incluindo atendimento à população indígena Warao. A estrutura int",
-      "imageUrl": "https://imagens.ebc.com.br/lJqFu5YKrw84THTMElLatCFs980=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/22/whatsapp_image_2019-09-16_at_18.34.09_copy.jpg?itok=ygGXV0C8",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-05T00:33:00.000Z",
-      "firstSeenAt": "2026-12-05T08:43:36.296Z",
-      "lastSeenAt": "2026-12-05T08:43:36.296Z"
-    },
-    {
-      "id": "event-6e04caa9",
-      "category": "brasil",
-      "title": "Brasil e Bolívia negociam corredores para escoar produção",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNFBKMmMyUnl6MWtZRTZhM3NMVmV2VDZ6SURmSWlNbDlKTDU5YnZ6Z19qeklBUWYtMFI0RkhubzF5enN5eGEtbkYtQmgyZ1plcVBjSXVPVGxUV0JUWWhaMVd4SjJkdzNGRjNUV3JtU204eDJQMExCVmNqWUtQRWhCMURNZDJpTGZmUFFrYVZNNDdWV2xZVjFPTEZHNnR2N0lL",
-      "description": "Brasil e Bolívia negociam corredores para escoar produção &nbsp;&nbsp; CartaCapital",
-      "imageUrl": null,
-      "source": "CartaCapital",
-      "publishedAt": "2026-12-05T00:15:00.000Z",
-      "firstSeenAt": "2026-12-05T08:43:36.296Z",
-      "lastSeenAt": "2026-12-05T08:43:36.296Z"
-    },
-    {
-      "id": "event-5ef6abc0",
-      "category": "brasil",
-      "title": "Vigilante é morto por PM após ser rendido por homem armado em SP",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilante-e-morto-por-pm-apos-ser-rendido-por-homem-armado",
-      "description": "Um vigilante de uma empresa na capital paulista foi morto por um policial militar (PM) na última quarta-feira (4), após o trabalhador ter sido rendido por um homem armado. O vigilante pode ter sido confundido com o assaltante pelo PM. Segundo o boletim de ocorrência, a Polícia Militar foi acionada para verificar uma denúncia de tentativa de roubo a uma empresa na Vila Maria, na zona norte de São Paulo. Um policial entrou no imóvel, viu dois homens na guarita, para onde o funcionário foi levado após ser rendido por um homem armado. Ainda de acordo o boletim de ocorrência, o policial afirmou que deu \"ordens verbais\" antes de atirar, ao ver uma arma de fogo apontada em sua direção. O vigilante de 51 anos morreu no local. O suspeito, de 38 anos, também foi atingido, socorrido e preso em flagrante – ele foi indiciado por tentativa de roubo e corrupção de menores e permanece internado sob escolta policial. Segundo a Secretaria de Segurança Pública do Estado de São Paulo (SSP-SP), duas armas encontradas na guarita e o fuzil do policial foram apreendidos para perícia. Um carro furtado, usado",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-04T23:58:00.000Z",
-      "firstSeenAt": "2026-12-05T00:55:14.709Z",
-      "lastSeenAt": "2026-12-05T00:55:14.709Z"
-    },
-    {
-      "id": "event-8e685f84",
-      "category": "brasil",
-      "title": "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
-      "description": "O presidente Luiz Inácio Lula da Silva se encontrou, nesta sexta-feira (4), com o presidente do Uruguai, Yamandú Orsi. O encontro bilateral entre os chefes de Estado foi no Uruguai, onde ocorria a 69ª Cúpula do Mercosul. Lula reforçou o compromisso do Brasil em construir uma nova ponte sobre o Rio Jaguarão, ligando o Rio Grande do Sul ao Uruguai. Notícias relacionadas: Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita. Lula e presidente do Paraguai dão prioridade a acordo de Itaipu. Lula acusa países do Mercosul de violar acordo e ameaça revisar regras. Já existe uma ponte, é a Barão de Mauá, que liga a cidade de Jaguarão, no lado brasileiro, à cidade de Río Branco, no Uruguai. O governo uruguaio já concluiu os estudos para a construção de uma nova ponte, considerada necessária para distribuir o intenso fluxo de veículos na região. Lula e Orsi também conversaram sobre geopolítica e atuação dos dois países na Organização dos Estados Americanos (OEA) e concordaram com a criação de um grupo conjunto de coordenação e reflexão para tratar da agenda bilateral. O presidente",
-      "imageUrl": "https://imagens.ebc.com.br/04QSCH9BLwr5KQ-_Hwj9VM0wSVU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/04/55690119038_ebe3b80a63_o.jpg?itok=eKs2TIPN",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-04T23:51:00.000Z",
-      "firstSeenAt": "2026-12-05T00:55:14.709Z",
-      "lastSeenAt": "2026-12-05T00:55:14.709Z"
-    },
-    {
-      "id": "event-7abf6fa",
-      "category": "mundo",
-      "title": "OPINIÃO | Warren Buffett, um dos maiores investidores da história, faleceu na última terça feira (1º), aos 96 anos. Ele escreveu em uma carta datada de 18 de setembro de 2026, uma",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56YmxBTGxfblNTenhlMkZCMTh5TmNxMGpiQTNfUWpZZ0RmcjBUVlhkc3ROSW5lWDRjMDFjdHlhVnIzT19DZE9EMFBqSlNmZkE2eUE",
-      "description": "OPINIÃO | Warren Buffett, um dos maiores investidores da história, faleceu na última terça feira (1º), aos 96 anos. Ele escreveu em uma carta datada de 18 de setembro de 2026, uma frase que me chamou a atenção: “O tempo sempre vence.” Curiosamente, o &nbsp;&nbsp; Instagram",
-      "imageUrl": null,
-      "source": "Instagram",
-      "publishedAt": "2026-12-04T23:50:34.000Z",
-      "firstSeenAt": "2026-12-05T00:55:14.709Z",
-      "lastSeenAt": "2026-12-05T00:55:14.709Z"
-    },
-    {
-      "id": "event-d7e66658",
-      "category": "mundo",
-      "title": "Principais notícias do mundo na noite de hoje (4)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2ptdnFjRDQ0WG9fa0tEM005azl5YVJJZlNPaEQwbUYyd25KbDR5UEd6YXlwWW9rcGsyZ1FqWFhuQVA3bkxwQ3Z5UlpPMF9Zc2lqcHQ4VzM3dHE2dkNxZVNVRVgxMG9xMzJWaFBhV0NONEREQ3lFdWpjQVVSMV9zaUE1ZzJLTERVSEZUdUt1djQtSXBBZ2ExdUd6R21ubExaU0NaYWtqYmpBaWs",
-      "description": "Principais notícias do mundo na noite de hoje (4) &nbsp;&nbsp; Tribuna do Sertão",
-      "imageUrl": null,
-      "source": "Tribuna do Sertão",
-      "publishedAt": "2026-12-04T23:32:01.000Z",
-      "firstSeenAt": "2026-12-05T00:55:14.709Z",
-      "lastSeenAt": "2026-12-05T00:55:14.709Z"
-    },
-    {
-      "id": "event-c3f9d353",
-      "category": "brasil",
-      "title": "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mp-aciona-academicos-de-niteroi-por-discriminacao-religiosa-em-desfile",
-      "description": "O Ministério Público do Estado do Rio de Janeiro (MPRJ) ajuizou ação civil pública contra o Grêmio Recreativo Escola de Samba Acadêmicos de Niterói pela suposta prática de discriminação religiosa contra evangélicos em uma das alas da escola durante o desfile realizado na Marquês de Sapucaí, em 15 de fevereiro de 2026. A Promotoria de Justiça pede a responsabilização por danos morais coletivos e o pagamento de indenização de R$ 2,15 milhões. Segundo a ação, a ala denominada Neoconservadores em Conserva associou grupos religiosos evangélicos a segmentos identificados como defensores da ditadura militar, utilizando fantasias que reproduziam latas de conserva com personagens caracterizados como militares, em uma representação de conotação depreciativa. Notícias relacionadas: PGE: desfile de carnaval sobre Lula não foi propaganda antecipada. De acordo com a Promotoria de Justiça, a representação submeteu uma coletividade identificada por sua condição religiosa a uma caracterização estigmatizada e simplificada, atribuindo-lhe, de forma generalizada, uma identidade política e moral associad",
-      "imageUrl": "https://imagens.ebc.com.br/Q2mPPcwqVhUIE96DPnoh_PQ-w8Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/04/academicos_de_niteroi.jpg?itok=wQshZjjC",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-04T23:30:00.000Z",
-      "firstSeenAt": "2026-12-05T00:55:14.709Z",
-      "lastSeenAt": "2026-12-05T00:55:14.709Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-05T00:55:14.709Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 11,
-      "newArticles": 10,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-05T08:43:36.296Z",
       "ok": true,
@@ -455,44 +367,28 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-06T04:11:12.839Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 4,
+      "newArticles": 3,
+      "categories": [
+        "brasil",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-05T23:27:52.807Z",
+  "lastSuccessfulAt": "2026-12-06T04:11:12.839Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-05T23:27:52.807Z",
+      "checkedAt": "2026-12-06T04:11:12.839Z",
       "warnings": [
-        {
-          "id": "56603",
-          "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-06T00:00:00.000Z",
-          "endsAt": "2026-12-06T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56602",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-06T00:00:00.000Z",
-          "endsAt": "2026-12-06T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
         {
           "id": "56606",
           "title": "Tempestade",
@@ -506,25 +402,12 @@
           "endsAt": "2026-12-07T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56611",
-          "title": "Baixa Umidade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-06T00:00:00.000Z",
-          "endsAt": "2026-12-06T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-05T23:27:52.807Z",
+      "checkedAt": "2026-12-06T04:11:12.839Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
