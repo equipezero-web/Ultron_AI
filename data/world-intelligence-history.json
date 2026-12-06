@@ -4,10 +4,130 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-06T04:11:12.839Z",
-  "oldestEventAt": "2026-12-05T06:17:00.000Z",
-  "windowStartAt": "2026-12-05T04:11:12.839Z",
+  "updatedAt": "2026-12-06T13:28:20.952Z",
+  "oldestEventAt": "2026-12-05T14:07:00.000Z",
+  "windowStartAt": "2026-12-05T13:28:20.952Z",
   "events": [
+    {
+      "id": "event-e1dd1305",
+      "category": "santa-catarina",
+      "title": "Defesa Civil alerta para temporais e risco de alagamentos em Santa Catarina nos próximos dias",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS2wyRl9IeDBtdWtJbHFvRnJyazdnSTdWUkJqQVBSYk5BSUpRTVBmY0JQcThXcFBwM0JkZUtNNnAya2t3bnQ2Z0VzNV9tOWExZHRsTFVVbHd3dDd4VlB1Ykpva2pTa0xVdnhtNktSUUhSWVoyZENySlUxSDR4UUx3S3lVU05DM2tlWkNCbm9CRkY1YlNOQ2VCdFRlNXFNWVJtWmpJUGJmMDRtQkp6c1JEWFMyZ2g1NTJaSW8zV2NxV2JzOTk4bEFOazNfZnJXMDRhZDlYQ2RCMTQ0YllPUUE",
+      "description": "Defesa Civil alerta para temporais e risco de alagamentos em Santa Catarina nos próximos dias &nbsp;&nbsp; Santa Catarina em Pauta",
+      "imageUrl": null,
+      "source": "Santa Catarina em Pauta",
+      "publishedAt": "2026-12-06T13:02:00.000Z",
+      "firstSeenAt": "2026-12-06T13:28:20.952Z",
+      "lastSeenAt": "2026-12-06T13:28:20.952Z"
+    },
+    {
+      "id": "event-fce24c13",
+      "category": "brasil",
+      "title": "No Peru, Porto de Chancay conecta a região com mercado asiático",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/no-peru-porto-de-chancay-conecta-regiao-com-mercado-asiatico",
+      "description": "O porto de Chancay, no Peru, é um terminal de alta capacidade a cerca de 70 quilômetros ao norte da capital Lima. Começou a ser construído em 2018 por uma empresa chinesa, que detém 60% das ações, e outra peruana, com 40%. As operações comerciais tiveram início em 2025. Saída para o Pacífico, o porto será o destino final da ferrovia Transoceânica , que vai cortar a América do Sul do Peru até o terminal portuário de Ilhéus, na Bahia. Por enquanto, dentro desse projeto, apenas o porto peruano está em funcionamento, com foco no mercado asiático, que também é de interesse do Brasil. Atualmente, a Ásia responde por cerca de 40% de todas as exportações brasileiras. Notícias relacionadas: Edital oferece bolsas de até R$ 14 mil para pesquisadores da Caatinga. Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações. Berço da futura Transoceânica, Ilhéus já sente impactos do projeto. \"O porto de Chancay, esperamos, vai se consolidando para poder receber essa carga e ser parte de uma porta e de uma oportunidade para o Brasil poder levar suas exportações e importações para a Ásia\",",
+      "imageUrl": "https://imagens.ebc.com.br/R02DCROVSODcLY8vmup4IsJOTGA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/04/whatsapp_image_2026-12-04_at_17.56.11_2.jpg?itok=IsaHpQ7t",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-06T12:41:00.000Z",
+      "firstSeenAt": "2026-12-06T13:28:20.952Z",
+      "lastSeenAt": "2026-12-06T13:28:20.952Z"
+    },
+    {
+      "id": "event-1f9654f1",
+      "category": "brasil",
+      "title": "Produtores de Rondônia defendem ferrovia para aumentar exportações",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/produtores-de-ro-apostam-que-ferrovia-vai-impulsionar-exportacoes",
+      "description": "O estado de Rondônia se destaca pela produção rural, em especial a pecuária. Com aproximadamente 18 milhões de cabeças de gado, é o maior rebanho da região Norte e o quinto maior exportador de carne do país. A possibilidade de a futura ferrovia Transoceânica passar por Rondônia anima produtores locais, mas preocupa ambientalistas. Em 2025, foram US$ 3 bilhões de dólares em exportações para mais de 100 países em todos os continentes, apesar das dificuldades de logística e transporte. Parte da produção agrícola é escoada pelos rios. Nos picos da safra de soja, por exemplo, os motoristas esperam dias para descarregar o produto. Notícias relacionadas: Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações. Berço da futura Transoceânica, Ilhéus já sente impactos do projeto. B3 e Fazenda iniciam estudos para mercado regulado de carbono. Os produtores do estado esperam que a futura ferrovia Transoceânica possa reduzir 40% do custo do frete, além de colocar Rondônia como importante rota de logística do país. Longos percursos Hidrovia, rodovia, navios. A produção agrícola de Ro",
+      "imageUrl": "https://imagens.ebc.com.br/5sBFvBIeL8mifFZg-Kdpkl9HguY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/04/dji_20260701162423_0206_d.jpg?itok=8qTCLD-x",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-06T12:26:00.000Z",
+      "firstSeenAt": "2026-12-06T13:28:20.952Z",
+      "lastSeenAt": "2026-12-06T13:28:20.952Z"
+    },
+    {
+      "id": "event-53be6121",
+      "category": "mundo",
+      "title": "Vc viu? Motor de avião pega fogo, foguete é lançado, impasse sobre estátua da Havan; veja as principais notícias da semana no g1 MA",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZXo2MGJBZXhRa29SU0U1NmFUVEtlN3JPck5BclNxRVpzZDgwOUEydW02R3JDajhmTGQ0TC1RYVBpRTlrblJFTG1HRGdzVzZEME1WOEFBYlZ1UmM4dXZmY2VLczRxTml1YWFzMlBWUFhiTG5OcUNxTk5GM1ZLZEdUOFE4X05kcVdoZGVxbkw1TWlMN01GMXFTelIxZm5GSVhnTVFrZ1pYSmtVZFN2WkhELXpSUkI2ZHdkU2NPN3FTQ3FmU0FDVVJsMFZEUGU1V2U4YkFJSy12ZTFlZWV1X1I4dDhlMXlObW54Mkgwc2t4QTZab3dxYXN3czBESVBVbzd0MzB2NVQ1TG03Y0lLOFlNTWpFWdIBogJBVV95cUxQckVhSDU0VDFONzZNMDBYOWVZODR2MDlOTVJ2Ukx4NERrbWJOcWJMQnZibklkaFU5eUlfNjB5Vi1pSWlPUFRRQ3EweUV2NEtFQXZEcFNFbTVXMmZkTnVjLTNNNmJtR1NjOUQ1R2RkVE1KN19OMmdYXzljenppWklkSlF4aGcweXhya2FtUTNxejhDRkpmMVlmZjRVZlZNU3YzcFhtTkpFQzdSTWc3alZSYy1lUFlMbE9kUGtWVGp4aXpXUHRYMjV0ZzZJYlNPNTQ2TUNxZ21OUTlyYmtKR0ZMdkRHZWZNVlhkV21ucUJ2WnkxMjVtcGc0c1hkQmJ4b2tiOHpwNzV5M0FLMWpaWmJxSm1RVGk2b1pSZHlKVEhXWkk5Zw",
+      "description": "Vc viu? Motor de avião pega fogo, foguete é lançado, impasse sobre estátua da Havan; veja as principais notícias da semana no g1 MA &nbsp;&nbsp; G1",
+      "imageUrl": null,
+      "source": "G1",
+      "publishedAt": "2026-12-06T12:06:48.000Z",
+      "firstSeenAt": "2026-12-06T13:28:20.952Z",
+      "lastSeenAt": "2026-12-06T13:28:20.952Z"
+    },
+    {
+      "id": "event-22e22f17",
+      "category": "brasil",
+      "title": "Conheça os caminhos para a política climática, depois da COP31",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/conheca-os-caminhos-para-politica-climatica-depois-da-cop31",
+      "description": "A falta de um acordo climático final na 31ª Conferência das Nações Unidas sobre Mudança do Clima (COP31), terminada em novembro, na Turquia, abalou o multilateralismo já enfraquecido por guerras e ações unilaterais , segundo especialistas ouvidos pela Agência Brasil . Com isso, lideranças apostam em caminhos alternativos para aumentar a ambição global. Para Alessandra Cardoso, assessora política do Instituto de Estudos Socioeconômicos (Inesc) e integrante da delegação brasileira na COP31, o Brasil aposta no engajamento por meio de alianças que reúnem países com objetivos comuns: Notícias relacionadas: Com impasse sobre combustíveis fósseis, COP31 termina sem acordo final. Lula lamenta falta de acordo na COP31 e pede união pelo meio ambiente. “Nesse contexto que nós estamos vivendo de tantas crises, decisões por consenso são difíceis, praticamente impossíveis. Daqui para frente talvez seja necessário construir saídas no campo multilateral, mas sem o consenso.” Um exemplo é a formação da coalizão voluntária pela transição para o fim dos combustíveis fósseis, que teve início na COP30, e",
+      "imageUrl": "https://imagens.ebc.com.br/9kRZrQNlI6zvDuI2-Pv61ZCjk20=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/2026-11-19t161614z_785162551_mt1anadl000y2mtt9_rtrmadp_3_anadolu.jpg?itok=DBfNcqms",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-06T11:56:00.000Z",
+      "firstSeenAt": "2026-12-06T13:28:20.952Z",
+      "lastSeenAt": "2026-12-06T13:28:20.952Z"
+    },
+    {
+      "id": "event-f83b4e11",
+      "category": "mundo",
+      "title": "Copa do Brasil: como Brasília se transformou na capital das grandes decisões do futebol",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2IxSlhPSDd6a3JVR0puSkpPUlRaR2V3dGhIQ1V4UTlGMGlGN1VkMzVmYWYwdmlLMElHN0h2MVcyUm4yZ1hub2U3QklMMUhWeGxYXzNxVDdOVHpNdWRybFE2X0VXRDdMM2V5bTJFZWp4QkRvM2hUZ0FGc3lwT1k5VXRYb2ZKdTNrdUpXMVJQSzNCSWxCM1AydTRCbFNZSFk",
+      "description": "Copa do Brasil: como Brasília se transformou na capital das grandes decisões do futebol &nbsp;&nbsp; Exame",
+      "imageUrl": null,
+      "source": "Exame",
+      "publishedAt": "2026-12-06T11:03:02.000Z",
+      "firstSeenAt": "2026-12-06T13:28:20.952Z",
+      "lastSeenAt": "2026-12-06T13:28:20.952Z"
+    },
+    {
+      "id": "event-630c43fb",
+      "category": "brasil",
+      "title": "A importância do livro português História da Justiça para o Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWTNzOWdkZXdyWFJHdm9SSnZDV3ZxbzBrR0dlMl9wdF9FYXl1a3g1RFpJdXI1RkFGNG10Z0xZWWhZWXBzaFRKNU9GT2JqRUlQWEw5RWlSZ1MyTEhjeG5qLVlfZDgtZjBmNVdhcndpSVRRYl81OW8yMVNqZ2NEcmtpSVRnVXdCS0MwNnBwTGNjM0dsZ2EzdmpKT2JGX2NpM2FnMnBF",
+      "description": "A importância do livro português História da Justiça para o Brasil &nbsp;&nbsp; Consultor Jurídico",
+      "imageUrl": null,
+      "source": "Consultor Jurídico",
+      "publishedAt": "2026-12-06T11:00:31.000Z",
+      "firstSeenAt": "2026-12-06T13:28:20.952Z",
+      "lastSeenAt": "2026-12-06T13:28:20.952Z"
+    },
+    {
+      "id": "event-5e90f31f",
+      "category": "mundo",
+      "title": "Só extinção dos dinossauros foi mais rápida que crise ambiental planetária provocada pelo homem",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUzNHOGk3YkRUWi1sdDVDbUFjenpjRXBsRkRycXU2cUxaU3ZiX3ZueFg5MVpOOTM1WVc3WGVBWENRNzEzU3hudUhEek01dnpKa20xdXNvVE9RdE9sOWZMZVVPcUdMX0VCTXhUZmFHTzJMUnExVllvdjR1NDRBOXgtVTVTUElwQUcwUmc2SElaalNsaDI3bkZMMmVKQTBGVHBiZUFmMUZoODZkSm91TEVVMGJwb3YxdU82U1ZUNjFwZlRBSXNVWUZjdnI0UWRYN3d2TmNwSUx2b3FfVFltYzIxTEQzUi1fQXhXZEVIY2RibFA",
+      "description": "Só extinção dos dinossauros foi mais rápida que crise ambiental planetária provocada pelo homem &nbsp;&nbsp; UOL Notícias",
+      "imageUrl": null,
+      "source": "UOL Notícias",
+      "publishedAt": "2026-12-06T10:47:45.000Z",
+      "firstSeenAt": "2026-12-06T13:28:20.952Z",
+      "lastSeenAt": "2026-12-06T13:28:20.952Z"
+    },
+    {
+      "id": "event-667d595a",
+      "category": "santa-catarina",
+      "title": "Sol dá lugar à instabilidade e domingo terá chuva em diversas regiões de SC",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON25XSFlwV1Y0RXR3WmMtQ245eTZJaDJGdEpfb0ZlTXFEbnJuS2FiaXMybjZ1YU00WW5Vc25GdXFRNVlQZGZSOUFKRThldnZQMzRvQ2U0TjFoMjdsaEFtajg3RkJIY3pKdVJtNkdSalRrS3lUWVp6MmRacnFRM1ZkMldUZjBVUWtOMzN6RHNxQ1pjOWNpazZoVA",
+      "description": "Sol dá lugar à instabilidade e domingo terá chuva em diversas regiões de SC &nbsp;&nbsp; SCC10",
+      "imageUrl": null,
+      "source": "SCC10",
+      "publishedAt": "2026-12-06T09:00:00.000Z",
+      "firstSeenAt": "2026-12-06T13:28:20.952Z",
+      "lastSeenAt": "2026-12-06T13:28:20.952Z"
+    },
+    {
+      "id": "event-b8b551ee",
+      "category": "santa-catarina",
+      "title": "Após SC registrar calor de até 29°C, temporais isolados trazem risco de enxurradas e destelhamentos neste domingo",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaXZVVlJrcTBlTXRWMXpQUTB5aTdHRG5teXZoMnUtOThrX3dEalpvYmFXUTEwVTFKXzd3blJzalY4dEs2WXg2eTlFVWd2VlAtZlRXeWNMa2tJOFVlOXZfQW92NGZGTjk0OUJJVmoyY1dEWVBGUWduOURySFQ2a3dSYkhOdW1xRFRTc25sUERuby1HX1lnMW56OFAxQkcyOU9fMkVZUnZNZldxaGRJV3U5cEhzWWV3SEFzaV9LTTUxc3VPeXp3LUlYaHdUcmRHTGczVU5pV1VvNA",
+      "description": "Após SC registrar calor de até 29°C, temporais isolados trazem risco de enxurradas e destelhamentos neste domingo &nbsp;&nbsp; ND Mais",
+      "imageUrl": null,
+      "source": "ND Mais",
+      "publishedAt": "2026-12-06T00:00:07.000Z",
+      "firstSeenAt": "2026-12-06T13:28:20.952Z",
+      "lastSeenAt": "2026-12-06T13:28:20.952Z"
+    },
     {
       "id": "event-27183abb",
       "category": "brasil",
@@ -222,122 +342,10 @@
       "source": "Olhar Digital",
       "publishedAt": "2026-12-05T14:07:00.000Z",
       "firstSeenAt": "2026-12-05T17:31:15.182Z",
-      "lastSeenAt": "2026-12-05T23:27:52.807Z"
-    },
-    {
-      "id": "event-caad8f97",
-      "category": "santa-catarina",
-      "title": "Calor marca o sábado em Santa Catarina, mas temporais devem retornar no domingo",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa1RrUXliLTlMeHVaR0FWNlAzQkwySVNUQk9sYldpLWh2UmxNQnFHVUtJaUNxWmpOMy15Mm5mRmdSa2FQZWk2NmIwYzhnb1VxNFpZRUFYbHpnOU9KSXFuX1BfUEtRMTFfY0N0SUc4TVotaWRtcW1pVGszdWJVcFBhWjNjRzdHMUVOVzVPQWJZRllTM19Xd1lBdmNYdlVqMXV1blpTM1RyVzBPeDUxUUpHRjJR",
-      "description": "Calor marca o sábado em Santa Catarina, mas temporais devem retornar no domingo &nbsp;&nbsp; Rádio Centro Oeste",
-      "imageUrl": null,
-      "source": "rco.com.br",
-      "publishedAt": "2026-12-05T12:26:04.000Z",
-      "firstSeenAt": "2026-12-05T17:31:15.182Z",
-      "lastSeenAt": "2026-12-05T23:27:52.807Z"
-    },
-    {
-      "id": "event-6f84298",
-      "category": "mundo",
-      "title": "Confira os principais destaques do Jornal O Dia deste sábado (05) e domingo (06)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSGYxVG5hNHJiZnh6WVJ6b253UllxYTVBYXEyclhjNy1QdWdOdjB4cDFWcFJZM21PS3JCNERoRTgyWkhZTUszb2liQVE3VHhRQks2MmFHMDhrYWxYc0RVdmpGNVhWV050LXdYYW5EdzR3U2ZwblUxVS0ydi1MaVhoN1B5Y2d6QXhtZVlNakVCNnJ5WS01N0pqd08zUzJxRHlZN3NJdzJMQnl5M0ZfMEFzd2xKVGVYUDlFcjJsdVNwQS1xVEk3aEFGZw",
-      "description": "Confira os principais destaques do Jornal O Dia deste sábado (05) e domingo (06) &nbsp;&nbsp; Portal O Dia",
-      "imageUrl": null,
-      "source": "Portal O Dia",
-      "publishedAt": "2026-12-05T11:08:17.000Z",
-      "firstSeenAt": "2026-12-05T17:31:15.182Z",
-      "lastSeenAt": "2026-12-05T17:31:15.182Z"
-    },
-    {
-      "id": "event-598747d9",
-      "category": "santa-catarina",
-      "title": "Sol, temperaturas agradáveis e chuva: veja como fica o tempo neste fim de semana em Pomerode e região",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQUtFdFREek5kUHV4M0VyVzFSd3pqc2hxODM5cFZNQWVxOUl5M2dpUUtueXQxNHBvT3ZrcWp2MFFhWVFIWEE2UEpiX3l6Qkx1bkhNaEJTSXloYXhBZ1ZpZTJheVVBTWpLNENmWkNfb09ZZ2F0MVlqa2dXdGxvOUJlRUtLQXpOMmpmTlptMDd3NHM",
-      "description": "Sol, temperaturas agradáveis e chuva: veja como fica o tempo neste fim de semana em Pomerode e região &nbsp;&nbsp; Testo Notícias",
-      "imageUrl": null,
-      "source": "Testo Notícias",
-      "publishedAt": "2026-12-05T11:01:58.000Z",
-      "firstSeenAt": "2026-12-05T17:31:15.182Z",
-      "lastSeenAt": "2026-12-05T17:31:15.182Z"
-    },
-    {
-      "id": "event-ab298b45",
-      "category": "santa-catarina",
-      "title": "Chuva forte no domingo à noite eleva risco de alagamentos no Litoral de SC",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTmNsdGplZldEZ0lNQUtjaGVNWGlaLUJlZnNUVkFFR2pOU1F1VkNYNjRwUjdYeXowcWtGMWx0eXIyRnJKX3BFczNFZXptaEgtZUxIOERMMUxBU3hDMVUwVFowbzQydnJBdGhvNGxUdlU3TkdJaXF5RlBNVUpGelRJdGgtNFo2WW5XdjJUalRtYkpRWGZLZmJwZzVsWjNtRFJoZThWTkc3UUpic0hrRTJLMw",
-      "description": "Chuva forte no domingo à noite eleva risco de alagamentos no Litoral de SC &nbsp;&nbsp; TopElegance",
-      "imageUrl": null,
-      "source": "TopElegance",
-      "publishedAt": "2026-12-05T09:56:00.000Z",
-      "firstSeenAt": "2026-12-05T17:31:15.182Z",
-      "lastSeenAt": "2026-12-05T17:31:15.182Z"
-    },
-    {
-      "id": "event-5d9c764a",
-      "category": "mundo",
-      "title": "Negociações entre EUA e Irã terminam sem acordo; equipes deixam o Paquistão",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHNtQjJtekdrZlI4NHE5NHR5WVFrbDEwaWFUVm41dEotZzFEQzg0ckVEcDVuUnBRVWNpWFY2U3pacWZJLUlJTFo0NVdtZUNHeFJHMW91VkQ0NkIyekNmeDZQaFItUnUwOE9Ba3Z0bXUzNXpwV3REZGxxX1ZYMmlaN2hCYmo5SXlsRVRJVzZIV0I4ZHFhenBXZkpnWHk1U3FrMUlyNnFTWGRSOERZZ1lBS0REWUZHdmlDaEE",
-      "description": "Negociações entre EUA e Irã terminam sem acordo; equipes deixam o Paquistão &nbsp;&nbsp; CNN Brasil",
-      "imageUrl": null,
-      "source": "CNN Brasil",
-      "publishedAt": "2026-12-05T08:54:45.000Z",
-      "firstSeenAt": "2026-12-05T17:31:15.182Z",
-      "lastSeenAt": "2026-12-05T17:31:15.182Z"
-    },
-    {
-      "id": "event-94cd99ba",
-      "category": "mundo",
-      "title": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – sábado (05/12/2026)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVlySU1jRmlQNzZZWm5ZTzh2QWE3b3hVb3VvSjg2Z3I5anRvMHhaTDgzcUdQVHhCeEtaT2ZpWXlodmszd3hVT3RtbXNMSExZdmJsd3NYdWdSaF9EcHIwWWNZYnl0ejk2X3NWVGJJcmVSWnZQcVo0VUpyM2syTGtwOGlpR2JtZUdCNjh0SEZmeWdZNC1vQ3hfUjhxdDRNeTBOZ3QxTUtYSGhVQjB1aVFYY2lNTHg0WHE2QlVHWQ",
-      "description": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – sábado (05/12/2026) &nbsp;&nbsp; LANCE!",
-      "imageUrl": null,
-      "source": "LANCE!",
-      "publishedAt": "2026-12-05T07:30:00.000Z",
-      "firstSeenAt": "2026-12-05T08:43:36.296Z",
-      "lastSeenAt": "2026-12-05T08:43:36.296Z"
-    },
-    {
-      "id": "event-e3dda613",
-      "category": "mundo",
-      "title": "Miami encerra ano histórico com mais dois grandes eventos internacionais em dezembro",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa3Qtc3NhTGpSQThodlNWeGpXSlRsZ2s4akhORWUySy1oOGl6UTlVUlUyUmM3R0g5UFNuaFdEa25vY1dfcWQtZ1JrMHBaUVBsMFBjdjRYM1pKeGN4c3ZZWkZHSEtGQmZ6RWthOUxycllabFc3SVJGYTVlYnllTS1LVjRnMUNoZG5IZXZSckpid1VOd0xSQUJmOGs1bk0tcXNWeXVYNFR5LV9tV1NfR3puSk9Vd0hxV2Zjb1N6S254VzlsMnpMbjd0Ym9YNnA2Qjg",
-      "description": "Miami encerra ano histórico com mais dois grandes eventos internacionais em dezembro &nbsp;&nbsp; Sala da Notícia",
-      "imageUrl": null,
-      "source": "Sala da Notícia",
-      "publishedAt": "2026-12-05T06:51:16.000Z",
-      "firstSeenAt": "2026-12-05T08:43:36.296Z",
-      "lastSeenAt": "2026-12-05T08:43:36.296Z"
-    },
-    {
-      "id": "event-a3892349",
-      "category": "mundo",
-      "title": "Eleição de Lula e penta do Brasil: a segunda década do Roda Viva",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTTVJYjIwQW5fYW9ZaFZZeC1mVG01V3Q4TUJ2TzhmYXZMcDhMeURyZVZoQ2ZndGQtUThOLVB0NkFnYmtsZng3M2IzNGF4UjhJdF9oMzBNT0poVDVlemdrWTZhbWRRX1A5RU1KRXRwckVMb1JSOWxiR1hCcjB5RElfNllGbFFrbDFGS2p5Y2ZkLXo1Z1NlWFBLazFjeHhqM0tKSFVUYTlXLUxHQVE0TGMzMTJCVENMZHVuT0pZTFNCdGxwZzdhRmc",
-      "description": "Eleição de Lula e penta do Brasil: a segunda década do Roda Viva &nbsp;&nbsp; TV Cultura",
-      "imageUrl": null,
-      "source": "TV Cultura",
-      "publishedAt": "2026-12-05T06:17:00.000Z",
-      "firstSeenAt": "2026-12-05T08:43:36.296Z",
-      "lastSeenAt": "2026-12-05T08:43:36.296Z"
+      "lastSeenAt": "2026-12-06T13:28:20.952Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-05T08:43:36.296Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 11,
-      "newArticles": 7,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-05T17:31:15.182Z",
       "ok": true,
@@ -380,21 +388,50 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-06T13:28:20.952Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 11,
+      "newArticles": 10,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-06T04:11:12.839Z",
+  "lastSuccessfulAt": "2026-12-06T13:28:20.952Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-06T04:11:12.839Z",
+      "checkedAt": "2026-12-06T13:28:20.952Z",
       "warnings": [
         {
-          "id": "56606",
+          "id": "56616",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-07T00:00:00.000Z",
+          "endsAt": "2026-12-07T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56614",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
           "regions": [
+            "DO",
             "DO",
             "DE"
           ],
@@ -402,12 +439,27 @@
           "endsAt": "2026-12-07T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56617",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-08T00:00:00.000Z",
+          "endsAt": "2026-12-08T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-06T04:11:12.839Z",
+      "checkedAt": "2026-12-06T13:28:20.952Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
