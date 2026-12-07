@@ -4,10 +4,142 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-07T02:45:16.619Z",
-  "oldestEventAt": "2026-12-06T09:00:00.000Z",
-  "windowStartAt": "2026-12-06T02:45:16.619Z",
+  "updatedAt": "2026-12-07T12:33:12.894Z",
+  "oldestEventAt": "2026-12-06T12:41:00.000Z",
+  "windowStartAt": "2026-12-06T12:33:12.894Z",
   "events": [
+    {
+      "id": "event-5ae8df",
+      "category": "santa-catarina",
+      "title": "Semana será de calor, chuva e temporais; confira a previsão",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd0VJOHlCcmxwTjRkWVhia0pzSVhkRkF2UllMaUZYS0NJYzhobzV5WmJ5N0JJdlNIOVh3ZW5SbGtFME1pS3pSdHU5TlR5NmZzTVloZVVMTjRIZHJXV2NiX2hnNTg2UF9CV3ZiWUFPelhnVHRlTWtnYzNvSUhxYTFTbDRobDF6M09taGkzeV9SMEY5WGZ5bnR1ZGozOXpOWmV2WTlGdk9R",
+      "description": "Semana será de calor, chuva e temporais; confira a previsão &nbsp;&nbsp; Riomafra Mix",
+      "imageUrl": null,
+      "source": "Riomafra Mix",
+      "publishedAt": "2026-12-07T11:59:28.000Z",
+      "firstSeenAt": "2026-12-07T12:33:12.894Z",
+      "lastSeenAt": "2026-12-07T12:33:12.894Z"
+    },
+    {
+      "id": "event-a8e6f7ac",
+      "category": "brasil",
+      "title": "Indústria precisará qualificar 20,3 milhões de trabalhadores até 2030",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/industria-precisara-qualificar-203-milhoes-de-trabalhadores-ate-2030",
+      "description": "A indústria brasileira e os setores ligados à sua cadeia produtiva precisarão qualificar 20,3 milhões de trabalhadores de 2027 a 2030. Desse total, 17,3 milhões já estão empregados e precisarão atualizar ou aprimorar suas competências. Outros 3 milhões deverão passar por formação inicial para ocupar novas vagas ou substituir profissionais que deixarem o mercado de trabalho formal. Notícias relacionadas: Entenda novo programa de incentivo à indústria química sustentável. Confiança da indústria atinge menor nível desde maio de 2020. Os dados são do Mapa do Trabalho Industrial 2027–2030, levantamento do Serviço Nacional de Aprendizagem Industrial (Senai), elaborado pelo Observatório Nacional da Indústria (ONI), da Confederação Nacional da Indústria (CNI). Divulgado nesta segunda-feira (7), o estudo mostra que a maior necessidade do setor não está na preparação de novos profissionais, mas na atualização de quem já trabalha. Cerca de 85% da demanda projetada corresponde a treinamento e desenvolvimento, enquanto 15% estão relacionados à formação inicial. Segundo o Senai, as transformações",
+      "imageUrl": "https://imagens.ebc.com.br/CAF6dkXYNx0D3NaUfaeAwtzH5-o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/industrias_wd2219.jpg?itok=jdES5zfY",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-07T11:09:00.000Z",
+      "firstSeenAt": "2026-12-07T12:33:12.894Z",
+      "lastSeenAt": "2026-12-07T12:33:12.894Z"
+    },
+    {
+      "id": "event-45343196",
+      "category": "brasil",
+      "title": "Após Copa do Brasil, Abel Ferreira entra no top-5 dos técnicos portugueses com mais títulos na história",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZGhJN2ctY0ZzcEVKU01HOE5WajAzWkR1MTdRcmdvZVNmYzkyU19UcTF3SUlXN2tuX3V6MXVqQWRzMkRMMVpuVGFMWDVWUkRKS2lPS054SU5GLTZQZ1pVeGtTQ1FHUWFyOUhKaVVkSk1pdll0bkRORk5CcF9iSXFZQzlWbDUwTk1vaHpUYXQyYXU0ZjVkTW1YbXc5MTdVc3FkN2VRYi1VNkJRSWlaWGlPNEJsYnotZTBMMzBieFp2YzlDcG8xTm5oT1FLbWdSNVZJay1jRkRxVlF5Mmw3VGpwX0ktWFNMVXUzaXJWMUFKTkUwVnPSAYICQVVfeXFMTjlLTWVsTEhBdDlDM0xuMnJhOEJfR1JneWVsdDJjQzZGZ0t2UVdkOFAtWE5aZGJjWWxjV2tfcHhMYXhGYWVob0MwVllneEc5VThvTXlUcHMtc0lFalpqbmhPcUh3cVhiWTlOMkU0ZTh3ZlMzOVhBVlY0YlBnWi1WZGxGaGphcUEyWHROSnNJbVkzS19ySWtuNkdTLUp5MHBKWHQwUVo1TEZzWXNZeGFiYlBiNjdVU1BHNi1QREZhNDhpZ2wxc19zQ2F1SUNrMnlvR2ppamxzUmozVmdSck9aV2xWamNIU3pzbXhDZERtTXRPcm95OGlHc3ZBM29tVG9UckdB",
+      "description": "Após Copa do Brasil, Abel Ferreira entra no top-5 dos técnicos portugueses com mais títulos na história &nbsp;&nbsp; O GLOBO",
+      "imageUrl": null,
+      "source": "O GLOBO",
+      "publishedAt": "2026-12-07T11:01:06.000Z",
+      "firstSeenAt": "2026-12-07T12:33:12.894Z",
+      "lastSeenAt": "2026-12-07T12:33:12.894Z"
+    },
+    {
+      "id": "event-81f26f91",
+      "category": "santa-catarina",
+      "title": "Cunha Porã terá sol entre nuvens e chance de pancadas de chuva nesta segunda-feira",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLVlld2ZKYl9SM2w0NUxlLU9fNFIycDA3WUtDWi01bi1fWEdUd3FReks2WHFOanBEMjZHajN0MmZVZjg2STRQVHBkZ19DR3hzeVhfOS1USWxJSnA4d0NFYXFVN2d1Tkc1eGIwSnJ6aWQzODVaY2VkdWVRR3lZT1NycjBZRF9MQzFCYmtNTjdlS082MExqQnVENWRzOEFDc2R3Q2tNcjhkdF9uUWdyTmlFMkZ1dFBHazRZVkFDam5tRkZySng4TWEtWWY5d2dTcW1B",
+      "description": "Cunha Porã terá sol entre nuvens e chance de pancadas de chuva nesta segunda-feira &nbsp;&nbsp; Oeste SC Notícias",
+      "imageUrl": null,
+      "source": "Oeste SC Notícias",
+      "publishedAt": "2026-12-07T10:53:00.000Z",
+      "firstSeenAt": "2026-12-07T12:33:12.894Z",
+      "lastSeenAt": "2026-12-07T12:33:12.894Z"
+    },
+    {
+      "id": "event-8fdb8580",
+      "category": "brasil",
+      "title": "Exposição no Rio revela cotidiano de quem mantém a Amazônia em pé",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-revela-cotidiano-de-quem-mantem-amazonia-em-pe",
+      "description": "Fotografias, vídeos, trilha sonora e até a reconstrução da fachada de uma casa de palafita transportam visitantes para o interior da Amazônia . Essa é a experiência da exposição Afluentes: caminhos e histórias do Fundo Amazônia. A mostra, instalada na sede do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), no centro do Rio de Janeiro, fica aberta até 26 de janeiro. Notícias relacionadas: Governo discute neste domingo ações contra queimadas . Justiça determina que PF investigue incêndios criminosos no Pará. Fundo Amazônia anuncia R$ 94 mi para combate a incêndios florestais. A exposição enfatiza como o cotidiano de moradores, indígenas, ribeirinhos, agricultores e comunidades tradicionais é importante para a preservação e regeneração da maior floresta tropical do mundo. Exposição traz imagens de Marcelo Curia. Foto: Tomaz Silva/Agência Brasil A região tem ardido em chamas nos últimos meses. As suspeitas são de fogo criminoso para expansão de pastagens e grilagem de terras, de acordo com investigações do Ministério Público Federal (MPF). Na sede do BNDES, a imersão na mat",
+      "imageUrl": "https://imagens.ebc.com.br/CCkDv1canNzGBWXBI69iGt2sYvM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/04/toms7171.jpg?itok=aJc8sJBg",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-07T10:50:00.000Z",
+      "firstSeenAt": "2026-12-07T12:33:12.894Z",
+      "lastSeenAt": "2026-12-07T12:33:12.894Z"
+    },
+    {
+      "id": "event-133607db",
+      "category": "mundo",
+      "title": "Confira os principais destaques do Jornal O Dia desta segunda (07)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYk9KTmk4cU9mZUVxNG9lVzM5UTZsazVrU0ZaelNLZGwzOHBkZGVpSDBLQUFnNzZzTVRIbm9TcjRLYUZjaFQ0YU80N2g3a0xya2VqOGlNTEZ2VjRjdkZaNDlDVTB0bWx6d3o3SlRNaHVmZllZX2JTWUFERDJUTU5ocEQzM2pCa2JpYmtDYzA0Y1FyYjRud0ZscXVPUW5ZRWhIOUd5WUNROEU5cXdQUU51dGwwTUFMYnJv",
+      "description": "Confira os principais destaques do Jornal O Dia desta segunda (07) &nbsp;&nbsp; Portal O Dia",
+      "imageUrl": null,
+      "source": "Portal O Dia",
+      "publishedAt": "2026-12-07T10:47:44.000Z",
+      "firstSeenAt": "2026-12-07T12:33:12.894Z",
+      "lastSeenAt": "2026-12-07T12:33:12.894Z"
+    },
+    {
+      "id": "event-1fc81706",
+      "category": "brasil",
+      "title": "Ditadura: Caminhos da Reportagem mostra esforços para manter arquivos",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ditadura-caminhos-da-reportagem-mostra-esforcos-para-manter-arquivos",
+      "description": "O programa Caminhos da Reportagem , da TV Brasil, vai mostrar nesta segunda-feira (7) os esforços de vítimas da ditadura e parentes de mortos e desaparecidos políticos para preservar documentos da Polícia Civil do Rio de Janeiro que podem esclarecer crimes praticados pelo regime militar, de 1964 a 1985. A atração jornalística vai ao ar às 23h na emissora pública da Empresa Brasil de Comunicação (EBC). Notícias relacionadas: Famílias de 16 vítimas da ditadura recebem certidão corrigida no DF. Comissão de Anistia reconhece perseguição à população LGBT na ditadura. Famílias de 14 vítimas da ditadura têm nova certidão de óbito no RS. Tanto no prédio do extinto Departamento de Ordem Política e Social (DOPS) quanto na antiga sede do Instituto Médico Legal (IML), ambos abandonados e localizados no centro da capital fluminense, foi encontrada grande quantidade de acervo que vinha sendo negligenciado. Parte desse material estava armazenada em sacos de lixo, parte empilhada em salas com mofo e repletas de fezes de aves, em avançado estado de deterioração, descreve Felipe Nin, coordenador do co",
+      "imageUrl": "https://imagens.ebc.com.br/vI8Sk8tpRTTmdV-k1JcEWtWB20w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/06/maioridade-16.jpg?itok=K9Mm0FJI",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-07T10:30:00.000Z",
+      "firstSeenAt": "2026-12-07T12:33:12.894Z",
+      "lastSeenAt": "2026-12-07T12:33:12.894Z"
+    },
+    {
+      "id": "event-8e3ed92",
+      "category": "santa-catarina",
+      "title": "Temporais com granizo atingem SC na quarta; risco é moderado a alto, diz Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcmh0Snd6bXVFMHZKUi1KbXI2NHdyaUNnelRwNzhxMGNXZG41c1pwRGZYdGhHZHloNHd2TVlYZHRMemFNajFiVlFQVjVoQXhzR3RWMFFrZFVlMFMxYk1EV0RWTWRBcUZNZHlpQnUydWtMSnM0QUhvQUR4U2Q0WW5uSENUdzRvS1VaelpIaTBIdE9zRUpVbTFLdXFEQmtyRUpmUm1idk5VOGl0QlprZmNNeWtJMXhoazc4MVREYw",
+      "description": "Temporais com granizo atingem SC na quarta; risco é moderado a alto, diz Defesa Civil &nbsp;&nbsp; TopElegance",
+      "imageUrl": null,
+      "source": "TopElegance",
+      "publishedAt": "2026-12-07T09:54:00.000Z",
+      "firstSeenAt": "2026-12-07T12:33:12.894Z",
+      "lastSeenAt": "2026-12-07T12:33:12.894Z"
+    },
+    {
+      "id": "event-3ded8f23",
+      "category": "mundo",
+      "title": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – segunda-feira (07/12/2026)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPelZ0WUppeFhDMkRncUFtTWttVnExR2RXTFFPbW5CNVFnUXR2TElMOHB4NjlVczBnejBUa1VRTVR1bDFRMjB3Ri0yMGxMbVBrZG9RSkViLU9XcWd4bW1zck1QSHRRYS13N2dWOEJKQzl0YjNYZ3BiQzZyOUJreTBqNkV6am9iOFRFZmRqT1ZHYUplLUNKTng4QWZuY2hHUW9GOEtqSXIwRmFTNFlZamUwSGltNUUxLTRqTnpmVjQxMkVON2ZkZXc",
+      "description": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – segunda-feira (07/12/2026) &nbsp;&nbsp; LANCE!",
+      "imageUrl": null,
+      "source": "LANCE!",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "firstSeenAt": "2026-12-07T12:33:12.894Z",
+      "lastSeenAt": "2026-12-07T12:33:12.894Z"
+    },
+    {
+      "id": "event-d3c92731",
+      "category": "mundo",
+      "title": "LG Energy suspende fábricas no mundo após ataque hacker",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbTlhYTJzMXhQYi1odFRVVkxLQ2QxQjJpY3g0T2NpQzFYTjRUbFY5Y1ZXLV9pYndLQ1FBMm9EZlBFMmJfUEh4dVJaZjFYMUdPQnRWeFh4bmpQbWktYWhVNlgwTS1QTVJDSjhqTXpkenRXYUU2U1JMTUkwUjh0NHFkY1Iya0s3YVNoSjd5d0JUNkd5WTNscGNzMDVPcFRCUktWVVdKMHNEOEpMMy1mMmc",
+      "description": "LG Energy suspende fábricas no mundo após ataque hacker &nbsp;&nbsp; TV Sim Brasil",
+      "imageUrl": null,
+      "source": "TV Sim Brasil",
+      "publishedAt": "2026-12-07T07:41:32.000Z",
+      "firstSeenAt": "2026-12-07T12:33:12.894Z",
+      "lastSeenAt": "2026-12-07T12:33:12.894Z"
+    },
+    {
+      "id": "event-76fd86",
+      "category": "oceania",
+      "title": "Ex-dirigente da Austrália revela plano de seis países para sediar a Copa de 2034 - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zamI3OXRhU1VHeUhmVnA5NGtwSG0yc3p6M2dscW13M2Q3cmxweDg1enBOZTVoM3lDMDNBTEtfeXdGYVZBeTBidWxlQ1ZZZjA",
+      "description": "Ex-dirigente da Austrália revela plano de seis países para sediar a Copa de 2034 &nbsp;&nbsp; 懂球帝",
+      "imageUrl": null,
+      "source": "懂球帝",
+      "publishedAt": "2026-12-07T05:37:38.000Z",
+      "firstSeenAt": "2026-12-07T12:33:12.894Z",
+      "lastSeenAt": "2026-12-07T12:33:12.894Z"
+    },
     {
       "id": "event-460b7d81",
       "category": "santa-catarina",
@@ -247,106 +379,9 @@
       "publishedAt": "2026-12-06T12:41:00.000Z",
       "firstSeenAt": "2026-12-06T13:28:20.952Z",
       "lastSeenAt": "2026-12-06T13:28:20.952Z"
-    },
-    {
-      "id": "event-1f9654f1",
-      "category": "brasil",
-      "title": "Produtores de Rondônia defendem ferrovia para aumentar exportações",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/produtores-de-ro-apostam-que-ferrovia-vai-impulsionar-exportacoes",
-      "description": "O estado de Rondônia se destaca pela produção rural, em especial a pecuária. Com aproximadamente 18 milhões de cabeças de gado, é o maior rebanho da região Norte e o quinto maior exportador de carne do país. A possibilidade de a futura ferrovia Transoceânica passar por Rondônia anima produtores locais, mas preocupa ambientalistas. Em 2025, foram US$ 3 bilhões de dólares em exportações para mais de 100 países em todos os continentes, apesar das dificuldades de logística e transporte. Parte da produção agrícola é escoada pelos rios. Nos picos da safra de soja, por exemplo, os motoristas esperam dias para descarregar o produto. Notícias relacionadas: Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações. Berço da futura Transoceânica, Ilhéus já sente impactos do projeto. B3 e Fazenda iniciam estudos para mercado regulado de carbono. Os produtores do estado esperam que a futura ferrovia Transoceânica possa reduzir 40% do custo do frete, além de colocar Rondônia como importante rota de logística do país. Longos percursos Hidrovia, rodovia, navios. A produção agrícola de Ro",
-      "imageUrl": "https://imagens.ebc.com.br/5sBFvBIeL8mifFZg-Kdpkl9HguY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/04/dji_20260701162423_0206_d.jpg?itok=8qTCLD-x",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-06T12:26:00.000Z",
-      "firstSeenAt": "2026-12-06T13:28:20.952Z",
-      "lastSeenAt": "2026-12-06T13:28:20.952Z"
-    },
-    {
-      "id": "event-53be6121",
-      "category": "mundo",
-      "title": "Vc viu? Motor de avião pega fogo, foguete é lançado, impasse sobre estátua da Havan; veja as principais notícias da semana no g1 MA",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZXo2MGJBZXhRa29SU0U1NmFUVEtlN3JPck5BclNxRVpzZDgwOUEydW02R3JDajhmTGQ0TC1RYVBpRTlrblJFTG1HRGdzVzZEME1WOEFBYlZ1UmM4dXZmY2VLczRxTml1YWFzMlBWUFhiTG5OcUNxTk5GM1ZLZEdUOFE4X05kcVdoZGVxbkw1TWlMN01GMXFTelIxZm5GSVhnTVFrZ1pYSmtVZFN2WkhELXpSUkI2ZHdkU2NPN3FTQ3FmU0FDVVJsMFZEUGU1V2U4YkFJSy12ZTFlZWV1X1I4dDhlMXlObW54Mkgwc2t4QTZab3dxYXN3czBESVBVbzd0MzB2NVQ1TG03Y0lLOFlNTWpFWdIBogJBVV95cUxQckVhSDU0VDFONzZNMDBYOWVZODR2MDlOTVJ2Ukx4NERrbWJOcWJMQnZibklkaFU5eUlfNjB5Vi1pSWlPUFRRQ3EweUV2NEtFQXZEcFNFbTVXMmZkTnVjLTNNNmJtR1NjOUQ1R2RkVE1KN19OMmdYXzljenppWklkSlF4aGcweXhya2FtUTNxejhDRkpmMVlmZjRVZlZNU3YzcFhtTkpFQzdSTWc3alZSYy1lUFlMbE9kUGtWVGp4aXpXUHRYMjV0ZzZJYlNPNTQ2TUNxZ21OUTlyYmtKR0ZMdkRHZWZNVlhkV21ucUJ2WnkxMjVtcGc0c1hkQmJ4b2tiOHpwNzV5M0FLMWpaWmJxSm1RVGk2b1pSZHlKVEhXWkk5Zw",
-      "description": "Vc viu? Motor de avião pega fogo, foguete é lançado, impasse sobre estátua da Havan; veja as principais notícias da semana no g1 MA &nbsp;&nbsp; G1",
-      "imageUrl": null,
-      "source": "G1",
-      "publishedAt": "2026-12-06T12:06:48.000Z",
-      "firstSeenAt": "2026-12-06T13:28:20.952Z",
-      "lastSeenAt": "2026-12-06T13:28:20.952Z"
-    },
-    {
-      "id": "event-22e22f17",
-      "category": "brasil",
-      "title": "Conheça os caminhos para a política climática, depois da COP31",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/conheca-os-caminhos-para-politica-climatica-depois-da-cop31",
-      "description": "A falta de um acordo climático final na 31ª Conferência das Nações Unidas sobre Mudança do Clima (COP31), terminada em novembro, na Turquia, abalou o multilateralismo já enfraquecido por guerras e ações unilaterais , segundo especialistas ouvidos pela Agência Brasil . Com isso, lideranças apostam em caminhos alternativos para aumentar a ambição global. Para Alessandra Cardoso, assessora política do Instituto de Estudos Socioeconômicos (Inesc) e integrante da delegação brasileira na COP31, o Brasil aposta no engajamento por meio de alianças que reúnem países com objetivos comuns: Notícias relacionadas: Com impasse sobre combustíveis fósseis, COP31 termina sem acordo final. Lula lamenta falta de acordo na COP31 e pede união pelo meio ambiente. “Nesse contexto que nós estamos vivendo de tantas crises, decisões por consenso são difíceis, praticamente impossíveis. Daqui para frente talvez seja necessário construir saídas no campo multilateral, mas sem o consenso.” Um exemplo é a formação da coalizão voluntária pela transição para o fim dos combustíveis fósseis, que teve início na COP30, e",
-      "imageUrl": "https://imagens.ebc.com.br/9kRZrQNlI6zvDuI2-Pv61ZCjk20=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/2026-11-19t161614z_785162551_mt1anadl000y2mtt9_rtrmadp_3_anadolu.jpg?itok=DBfNcqms",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-06T11:56:00.000Z",
-      "firstSeenAt": "2026-12-06T13:28:20.952Z",
-      "lastSeenAt": "2026-12-06T13:28:20.952Z"
-    },
-    {
-      "id": "event-f83b4e11",
-      "category": "mundo",
-      "title": "Copa do Brasil: como Brasília se transformou na capital das grandes decisões do futebol",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2IxSlhPSDd6a3JVR0puSkpPUlRaR2V3dGhIQ1V4UTlGMGlGN1VkMzVmYWYwdmlLMElHN0h2MVcyUm4yZ1hub2U3QklMMUhWeGxYXzNxVDdOVHpNdWRybFE2X0VXRDdMM2V5bTJFZWp4QkRvM2hUZ0FGc3lwT1k5VXRYb2ZKdTNrdUpXMVJQSzNCSWxCM1AydTRCbFNZSFk",
-      "description": "Copa do Brasil: como Brasília se transformou na capital das grandes decisões do futebol &nbsp;&nbsp; Exame",
-      "imageUrl": null,
-      "source": "Exame",
-      "publishedAt": "2026-12-06T11:03:02.000Z",
-      "firstSeenAt": "2026-12-06T13:28:20.952Z",
-      "lastSeenAt": "2026-12-06T13:28:20.952Z"
-    },
-    {
-      "id": "event-630c43fb",
-      "category": "brasil",
-      "title": "A importância do livro português História da Justiça para o Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWTNzOWdkZXdyWFJHdm9SSnZDV3ZxbzBrR0dlMl9wdF9FYXl1a3g1RFpJdXI1RkFGNG10Z0xZWWhZWXBzaFRKNU9GT2JqRUlQWEw5RWlSZ1MyTEhjeG5qLVlfZDgtZjBmNVdhcndpSVRRYl81OW8yMVNqZ2NEcmtpSVRnVXdCS0MwNnBwTGNjM0dsZ2EzdmpKT2JGX2NpM2FnMnBF",
-      "description": "A importância do livro português História da Justiça para o Brasil &nbsp;&nbsp; Consultor Jurídico",
-      "imageUrl": null,
-      "source": "Consultor Jurídico",
-      "publishedAt": "2026-12-06T11:00:31.000Z",
-      "firstSeenAt": "2026-12-06T13:28:20.952Z",
-      "lastSeenAt": "2026-12-06T13:28:20.952Z"
-    },
-    {
-      "id": "event-5e90f31f",
-      "category": "mundo",
-      "title": "Só extinção dos dinossauros foi mais rápida que crise ambiental planetária provocada pelo homem",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUzNHOGk3YkRUWi1sdDVDbUFjenpjRXBsRkRycXU2cUxaU3ZiX3ZueFg5MVpOOTM1WVc3WGVBWENRNzEzU3hudUhEek01dnpKa20xdXNvVE9RdE9sOWZMZVVPcUdMX0VCTXhUZmFHTzJMUnExVllvdjR1NDRBOXgtVTVTUElwQUcwUmc2SElaalNsaDI3bkZMMmVKQTBGVHBiZUFmMUZoODZkSm91TEVVMGJwb3YxdU82U1ZUNjFwZlRBSXNVWUZjdnI0UWRYN3d2TmNwSUx2b3FfVFltYzIxTEQzUi1fQXhXZEVIY2RibFA",
-      "description": "Só extinção dos dinossauros foi mais rápida que crise ambiental planetária provocada pelo homem &nbsp;&nbsp; UOL Notícias",
-      "imageUrl": null,
-      "source": "UOL Notícias",
-      "publishedAt": "2026-12-06T10:47:45.000Z",
-      "firstSeenAt": "2026-12-06T13:28:20.952Z",
-      "lastSeenAt": "2026-12-06T13:28:20.952Z"
-    },
-    {
-      "id": "event-667d595a",
-      "category": "santa-catarina",
-      "title": "Sol dá lugar à instabilidade e domingo terá chuva em diversas regiões de SC",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON25XSFlwV1Y0RXR3WmMtQ245eTZJaDJGdEpfb0ZlTXFEbnJuS2FiaXMybjZ1YU00WW5Vc25GdXFRNVlQZGZSOUFKRThldnZQMzRvQ2U0TjFoMjdsaEFtajg3RkJIY3pKdVJtNkdSalRrS3lUWVp6MmRacnFRM1ZkMldUZjBVUWtOMzN6RHNxQ1pjOWNpazZoVA",
-      "description": "Sol dá lugar à instabilidade e domingo terá chuva em diversas regiões de SC &nbsp;&nbsp; SCC10",
-      "imageUrl": null,
-      "source": "SCC10",
-      "publishedAt": "2026-12-06T09:00:00.000Z",
-      "firstSeenAt": "2026-12-06T13:28:20.952Z",
-      "lastSeenAt": "2026-12-06T13:28:20.952Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-06T04:11:12.839Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 4,
-      "newArticles": 3,
-      "categories": [
-        "brasil",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-06T13:28:20.952Z",
       "ok": true,
@@ -389,19 +424,65 @@
       ],
       "inmetChecked": false,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-07T12:33:12.894Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 11,
+      "newArticles": 11,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "mundo",
+        "oceania"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-07T02:45:16.619Z",
+  "lastSuccessfulAt": "2026-12-07T12:33:12.894Z",
   "latest": {
     "alerts": {
-      "checked": false,
-      "checkedAt": "2026-12-07T02:45:16.619Z",
-      "warnings": []
+      "checked": true,
+      "checkedAt": "2026-12-07T12:33:12.894Z",
+      "warnings": [
+        {
+          "id": "56617",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-08T00:00:00.000Z",
+          "endsAt": "2026-12-08T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56628",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-09T00:00:00.000Z",
+          "endsAt": "2026-12-09T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        }
+      ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-07T02:45:16.619Z",
+      "checkedAt": "2026-12-07T12:33:12.894Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
