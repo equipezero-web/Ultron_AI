@@ -4,10 +4,118 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-06T21:26:21.560Z",
-  "oldestEventAt": "2026-12-05T21:47:00.000Z",
-  "windowStartAt": "2026-12-05T21:26:21.560Z",
+  "updatedAt": "2026-12-07T02:45:16.619Z",
+  "oldestEventAt": "2026-12-06T09:00:00.000Z",
+  "windowStartAt": "2026-12-06T02:45:16.619Z",
   "events": [
+    {
+      "id": "event-460b7d81",
+      "category": "santa-catarina",
+      "title": "Dois ciclones e ventos de 100 km/h: Inmet coloca três estados em alerta de perigo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSTlUT3ZBdFFEQ3hfU196VUFudjFlUWhpNlRadWdrcDdrRkxJMVcwOHFJWkVLMy1ObGxfNmdOT19va1BjdGVkaXRRUzFJSHhtTmNDVnZfQ3kwZFlNbnI3UDlodDFleTlOOEo2cHh6dmtuTE5XLS1DUFp2NGY2ZjRFR0RaTWN5SWtBQ1lleHJvb1lDRkRfTnVpUlg1a1NRRUZXSXpxNUdvWHZFa2dDX1l6NXRYRQ",
+      "description": "Dois ciclones e ventos de 100 km/h: Inmet coloca três estados em alerta de perigo &nbsp;&nbsp; NSC Total",
+      "imageUrl": null,
+      "source": "NSC Total",
+      "publishedAt": "2026-12-07T01:09:48.000Z",
+      "firstSeenAt": "2026-12-07T02:45:16.619Z",
+      "lastSeenAt": "2026-12-07T02:45:16.619Z"
+    },
+    {
+      "id": "event-2f4b92f5",
+      "category": "brasil",
+      "title": "O Brasil em quatro notícias",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sUGN0R01KX3ctVW9FRnBEdUZOWDFUd2JKX3lCUHh3ZHo4dGl4NmtQR1BKZVZRVjJVakN0MWhiRmhkUE92UU5rUGp1M21YNVFjR0VUWVVfMXJ6d0JyUG1FMGNiQW1jZ1Z5VkxNSnRiUU8",
+      "description": "O Brasil em quatro notícias &nbsp;&nbsp; Blog do Toninho",
+      "imageUrl": null,
+      "source": "Blog do Toninho",
+      "publishedAt": "2026-12-07T00:57:00.000Z",
+      "firstSeenAt": "2026-12-07T02:45:16.619Z",
+      "lastSeenAt": "2026-12-07T02:45:16.619Z"
+    },
+    {
+      "id": "event-ab16ce26",
+      "category": "mundo",
+      "title": "Bad Bunny, Taylor Swift: 9 momentos da cultura pop que definiram 2026",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tVWFHTnItdEJHako3dnJlUy1rUUpUZkFONmt5cWR1UGdpZE1mRkJqbUUwZmFaM0dvS19HNnhIbjFuQUJVRGMtSk4wbzJMc0FrMXE4SnpnTXk2eFhrQ1FPVjdzc9IBaEFVX3lxTE5RZGlvcldmaWhDU0hVd1JhMDdjV1NFaDVoY1RsVHFoaEZNeWpjdDFKWUJCaHpGNTE0LXBJT3cxdklvZ0VTcC16WFhzVVdQRXJkTzRfYkpfcldka2NsTXo5Q2dQUkpzN09D",
+      "description": "Bad Bunny, Taylor Swift: 9 momentos da cultura pop que definiram 2026 &nbsp;&nbsp; BBC",
+      "imageUrl": null,
+      "source": "BBC",
+      "publishedAt": "2026-12-07T00:31:29.000Z",
+      "firstSeenAt": "2026-12-07T02:45:16.619Z",
+      "lastSeenAt": "2026-12-07T02:45:16.619Z"
+    },
+    {
+      "id": "event-3ca8a4e",
+      "category": "brasil",
+      "title": "SpaceX estreia em Wall Street nesta sexta (12) com maior IPO da história",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUHBVMFUzTDhpc05LOXA1YWJDX0NGT0t3Mjl3SGdFbUs5ZnhqVWF0TXlRS1dRSXg5dUZCVXFOX3UwR2pINzJLWDNZbktJY1JNVktNaW10akJWU1M1aW4wUU9sOU5ON0pZRE4weV9JRDl1QkUxZnhtdGVZdXFSbFJCRUQ4aGd1Njl2bDFTWFZrVDNKa2dDdE10aHF1WVpLRm0zekI4eXRlSElzOGxoVFd4dEw3RHV2M1NBb3NBWDVtMFo",
+      "description": "SpaceX estreia em Wall Street nesta sexta (12) com maior IPO da história &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-06T23:45:26.000Z",
+      "firstSeenAt": "2026-12-07T02:45:16.619Z",
+      "lastSeenAt": "2026-12-07T02:45:16.619Z"
+    },
+    {
+      "id": "event-2cf13bef",
+      "category": "mundo",
+      "title": "Análise: Eisenkot reúne frente heterogênea e terá de fazer renúncias para liderar Israel",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUjJuRkxEUjYyYS1ueU9VNEdndFQxZzJVclBWeWF5RlRhajcxYTBISjZrd0h6eTA3RG0zNVlMcm9QVFpjTWRNV1YxZDYzRFpveFhUVmpoY0lVdnlxYmRVd3VWQldmZlo4OEQ2ZnpsREM4OFAxcHR1WHhjX1d1bmI1cW04T08wMU1QdGNORXpMeXdkcE8tdnlBSDh1aWdPTmhRUnZBQ3FLNHRpQ25NQVcxN19xOUF6aTRac25YYkk4cWNZT1IzSjNZSw",
+      "description": "Análise: Eisenkot reúne frente heterogênea e terá de fazer renúncias para liderar Israel &nbsp;&nbsp; Folha de S.Paulo",
+      "imageUrl": null,
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-06T23:01:00.000Z",
+      "firstSeenAt": "2026-12-07T02:45:16.619Z",
+      "lastSeenAt": "2026-12-07T02:45:16.619Z"
+    },
+    {
+      "id": "event-33f53e77",
+      "category": "mundo",
+      "title": "Presente na final da Copa do Brasil, Celina Leão destaca impacto de grandes eventos esportivos para o turismo e a economia",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRnJtTjdxWFhtMFJjRHpiS0RtQkhfZDRuNWNiOEpCTXJucTQzMXBtMDNUY3JJYTk3Y3A1UTVzQU9iWmZfU3k4LUVDQnY2cDBTQUhtV3dmNVQwOVFTUXI3V1d3Z3ZyV2ZrRHhIXzVPVC03Z3RNVkFnSTJ6UHZkbmtVbGZHbkJEU1hfdGdQNEw1REpURmk3VjRrYnRlOVRJOWlyZEV4dW5RdlRVaVRhdEdmWkRkRHV4SnJBcUgzSFBOVmFxT0lTUkJESzEwVlB2Wm9KZ1hsTDRBalVsZWdrLXk0RE50S3pzQ2lHbzdjeEJn",
+      "description": "Presente na final da Copa do Brasil, Celina Leão destaca impacto de grandes eventos esportivos para o turismo e a economia &nbsp;&nbsp; Agência Brasília",
+      "imageUrl": null,
+      "source": "Agência Brasília",
+      "publishedAt": "2026-12-06T22:46:00.000Z",
+      "firstSeenAt": "2026-12-07T02:45:16.619Z",
+      "lastSeenAt": "2026-12-07T02:45:16.619Z"
+    },
+    {
+      "id": "event-ea67950e",
+      "category": "brasil",
+      "title": "Palmeiras derrota Grêmio e fatura pentacampeonato na Copa do Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil",
+      "description": "O Palmeiras conquistou o pentacampeonato da Copa do Brasil neste domingo (6), após vencer o Grêmio por 2 a 1, diante de 67 mil torcedores que lotaram o Estádio Mané Garrincha, em Brasília, na primeira final única da história do torneio. O Verdão construiu o placar no primeiro tempo, com gols de Flaco López, de penalti, e John Arias. O Tricolor Gaúcho descontou aos 33 minutos da etapa final e por pouco não empata, após expulsão do atacante alviverde Vitor Roque. Campeão da Libertadores deste ano, o Palmeiras já soma 13 títulos sob comando do técnico português Abel Ferreira. Esta é a segunda vez seguida que o Verdão levanta a taça da Copa do Brasil com vitória sobre o Grêmio – a primeira foi em 2020, com os mesmos treinadores à frente dos times paulista e gaúcho, respectivamente. Notícias relacionadas: Palmeiras conquista pela quarta vez a Libertadores da América. Palmeiras bate Vasco nos pênaltis e vai à final da Copa do Brasil. Ver esse post no Instagram Um post compartilhado por Copa do Brasil (@copadobrasilcbf) O Verdão dominou a partida desde o início do primeiro tempo, chegando c",
+      "imageUrl": "https://imagens.ebc.com.br/jibLe5s4j7vFKrFSxiBFsLtMe2U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/06/2026-12-06t215332z_1100171482_up1emc61ot7y8_rtrmadp_3_soccer-brazil-gre-pal.jpg?itok=Ynib4S0_",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-06T22:40:00.000Z",
+      "firstSeenAt": "2026-12-07T02:45:16.619Z",
+      "lastSeenAt": "2026-12-07T02:45:16.619Z"
+    },
+    {
+      "id": "event-52e9e060",
+      "category": "santa-catarina",
+      "title": "Santa Catarina terá semana de tempo instável com calorão e temporais isolados",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYjQtWGhtdkM5UG9CaGN0TjZDdi1Eclpvb2tIWVJRNm9BSVYzZzBfUHg5d1pzZWRKWFJHaHpBQzZQdUFGSldCTDVhY1o2S2RvTEpiYUp6VUtKOUhveWYzREIwazZoelJCU1d3YzFYYmpGR21Ec01Hc3UyVGRXWTYyWnZIeTh1aHFZaUxsQ1hsR3Nvck55WURKS3I5ZGNYcjRBNXZKY0ZlVU1nTXNwWjFRdWRGeTFkMGtIVl9iMmNn",
+      "description": "Santa Catarina terá semana de tempo instável com calorão e temporais isolados &nbsp;&nbsp; Canoinhas Online",
+      "imageUrl": null,
+      "source": "Canoinhas Online",
+      "publishedAt": "2026-12-06T22:11:06.000Z",
+      "firstSeenAt": "2026-12-07T02:45:16.619Z",
+      "lastSeenAt": "2026-12-07T02:45:16.619Z"
+    },
+    {
+      "id": "event-78024eea",
+      "category": "brasil",
+      "title": "Palmeiras vence Grêmio no Mané Garrincha e se torna pentacampeão da Copa do Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbUtMRFVDQlVVbl9ndUt3eWk0Q0lfSDlLSS0xTVNjTzBjU1A0TXZZMHN4Z0xKSmdtSTQ2RUtPcExHeGxqaWFzTjgxT1V6bzJESTlRdDVvcDYtXzVLZU5WRUxVc25kS2daUkpHbEpJNFkzZDVFZEEtaXhvQ1FQQVhtY0tITktldS1JVHlJVzNaRW5WVFJHam83cmRfcnNaQUlETk1ubWttRGdiZ1FMQTZZMjdydlRJWVBr",
+      "description": "Palmeiras vence Grêmio no Mané Garrincha e se torna pentacampeão da Copa do Brasil &nbsp;&nbsp; Palmeiras",
+      "imageUrl": null,
+      "source": "Palmeiras",
+      "publishedAt": "2026-12-06T21:40:37.000Z",
+      "firstSeenAt": "2026-12-07T02:45:16.619Z",
+      "lastSeenAt": "2026-12-07T02:45:16.619Z"
+    },
     {
       "id": "event-b9ca0a40",
       "category": "brasil",
@@ -54,7 +162,7 @@
       "source": "RCWTV",
       "publishedAt": "2026-12-06T20:22:00.000Z",
       "firstSeenAt": "2026-12-06T21:26:21.560Z",
-      "lastSeenAt": "2026-12-06T21:26:21.560Z"
+      "lastSeenAt": "2026-12-07T02:45:16.619Z"
     },
     {
       "id": "event-2835795f",
@@ -223,96 +331,9 @@
       "publishedAt": "2026-12-06T09:00:00.000Z",
       "firstSeenAt": "2026-12-06T13:28:20.952Z",
       "lastSeenAt": "2026-12-06T13:28:20.952Z"
-    },
-    {
-      "id": "event-b8b551ee",
-      "category": "santa-catarina",
-      "title": "Após SC registrar calor de até 29°C, temporais isolados trazem risco de enxurradas e destelhamentos neste domingo",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaXZVVlJrcTBlTXRWMXpQUTB5aTdHRG5teXZoMnUtOThrX3dEalpvYmFXUTEwVTFKXzd3blJzalY4dEs2WXg2eTlFVWd2VlAtZlRXeWNMa2tJOFVlOXZfQW92NGZGTjk0OUJJVmoyY1dEWVBGUWduOURySFQ2a3dSYkhOdW1xRFRTc25sUERuby1HX1lnMW56OFAxQkcyOU9fMkVZUnZNZldxaGRJV3U5cEhzWWV3SEFzaV9LTTUxc3VPeXp3LUlYaHdUcmRHTGczVU5pV1VvNA",
-      "description": "Após SC registrar calor de até 29°C, temporais isolados trazem risco de enxurradas e destelhamentos neste domingo &nbsp;&nbsp; ND Mais",
-      "imageUrl": null,
-      "source": "ND Mais",
-      "publishedAt": "2026-12-06T00:00:07.000Z",
-      "firstSeenAt": "2026-12-06T13:28:20.952Z",
-      "lastSeenAt": "2026-12-06T13:28:20.952Z"
-    },
-    {
-      "id": "event-27183abb",
-      "category": "brasil",
-      "title": "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj",
-      "description": "Liderada pelo bicampeão olímpico Robert Scheidt, a seleção brasileira avançou às quartas de final da Copa do Mundo de Vela (SSL Gold Cup, em inglês),disputada na Baía de Guanabara, no Rio de Janeiro. Na regata deste sábado (5), o time canarinho chegou em terceiro lugar, resultado suficiente para selar a classificação em segundo lugar no Grupo B, com14 pontos, atrás apenas da Malásia, que soma 17. Apenas os dois primeiros colocados na chave arremataram vaga nas quartas, que começam na próxima segunda (7). O Brasil enfrentará as seleções da Espanha e da Itália, e o vencedor do Grupo D (França, Argentina ou Uruguai). A competição tem transmissão ao vivo no canal oficial da Star Sailors League (SSL) no YouTube. Notícias relacionadas: Portugal estreia com vitória de virada na Copa do Mundo de vela no RJ. Seleção feminina sofre virada do Japão em último compromisso do ano . Brasil conhece adversários no Mundial de vôlei masculino de 2027. Adversária direta do Brasil na luta pela classificação, a Polônia cruzou a linha de chegada na quarta posição e acabou eliminada, com oito pontos. Embora",
-      "imageUrl": "https://imagens.ebc.com.br/86zv62sMaDz5FY9RVKZdhiTTbPQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/05/brasil_vai_as_qurtas_mundial_de_vela_2026.jpg?itok=mmf4Xpwy",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-05T23:33:00.000Z",
-      "firstSeenAt": "2026-12-06T04:11:12.839Z",
-      "lastSeenAt": "2026-12-06T04:11:12.839Z"
-    },
-    {
-      "id": "event-64146980",
-      "category": "brasil",
-      "title": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
-      "description": "O presidente Luiz Inácio Lula da Silva passou por dois procedimentos médicos neste sábado (5), em São Paulo: a retirada de uma lesão basocelular no braço direito e uma blefaroplastia bilateral inferior (cirurgia plástica nas pálpebras inferiores). De acordo com boletim médico divulgado pelo Hospital Sírio-Libanês, os procedimentos ocorreram sem intercorrências. A previsão é que Lula retome as atividades habituais na segunda-feira (7). Notícias relacionadas: Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel. TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin. Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita. O presidente seguirá sob acompanhamento das equipes lideradas pelos médicos Roberto Kalil Filho e Ana Helena Germoglio. Segundo o Palácio do Planalto, Lula já está retornando para Brasília.",
-      "imageUrl": "https://imagens.ebc.com.br/mygTahgZqPEh0N9wkn7yYb9uZGs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/30/pzzb2031.jpg?itok=PUtGI5cX",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-05T22:05:00.000Z",
-      "firstSeenAt": "2026-12-06T04:11:12.839Z",
-      "lastSeenAt": "2026-12-06T04:11:12.839Z"
-    },
-    {
-      "id": "event-45a6609d",
-      "category": "brasil",
-      "title": "Rússia reconhece novo status sanitário do Brasil e amplia caminho para exportações do agro",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR0VmeFIzM09oOENaeGtpRzVSZzlvdzhTcHJvSnd2YXREVkdKQm94Ti1RMG1RelRKWnM2X0NHLUdSSXpNQVlhclljY1p2aGdhVmVORFltV1RVU1NWQnA1ODVVQjdiRDk1UlpzbFh5UnhRUEZGM2paLXdoUV9RMVU5QndTZWpqVEFTOVRjMVAzb01aN2diVC16NkdwSk5CUFVPM05EOXpudHBSYmZnTTkzUXljN204M09NWTNJdVdmMWxrYjN1UUk2dDZFbS0ySk01eE84UEc0YkNqTVRNZFZCQ2puS3RjYXBERjAyWmgzcEd3Z9IB9wFBVV95cUxOQkFZcEt2NGNOc2VkZ3EzVVhLSnpGNkF0VEp4cnA2Y3VjQnZSOGVqSnZyeDFpM01HSUc1ZTYtTWtxdm9Pb0NCRWFXTHlPeExnWWhsZHFBb0FSU1JBWEczQVNVdjR0YXdJOW54VUVCcDRhdks0WDk1Zjg0S0lPXzBrc0dFeDNaeUJWNUhnTXcwS1RIOE5VZEJzaHAyUWlfWmsyaWlVdUJuMC05TmhXYlY4cndBRkpEeGhGaFROZ2ZDNkRHYk84X1d0Zkl4c0tGZVdkSktmNkxWTXhFZm1DeHVock5tN2pqNFctaDRJT0NucG1lZ3RVdnAw",
-      "description": "Rússia reconhece novo status sanitário do Brasil e amplia caminho para exportações do agro &nbsp;&nbsp; Notícias Agrícolas",
-      "imageUrl": null,
-      "source": "Notícias Agrícolas",
-      "publishedAt": "2026-12-05T21:58:47.000Z",
-      "firstSeenAt": "2026-12-05T23:27:52.807Z",
-      "lastSeenAt": "2026-12-05T23:27:52.807Z"
-    },
-    {
-      "id": "event-eb7a88d8",
-      "category": "brasil",
-      "title": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeUNfSHp5TlhSNE1VVTNUb2tPVEVDTEl5bDF5NHJ6OFdHRU93OHllNnlpXy1iT2ttVzdFc2xLbEpKeXNFV2pTN3FET2swcTItU3JqRFlqZmZpQUV1ckoyVVR5bmc5ZmFaS2ZtR1dPOVRLR296Y1lWMEJjaWFFeERmWkZRcVBIRUtJeXlRY05IWWl3b0pzWkJNdGZLcGZibWRhbUh0UmRVRUJRYjU0anp0UVkxczBJUDY5eEwzdktzNWFNWmxKLW1mRUxMbEg",
-      "description": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça &nbsp;&nbsp; Agência Brasil",
-      "imageUrl": null,
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-05T21:47:00.000Z",
-      "firstSeenAt": "2026-12-05T23:27:52.807Z",
-      "lastSeenAt": "2026-12-05T23:27:52.807Z"
-    },
-    {
-      "id": "event-26b174cd",
-      "category": "brasil",
-      "title": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca",
-      "description": "O governo do Amazonas apresentou ao Supremo Tribunal Federal (STF) uma manifestação com detalhamento das ações de enfrentamento aos incêndios florestais e na proteção da população afetada pela fumaça, após questionamento apresentado pelo ministro Flávio Dino . No documento, o governo representado pela Procuradoria Geral do Estado (PGE-AM) contesta a atribuição ao Amazonas da responsabilidade pela persistência da crise da fumaça. Notícias relacionadas: Santarém registra 434 casos de intoxicação por fumaça em 2026. Tempestades atingem Sudeste, Centro-Oeste e Sul neste fim de semana. Atlas mapeia manguezais do Pará e orienta preservação ambiental. “A qualidade do ar observada em Manaus não pode ser utilizada como indicador isolado da efetividade das políticas de prevenção e combate aos incêndios implementadas pelo Estado do Amazonas, uma vez que sofre influência de fenômenos atmosféricos e de fontes emissoras que extrapolam seus limites territoriais e suas competências administrativas”, destaca o documento. Segundo nota emitida pela Secretaria de Comunicação do Amazonas à imprensa, um l",
-      "imageUrl": "https://imagens.ebc.com.br/-5qk1plmMPghRjPnBbX7ig8YnWE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/11/fumaca_de_queimadas_em_santarem.jpg?itok=HXg1dCbG",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-05T21:47:00.000Z",
-      "firstSeenAt": "2026-12-06T04:11:12.839Z",
-      "lastSeenAt": "2026-12-06T04:11:12.839Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-05T23:27:52.807Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 11,
-      "newArticles": 9,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-06T04:11:12.839Z",
       "ok": true,
@@ -354,63 +375,33 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-07T02:45:16.619Z",
+      "ok": true,
+      "partial": true,
+      "observedArticles": 10,
+      "newArticles": 9,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "mundo"
+      ],
+      "inmetChecked": false,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-06T21:26:21.560Z",
+  "lastSuccessfulAt": "2026-12-07T02:45:16.619Z",
   "latest": {
     "alerts": {
-      "checked": true,
-      "checkedAt": "2026-12-06T21:26:21.560Z",
-      "warnings": [
-        {
-          "id": "56616",
-          "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-07T00:00:00.000Z",
-          "endsAt": "2026-12-07T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56614",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-07T00:00:00.000Z",
-          "endsAt": "2026-12-07T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56617",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-08T00:00:00.000Z",
-          "endsAt": "2026-12-08T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        }
-      ]
+      "checked": false,
+      "checkedAt": "2026-12-07T02:45:16.619Z",
+      "warnings": []
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-06T21:26:21.560Z",
+      "checkedAt": "2026-12-07T02:45:16.619Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
