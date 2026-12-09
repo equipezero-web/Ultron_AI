@@ -4,10 +4,142 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-08T13:41:42.689Z",
-  "oldestEventAt": "2026-12-07T15:45:15.000Z",
-  "windowStartAt": "2026-12-07T13:41:42.689Z",
+  "updatedAt": "2026-12-09T00:20:33.492Z",
+  "oldestEventAt": "2026-12-08T00:23:00.000Z",
+  "windowStartAt": "2026-12-08T00:20:33.492Z",
   "events": [
+    {
+      "id": "event-70338c83",
+      "category": "brasil",
+      "title": "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
+      "description": "A Receita Federal apreendeu nesta terça-feira (8), no Porto do Rio de Janeiro, uma carga de aproximadamente 285 mil perfumes falsificados da marca árabe Lattafa. A mercadoria estava acondicionada em três contêineres provenientes da China, com peso estimado em 81 toneladas. De acordo com a Receita, o valor da carga foi estimado em cerca de R$ 40 milhões. A inautenticidade dos produtos foi confirmada pelo representante da marca, que providenciará o respectivo laudo técnico. Notícias relacionadas: Cigarros apreendidos pela Receita Federal vão virar fertilizante . \"A Receita Federal mantém atuação permanente no combate ao contrabando, ao descaminho, à pirataria e às demais práticas ilícitas que afetam a economia nacional. A apreensão contribui para a proteção da propriedade intelectual, da livre concorrência e dos consumidores, além de impedir a comercialização de produtos de origem irregular no mercado brasileiro\", disse a Receita.",
+      "imageUrl": "https://imagens.ebc.com.br/DUbywJNE44KVcDny8W00DS80dUs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/agenciabrasil260712_abr9887.jpg?itok=SgX4M0Oy",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-08T23:43:00.000Z",
+      "firstSeenAt": "2026-12-09T00:20:33.492Z",
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
+    },
+    {
+      "id": "event-7b953cd7",
+      "category": "brasil",
+      "title": "Maioria das mulheres já sofreu assédio ou violência no trabalho",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho",
+      "description": "Mais da metade das brasileiras (55%) afirma já ter sofrido discriminação, constrangimento, violência ou assédio no trabalho pelo fato de ser mulher, e em metade dos casos (50%) o agressor não sofreu punição. Os dados são da pesquisa Violência e assédio contra as mulheres no trabalho, lançada nesta segunda-feira (7) pelos institutos Patrícia Galvão e GMR – Inteligência de Mercado, com apoio do Ministério das Mulheres. A pesquisa mostra ainda que três em cada quatro (75%) conhecem alguma mulher que passou por pelo menos uma dessas situações. Notícias relacionadas: Mapa interativo mostra cidades com maior segregação racial no país. Negros são maioria no serviço público, mas ainda ganham menos. Homens atacam ocupação de mulheres em SP e agridem integrantes. O levantamento entrevistou 1,2 mil mulheres maiores de 18 anos, entre os dias 13 e 29 de abril de 2026, nas 27 unidades da federação. Segundo o Instituto Patrícia Galvão, a análise apontou desafios para o reconhecimento de determinadas práticas como formas de assédio. “Quando questionadas espontaneamente sobre o que consideram assédio",
+      "imageUrl": "https://imagens.ebc.com.br/9kopxocVkB2Ob1ZSOG5bibOfwcI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/09_07_2020_teletrabalho-5.jpg?itok=CZgq2M7Z",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-08T23:37:00.000Z",
+      "firstSeenAt": "2026-12-09T00:20:33.492Z",
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
+    },
+    {
+      "id": "event-a16155b7",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na noite de hoje (8)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQczVEaXNfWmdpOFU4eGx1M2JxdmkxRjhQdm1LN3BtWVZjQkg4d2tRMG5PY0VEdnFDU0J3OWlpY3RhTk5jbjFVMmUzOS1QVGtfR1hjM0xhNGJ5aWFwMlk5dlk0ZjZGRzhWYVY0WmM2WEdkRmNHaC1KZGtEMXlxYkJsd0xyZzZBb0RzeWpoaEM4bGMwQllwYjYtdFBWUkZPUklZcWxpdzlUUlF1LUk",
+      "description": "Principais notícias do mundo na noite de hoje (8) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-08T23:31:01.000Z",
+      "firstSeenAt": "2026-12-09T00:20:33.492Z",
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
+    },
+    {
+      "id": "event-9db087c6",
+      "category": "brasil",
+      "title": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
+      "description": "O dólar fechou em alta nesta terça-feira (8), cotado a R$ 5,7245 , após superar R$ 5,80 durante o pregão. No mercado de ações, o Ibovespa recuou cerca de 0,7%, aos 167,7 mil pontos , no menor patamar desde 25 de novembro. O petróleo encerrou em alta, com os preços sustentados pelas tensões no Oriente Médio e pela recuperação das importações chinesas. Os resultados refletem a reação dos investidores sobre a capacidade de aprovação do pacote fiscal e a contenção do avanço da dívida pública. Números do dia Dólar comercial: R$ 5,724 (+0,53%); Ibovespa: 167.726,17 pontos (-0,68%); Petróleo Brent: US$ 90,75 (+0,96%); Petróleo WTI: US$ 82,29 (+0,86%); Índice DXY: 104,730 (+0,08%). Dólar Notícias relacionadas: Pacote fiscal prevê fundo para investimentos com economia de recursos. Pacote fiscal prevê aperto em limite de gastos e tributos a bancos. O dólar comercial encerrou a sessão com alta de 0,53%, cotado a R$ 5,724. A moeda estadunidense chegou a atingir R$ 5,801 durante a manhã, avanço de 1,89%, antes de reduzir os ganhos ao longo da tarde. A valorização ocorreu em meio à continuidade da",
+      "imageUrl": "https://imagens.ebc.com.br/6x3f_psoPRtJ1JY345405EfKGlY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/30/2026-07-30t121533z_1_lynxmpem6t1aa_rtroptp_4_philippines-economy-reserves.jpg?itok=J0qTToum",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-08T23:29:00.000Z",
+      "firstSeenAt": "2026-12-09T00:20:33.492Z",
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
+    },
+    {
+      "id": "event-6e859b76",
+      "category": "brasil",
+      "title": "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo",
+      "description": "A reportagem Arquitetura de Brasília é racista e excludente, defendem pesquisadores , do jornalista Luiz Cláudio Ferreira conquistou o primeiro lugar na categoria Texto do Prêmio CAU/DF de Jornalismo. Publicada no dia 20 de novembro, Dia da Consciência Negra, a reportagem da Agência Brasil ouviu pesquisadores que apontam o caráter contraditório da capital do Brasil: no discurso, igualdade; na execução, racismo e exclusão. Com edição de Talita Cavalcante, a reportagem ouviu o professor de arquitetura Paulo Tavares, da Universidade de Brasília (UnB). Autor do livro Lúcio Costa era racista? , o pesquisador aborda a obra do célebre arquiteto e urbanista internacionalmente conhecido por ter criado o Plano Piloto de Brasília. Uma cidade anunciada como planejada e democrática, mas que traz contradições por todos os lados. Segundo o professor, os textos de Lúcio Costa explicitam o quão racista o arquiteto era. Já o professor Paíque Duque Santarém, do Instituto de Ciência Política da UnB, afirma que, desde as primeiras cidades brasileiras, a arquitetura está vinculada à segregação no Brasil e",
+      "imageUrl": "https://imagens.ebc.com.br/sISAuysf1eXbQI5GT_40kSAFJ6o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb7693_0.jpg?itok=kYKJhRPa",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-08T23:29:00.000Z",
+      "firstSeenAt": "2026-12-09T00:20:33.492Z",
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
+    },
+    {
+      "id": "event-db337f04",
+      "category": "mundo",
+      "title": "Fifa define grupos da Copa do Mundo Feminina 2027 nesta sexta",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU0hFemJYZGFwVDJJT2xGb1ZqSTBXeHA1Z2NsdXFBd2J3ZWxVazFIaHBnR2JSTVNQZFVuWUFFNk1fV0hUN0dLVHFTX3Q3VG4yOUxKaktnV3NvSHJDVWdfRVZ4dEtWanJ1S3RlSEVQVlA0VEpjOUdkY0NZeU9ST3hrWWt2QWVwVkk0Skh1c0lnZjR1aEZNdlRYYThaM3lhYVE",
+      "description": "Fifa define grupos da Copa do Mundo Feminina 2027 nesta sexta &nbsp;&nbsp; Portal Viu",
+      "imageUrl": null,
+      "source": "Portal Viu",
+      "publishedAt": "2026-12-08T23:20:32.000Z",
+      "firstSeenAt": "2026-12-09T00:20:33.492Z",
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
+    },
+    {
+      "id": "event-53b1651",
+      "category": "mundo",
+      "title": "Diretor de comunicação da Casa Branca anuncia saída do cargo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQlZ5d2RwZzVHdzZuUUtpajNRLW5pYUl0NnlCYWFIclpYTE5FREVkbVdiRmlyTHNtR1I4NWd3dS1ScjNuVlNpOWM5em5KVlV6dHRuVEFoTjMyR0JYTHo1LVpQcEVpN0cxV2N6VGg5b2tid2ZkOTlSN3I2d05MR3dka2R4RC10VFFRcEl1ZFlOamc1OGx2RGU1cFd2WGdOTFpLRllv",
+      "description": "Diretor de comunicação da Casa Branca anuncia saída do cargo &nbsp;&nbsp; SBT News",
+      "imageUrl": null,
+      "source": "SBT News",
+      "publishedAt": "2026-12-08T23:15:45.000Z",
+      "firstSeenAt": "2026-12-09T00:20:33.492Z",
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
+    },
+    {
+      "id": "event-d951f157",
+      "category": "europa",
+      "title": "Yuri Alberto na mira da Europa, duas possíveis saídas e goleiro deixa o clube: as últimas notícias do Corinthians - Terra",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNZjQxcHg0MGNaRzQ2eUw0SmZZbzBTeVVQU21ra0dKNVdvRnBhWEYzXzQ1R0RPN0duYVFLTWR1X1hYQlhTaGI3M3hZTHcyTk9sa1RqMERWemotS25HczBMSlhnRlhyejdsRVAzSWFrR2NIWU8yOHVJd0VZRnhXTTA4UU5aNDFVWFFyaWQ0aWdmc1J4LTlxYklJTmRrSmdQLUdIc3k0akhQX0ZXRDUwYWk1TUlpVlp1RWJSOWlDUnowVllMZGdoLUZTdF9xZXI3SGUxSU1fanlfOGdvdDVCV1lVNE9uSFhKZjJ6RmU4dzRwZ3AzOV9PNGlxc2ZBQUxMcFZVRERQaHZQSTVuU2FaSzZIQVBCcG5RcFNBVWxneExYV1duWXZGNjFhZUdGTQ",
+      "description": "Yuri Alberto na mira da Europa, duas possíveis saídas e goleiro deixa o clube: as últimas notícias do Corinthians &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-12-08T22:46:00.000Z",
+      "firstSeenAt": "2026-12-09T00:20:33.492Z",
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
+    },
+    {
+      "id": "event-7bf3490e",
+      "category": "santa-catarina",
+      "title": "Calor de até 35 ºC marca início da semana, com previsão de temporais em SC",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdHQ2LTdfc3k4T2RUbW1sMGFlaWhHM2E4dGhBWkZtYXUxNVlEUnYtRkN6a0dORERQR1luQkNlOGJhaTRscFkzWUc3Y0ktYzE3SGs2ZDdwWnZhV3N0T2NNMnlEVnFXVWwxRnV4RXFHOXlHRUVta0FkY1V0VVNCNEh2LUc5bmhKNFVXMTQ4TWxjLVpRS3RId05wX29DU1V3V3Q0N1BOZUdoMjhFaWp4aHNwSGxYZS1rS3hhbG8wMnBfT3pBQXhsQ2NR",
+      "description": "Calor de até 35 ºC marca início da semana, com previsão de temporais em SC &nbsp;&nbsp; Folha Regional",
+      "imageUrl": null,
+      "source": "Folha Regional",
+      "publishedAt": "2026-12-08T22:30:17.000Z",
+      "firstSeenAt": "2026-12-09T00:20:33.492Z",
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
+    },
+    {
+      "id": "event-2acaec31",
+      "category": "santa-catarina",
+      "title": "Oeste de Santa Catarina deve ter chuva intensa e temporais nesta quarta-feira",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSlRmN1E4UFlRMG1TN19Hak1YSlpfRGxWY0RTXy1RZVF1RDBqckNjU3dlMzJxdElneHRhb1FpUnlxb3g2Y21CWFRnWHA0eFpNYUI5UEVENTdnVnZqQ09PUWt1M0xuSDhLS1ZHbmZSNGtTcnBnMjF0WDhXLVZFYzRqRWxoTkJvN2I2b3JyWkNnSjhmck1ucnlxajgxazFVUTFnc0xOd1ptSE5XUkY0eXlPbQ",
+      "description": "Oeste de Santa Catarina deve ter chuva intensa e temporais nesta quarta-feira &nbsp;&nbsp; Canal Ideal",
+      "imageUrl": null,
+      "source": "Canal Ideal",
+      "publishedAt": "2026-12-08T17:15:00.000Z",
+      "firstSeenAt": "2026-12-09T00:20:33.492Z",
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
+    },
+    {
+      "id": "event-200b4ac0",
+      "category": "santa-catarina",
+      "title": "Calor e umidade aumentam risco de temporais em Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVGQ4RXJoTUlPdmRVTGVzck9randJTEdvcGhtZnpNSzAwQ3I3OUdhZkxMZHNmVUZXQnJzaDZRODNBc2tGMmlMdkNzTEdxeDdMU0FGWEVoUjJBdzJRZFprb2xaRW05eDJxRUFQYW5WU2dERHp0Tk12SHNRcndkbkY2bjMtY2s2ZzA3bEg0aHA3X1hDd0xVNm00RQ",
+      "description": "Calor e umidade aumentam risco de temporais em Santa Catarina &nbsp;&nbsp; Portal Engeplus",
+      "imageUrl": null,
+      "source": "Portal Engeplus",
+      "publishedAt": "2026-12-08T16:52:21.000Z",
+      "firstSeenAt": "2026-12-09T00:20:33.492Z",
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
+    },
     {
       "id": "event-6710c52b",
       "category": "clima",
@@ -18,7 +150,7 @@
       "source": "tmc.com.br",
       "publishedAt": "2026-12-08T13:21:23.000Z",
       "firstSeenAt": "2026-12-08T13:41:42.689Z",
-      "lastSeenAt": "2026-12-08T13:41:42.689Z"
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
     },
     {
       "id": "event-7f04b469",
@@ -114,7 +246,7 @@
       "source": "Diário de São Paulo",
       "publishedAt": "2026-12-08T11:33:31.000Z",
       "firstSeenAt": "2026-12-08T13:41:42.689Z",
-      "lastSeenAt": "2026-12-08T13:41:42.689Z"
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
     },
     {
       "id": "event-26926059",
@@ -162,7 +294,7 @@
       "source": "Campo Grande News",
       "publishedAt": "2026-12-08T03:42:37.000Z",
       "firstSeenAt": "2026-12-08T13:41:42.689Z",
-      "lastSeenAt": "2026-12-08T13:41:42.689Z"
+      "lastSeenAt": "2026-12-09T00:20:33.492Z"
     },
     {
       "id": "event-36b292c5",
@@ -173,162 +305,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
       "source": "Agência Brasil",
       "publishedAt": "2026-12-08T00:23:00.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T02:35:42.658Z"
-    },
-    {
-      "id": "event-446cef28",
-      "category": "brasil",
-      "title": "Pix bate recorde e supera 330 milhões de transações em um dia",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
-      "description": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (4). Pela primeira vez, a modalidade superou a marca de 330 milhões de transações em 24 horas. Somente no último dia 4, foram feitas 330,5 milhões de transferências via Pix para usuários finais. Segundo o BC, a movimentação em volume de dinheiro atingiu R$ 188,2 bilhões em um único dia. Notícias relacionadas: Pix terá novas regras de segurança e melhorias em 2027. “O resultado é mais uma demonstração da importância do Pix como infraestrutura digital pública, para o funcionamento da economia nacional”, informou o BC em comunicado. O recorde diário anterior tinha sido registrado em 6 de novembro, com 319,7 milhões de transações num único dia. Naquela data, a movimentação somou R$ 180,5 bilhões. Criado em novembro de 2020, o Pix acumulou, no fim de novembro, 188,4 milhões de usuários, conforme as estatísticas mensais mais recentes. Desse total, 169,3 milhões eram pessoas físicas; e 19,05 milhões, pessoas jurídicas. Em outubro, segundo os dados consolidados mais recentes, o sistem",
-      "imageUrl": "https://imagens.ebc.com.br/wWDau0FcOoT_bnOAYd652LlLLxY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8274.jpg?itok=XSGCF7OS",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-07T23:52:00.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T02:35:42.658Z"
-    },
-    {
-      "id": "event-b16494b0",
-      "category": "mundo",
-      "title": "Principais notícias do mundo na noite de hoje (7)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXhyeDNJU1ZZbWlkdUg1RFZuWTJVOVRrZXNpSWFfdlYwdEgzN0FQV28zcnZkem5rOTZIY25GaEdyOE5CSm1ULThLTWJKdllFY1VKY2k5VEM3MUV6Q3hHSTZORHZ4Rm5PdHU1ZFhBQUh2NXBGV2pTUlZOWXJNamx0WnZYZ3h2RkFfamtMeHRHZWxiYU9KZ0lZS3JHQXBSU3NJTkdlNHFHUXVTcFk",
-      "description": "Principais notícias do mundo na noite de hoje (7) &nbsp;&nbsp; Tribuna do Sertão",
-      "imageUrl": null,
-      "source": "Tribuna do Sertão",
-      "publishedAt": "2026-12-07T23:31:01.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T02:35:42.658Z"
-    },
-    {
-      "id": "event-d9686cdf",
-      "category": "brasil",
-      "title": "Big techs concentram poder e ameaçam democracia, diz relatório",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/big-techs-concentram-poder-e-ameacam-democracia-diz-relatorio",
-      "description": "A concentração de poder das grandes empresas de tecnologia, as chamadas big techs, é uma ameaça à democracia, à autonomia digital dos Estados e à autodeterminação digital dos indivíduos. Esse fenômeno se manifesta na dependência de serviços utilizados por indivíduos, empresas e governos, como sistemas operacionais de celulares, ferramentas de trabalho, serviços de armazenamento em nuvem, entre outros. A análise está no relatório Impactos estruturais dos algoritmos e da inteligência artificial na democracia e nos direitos humanos , lançado nesta segunda-feira (7) pela Fundação Friedrich Ebert Brasil (FES Brasil) e pelo Instituto Vladimir Herzog (IVH). Notícias relacionadas: Novo parecer do PL das big techs limita alcance de fiscalização. “A crescente influência das grandes empresas de tecnologia sobre decisões governamentais, relações de trabalho e circulação de informações está comprometendo a autonomia dos Estados e a capacidade da sociedade de exercer controle sobre a vida pública”, destacaram as entidades, em nota. Além de reunir dados nacionais e internacionais, a publicação anal",
-      "imageUrl": "https://imagens.ebc.com.br/S4-d2tCvY6EuF2KDhAVMs2DMPek=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/big_01.jpg?itok=fz7OZKCa",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-07T22:49:00.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T02:35:42.658Z"
-    },
-    {
-      "id": "event-a58ce321",
-      "category": "brasil",
-      "title": "Rio: Embratur repassará R$ 12 milhões para escolas do Grupo Especial",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/rio-embratur-repassara-r-12-milhoes-para-escolas-do-grupo-especial",
-      "description": "A Liga Independente das Escolas de Samba do Rio de Janeiro (Liesa) e o Instituto Brasileiro de Turismo (Embratur) assinaram, nesta segunda-feira (7), na Cidade do Samba, zona portuária da capital fluminense, um novo termo de cooperação para apoiar os desfiles do Rio Carnaval 2027. O acordo prevê o repasse de R$ 12 milhões do governo federal às agremiações. O valor será dividido de forma igualitária entre as 12 escolas do Grupo Especial: R$ 1 milhão para cada uma. O novo termo renova, nos mesmos moldes e valores, a parceria firmada para o carnaval de 2026. Como no ano anterior, a operacionalização dos repasses ficará a cargo da própria Liesa. Notícias relacionadas: SP lança edital em busca de patrocínio para 780 blocos de carnaval. Liesa inicia venda ingressos para carnaval 2027 na Marquês de Sapucaí. “Renovar esse acordo com mais antecedência ajuda a dar previsibilidade às escolas, que preparam seus desfiles com muitos meses de antecedência. O carnaval do Rio é uma das plataformas de promoção do Brasil com maior alcance no mundo, e esse investimento volta em visibilidade internaciona",
-      "imageUrl": "https://imagens.ebc.com.br/X1uPbVFlBEQO_9YVbtGM2aBiB_U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/07/1000017030.jpg?itok=Dfb8vfFA",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-07T22:46:00.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T02:35:42.658Z"
-    },
-    {
-      "id": "event-9f90b5af",
-      "category": "santa-catarina",
-      "title": "Calor de até 35ºC dá lugar a temporais em SC a partir de quarta-feira",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1FMVjFvWVFac0ZvaUhLQVliQWRUQ0Z3MGQ4cmhRc0p3aFk4Yms2X1lNUDBKU1lnbE5iaXdxaktDVjgtaFNSbFh4Mllqa0s3ZEhGbnBDalJ6clNuc3FBNkd6VFNjWmVCbGh0NWx0UFJYOWNnTTQyOTZyUkFBM1h5dWpLVjd1QQ",
-      "description": "Calor de até 35ºC dá lugar a temporais em SC a partir de quarta-feira &nbsp;&nbsp; Testo Notícias",
-      "imageUrl": null,
-      "source": "Testo Notícias",
-      "publishedAt": "2026-12-07T22:17:18.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T02:35:42.658Z"
-    },
-    {
-      "id": "event-8ce60d51",
-      "category": "mundo",
-      "title": "Copa do Mundo Feminina de 2027 define potes e Brasília sedia jogos",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMnlBemRIcUNNUUNGTjhmaHpRR09UaXRXa2ZPSk5GaXZud202MXZQVl9XaHFNWnExNFlhX2FaeGd0UERvX2VIZDBONHg3X0l3TUt5V0ZpZlV5LTYxcTIxcmVSNHY0YUN3OVNoQmtjZFdDd1NobndqVVFnMnVIZWNWdW9sRW4tSEY2aHRfLWxnUkVkcUR1UEotdU9heW9Dcll6cXNoWE01Z0o4LXdqaXNOeWZsa2dIRmhMbnR6czg1MlAwaW05",
-      "description": "Copa do Mundo Feminina de 2027 define potes e Brasília sedia jogos &nbsp;&nbsp; Agita Brasília",
-      "imageUrl": null,
-      "source": "Agita Brasília",
-      "publishedAt": "2026-12-07T22:06:03.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T02:35:42.658Z"
-    },
-    {
-      "id": "event-294d2425",
-      "category": "santa-catarina",
-      "title": "Florianópolis terá calor de até 35°C antes de uma semana com temporais e risco de granizo em SC",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNDRRWElYMFFTR3V6ankxLVpWMXFTLXpjQkJ0b2ZHNHBwVWpNYUZJSHJZWEdNSkNYWXBLdTVwQUg4NEM4TEhnLWR6Sm55c2diMjNVNG4tWHJfLTJ6UXBJa2V5VEc1NnhTRkYzeXpncGpSdmJHby12SUVVMTlad1Z5V0dtemdxTXF4V3Nfb1BtX1JmOE4zamxCSWpYbzJBNnp1UE9RVHNXbWlLZkJoNGY2UDVOOWJyOXYza2RkczktQkw",
-      "description": "Florianópolis terá calor de até 35°C antes de uma semana com temporais e risco de granizo em SC &nbsp;&nbsp; Agora Floripa",
-      "imageUrl": null,
-      "source": "Agora Floripa",
-      "publishedAt": "2026-12-07T20:42:03.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T02:35:42.658Z"
-    },
-    {
-      "id": "event-754e9c",
-      "category": "clima",
-      "title": "Super El Niño está por trás dos ventos fortes? Fenômeno mais forte está sendo potencializado pelas mudanças climáticas e, sozinho, não explica as ocorrências recentes em São Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1SEQ2TWYxTFRHZ3phT3NKRFdhX1dvZ2N4RXQwN0ZPQUpublFnVG1tN0hNVk1GRDV5ZUw1Tm90dGdYNWdMZVA3aXMweFpQaEdNSnc",
-      "description": "Super El Niño está por trás dos ventos fortes? Fenômeno mais forte está sendo potencializado pelas mudanças climáticas e, sozinho, não explica as ocorrências recentes em São Paulo e na região Sudeste do Brasil.⁣ ⁣ Os temporais severos estão previstos &nbsp;&nbsp; Instagram",
-      "imageUrl": null,
-      "source": "Instagram",
-      "publishedAt": "2026-12-07T20:30:51.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T02:35:42.658Z"
-    },
-    {
-      "id": "event-92b03007",
-      "category": "santa-catarina",
-      "title": "Calor de 35 °C dá lugar a temporais com granizo a partir de quarta em SC",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObk1FaUIxeml5ZDc4WFhsN2J4WHI0VmFoSVdBYXhuNWJBajlpMWUzR2JTYzJRanBvbnZVQW1rdmg1dktGTWpGTGE2Q3NoVVA2OUlHUjVqN09jRkRKRTF6SG5YRWJlT2xqY05YNXRSbmladE1ENGMxTUdtWnNkaTRhUW9vQzl2R0l2S01NSmp4UDRPMF9ZXzZhRGRkZ3BKblAtcUh5ZlpqeTdhS3VtOE1z",
-      "description": "Calor de 35 °C dá lugar a temporais com granizo a partir de quarta em SC &nbsp;&nbsp; 4oito",
-      "imageUrl": null,
-      "source": "4oito",
-      "publishedAt": "2026-12-07T19:55:00.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T02:35:42.658Z"
-    },
-    {
-      "id": "event-b82a31fe",
-      "category": "mundo",
-      "title": "Análise: Attack on Titan 3 entrega o título mais ambicioso e mal otimizado da série",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oNWpGZG82OEdFOGY2Mkc2UF94WDhvcHozc0ViSXktXzVaNVBiVC13ZUdfLUhzNzdyam9yUGtxT2hCR1lnTVhSbE1EbzIyVEl1R01GVzFQLS1XMlZHRHJFRGFZU1BPNXRaYmVhQ29zWkFNTGJsT2c2WE5FUmF4MW8",
-      "description": "Análise: Attack on Titan 3 entrega o título mais ambicioso e mal otimizado da série &nbsp;&nbsp; GameBlast",
-      "imageUrl": null,
-      "source": "GameBlast",
-      "publishedAt": "2026-12-07T19:04:23.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T02:35:42.658Z"
-    },
-    {
-      "id": "event-aa2bb01c",
-      "category": "america-latina",
-      "title": "Pesquisa sobre empreendedorismo após os 50 anos vence 1º Prêmio Sebrae de Economia - Agência Sebrae de Notícias",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNE9MRjRBa1NuWk00Y2I0UG5kVjlWOHVGLXFwMUxkYy1hWVVHV0t0cDBnM1JMUGJreWM0SlgyZ29pT3dKbWhmQ2J6cHo5OS1uQjVDdTlwMlExLWhyOUx0QUhuZzR1UnZjWkQxR1JDR0RobFRRYXVQcVpuNjM4NHp0dmVJLTh2N2RFdUJOYWp6VG91WmVtMkZLdWJkOVRCUFRWeVNZY0lnR3lTS2haS01rYjdtZm83a2tXNEN5ZV85Y1V6S29MMHhMQnBNbmc",
-      "description": "Pesquisa sobre empreendedorismo após os 50 anos vence 1º Prêmio Sebrae de Economia &nbsp;&nbsp; Agência Sebrae de Notícias",
-      "imageUrl": null,
-      "source": "Agência Sebrae de Notícias",
-      "publishedAt": "2026-12-07T18:15:21.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T13:41:42.689Z"
-    },
-    {
-      "id": "event-6eaa6bab",
-      "category": "clima",
-      "title": "O Sul do Brasil deve enfrentar um período prolongado de risco elevado para enchentes durante o primeiro semestre de 2027. Projeções meteorológicas indicam a possibilidade de um El",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FRXNCT2tXbnVYY0RQQVhVcmRxTTQxb0pnME9SYjM4WHh5RWJUc2M0c2FLa3FMMHk1WEM3RDZ4bHFyTUdBa00zZzNlcnljQUlEUHc",
-      "description": "O Sul do Brasil deve enfrentar um período prolongado de risco elevado para enchentes durante o primeiro semestre de 2027. Projeções meteorológicas indicam a possibilidade de um El Niño com dois picos de aquecimento no Oceano Pacífico, cenário que &nbsp;&nbsp; Instagram",
-      "imageUrl": null,
-      "source": "Instagram",
-      "publishedAt": "2026-12-07T17:02:06.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T02:35:42.658Z"
-    },
-    {
-      "id": "event-84367f45",
-      "category": "europa",
-      "title": "Exportações aos EUA estagnam, enquanto Europa avança - SBT News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNclk2UFFTYW1jaHltZEw4OEVvd3ljYlA4Qk5mY1dfQmlsSmZZaUZoVmMtYkhrSmYxNDNfS1Jkb3FseG8zTmlwbXZ2QXJlOV9rZ0VMWWlSX3kxOUpCX200WDA3WF8zUjZ0OUJEckd6cnctR1gtaGM0MDQ3NEFfYUFMRVpqNE43aVBBWFRUMlRTeTFKR09WQmFkdGladw",
-      "description": "Exportações aos EUA estagnam, enquanto Europa avança &nbsp;&nbsp; SBT News",
-      "imageUrl": null,
-      "source": "SBT News",
-      "publishedAt": "2026-12-07T15:45:15.000Z",
       "firstSeenAt": "2026-12-08T02:35:42.658Z",
       "lastSeenAt": "2026-12-08T02:35:42.658Z"
     }
@@ -370,29 +346,34 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-09T00:20:33.492Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 11,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina",
+        "europa",
+        "africa",
+        "oceania"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
-  "checkCount": 2,
-  "lastSuccessfulAt": "2026-12-08T13:41:42.689Z",
+  "checkCount": 3,
+  "lastSuccessfulAt": "2026-12-09T00:20:33.492Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-08T13:41:42.689Z",
+      "checkedAt": "2026-12-09T00:20:33.492Z",
       "warnings": [
-        {
-          "id": "56629",
-          "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO"
-          ],
-          "startsAt": "2026-12-09T00:00:00.000Z",
-          "endsAt": "2026-12-09T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
         {
           "id": "56641",
           "title": "Tempestade",
@@ -403,32 +384,6 @@
           ],
           "startsAt": "2026-12-10T00:00:00.000Z",
           "endsAt": "2026-12-10T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56638",
-          "title": "Chuvas Intensas",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2026-12-09T00:00:00.000Z",
-          "endsAt": "2026-12-09T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56637",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-09T00:00:00.000Z",
-          "endsAt": "2026-12-09T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
@@ -458,12 +413,27 @@
           "endsAt": "2026-12-10T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56642",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-11T00:00:00.000Z",
+          "endsAt": "2026-12-11T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-08T13:41:42.689Z",
+      "checkedAt": "2026-12-09T00:20:33.492Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
