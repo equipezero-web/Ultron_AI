@@ -4,10 +4,154 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-09T00:20:33.492Z",
-  "oldestEventAt": "2026-12-08T00:23:00.000Z",
-  "windowStartAt": "2026-12-08T00:20:33.492Z",
+  "updatedAt": "2026-12-09T11:49:26.047Z",
+  "oldestEventAt": "2026-12-08T12:11:00.000Z",
+  "windowStartAt": "2026-12-08T11:49:26.047Z",
   "events": [
+    {
+      "id": "event-5bdeadf4",
+      "category": "mundo",
+      "title": "Palacete Tirachapéu conquista um dos principais prêmios de design do mundo",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNk16WFJyM1Y3bTNMX1lNNThUSUptS09nUkQyckh1LTFwdm5QbldJeG5vXzFsZEl4d3ZFR0IyWDhYQWcxdHZCMGQ0aFpISHhUNFd1WkEwQkxSRV9qMnBOU0xaN0VZbUpOSTBwcGRxTzRIRXhZY2pjQ29CRXZjekxjN09zbmZMcjVDWnItTVgxeWVqcFdlZW81eGFCZ0VlRnFZNThuQ1pmMDdNZXhxbnIyUFRpTkh5NnNlcWtn",
+      "description": "Palacete Tirachapéu conquista um dos principais prêmios de design do mundo &nbsp;&nbsp; Alô Alô Bahia",
+      "imageUrl": null,
+      "source": "Alô Alô Bahia",
+      "publishedAt": "2026-12-09T11:41:35.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
+    },
+    {
+      "id": "event-ad6d5b08",
+      "category": "santa-catarina",
+      "title": "Pomerode tem previsão de chuva e temporais nesta quarta-feira; instabilidade segue na quinta",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZDA5QkRxcFQ3T1VYMmgwaG5yYXhaOWhacEdiRjRoVHhTS0d5MF9zdXJTYmhCRE9nQU9sWkZpOXFlajdmSHpSY191RC04dFBCRmpsMkVLd0dsODgwXzZQREpYVFY4MDZyUlJLbnRSb0pBRE9EZm5xUGhUR2J2cW9tdFUydkU3aEc2aXF1TTNiek9mUzJRaFZ6YmI2WGozRUFFQjFFRmhlM29jZDluQkxRdmRzZG5pWVNtVURrUEtmMGE3a1ZLWjJR",
+      "description": "Pomerode tem previsão de chuva e temporais nesta quarta-feira; instabilidade segue na quinta &nbsp;&nbsp; Jornal de Pomerode",
+      "imageUrl": null,
+      "source": "Jornal de Pomerode",
+      "publishedAt": "2026-12-09T11:33:08.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
+    },
+    {
+      "id": "event-9212f8bd",
+      "category": "brasil",
+      "title": "Palácio da Alvorada recebe população com programação musical gratuita",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-recebe-populacao-com-programacao-musical-gratuita",
+      "description": "A partir do dia 12 de dezembro, o Palácio do Alvorada abrirá as portas para a população com uma programação musical gratuita a céu aberto. O projeto Natal Alvorada acontece até o dia 5 de janeiro e prevê apresentações de artistas da região, corais e pequenas orquestras. Notícias relacionadas: Inauguração da Árvore de Natal da Lagoa terá queima de fogos e drones. Esta será a primeira vez que o Palácio da Alvorada receberá uma programação especial de Natal, gratuita e aberta ao público. Nos dias de apresentação, que ocorrerão nos fins de semana e feriados, haverá transporte gratuito de hora em hora , com saída da Rodoviária do Plano Piloto, das 17h30 até as 21h30. Os ônibus retornarão do Palácio da Alvorada para a Rodoviária de Brasília entre as 18h e as 22h, também a cada hora. O projeto é realizado por meio da Lei Rouanet, com patrocínio da Petrobras e da BB Seguros. Programação cultural confirmada até o momento: 12/12 (sábado): Banda Pé do Cerrado e da Orquestra Ouro Preto 13/12 (domingo): Coral de Natal com Grupo de Câmara 19/12 (sábado): Barroco Natalino 20/12 (domingo): Orquestra",
+      "imageUrl": "https://imagens.ebc.com.br/4sjBDCTusd-EbgYzFJXGe8f30y8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/18/alvorada2.jpg?itok=_3f6FN_0",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-09T11:06:00.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
+    },
+    {
+      "id": "event-43032b47",
+      "category": "brasil",
+      "title": "O fim das bets e as boas notícias para o Brasil",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2JxcVphX0tRVUQzX3JCN3hOZm9QUzJnLXJaNHYyLW9vcE9rVHZiT1VSNTVfZ1g1VTVobXM5czRCYUdPRmhMdEZIODZlV19XcFRLN0VTamw5Wmp6LURNNldPNWNjUXJsbnlMcmp0T21mRXk1YzB6blNGU1JLam4zamJVdVA1eXByblU0VUlweVZDckM1SHBsVWlxSHA",
+      "description": "O fim das bets e as boas notícias para o Brasil &nbsp;&nbsp; Gazeta do Povo",
+      "imageUrl": null,
+      "source": "Gazeta do Povo",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
+    },
+    {
+      "id": "event-8cf86372",
+      "category": "brasil",
+      "title": "Copom deve manter Selic em 13,75% na última reunião do ano",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano",
+      "description": "Em meio à alta do dólar e às incertezas econômicas, o Comitê de Política Monetária (Copom) do Banco Central (BC) faz nesta quarta-feira (9) a última reunião do ano. Mesmo com a alta recente do dólar, analistas de mercado acreditam na sexta redução seguida de juros. Atualmente em 13,75% ao ano, a Taxa Selic (juros básicos da economia) deve ser mantida, segundo o \" target=\"_blank\">boletim Focus , pesquisa semanal do BC com instituições financeiras Notícias relacionadas: Ata do Copom indica que desaceleração da economia não conteve inflação. Mercado eleva previsão da inflação para 5,18% em 2026. A taxa ficou em 15%, no maior nível em quase 20 anos, de junho de 2025 a março deste ano. Na reunião de novembro, a Selic permaneceu em 13,75% ao ano, após cinco cortes seguidos. A decisão será anunciada no início da noite desta quarta . O Copom estará desfalcado porque o mandato dos ex-diretores de Organização do Sistema Financeiro, Renato Gomes, e de Política Econômica, Diego Guillen, expirou no fim de 2025. O presidente Luiz Inácio Lula da Silva até agora não encaminhou as indicações dos subs",
+      "imageUrl": "https://imagens.ebc.com.br/GR_BQXMGrlqUBGSYyD95JP0nocg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco_central_mcajr_abr_0104222274_0.jpg?itok=M_-AE-Ek",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-09T10:48:00.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
+    },
+    {
+      "id": "event-84f2fad3",
+      "category": "brasil",
+      "title": "Editais do concurso do Theatro Municipal do Rio devem sair em janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/editais-do-concurso-do-theatro-municipal-do-rio-devem-sair-em-janeiro",
+      "description": "Os editais do concurso com 110 vagas para a contratação de futuros integrantes do Corpo de Baile, da orquestra, do coro e de técnicos de palco e administrativos do Theatro Municipal do Rio de Janeiro devem ser divulgados em janeiro de 2027. A expectativa é da presidente da Fundação Theatro Municipal, Clara Paulino. O processo seletivo, anunciado em maio de 2025, é esperado há anos por diversas categorias de artistas do Municipal. O último processo seletivo ocorreu em 2013. Notícias relacionadas: Theatro Municipal celebra 117 anos com retorno de Salvator Rosa. “Acho que a gente deve estar, se Deus quiser, com esse concurso na rua agora em janeiro”, disse, em entrevista para a Agência Brasil . Embora avalie a possibilidade de essa etapa ser cumprida ainda em 2026, a presidente prefere trabalhar com um prazo mais perto da realidade. “Até dá, mas como sempre trabalho com uma estimativa melhor, a gente sabe que o final do ano tem vários períodos de recesso, então estou dando uma estimativa mais realista.” Se este prazo de janeiro se confirmar, Clara estima que as contratações dos aprovado",
+      "imageUrl": "https://imagens.ebc.com.br/VUnfj4Qe1ONL5lziBmFE3Ek8kYQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/ffraz_abr_1907181872.jpg?itok=wxm_wgSj",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-09T10:32:00.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
+    },
+    {
+      "id": "event-572000a",
+      "category": "mundo",
+      "title": "MEGA VITÓRIA!!! Calderano e Takahashi vencem dupla número 1 do mundo no WTT Finals de Tênis de Mesa",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYlY1MWlrV0VrekdONzEyNndYVjdZYUl6TndpbV84OXVfTDZlMHhVQVZGZFFJZWoyY01fcjE4NVRJT0tFdEhUSndlSEJiLXhwalc2ZjZsYTNzZDJDQ04tM09OOUFDWk9oMzVWY3c4ZTd2cjJlVWNoSUFaTlBFclpHazF6QUgzWkFNQUoxMzA4US0tcm5KQ1JnX25UV1ltcHdMQ0RzaHVGMHJpaGtFblBlRHYzVVQ4Y2wzNFVIMTBjSnMzeGNtV1JKbV9fM08",
+      "description": "MEGA VITÓRIA!!! Calderano e Takahashi vencem dupla número 1 do mundo no WTT Finals de Tênis de Mesa &nbsp;&nbsp; Surto Olímpico",
+      "imageUrl": null,
+      "source": "Surto Olímpico",
+      "publishedAt": "2026-12-09T10:30:00.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
+    },
+    {
+      "id": "event-79ef39f2",
+      "category": "santa-catarina",
+      "title": "Ciclone extratropical causa reviravolta no tempo e coloca SC em alerta para temporais e ventos fortes de 75 km/h",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeXZMd3lCd202RFkwUDdJdTBraWhLejFNeGJ5UndTWk9FM2JOWTY4UWJBOTVId3A0bE1sN1BiQVFYOUJrZ1lSTDZwYUp3RmU5V1U1T21MWjVaUnUzSHk1d1dxSlFGY21YTTI1UHo2OTZmd1FVaElYUWVOQkFXOW9scTYzcWp6ZktIZ3dubkxTUkRtdlc1c2Q0QTdwa2hNaERXSHUxUGFua3M2UEtGV2d3RVpSOXdzQzBZRGdCNTh6OEh2eFowZWpSV1pQR1FkTnZFNHdRYzRDd2JxTkZKM2pn",
+      "description": "Ciclone extratropical causa reviravolta no tempo e coloca SC em alerta para temporais e ventos fortes de 75 km/h &nbsp;&nbsp; NSC Total",
+      "imageUrl": null,
+      "source": "NSC Total",
+      "publishedAt": "2026-12-09T10:04:20.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
+    },
+    {
+      "id": "event-2780a5ea",
+      "category": "clima",
+      "title": "Previsão do clima indica verão de 2027 com calor intenso e contraste de chuvas no Brasil",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50elhoWW0wMFAxczBiUll2NWk4dWhRcjlPcnNhOGRWajhSRS1CSmc3R1Y4dWE2UjJ0d1dybFlsTEV0V3E5TWJwTk1KSlliVWdIcnhIQk01aGZ4bmpPRHhSc3U5THZpMXRUVnRMS3RIaw",
+      "description": "Previsão do clima indica verão de 2027 com calor intenso e contraste de chuvas no Brasil &nbsp;&nbsp; Fato Paulista",
+      "imageUrl": null,
+      "source": "Fato Paulista",
+      "publishedAt": "2026-12-09T09:45:43.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
+    },
+    {
+      "id": "event-6d7de857",
+      "category": "mundo",
+      "title": "Veterano da Rockstar terminou GTA 6 e ficou encantado com o mundo aberto dinâmico, mas também citou dois problemas significativos",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLWxHVUlSNDllcmROU0lEVlRTa19CemxLWW5UM1RrQTRvVDRLMnFOWnFtck9hWTNoV09BcWFNVnJoNUF3aDYtRVQ4dmNBSFhRdERfdlVWX19Kc1RSaGx5VTJGUFhjQ0NOYUdsZVZFZlkxVDlQckNPLTA5OEQzMGlXZzNaanJnUGV0LTdkWG0xcTgwamF5YUV4N2w0Z2R6UDJhUm51d3QxY1V6M1NLcUV6cVh6YUl5Q2FCRmxfMW94VnhmT1BsVF9kMWItVVlNX2NJOHYxMGtXVHdsdTlnMFlV",
+      "description": "Veterano da Rockstar terminou GTA 6 e ficou encantado com o mundo aberto dinâmico, mas também citou dois problemas significativos &nbsp;&nbsp; IGN Brasil",
+      "imageUrl": null,
+      "source": "IGN Brasil",
+      "publishedAt": "2026-12-09T09:03:35.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
+    },
+    {
+      "id": "event-4c4dd337",
+      "category": "clima",
+      "title": "Como será o verão 2027? Veja onde vai chover mais e menos",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN2M0UkVKVlEyMDFHNEZNVjVXOGVmY2JYZnBELUxleTJwWkFGYmdybC1xQVA4RUlRVDVKQlJJYUdwdXVNWXhGMUhzbHFiVTBiX19UdHhDZm5Vc2hHWjdUZ2RCTVpNS200WWtxaGpMc3o3NnhBeElRVmtJSUhiYjVuak4tX2pmekVfZEoybG81UGViRVdTa01LUjZIcU9obXVYVDJvbDhuQdIBrAFBVV95cUxQbmF5Vkx1UGl4T2ltNUI3bzRuOE0wN2EzV3lqckJlaThMLWVEZ3NqSm5rR3hVWlNpRFl1Yy1UaVBBWFJtTFdSRDd2bTJBa0hBdGpIeHNrYWpMaE8zZ0FYbWJMZEt1MkJkeWloejRiSm9fdzByU29lVWhZOUQ4QzFPRWxEWWM0cnlOYy11RGFaVEp4VENlRnFnR2VCZEc2czlvaXpGZ0kxaWswRWND",
+      "description": "Como será o verão 2027? Veja onde vai chover mais e menos &nbsp;&nbsp; iG Último Segundo",
+      "imageUrl": null,
+      "source": "iG Último Segundo",
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
+    },
+    {
+      "id": "event-79997824",
+      "category": "santa-catarina",
+      "title": "Santa Catarina tem risco de temporais com granizo e chuva intensa nos próximos dias",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQnUxOUZJdTlINWRoRXRqMldHeUhCaDhmSEpkVVYxUkt4b0hCSm5XX0VpRi1NdTEwbHJuclB4VldtVl9mczFoOWtidXlMYmdHZFZEX21CQ0JtNTY3Wm9zNE80NlhobGVYWk1kWkVNbHR1U0lINnBTd1ZORG1BOG54SEFUY0JYOTBNYkQybnJXbTExUG9qaURSc3ZUSFZyRUdzSXJIdmhuLTF5SUp1M0c1Wg",
+      "description": "Santa Catarina tem risco de temporais com granizo e chuva intensa nos próximos dias &nbsp;&nbsp; Governo de Santa Catarina",
+      "imageUrl": null,
+      "source": "Governo de Santa Catarina",
+      "publishedAt": "2026-12-09T08:23:40.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
+    },
     {
       "id": "event-70338c83",
       "category": "brasil",
@@ -102,7 +246,19 @@
       "source": "Terra",
       "publishedAt": "2026-12-08T22:46:00.000Z",
       "firstSeenAt": "2026-12-09T00:20:33.492Z",
-      "lastSeenAt": "2026-12-09T00:20:33.492Z"
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
+    },
+    {
+      "id": "event-721454b9",
+      "category": "europa",
+      "title": "Titular na mira da Europa, três saídas definidas e clube vai receber bolada da Fifa: as últimas notícias do Vasco - Terra",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPWUs2MEo1OE14bDZJaWJNSkhSSENIdVJZWFJYSTdpVmxlTlhkVy1zTHZBZzVjNkFGazVDcWRXRWhrRWhGNXpudk1wME90VXcwRW1HRDhXY29TdFQ5b3lHQm43MHVPQW9oRHRJcWRaS3ZfT1RsTko2UkE4TDdqMWtrTXM4TzZBenlZSEZHb09aM0hMdEswSG9QN3JZWDZZWjBJa2gtaVhaempIQXYxR1NFbVc5UzFIQklUb2xNUnFDSUlpRmZKRUVfOVRvVGlMX25TSGYwRXh2cWFBNnQ4akZ0NzNxVmdacEFlSEp4ZGtTcG9odHp6YXZmQWlkb0dXbWlSVEQyYjRqOF9LNFpkWHhOenNmS0xPVU4tS0ZJX1VMN0hkTTA",
+      "description": "Titular na mira da Europa, três saídas definidas e clube vai receber bolada da Fifa: as últimas notícias do Vasco &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-12-08T22:36:00.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
     },
     {
       "id": "event-7bf3490e",
@@ -139,6 +295,18 @@
       "publishedAt": "2026-12-08T16:52:21.000Z",
       "firstSeenAt": "2026-12-09T00:20:33.492Z",
       "lastSeenAt": "2026-12-09T00:20:33.492Z"
+    },
+    {
+      "id": "event-e9170d32",
+      "category": "clima",
+      "title": "Tornados no MS: risco aumenta com El Niño na primavera",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkRDaG9lTkJSNmV4R2JPYlctLXprVHBGdUJINnpTeDY4OW1ZbGg5VUhkUE1pR0pXb0U1VkwxVks1RzJjZm9tLUtsbWQ2cVF3T0laelJSZnpacG4tQWdtdzZ4NlBmMF9YMFNTUy1sOElRYk1IQVlfSVFoNVBqUDc3ZlA1dmJZMnNnX29sQUJ2SnVNTlItZUJjbjEtYkJORFd4MXZZX04xVmhPSjk1UV90bdIBsAFBVV95cUxQelpOcFU3SGxmQVlybjRyQ0lMUUhHYjBZYXN1ODV2eFhDMW9iVGxJRGI4WTV6MDBuMUc5d1J6N0FFc0RwZVlDVmJDYUppTDJDWnBSbE92eUQ5M0hzaXd1SzFyb3hOeUVRaGxfMkoweHFjc2NfR0Y5QnVkTERFbG9sZ3JTR0M4WE9LV1NWSFNFM0VCNHBZVng5eUEwbHAzRFczZUNyYUFkNVZWelRZV2VNNA",
+      "description": "Tornados no MS: risco aumenta com El Niño na primavera &nbsp;&nbsp; Campo Grande News",
+      "imageUrl": null,
+      "source": "Campo Grande News",
+      "publishedAt": "2026-12-08T14:05:36.000Z",
+      "firstSeenAt": "2026-12-09T11:49:26.047Z",
+      "lastSeenAt": "2026-12-09T11:49:26.047Z"
     },
     {
       "id": "event-6710c52b",
@@ -223,112 +391,9 @@
       "publishedAt": "2026-12-08T12:11:00.000Z",
       "firstSeenAt": "2026-12-08T13:41:42.689Z",
       "lastSeenAt": "2026-12-08T13:41:42.689Z"
-    },
-    {
-      "id": "event-6f7df029",
-      "category": "santa-catarina",
-      "title": "Frente fria deve elevar o risco de temporais em Brusque; saiba quando",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzhpaURYVlBoU1JIVE9SWTlpMWtwXzJmSFNXaEJybTgwSmhzQzRXTEpBdkk3Slh0M3JPb3oyVUhpajMxS1R1VEV5T3hCdkZ2UGU4Q3B0ZkZ4dXhkRWoycXVBcTh5N0Zzb0RRMlZRQVdRNFFaT3RrYnZZaFpxRGFGOTZtZENCb09tcUM1VzdqVlR0dGY3Ti1vVzJJb28xdUlSX2Nn",
-      "description": "Frente fria deve elevar o risco de temporais em Brusque; saiba quando &nbsp;&nbsp; O Município",
-      "imageUrl": null,
-      "source": "O Município",
-      "publishedAt": "2026-12-08T11:41:24.000Z",
-      "firstSeenAt": "2026-12-08T13:41:42.689Z",
-      "lastSeenAt": "2026-12-08T13:41:42.689Z"
-    },
-    {
-      "id": "event-35ef9f13",
-      "category": "clima",
-      "title": "Dezembro terá chuva acima da média em áreas de SP, aponta Inmet",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CWXMtYkZqa1VQMElLbk9Gc3NOSXV3WXhSbExuam82SGRaNU9GUWU4RXB0enJYaDRsNGJlQ2g2MzRpdDFxUWtodzRuak9KRkNpQklTY2FYd0p0elRldVozTnJnZ2hvbXFLZDRpeW8wZ0VyNkVjSE1IN2FQTGViZ9IBgwFBVV95cUxOOUZaN2xjTWFDbnZ1dWNPMDNOUTNoc1loQnBxblJBY2FUOEZpeExaSFlSNWczTGhBbC1ia25mbDZ6NThNWGJCeGdwUDh2a0NqcDMtNVFhUU8tcXgyajY5cUo5ZnZYOE0teHl5QlMyaF9QdjR2S3hramVhZDIxanoxSkVXQQ",
-      "description": "Dezembro terá chuva acima da média em áreas de SP, aponta Inmet &nbsp;&nbsp; Diário de São Paulo",
-      "imageUrl": null,
-      "source": "Diário de São Paulo",
-      "publishedAt": "2026-12-08T11:33:31.000Z",
-      "firstSeenAt": "2026-12-08T13:41:42.689Z",
-      "lastSeenAt": "2026-12-09T00:20:33.492Z"
-    },
-    {
-      "id": "event-26926059",
-      "category": "santa-catarina",
-      "title": "Criciúma terá poucas aberturas de sol e chance de garoa nesta terça-feira",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTHQ3c29pVDNyY2ItVm9zNFdBX1Y2cHlsN3A2MnZ2Yk80SXB1b20wNWFiV3Y5VVliZkpnRERmakFKUFU5ZTEtZ2lza0N1bUVla3N4eHY3anNTZFEtckEwVWVCbXFnZWtQQzBGQks4UHNtdUoxZHNYaGc2Y3pCZDRHam90eVlPVENnbUVJNk9WWkE1SDVKU2dIajljNjVlYVpRaFFvWHg3YjFsM3lsR1VXNDNB",
-      "description": "Criciúma terá poucas aberturas de sol e chance de garoa nesta terça-feira &nbsp;&nbsp; 4oito",
-      "imageUrl": null,
-      "source": "4oito",
-      "publishedAt": "2026-12-08T11:25:00.000Z",
-      "firstSeenAt": "2026-12-08T13:41:42.689Z",
-      "lastSeenAt": "2026-12-08T13:41:42.689Z"
-    },
-    {
-      "id": "event-44262052",
-      "category": "mundo",
-      "title": "Confira os principais destaques do Jornal O Dia desta terça (08)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTUdkeUlVcXZXNmJCMlN2d0xTYmhSS005WHNqRzlZMFRranVHd1FTMDhuVEpJY2wxdFNDSV9SV2dURnJLd0V4bUIwdnFENXlKZHlub0xmS1dpeUdkY2lLcmNZejN0ZWJWVllTQlRqZVZiazVjbWpaOXhjamFlTnhOeEM4YWVMYTBEZW5zNE5wSmJHTHh1U05pdWdXazhpTnB1Y3ltdnJwTkpqOS1mT2FqN1k1VGFFdw",
-      "description": "Confira os principais destaques do Jornal O Dia desta terça (08) &nbsp;&nbsp; Portal O Dia",
-      "imageUrl": null,
-      "source": "Portal O Dia",
-      "publishedAt": "2026-12-08T11:19:19.000Z",
-      "firstSeenAt": "2026-12-08T13:41:42.689Z",
-      "lastSeenAt": "2026-12-08T13:41:42.689Z"
-    },
-    {
-      "id": "event-33d71f10",
-      "category": "mundo",
-      "title": "Trump ameaça retirar tropas da Europa e da Ásia se governo parar",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONnh4X3FlZktJd0RjNEg1UngyUDZTMGdjcWlBR01VOEhwdVhBdTNKRUN4aXBMSVdfQ2JaMWx1Z09EZnRUZXdfamJ6Wjk2dFQ4cW5pSUR0N0ZRVjdPZFFvNkx1dzlKVF8wX3VGaUpvaE4wOUxOS09LcVdCY2RuZ0RSVzNlMGVVaUZZdENiZXp5eXpUS3ZXUlZFdUtMYmNRcURkVW5FMWwxZUw1T0xQSTRueXRVRXE3cEFsMTV0THFfcmdBbWEwUDhYektNUjQ2TXl3ZXNQYWVn",
-      "description": "Trump ameaça retirar tropas da Europa e da Ásia se governo parar &nbsp;&nbsp; UOL Notícias",
-      "imageUrl": null,
-      "source": "UOL Notícias",
-      "publishedAt": "2026-12-08T09:36:32.000Z",
-      "firstSeenAt": "2026-12-08T13:41:42.689Z",
-      "lastSeenAt": "2026-12-08T13:41:42.689Z"
-    },
-    {
-      "id": "event-e9170d32",
-      "category": "clima",
-      "title": "Tornados no MS: risco aumenta com El Niño na primavera",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkRDaG9lTkJSNmV4R2JPYlctLXprVHBGdUJINnpTeDY4OW1ZbGg5VUhkUE1pR0pXb0U1VkwxVks1RzJjZm9tLUtsbWQ2cVF3T0laelJSZnpacG4tQWdtdzZ4NlBmMF9YMFNTUy1sOElRYk1IQVlfSVFoNVBqUDc3ZlA1dmJZMnNnX29sQUJ2SnVNTlItZUJjbjEtYkJORFd4MXZZX04xVmhPSjk1UV90bdIBsAFBVV95cUxQelpOcFU3SGxmQVlybjRyQ0lMUUhHYjBZYXN1ODV2eFhDMW9iVGxJRGI4WTV6MDBuMUc5d1J6N0FFc0RwZVlDVmJDYUppTDJDWnBSbE92eUQ5M0hzaXd1SzFyb3hOeUVRaGxfMkoweHFjc2NfR0Y5QnVkTERFbG9sZ3JTR0M4WE9LV1NWSFNFM0VCNHBZVng5eUEwbHAzRFczZUNyYUFkNVZWelRZV2VNNA",
-      "description": "Tornados no MS: risco aumenta com El Niño na primavera &nbsp;&nbsp; Campo Grande News",
-      "imageUrl": null,
-      "source": "Campo Grande News",
-      "publishedAt": "2026-12-08T03:42:37.000Z",
-      "firstSeenAt": "2026-12-08T13:41:42.689Z",
-      "lastSeenAt": "2026-12-09T00:20:33.492Z"
-    },
-    {
-      "id": "event-36b292c5",
-      "category": "brasil",
-      "title": "Casarões onde viveram Portinari e Barão de Mauá desabam no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/casaroes-onde-viveram-portinari-e-barao-de-maua-desabam-no-rio",
-      "description": "Dois casarões históricos desabaram no Rio de Janeiro. O mais recente ocorreu na madrugada deste domingo (6). O casarão onde morou o pintor Cândido Portinari desabou parcialmente na rua Cosme Velho, na zona sul da cidade. O primeiro desabamento foi da casa onde morou o Barão de Mauá, em Santa Teresa, região central da cidade, ocorrido na última sexta-feira (4). A Defesa Civil interditou o imóvel onde viveu Portinari após o desabamento parcial. O local já havia sido desapropriado o casarão e será incluído em um leilão pelo programa Reviver Patrimônio, da prefeitura do Rio. No Casarão do Barão, equipes da defesa civil municipal e da Secretaria Municipal de Conservação vistoriaram a estrutura e isolaram o entorno. A fachada e os fundos ficaram de pé. Entre 1943 e 1950, Portinari viveu no casarão que funcionava como ateliê do pintor e onde produziu mais de mil obras, entre elas, as telas da série Retirantes e o painel Tiradentes . O terreno conta com um ateliê-galpão projetado pelo arquiteto Oscar Niemeyer e recebeu visitas de Carlos Drummond de Andrade, Jorge Amado, Graciliano Ramos e Vi",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-08T00:23:00.000Z",
-      "firstSeenAt": "2026-12-08T02:35:42.658Z",
-      "lastSeenAt": "2026-12-08T02:35:42.658Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-08T02:35:42.658Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 17,
-      "newArticles": 16,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina",
-        "europa",
-        "africa",
-        "oceania"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-08T13:41:42.689Z",
       "ok": true,
@@ -365,14 +430,33 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-09T11:49:26.047Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 15,
+      "newArticles": 14,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina",
+        "europa",
+        "africa",
+        "oceania"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 3,
-  "lastSuccessfulAt": "2026-12-09T00:20:33.492Z",
+  "lastSuccessfulAt": "2026-12-09T11:49:26.047Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-09T00:20:33.492Z",
+      "checkedAt": "2026-12-09T11:49:26.047Z",
       "warnings": [
         {
           "id": "56641",
@@ -433,7 +517,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-09T00:20:33.492Z",
+      "checkedAt": "2026-12-09T11:49:26.047Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "12 November 2026",
