@@ -4,10 +4,166 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-10T16:49:55.672Z",
-  "oldestEventAt": "2026-12-09T17:51:00.000Z",
-  "windowStartAt": "2026-12-09T16:49:55.672Z",
+  "updatedAt": "2026-12-11T08:18:49.398Z",
+  "oldestEventAt": "2026-12-10T12:24:27.000Z",
+  "windowStartAt": "2026-12-10T08:18:49.398Z",
   "events": [
+    {
+      "id": "event-ea8ceb34",
+      "category": "mundo",
+      "title": "Mundo do Futsal reúne estrelas do esporte e competições em Foz",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSkZxRWFyaktYM3MyRWNvRTZDc1U5YTA3WEI4OTZaTzI1VHgxRnJQWVg3THo3dVg3LUtacUZkWWZTdmFpUWNVbWo4QXZSRWRNTm9ZZ1kxLWJfQ0RzYm1LelR6ZGl6YU5Kb2Fuc0g4QWo4U2VITk14RW5fZkZ6aVYtNEFoU2tKUG1hTkg3R0R3TGN0TDRmS2lEOGxPNA",
+      "description": "Mundo do Futsal reúne estrelas do esporte e competições em Foz &nbsp;&nbsp; GDia",
+      "imageUrl": null,
+      "source": "GDia",
+      "publishedAt": "2026-12-11T02:18:00.000Z",
+      "firstSeenAt": "2026-12-11T08:18:49.398Z",
+      "lastSeenAt": "2026-12-11T08:18:49.398Z"
+    },
+    {
+      "id": "event-2f205265",
+      "category": "brasil",
+      "title": "História centenária por ‘baixo’ de SP poderia diminuir impacto do clima",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWi1XNW5hTUtvSWJjSnpwQWxQWlYyN3Y4SmplZkhwRzRia1labG90RUdRSG9sd2oxLWpRZXc4QUU1QURIeUR4WmVVZWtIVnRDYnpXSUdzMkxZd1Bib2hmcXNQMXdCdTlfYU9yUGdkdEFCWFViWkNsRHhpTjBucWZwTWtjX3VhYzBpWVkxN1JGMXIzbk96NXQxY3dNUDFVWWJqUWxEUHEtZkdRMzBPTUFfRHEtaUpfWE93alRR",
+      "description": "História centenária por ‘baixo’ de SP poderia diminuir impacto do clima &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-11T00:55:09.000Z",
+      "firstSeenAt": "2026-12-11T08:18:49.398Z",
+      "lastSeenAt": "2026-12-11T08:18:49.398Z"
+    },
+    {
+      "id": "event-16ef3634",
+      "category": "brasil",
+      "title": "Agência climática dos EUA confirma El Niño intenso até março de 2027",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/agencia-climatica-dos-eua-confirma-el-nino-intenso-ate-marco-de-2027",
+      "description": "O fenômeno El Niño ainda será intenso até março de 2027, diminuindo sua força e chegando à neutralidade por volta de junho. Há possibilidade remota do fenômeno La Niña se iniciar a partir de setembro, segundo o informe. As informações são do Departamento Nacional de Oceanos e Atmosfera (NOAA, na sigla em inglês) dos Estados Unidos, que atualizou suas previsões nesta quinta-feira (10). Notícias relacionadas: Com ebola e El Niño, ONU eleva apelo por ajuda em 2027 para US$ 37 bi. Apesar de confirmarem a manutenção do período mais intenso do fenômeno, os cientistas do NOAA consideram baixa (25%) a probabilidade de que as temperaturas estejam mais de 2,5 graus Celsius acima das médias para a região nesta época do ano. A temporada atual de El Niño caminha para repetir as médias das temporadas de 2015-16, 1997-98 1991-92 e 1982-83, quando as anomalias superaram dois graus acima da média por três meses ou mais. O fenômeno é caracterizado pelo aquecimento das águas da região equatorial do Oceano Pacífico, o que afeta o clima em todo o planeta, mas causa principalmente secas no Sul, Sudeste e",
+      "imageUrl": "https://imagens.ebc.com.br/Qe4eM7NcwE7qlkd4nDHnKOIfaxo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/27/2026-07-22t212133z_1_lop011722072026rp1_rtrmadp_baseimage-960x540_latam-weather-el-nino.jpg?itok=_YmAyIP3",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-11T00:51:00.000Z",
+      "firstSeenAt": "2026-12-11T08:18:49.398Z",
+      "lastSeenAt": "2026-12-11T08:18:49.398Z"
+    },
+    {
+      "id": "event-1093386a",
+      "category": "clima",
+      "title": "El Niño se aproxima do pico e pode aumentar impactos no clima em 2027, diz atualização da NOAA",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT3lZcHNraUw1Q1VaNHcydUQxSk1kV2hJWGNCcndLZ21fY2JvY29HdmZSY0ZBNTVkMVUzakU5czZ5ajlkUXBFcWhiNHl5Sm9BU2hESFY2cklZUzRXV2FJMHhKMTBNdnJnMWlmYVZvaWtWZVN3dnFqUExfbXJhaGZpMnB4QlJ5d01xVGhMOTJQVmluQVpxb2RlZGh3Q1VYWGRXT24tb2RPbmZYNERwbGJ0ZndrV2ZrMF9sVmJJUkhOUG05UC05Z2c",
+      "description": "El Niño se aproxima do pico e pode aumentar impactos no clima em 2027, diz atualização da NOAA &nbsp;&nbsp; NSC Total",
+      "imageUrl": null,
+      "source": "NSC Total",
+      "publishedAt": "2026-12-11T00:45:59.000Z",
+      "firstSeenAt": "2026-12-11T08:18:49.398Z",
+      "lastSeenAt": "2026-12-11T08:18:49.398Z"
+    },
+    {
+      "id": "event-6fc08e22",
+      "category": "mundo",
+      "title": "'Somos todos alemães', diz governador de extrema direita em 1ª reunião em Berlim",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVNzWDhkNm9TNE5YcGhkR1pRSVEyYU5SakFvQnFiOGNHVkRVRUFCTTkxdk9jd0pDWEYtNk9kR3NUcDJmZ1pfdENvOXRGNWk0UVN0VU1ZdmJDc0dDcDRQaWVHODkyWEY5MnF1OGd1Y0JhUk9lSTR1OE1iOV82TUpCd2NxeUdoZDZmV3VBM0piZ1oxTFE1OVNJQXhNa29OU3BXeHpWSGRtYW9TYjlPbGoxNUZxVFhGQWlOaWtXV0FOcENJT2NpRGc",
+      "description": "'Somos todos alemães', diz governador de extrema direita em 1ª reunião em Berlim &nbsp;&nbsp; Folha de S.Paulo",
+      "imageUrl": null,
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-11T00:41:00.000Z",
+      "firstSeenAt": "2026-12-11T08:18:49.398Z",
+      "lastSeenAt": "2026-12-11T08:18:49.398Z"
+    },
+    {
+      "id": "event-82c33bed",
+      "category": "brasil",
+      "title": "Câmara começa a analisar PEC do ajuste fiscal",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
+      "description": "A Câmara dos Deputados começou há pouco a análise da proposta de Emenda à Constituição (PEC) 26/2026, que trata do ajuste fiscal. O texto, que foi aprovado pelo Senado no início da tarde desta quinta-feira (10), muda regras fiscais, orçamentárias e administrativas, quando a dívida pública aumenta em relação ao Produto Interno Bruto (PIB). Na Câmara, o texto foi apensado a outra proposta, a PEC 287/2016, que trata da reforma da Previdência. Notícias relacionadas: Senado aprova PEC do ajuste fiscal; texto segue para Câmara . “Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal. O presidente da Câmara, Hugo Motta (Republicanos-PB), argumentou que o apensamento foi feito para dar maior agilidade na votação do texto, uma vez que a proposta não teria que passar por comissões, a exemplo de comissões especiais que se destinam a analisar as PECs e a Comissão de Constituição e Justiça (CCJ), que trata da constitucionalidade das propostas analisadas pela Casa. Deputados da base aliada e da oposição questionaram a manobra com o argumento de que o apensamento não abriria a possibilidad",
+      "imageUrl": "https://imagens.ebc.com.br/xg63ffWZFN6A7kZ0IX8m6antcJI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/img20261210205144559med.jpg?itok=xDUbSOGg",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-11T00:39:00.000Z",
+      "firstSeenAt": "2026-12-11T08:18:49.398Z",
+      "lastSeenAt": "2026-12-11T08:18:49.398Z"
+    },
+    {
+      "id": "event-6fb9625a",
+      "category": "brasil",
+      "title": "Mega-Sena acumula para R$ 12 milhões; confira os números sorteados",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-12-milhoes-confira-os-numeros-sorteados",
+      "description": "Nenhum apostador acertou as seis dezenas do Concurso 3.097 da Mega-Sena, realizado nesta quinta-feira (10). O prêmio acumulou e está estimado em R$ 12 milhões para o próximo sorteio. Os números sorteados foram: 08 - 12 - 33 - 37 - 39 - 60 38 apostas acertaram cinco dezenas e irão receber R$ 23.349,62 cada 2.382 apostas acertaram quatro dezenas e irão receber R$ 532,13 cada Apostas Notícias relacionadas: Mega da Virada: Caixa anuncia que prêmio deve superar R$ 1 bilhão. O próximo concurso será realizado no domingo (13), às 11h. As apostas podem ser feitas até às 22h de sábado (12) em qualquer lotérica do país ou pela internet, no site ou aplicativo da Caixa. A aposta simples, com seis dezenas, custa R$ 6. >> Siga o canal da Agência Brasil no WhatsApp",
+      "imageUrl": "https://imagens.ebc.com.br/NI0hmU2ObG3i_RPjHekxclU6KSE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mega_sena-111220202168.jpg?itok=h3fJuH0H",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-11T00:34:00.000Z",
+      "firstSeenAt": "2026-12-11T08:18:49.398Z",
+      "lastSeenAt": "2026-12-11T08:18:49.398Z"
+    },
+    {
+      "id": "event-1228b902",
+      "category": "santa-catarina",
+      "title": "Chuvas deixam duas mortes no Paraná e causam danos em dez cidades do RS",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS0tMZF9Lc0NLVkVNa2hhSUM1SkFuVEFYb2tQQ0FTSGVScVYtSkFjbmNWOGEwRU0yZHd1cDhfZF91ZmhQeTVWTFNsUnJsdGpjSnpjVEdNa01VY25QMkY1NjczeXdYb1RvNXhwQzBocWVrV0JYY01yU1BwR1Q2TTItOWxtQ3B1b1BhcDV6RWZCb2pncGo3QXJDRGVGakdBOGR6ZXRTNmgxMTVUV2hKM3Fveg",
+      "description": "Chuvas deixam duas mortes no Paraná e causam danos em dez cidades do RS &nbsp;&nbsp; Canal Rural",
+      "imageUrl": null,
+      "source": "Canal Rural",
+      "publishedAt": "2026-12-11T00:34:00.000Z",
+      "firstSeenAt": "2026-12-11T08:18:49.398Z",
+      "lastSeenAt": "2026-12-11T08:18:49.398Z"
+    },
+    {
+      "id": "event-e8be61ed",
+      "category": "santa-catarina",
+      "title": "Paraná confirma duas mortes em acidentes relacionados às chuvas",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOalJHNzJlVEJ3Q2d3Y1dWYlBxMlZVY0V4THdqT0M5YTlOQzRjc2hJQ19IUEdhdEFNZnI1bHFYdklkMnAzbWRfRGlZSjE4NVJMaEM4RENSeW1mYl9lel8zOHJIQUlka0t5bllaNENqVmdFZ0x6YWhuWjZTOFlEN3o0eXhOaTFaekFDVVEtNDVDM0syX2pXSmkzT3dKdkxyeHQ0STFMTEFGT2xBX1XSAa8BQVVfeXFMTUNHdXpCcm5nNEF0ZVlxSlMzeWtNZ2RuZUg1aWxTMG1pREstdWthWE5aX3N3SEFaVW4xQmdWUHM0THNqWkxWSmZleUpFM01ONXRzOXZSNmF2YmcxZGlVMnVOeEtvOXBsbkExOEhET29vbWxsV1poTGFNdDhPWThuX25LeHk0U3FHaE9SNS03T0Zod01qR2lpaFhteUdwTWZXanZuVllENzNXVFh3UkdWUQ",
+      "description": "Paraná confirma duas mortes em acidentes relacionados às chuvas &nbsp;&nbsp; Folha PE",
+      "imageUrl": null,
+      "source": "Folha PE",
+      "publishedAt": "2026-12-11T00:20:00.000Z",
+      "firstSeenAt": "2026-12-11T08:18:49.398Z",
+      "lastSeenAt": "2026-12-11T08:18:49.398Z"
+    },
+    {
+      "id": "event-485060b4",
+      "category": "mundo",
+      "title": "Salvador recebe um dos maiores eventos de chocolate do mundo",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUVAzVDNIeldDUVplQ2dFTXBvdTlTRmRudENIVVlyYkZySFBDcnVUVWR3Vlc5ams1MGdNY0NZTDJhRFNDY1JDQU9SeWFwZXA5enZJODBaOERxYWVYX3BydmZsNDB3bmtXcjBMd1g5WFI1cEFrRVppWU92cWs4NE91TkZEdWpaWUZKdk0xUGhKY3pSNjZLdmNwaURYWjF4X1ZYOFVRa0E3ZjYxdFFNR25fWXBkQ3I1NmpvcFNybkFldTVaZ2k0bF8xMVpYanBqeVZa",
+      "description": "Salvador recebe um dos maiores eventos de chocolate do mundo &nbsp;&nbsp; Agência Brasil",
+      "imageUrl": null,
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-11T00:18:00.000Z",
+      "firstSeenAt": "2026-12-11T08:18:49.398Z",
+      "lastSeenAt": "2026-12-11T08:18:49.398Z"
+    },
+    {
+      "id": "event-2470c618",
+      "category": "santa-catarina",
+      "title": "Pomerode pode ter mais de 60 mm de chuva nesta sexta-feira",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNakZ6UmVYbW1uald2WnBTdE16cWFHYm95a3NiaXU5UEV3N1NoUVhpYXBycEd4OGlPTDVCZF9UZXIySi1uV0pPZ092dDN5VzUxYWtnOTVVVTJ6YUdWUUtFTTY2aXFMVnlzdkwwaVRTSWlCN0F1cjFfUEdfRTMtS1dQazFEMA",
+      "description": "Pomerode pode ter mais de 60 mm de chuva nesta sexta-feira &nbsp;&nbsp; Testo Notícias",
+      "imageUrl": null,
+      "source": "Testo Notícias",
+      "publishedAt": "2026-12-10T22:32:14.000Z",
+      "firstSeenAt": "2026-12-11T08:18:49.398Z",
+      "lastSeenAt": "2026-12-11T08:18:49.398Z"
+    },
+    {
+      "id": "event-951690b3",
+      "category": "clima",
+      "title": "El Niño terá pico em até dois meses e deve seguir forte até março",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWUySTQ3ZG5feHRHc2RnbUtJMHJYRTJEYVM2WU82bFB5VG12cmVQTGk2WDlZeksyanpkaWJOajhmRTB0RzhYcXdoQ2dKSEVDN0VvTWhoVVlyX3ZBU1NUREtLM1hOQ1E3cU82SDRxY2VLeE1JY3F0X2lzcFV1MEZYd25PMERqUlpQeEZDZ190TWpQTHljaTMyclQ0ajNNc1ptTDN0RjMtRFZkNlU0ZVJUS2xQONIBuAFBVV95cUxNUGVvdHJzSjJFTjd6ZmE4Z2tZR1JnNWRFNm9oUGdDdjRMX0dfMVFwQzFycEZXMnRVREhtVUREMFBRTHd4cVg5b0JnR1hXOTNWYjgyUUpOYnNVUFJnQ2hJUEVQZTJ5dHc1YXhXZnBmY3h1ODRQZE5oTFM1REVNNm93S0p2ekdGdUFadkJHb2w1Z3NuOHFEWDhpWHp2bkpCUEhOYkgxTHJMR3NIbEEyR2hxTDNpeFVfTVAw",
+      "description": "El Niño terá pico em até dois meses e deve seguir forte até março &nbsp;&nbsp; iG Último Segundo",
+      "imageUrl": null,
+      "source": "iG Último Segundo",
+      "publishedAt": "2026-12-10T22:00:00.000Z",
+      "firstSeenAt": "2026-12-11T08:18:49.398Z",
+      "lastSeenAt": "2026-12-11T08:18:49.398Z"
+    },
+    {
+      "id": "event-c21f1486",
+      "category": "clima",
+      "title": "El Niño deve seguir forte ou muito forte até março de 2027, segundo a Noaa",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXBmZG9CaXEwUzlnZ0JXcVBONjA1YnM5eTV0U2c0QVZuRkRydGVPS3REc0FpQXNpb25JTDdrT2RKMWJ0RnFJVEMzeDNhRlBrTFpxQkpSV2xfRFo2cV9mUGttdnNWT3lPVGpwVlpzZG9Ma2VMQmM0RFA4Sm9YQ2NKNTdUVy16bG55dzJRUFVWQ2g5SHZfM3Q4QXF1SGdwMFFlc1dMVjUxTFFKaDkwRHpPYmVfY1c1VHkySVM4LQ",
+      "description": "El Niño deve seguir forte ou muito forte até março de 2027, segundo a Noaa &nbsp;&nbsp; www.radio96fmns.com.br",
+      "imageUrl": null,
+      "source": "www.radio96fmns.com.br",
+      "publishedAt": "2026-12-10T19:36:43.000Z",
+      "firstSeenAt": "2026-12-11T08:18:49.398Z",
+      "lastSeenAt": "2026-12-11T08:18:49.398Z"
+    },
     {
       "id": "event-3b9bba60",
       "category": "mundo",
@@ -151,148 +307,9 @@
       "publishedAt": "2026-12-10T12:24:27.000Z",
       "firstSeenAt": "2026-12-10T16:49:55.672Z",
       "lastSeenAt": "2026-12-10T16:49:55.672Z"
-    },
-    {
-      "id": "event-fe51b38d",
-      "category": "brasil",
-      "title": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
-      "description": "Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de manter a taxa básica de juros (Selic) em 13,75% ao ano. Para representantes da indústria, da construção civil e do mercado imobiliário, a medida prolonga um cenário restritivo, encarece o crédito e compromete investimentos e geração de empregos. Notícias relacionadas: Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida. Já as centrais sindicais questionam a eficácia dos juros elevados no controle da inflação e apontam impactos negativos sobre as contas públicas e as condições de vida dos trabalhadores. Indústria critica decisão A Confederação Nacional da Indústria (CNI) classificou como equivocada a manutenção da Selic e afirmou que a decisão desconsidera a retração do Produto Interno Bruto (PIB) no terceiro trimestre, algo que não ocorria desde 2021. Para a entidade, a política monetária permanece excessivamente restritiva e penaliza empresas e famílias em um momento de desaceleração da atividade econômica. O presidente da CNI, Ricardo A",
-      "imageUrl": "https://imagens.ebc.com.br/AbfzFSG3vlCZz5MeKu3cWN1t4Ws=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moedadinheiro_jfcrz_abr_1701220045_1.jpg?itok=zk8i9xAS",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-10T00:28:00.000Z",
-      "firstSeenAt": "2026-12-10T02:11:07.398Z",
-      "lastSeenAt": "2026-12-10T02:11:07.398Z"
-    },
-    {
-      "id": "event-35bfc0fc",
-      "category": "brasil",
-      "title": "Aline Rocha leva medalha inédita para o país no Mundial do parabiatlo",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/aline-rocha-leva-medalha-inedita-para-o-pais-no-mundial-do-parabiatlo",
-      "description": "A paranaense Aline Rocha estreou em grande estilo na Copa do Mundo de parabiatlo, em Vuokatti (Finlândia), que abre a temporada 2026/27. Primeira campeã mundial de esqui cross-country do Brasil (2023), a atleta voltou a fazer história ao faturar o bronze, medalha inédita para o país na modalidade, que une corrida de esqui e tiro esportivo. Aline concluiu a prova de sprint de 7,5 quilômetros da categoria sentada em 29min13s1 e acertou oito de um total de 10 tiros. O topo o pódio ficou com a atual campeã, a alemã Anja Wicker (26min11s0/ 10 acertos) e o segundo lugar com a sul-coreana Yunji Kim (28min27s5/seis acertos). Notícias relacionadas: Brenda Freitas e Cristian Ribera levam Prêmio Brasil Paralímpico 2026. Palmeiras despacha Toluca e avança à semi da Copa Intercontinental. Definidas as regras para o sorteio dos grupos da Copa feminina de 2027. Ver esse post no Instagram Um post compartilhado por CBDN / BrasilNaNeve (@brasilnaneve) Outras duas brasileiras competiram hoje em Vuokatti: Elena Sena terminou na sexta posição e Jéssica Giacomelli na oitava. Já na disputa masculina do par",
-      "imageUrl": "https://imagens.ebc.com.br/DvumWyXbsRZrEf0EhpKtT4rW1tY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/09/aline_rocha_bronze-copa_do_mundo_de_parabiatlo_2026.jpg?itok=pACVdeid",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-10T00:15:00.000Z",
-      "firstSeenAt": "2026-12-10T02:11:07.398Z",
-      "lastSeenAt": "2026-12-10T02:11:07.398Z"
-    },
-    {
-      "id": "event-b9aadcb1",
-      "category": "brasil",
-      "title": "Inmet emite alerta vermelho para cinco estados por onda de calor",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-emite-alerta-vermelho-para-cinco-estados-por-onda-de-calor",
-      "description": "O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso vermelho de grande perigo para onda de calor até o dia 14 de dezembro. Nos próximos dias, as temperaturas máximas devem permanecer acima da média em áreas do Nordeste e do norte de Minas Gerais. Em algumas localidades, os valores poderão superar em mais de 5°C a média climatológica por pelo menos cinco dias consecutivos. Notícias relacionadas: Dezembro terá chuvas e calor acima da média em grande parte do país. Inmet publica aviso meteorológico de temporal para o Sul do país. O aviso atinge cinco estados: Minas Gerais, Bahia, Goiás, Piauí e Tocantins. Na Bahia, os municípios mais afetados estão concentrados no centro e no oeste do estado, incluindo importantes polos de produção agrícola, como Formosa do Rio Preto, Luís Eduardo Magalhães, São Desidério, Correntina e Cocos. A área de abrangência do aviso também se estende à região central do estado, alcançando municípios como Irecê, Bom Jesus da Lapa e Xique-Xique. Em Minas Gerais, o aviso contempla municípios do extremo noroeste do estado, entre eles Chapada Gaúcha, Itacaram",
-      "imageUrl": "https://imagens.ebc.com.br/_i15j7PANiECyWqg8VoFUDFqw_E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/26/_d6a4895_01.jpg?itok=Mq8WKdwF",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-09T23:59:00.000Z",
-      "firstSeenAt": "2026-12-10T02:11:07.398Z",
-      "lastSeenAt": "2026-12-10T02:11:07.398Z"
-    },
-    {
-      "id": "event-ae50bd28",
-      "category": "brasil",
-      "title": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
-      "description": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e agora será promulgada pelo Congresso Nacional. Relatada pelo senador Eduardo Braga (MDB-AM), o texto foi construído em entendimento com o Ministério da Fazenda e já havia sido aprovado , mais cedo, pela Comissão de Assuntos Econômicos (CAE). O percentual é inferior aos 11,3% calculados pelo Tribunal de Contas da União (TCU) no fim de outubro. Notícias relacionadas: Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom. Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida. Emprego na indústria cai 0,5% e atinge menor nível em dois anos. A CBS substituirá o PIS e a Cofins, além de parte do Imposto sobre Produtos Industrializados (IPI). A cobrança efetiva poderá variar conforme o produto ou serviço, em razão das reduções e dos regimes diferenciados previstos na reforma tributária. \"10,5% é a alíquota máxima. A alíquo",
-      "imageUrl": "https://imagens.ebc.com.br/AXM9w1Crwik52TdQIRIVAF-THNA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb0207.jpg?itok=A9Xjnt4d",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-09T23:48:00.000Z",
-      "firstSeenAt": "2026-12-10T02:11:07.398Z",
-      "lastSeenAt": "2026-12-10T02:11:07.398Z"
-    },
-    {
-      "id": "event-cabd35f6",
-      "category": "mundo",
-      "title": "Principais notícias do mundo na noite de hoje (9)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPclh0MWlqSmppVG83X1BjRmNZa3oyUHY4UXREWC1BcTV2RDY0Y2tNVVNiYlM0ZnBOYmtvNmtESnJpMDNsam1TbXdDNWU0TGxKUFlQT0FydFE0ODVaS2R5aEh0eE9TMTBRXzUwb01Vc015M09sUEg3aGcxU3E3VmduZjRSc1IyTmZobWJVRE5TUUNxNU9wS1NwTzRSNm9FVUh6OXZKbjAyQkxhZGc",
-      "description": "Principais notícias do mundo na noite de hoje (9) &nbsp;&nbsp; Tribuna do Sertão",
-      "imageUrl": null,
-      "source": "Tribuna do Sertão",
-      "publishedAt": "2026-12-09T23:31:00.000Z",
-      "firstSeenAt": "2026-12-10T02:11:07.398Z",
-      "lastSeenAt": "2026-12-10T02:11:07.398Z"
-    },
-    {
-      "id": "event-3bbd10b",
-      "category": "mundo",
-      "title": "Fifa confirma datas da segunda fase de venda de ingressos para a Copa do Mundo Feminina",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc2xXT3RYdmRGRTdNaG5JRGNmb3Y0YjN3YnBWZUpLM2xhTG1qS2lXT1RuM3dWbWczazlpc2tQQndYZGVIclhMRFM3ZGtpSEVpRW5USVd6eUYzX0lhREppcjVaWm5jY3laSTNndm1yWmMyRHBUT183empKZXlzY0Vpdmg1cGdZNXctMGxHX1J4bzU5WVNZb2hySU1DRjR2T0JqaWQxRHlHU09BWWdYWnVNQ2FYUHhfQzJmRnd6UnJKSDZsWDZYUTJ1dU5IdEFpMTBMb1dkLU9acw",
-      "description": "Fifa confirma datas da segunda fase de venda de ingressos para a Copa do Mundo Feminina &nbsp;&nbsp; LANCE!",
-      "imageUrl": null,
-      "source": "LANCE!",
-      "publishedAt": "2026-12-09T21:56:44.000Z",
-      "firstSeenAt": "2026-12-10T02:11:07.398Z",
-      "lastSeenAt": "2026-12-10T02:11:07.398Z"
-    },
-    {
-      "id": "event-bd4ed4b",
-      "category": "mundo",
-      "title": "Brasil cai para 3º no ranking de maiores juros reais do mundo após Copom manter Selic; veja lista",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZW95NWZTUGFKam10LW9qc3Q0NnkwQTRtZGpCM2E5V0JKekhvaTRSTFA2bU13bVpoblByeGFCZ3ZPSVRLa21xX3hpZ2pkdlNTTEQwNHB0UVpDNlBqbmo0cjdhSnRqeTNTbWRGOHNPWm1rczBqRm8zTFg0eFdjc3ZYcm01UWx0WWFFMGxZTy1GNTB0QVVkaHlr0gGXAUFVX3lxTFBlb3k1ZlNQYUpqbXQtb2pzdDQ2eTBBNG1kakIzYTlXQkp6SG9pNFJMUDZtTXdtWmhuUHJ4YUJndk9JVEtrbXFfeGlnamR2U1NMRDA0cHRRWkM2UGpuajRyN2FKdGp5M1NtZEY4c09abWtzMGpGbzNMWDR4V2NzdlhybTVRbHRZYUUwbFlPLUY1MHRBVWRoeWs",
-      "description": "Brasil cai para 3º no ranking de maiores juros reais do mundo após Copom manter Selic; veja lista &nbsp;&nbsp; G1",
-      "imageUrl": null,
-      "source": "G1",
-      "publishedAt": "2026-12-09T21:54:57.000Z",
-      "firstSeenAt": "2026-12-10T02:11:07.398Z",
-      "lastSeenAt": "2026-12-10T02:11:07.398Z"
-    },
-    {
-      "id": "event-e3510821",
-      "category": "santa-catarina",
-      "title": "Temporais em Santa Catarina: veja regiões com risco de alagamentos e ventos fortes",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0FuZzNMaFR0NUR2NFFuc040dUxzSWJKYm5XNU1HMlR5YzRyQXJpdUk3MXk5VDhlMGhVNWpvMjNVM2U3dURhWUtZY21IZ25JTFpnVlMzUWktN3RveFlQR1BXdmQ0YW1uNllxYzhoWUJyaWdHdGlVcGJ3R0xFSVRuTmRvQ29IUDhSS3ZqRk1hTUlFVG9jZHY1QTU1ODdSLW1IMFhFR0ZxN1EzbGpE",
-      "description": "Temporais em Santa Catarina: veja regiões com risco de alagamentos e ventos fortes &nbsp;&nbsp; sctododia",
-      "imageUrl": null,
-      "source": "sctododia",
-      "publishedAt": "2026-12-09T19:31:14.000Z",
-      "firstSeenAt": "2026-12-10T02:11:07.398Z",
-      "lastSeenAt": "2026-12-10T02:11:07.398Z"
-    },
-    {
-      "id": "event-196e917a",
-      "category": "santa-catarina",
-      "title": "Defesa Civil emite alerta de alto risco para chuva intensa e temporais em três regiões de SC; veja quais",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeVVhTFZWS3BLQl9lQlVsQ2JWcE1pLXZNWTlaMzAwMGp1eDNHTzR5MTQ4aUNXNnNObzlrRmNMbnJhVHBZcE9KUVNHdFJlSEd2d1NKTXI0VE5nVWFfMElRWHNRSURQRkl6SC0tZ0hROWZDTGFMRnZLNE5USV92ZmIzYjhSelhzME1PLUl5SURpd1RqQ3YxemgyRUs0bkNTU25qd0FZMTJPenEtZmJvQ2pMcVRfQ0xYS0UzSUtsZVA4TFdmRUtXelBaLS0tSUlBNWc5SU1Z",
-      "description": "Defesa Civil emite alerta de alto risco para chuva intensa e temporais em três regiões de SC; veja quais &nbsp;&nbsp; NSC Total",
-      "imageUrl": null,
-      "source": "NSC Total",
-      "publishedAt": "2026-12-09T18:01:43.000Z",
-      "firstSeenAt": "2026-12-10T02:11:07.398Z",
-      "lastSeenAt": "2026-12-10T02:11:07.398Z"
-    },
-    {
-      "id": "event-8c303f9e",
-      "category": "santa-catarina",
-      "title": "Defesa Civil alerta para temporais, chuva intensa e ventos fortes em Santa Catarina",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRFBkOVgzRS14VGloaWFaR2VEdWhPZWNWSjBjY1ZWVDZydm90ZzlucjFiVkpOYkh6di1keFpJVzJDWktKTTVUSGZKU2JFb3A4QkJqby1BOVpHQmR5cmgxR09NRWs3Q1dPSnB2cTZKeDluQXA1ZnpaSnl2elkzOFdYcnpLWG5YNjJKMmgtUVlkM2ZRazNoYndqX2Z2THk5ZlJCUFIyLXV6NmFYTVVzd0xtOVF2N004bzNpVldWZVItSTBpbDZjUzV2ODdKQnppbEpBUzJJQQ",
-      "description": "Defesa Civil alerta para temporais, chuva intensa e ventos fortes em Santa Catarina &nbsp;&nbsp; Tudo Sobre Xanxerê",
-      "imageUrl": null,
-      "source": "Tudo Sobre Xanxerê",
-      "publishedAt": "2026-12-09T17:51:00.000Z",
-      "firstSeenAt": "2026-12-10T02:11:07.398Z",
-      "lastSeenAt": "2026-12-10T02:11:07.398Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-10T02:11:07.398Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 12,
-      "newArticles": 10,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina",
-        "europa",
-        "africa",
-        "oceania"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-10T16:49:55.672Z",
       "ok": true,
@@ -309,14 +326,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-11T08:18:49.398Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 13,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "europa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 2,
-  "lastSuccessfulAt": "2026-12-10T16:49:55.672Z",
+  "lastSuccessfulAt": "2026-12-11T08:18:49.398Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-10T16:49:55.672Z",
+      "checkedAt": "2026-12-11T08:18:49.398Z",
       "warnings": [
         {
           "id": "56663",
@@ -330,7 +363,7 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56658",
+          "id": "56671",
           "title": "Tempestade",
           "severity": "Perigo",
           "phase": "previsto",
@@ -338,28 +371,27 @@
             "DO",
             "DO"
           ],
-          "startsAt": "2026-12-11T00:00:00.000Z",
-          "endsAt": "2026-12-11T00:00:00.000Z",
+          "startsAt": "2026-12-13T00:00:00.000Z",
+          "endsAt": "2026-12-13T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56657",
+          "id": "56669",
           "title": "Tempestade",
-          "severity": "Perigo Potencial",
+          "severity": "Perigo",
           "phase": "previsto",
           "regions": [
             "DO",
-            "DO",
-            "DE"
+            "DO"
           ],
-          "startsAt": "2026-12-11T00:00:00.000Z",
-          "endsAt": "2026-12-11T00:00:00.000Z",
+          "startsAt": "2026-12-12T00:00:00.000Z",
+          "endsAt": "2026-12-12T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56659",
+          "id": "56668",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
@@ -372,12 +404,42 @@
           "endsAt": "2026-12-12T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56670",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-13T00:00:00.000Z",
+          "endsAt": "2026-12-13T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56672",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-14T00:00:00.000Z",
+          "endsAt": "2026-12-14T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-10T16:49:55.672Z",
+      "checkedAt": "2026-12-11T08:18:49.398Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
