@@ -4,10 +4,166 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-11T08:18:49.398Z",
-  "oldestEventAt": "2026-12-10T12:24:27.000Z",
-  "windowStartAt": "2026-12-10T08:18:49.398Z",
+  "updatedAt": "2026-12-12T01:44:48.252Z",
+  "oldestEventAt": "2026-12-11T02:18:00.000Z",
+  "windowStartAt": "2026-12-11T01:44:48.252Z",
   "events": [
+    {
+      "id": "event-749b1364",
+      "category": "brasil",
+      "title": "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/brasileiro-vence-premio-oceanos-2026-na-categoria-poesia",
+      "description": "O brasileiro Edimilson de Almeida Pereira foi o vencedor da edição 2026 do Prêmio Oceanos na categoria poesia, com o livro Porte Étoile . Na categoria prosa, a vencedora é a escritora portuguesa Judite Canha Fernandes, com a publicação O Mel sem Abelhas . Notícias relacionadas: Sala de Concerto recebe o Sexteto FESO Pro Arte nesta sexta-feira. Encontro da RNCP faz balanço dos avanços da comunicação pública. “A América sou eu”: mostra de Gordon Parks destaca luta antirracista. O anúncio da premiação, dedicada às literaturas em língua portuguesa, foi feito na noite desta sexta-feira (11). Cada escritor receberá R$ 150 mil. Os dois livros vencedores foram selecionados entre 3.086 obras, sendo 1.808 de prosa e 1.278 de poesia. As obras passaram por diferentes etapas de leitura e avaliação dos jurados. A edição 2026 do prêmio é realizada pela organização Oceanos Cultura, com patrocínio do Itaú, por meio da Lei de Incentivo Fiscal, Rouanet, e do Ministério da Cultura de Portugal, por meio da Direção Geral do Livro, dos Arquivos e das Bibliotecas (DGLAB). O prêmio foi criado no Brasil em 20",
+      "imageUrl": "https://imagens.ebc.com.br/bKEur5IwUhdcQDfbYzrSdY3KSx0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/saveclip.app_572353622_18028071191742527_251367432145471867_n.jpg?itok=_HFzvWR_",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-12T00:01:00.000Z",
+      "firstSeenAt": "2026-12-12T01:44:48.252Z",
+      "lastSeenAt": "2026-12-12T01:44:48.252Z"
+    },
+    {
+      "id": "event-50c010dd",
+      "category": "brasil",
+      "title": "Copa Feminina: Arthur Elias alerta para caminho até eventual final",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/copa-feminina-arthur-elias-alerta-para-caminho-ate-eventual-final",
+      "description": "A caminhada do Brasil em busca do inédito título da Copa do Mundo Feminina do ano que vem, revelada nesta sexta-feira (11), começa pelo Grupo A, onde também estão Nova Zelândia, Coreia do Norte e o vencedor do confronto entre Áustria e El Salvador. Os possíveis cruzamentos a partir das oitavas de final, porém, acendem o sinal de alerta do lado anfitrião. A estreia será contra as neozelandesas, no duelo que abre a competição no dia 24 de junho, às 16h (horário de Brasília), no Maracanã, na capital fluminense . Cinco dias depois, o jogo será com as norte-coreanas, na Neo Química Arena (que, durante o Mundial, terá o nome Arena Itaquera), em São Paulo, às 20h. Notícias relacionadas: Conheça os adversários do Brasil na 1ª fase da Copa do Mundo Feminina. Fifa reabre venda de ingressos para Copa Feminina na segunda-feira. Fifa apresenta a mascote da Copa do Mundo Feminina de 2027 no Brasil. A participação na primeira fase chega ao fim no dia 4 de julho, às 19h, no Mané Garrincha, em Brasília, diante de austríacas ou salvadorenhas. O jogo que define o último integrante do Grupo A será reali",
+      "imageUrl": "https://imagens.ebc.com.br/xfg1NvFdx7cYAOd7sH7MHpwJ5yE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/09/arthur_elias_convocacao_9_10.jpg?itok=96eFHP5j",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-11T23:29:00.000Z",
+      "firstSeenAt": "2026-12-12T01:44:48.252Z",
+      "lastSeenAt": "2026-12-12T01:44:48.252Z"
+    },
+    {
+      "id": "event-62e64743",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na noite de hoje (11)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVTh4SzBVSHZCclVFbEJoUzV4QmxrSFBrZmdWSXJmWkNIWGllSVd4SFhXZXU0RzNmakZQNWRsZDdoNzQ0NlA0YkhodUtnclFhc0ZxMS1YdExiSmhnQm5oZ1k5NVpWeXdSczZsMDRvSncyRjRDVWlDbHgzYjdNa3VRMUhjRnRwdm0tY0Z3YW4zRzlISFc5N05iYUdpWlgwN3MxV3FwUEFPVENzT2RJ",
+      "description": "Principais notícias do mundo na noite de hoje (11) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-11T23:28:41.000Z",
+      "firstSeenAt": "2026-12-12T01:44:48.252Z",
+      "lastSeenAt": "2026-12-12T01:44:48.252Z"
+    },
+    {
+      "id": "event-52f0d7f",
+      "category": "brasil",
+      "title": "Livros vencedores do Prêmio Sesc de Literatura 2026 são lançados no RJ",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/livros-vencedores-do-premio-sesc-de-literatura-2026-sao-lancados-no-rj",
+      "description": "As três obras vencedoras do Prêmio Sesc de Literatura 2026 - nas categorias Romance, Conto e Poesia - foram lançadas nesta sexta-feira (11), em evento no Sesc Copacabana (RJ). O lançamento teve o escritor Itamar Vieira Junior como mestre de cerimônia. Ele também integrou o júri que avaliou as obras concorrentes neste ano. Notícias relacionadas: Encontro no Rio debate futuro da literatura indígena no Brasil. Sesc tem inscrições abertas para Prêmio de Literatura 2026. Os livros vencedores desta edição foram O romance A vontade das coisas mortas , de Mariana do Nascimento Ramos; A coletânea de contos A replicação do sangue , de Anacã Agra; e O livro de poesia Geografia do Desconforto , de Guilherme de Miranda Ramos. Publicadas pela Editora Senac Rio, as obras têm um projeto gráfico que aproxima literatura e artes visuais. As capas são assinadas por três artistas visuais brasileiras: Mika, responsável pela arte do livro de poesia; Gugie Cavalcanti, pelo romance; e Moara Tupinambá, pelo livro de contos. As criações foram desenvolvidas com o objetivo de estabelecer uma conexão entre o leit",
+      "imageUrl": "https://imagens.ebc.com.br/f4gO5FOsSxr8susNnYJQ7BHc3Ls=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/973925-01092015-_dsc4678.jpg?itok=ZZWztHZG",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-11T23:25:00.000Z",
+      "firstSeenAt": "2026-12-12T01:44:48.252Z",
+      "lastSeenAt": "2026-12-12T01:44:48.252Z"
+    },
+    {
+      "id": "event-b98b563d",
+      "category": "brasil",
+      "title": "Congresso promulga emenda constitucional do ajuste fiscal",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
+      "description": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, de 2026, que traz uma série de medidas de ajuste fiscal da economia. A sessão foi presidida pelo presidente do Congresso e do Senado, Davi Alcolumbre (União-AP), acompanhado do presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), e pelos ministros da Previdência, Wolney Queiroz; da Casa Civil, Miriam Belchior; e do Planejamento, Bruno Moretti. O relator da PEC na Câmara, deputado Mauro Benevides Filho (União-CE), destacou a importância das medidas para a contenção da dívida pública e ressaltou que impacto fiscal com a emenda é estimado em R$ 1 trilhão em dez anos. Notícias relacionadas: Limite de repasse para estados e municípios fica fora do ajuste fiscal. Ajuste Fiscal: Câmara conclui votação de projeto que taxa big techs. A emenda muda regras fiscais, orçamentárias e administrativas, a fim de controlar o crescimento da dívida pública, como redução de despesas administrativas, de emendas parlamentares, benefícios tributários e recursos dos fundos partidário e eleitoral. Com a emenda, o f",
+      "imageUrl": "https://imagens.ebc.com.br/tBxEwv_P3eaZT_o_gMGOcr0nrpg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/emenda_constitucional.jpg?itok=cZdtG_V8",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-11T23:08:00.000Z",
+      "firstSeenAt": "2026-12-12T01:44:48.252Z",
+      "lastSeenAt": "2026-12-12T01:44:48.252Z"
+    },
+    {
+      "id": "event-645a35ed",
+      "category": "santa-catarina",
+      "title": "Fim de semana terá chuva e temperaturas mais amenas em SC; veja a previsão da Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR0Yzd2daWGhsTTdlWHF2YmNZM1ZtcFJxWXA2OW5tNHFZNnM5NXdjMGpiMUI5TVZCM0d3MTJGV2dWSWdibzd4Z3ZQdkZXSnF6NzE2WURkeXViWDd3dURLbFpRWE5JUV9CY19JaHhPdjRrTW05eURBZm8wWUFfNUdTMTB6S1F0X21aOWd6S0V4SzVycVM4ZE16dGtIMXBObzVVckV0RXo5YUpIYkdfZWFqbWluc21kZEpSTGNOS3B1cm1HMU50SDQzSQ",
+      "description": "Fim de semana terá chuva e temperaturas mais amenas em SC; veja a previsão da Defesa Civil &nbsp;&nbsp; AJ Notícias",
+      "imageUrl": null,
+      "source": "AJ Notícias",
+      "publishedAt": "2026-12-11T21:15:49.000Z",
+      "firstSeenAt": "2026-12-12T01:44:48.252Z",
+      "lastSeenAt": "2026-12-12T01:44:48.252Z"
+    },
+    {
+      "id": "event-9f1e982e",
+      "category": "mundo",
+      "title": "União Europeia aprova 22º pacote de sanções contra a Rússia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN3AxNEY3bGswYl9QWEtFb0plM3JtU2J3aTloRGplUlZKaGJna0k3QjZabFh4eVhlNkR5UXl6QWlMdzItVkRpNEM2SXdTaXNfMk5ScnA1d2FVUlV2RThma3d2TkJOXzd3ODZJWGZmd2hHZzJUbWdvZ2JaV3Q3NEl5WUc0cTAtTXlBQzFCSTl5NGRVSVFWN0M2SlFOdG5aY3lV",
+      "description": "União Europeia aprova 22º pacote de sanções contra a Rússia &nbsp;&nbsp; SBT News",
+      "imageUrl": null,
+      "source": "SBT News",
+      "publishedAt": "2026-12-11T20:36:49.000Z",
+      "firstSeenAt": "2026-12-12T01:44:48.252Z",
+      "lastSeenAt": "2026-12-12T01:44:48.252Z"
+    },
+    {
+      "id": "event-8303bb27",
+      "category": "clima",
+      "title": "NOAA confirma El Niño intenso até março de 2027 e fim previsto para junho",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lOGRGbnZFajk4NW9kYUlBc09Iek8wbVRpMG1qbl9MU1hrSEZtVS0wX1JvMHF2TVY1UVg0RFVSS2lzN3ZjaDBfaS0wRnBtMGYzQWNrQzUtdDVVVGpPbjhDakVtWVRuaTFQNXBoeTh6US3SAXZBVV95cUxNb2RXOEpJeDI5UDN6Y3lTRlFnZklYd2JPaWdZZHNwSGtLRGszdDdZVkloVl9MaFVBOGYwMFJpeDBRNmtadjA4OGxWS1d4OWdOeFNsOTZwamFNUzdONGJ5VWZDU0d5TVF3MlZlNG5KZ2JKUVlfZ0x3",
+      "description": "NOAA confirma El Niño intenso até março de 2027 e fim previsto para junho &nbsp;&nbsp; Diário de São Paulo",
+      "imageUrl": null,
+      "source": "Diário de São Paulo",
+      "publishedAt": "2026-12-11T20:20:34.000Z",
+      "firstSeenAt": "2026-12-12T01:44:48.252Z",
+      "lastSeenAt": "2026-12-12T01:44:48.252Z"
+    },
+    {
+      "id": "event-440081ae",
+      "category": "clima",
+      "title": "El Niño e chuvas de verão: quem deve pagar pelos danos causados em imóveis alugados ou condomínios?",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTJveWZyN3dsQi1BTGFTRDhPWHlzc3h0TTFnOFVRUmlJTExWNk1vcHZSRFVnR1JMMnV1eDM3U0NTRmp3SEtxZjJlQ2R2enJvLURTUlBiQ2tvemprZW1vT0wtdFF5eDdxck00U3NwVS1CV3hPQVAtcmVleTF3U1ljUWRxRTZGRGgwWWJsMjN4bVVXXzFYWHRSb0JkTVRxVHBFV0ZxMmJrcW83M05fZ3lPN0dXM2dtT0FPSWgxVGNZOTBGTWxDWlJ4OHB3",
+      "description": "El Niño e chuvas de verão: quem deve pagar pelos danos causados em imóveis alugados ou condomínios? &nbsp;&nbsp; Monitor Mercantil",
+      "imageUrl": null,
+      "source": "Monitor Mercantil",
+      "publishedAt": "2026-12-11T19:45:00.000Z",
+      "firstSeenAt": "2026-12-12T01:44:48.252Z",
+      "lastSeenAt": "2026-12-12T01:44:48.252Z"
+    },
+    {
+      "id": "event-8ddc3418",
+      "category": "mundo",
+      "title": "Serpro leva experiência de G20, BRICS e COP30 para a Copa do Mundo Feminina de 2027",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTnNESWIxdTVDWjlrQ2N5eDltTnRvNVdVQ1FqNkNveVJnQngyTXhiNTFWTHJxMm56UWtndm42NWYwLURKbm5MM1FGV0FjNXkxd0R2TWUzWkpHWFNGSVU0LXJicXRsQ29BaURwVmkwbWs3ZEx3TGZJa1kzV2dwazdVbG9SYw",
+      "description": "Serpro leva experiência de G20, BRICS e COP30 para a Copa do Mundo Feminina de 2027 &nbsp;&nbsp; Serpro",
+      "imageUrl": null,
+      "source": "Serpro",
+      "publishedAt": "2026-12-11T19:44:17.000Z",
+      "firstSeenAt": "2026-12-12T01:44:48.252Z",
+      "lastSeenAt": "2026-12-12T01:44:48.252Z"
+    },
+    {
+      "id": "event-7c836c60",
+      "category": "santa-catarina",
+      "title": "Temporais devem atingir todas as regiões catarinenses",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0p6TGNGS2tzaVNWdURYd2tUUEpmS3ZDbzcwTy0wenVTX0wzeFgzYnZMc0JqSjhOOVVrZjdVSTQ0NVpyZWVkV0NEQzhpR3pMaHZzeWNyR1c5bG9zREJmSnhIeG9rLXVLamZDNUJCWGJlbm5SeTJUSWVaRWs4RFBxbHZhMTRkNWZqb0RZWkpjNnU4eVF1eGxKY1l1bw",
+      "description": "Temporais devem atingir todas as regiões catarinenses &nbsp;&nbsp; Imagem da Ilha",
+      "imageUrl": null,
+      "source": "Imagem da Ilha",
+      "publishedAt": "2026-12-11T19:19:00.000Z",
+      "firstSeenAt": "2026-12-12T01:44:48.252Z",
+      "lastSeenAt": "2026-12-12T01:44:48.252Z"
+    },
+    {
+      "id": "event-a2030fb8",
+      "category": "santa-catarina",
+      "title": "Chuva acumulada pode superar 100 mm em SC até a próxima semana",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV3F0SkVuOURiWEdidlVoUUJKZGFwVDNMTDBsTlJpai1janU1LXN0MXYzak1fRXVGMGFnVm1kdS15dUtTZEs2Q3lqYUtJYnloMHczMjZiVlo1TzIxWDBxSWo2WVl4SHZHYUYtd0dqV0VVenRNNm1MVzlVaUxuMXFSclNEdndoRjVPSFU3VGdnaTQ",
+      "description": "Chuva acumulada pode superar 100 mm em SC até a próxima semana &nbsp;&nbsp; TVBV ONLINE",
+      "imageUrl": null,
+      "source": "TVBV ONLINE",
+      "publishedAt": "2026-12-11T18:49:28.000Z",
+      "firstSeenAt": "2026-12-12T01:44:48.252Z",
+      "lastSeenAt": "2026-12-12T01:44:48.252Z"
+    },
+    {
+      "id": "event-d60f7360",
+      "category": "clima",
+      "title": "El Niño mantém influência no Oceano Pacífico e deve continuar com intensidade \"muito forte\" até março de 2027, diz agência climática dos EUA",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSmFDWU95WVJGbHFpendGay1lQ0d2dWNmVko5V2hNN0JLdnBMOUs5RkpJQlE4c2hMdmVmTXNDTTFSeXRKbUN1SDVLdXhYbjEzc3J1RXFfcUd6eVVramVFT3ZMNDBWSHZndzhRdmxyZWhZdG1pb1FkWHpGcmtWc2VmY2VRLTA1Qmc4blY4ZExKZzNudTN6a05iLTNWa2FUU2lfbnN0dnRfaXYtQ2RVZ2ROUXNDU2Mwdi1ZbVJkTk55LXlxWWtxN1JrcUU1R2RRci00NWh0ZkcwQ3U1Yk43TGFpS2VFSUY2VnJPYUpvRTJCOGNiVUJ4YjZrLWR4ZWZ3N1BkQlVnZ1FB",
+      "description": "El Niño mantém influência no Oceano Pacífico e deve continuar com intensidade \"muito forte\" até março de 2027, diz agência climática dos EUA &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-11T16:10:25.000Z",
+      "firstSeenAt": "2026-12-12T01:44:48.252Z",
+      "lastSeenAt": "2026-12-12T01:44:48.252Z"
+    },
     {
       "id": "event-ea8ceb34",
       "category": "mundo",
@@ -19,314 +175,9 @@
       "publishedAt": "2026-12-11T02:18:00.000Z",
       "firstSeenAt": "2026-12-11T08:18:49.398Z",
       "lastSeenAt": "2026-12-11T08:18:49.398Z"
-    },
-    {
-      "id": "event-2f205265",
-      "category": "brasil",
-      "title": "História centenária por ‘baixo’ de SP poderia diminuir impacto do clima",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWi1XNW5hTUtvSWJjSnpwQWxQWlYyN3Y4SmplZkhwRzRia1labG90RUdRSG9sd2oxLWpRZXc4QUU1QURIeUR4WmVVZWtIVnRDYnpXSUdzMkxZd1Bib2hmcXNQMXdCdTlfYU9yUGdkdEFCWFViWkNsRHhpTjBucWZwTWtjX3VhYzBpWVkxN1JGMXIzbk96NXQxY3dNUDFVWWJqUWxEUHEtZkdRMzBPTUFfRHEtaUpfWE93alRR",
-      "description": "História centenária por ‘baixo’ de SP poderia diminuir impacto do clima &nbsp;&nbsp; CNN Brasil",
-      "imageUrl": null,
-      "source": "CNN Brasil",
-      "publishedAt": "2026-12-11T00:55:09.000Z",
-      "firstSeenAt": "2026-12-11T08:18:49.398Z",
-      "lastSeenAt": "2026-12-11T08:18:49.398Z"
-    },
-    {
-      "id": "event-16ef3634",
-      "category": "brasil",
-      "title": "Agência climática dos EUA confirma El Niño intenso até março de 2027",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/agencia-climatica-dos-eua-confirma-el-nino-intenso-ate-marco-de-2027",
-      "description": "O fenômeno El Niño ainda será intenso até março de 2027, diminuindo sua força e chegando à neutralidade por volta de junho. Há possibilidade remota do fenômeno La Niña se iniciar a partir de setembro, segundo o informe. As informações são do Departamento Nacional de Oceanos e Atmosfera (NOAA, na sigla em inglês) dos Estados Unidos, que atualizou suas previsões nesta quinta-feira (10). Notícias relacionadas: Com ebola e El Niño, ONU eleva apelo por ajuda em 2027 para US$ 37 bi. Apesar de confirmarem a manutenção do período mais intenso do fenômeno, os cientistas do NOAA consideram baixa (25%) a probabilidade de que as temperaturas estejam mais de 2,5 graus Celsius acima das médias para a região nesta época do ano. A temporada atual de El Niño caminha para repetir as médias das temporadas de 2015-16, 1997-98 1991-92 e 1982-83, quando as anomalias superaram dois graus acima da média por três meses ou mais. O fenômeno é caracterizado pelo aquecimento das águas da região equatorial do Oceano Pacífico, o que afeta o clima em todo o planeta, mas causa principalmente secas no Sul, Sudeste e",
-      "imageUrl": "https://imagens.ebc.com.br/Qe4eM7NcwE7qlkd4nDHnKOIfaxo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/27/2026-07-22t212133z_1_lop011722072026rp1_rtrmadp_baseimage-960x540_latam-weather-el-nino.jpg?itok=_YmAyIP3",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-11T00:51:00.000Z",
-      "firstSeenAt": "2026-12-11T08:18:49.398Z",
-      "lastSeenAt": "2026-12-11T08:18:49.398Z"
-    },
-    {
-      "id": "event-1093386a",
-      "category": "clima",
-      "title": "El Niño se aproxima do pico e pode aumentar impactos no clima em 2027, diz atualização da NOAA",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT3lZcHNraUw1Q1VaNHcydUQxSk1kV2hJWGNCcndLZ21fY2JvY29HdmZSY0ZBNTVkMVUzakU5czZ5ajlkUXBFcWhiNHl5Sm9BU2hESFY2cklZUzRXV2FJMHhKMTBNdnJnMWlmYVZvaWtWZVN3dnFqUExfbXJhaGZpMnB4QlJ5d01xVGhMOTJQVmluQVpxb2RlZGh3Q1VYWGRXT24tb2RPbmZYNERwbGJ0ZndrV2ZrMF9sVmJJUkhOUG05UC05Z2c",
-      "description": "El Niño se aproxima do pico e pode aumentar impactos no clima em 2027, diz atualização da NOAA &nbsp;&nbsp; NSC Total",
-      "imageUrl": null,
-      "source": "NSC Total",
-      "publishedAt": "2026-12-11T00:45:59.000Z",
-      "firstSeenAt": "2026-12-11T08:18:49.398Z",
-      "lastSeenAt": "2026-12-11T08:18:49.398Z"
-    },
-    {
-      "id": "event-6fc08e22",
-      "category": "mundo",
-      "title": "'Somos todos alemães', diz governador de extrema direita em 1ª reunião em Berlim",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVNzWDhkNm9TNE5YcGhkR1pRSVEyYU5SakFvQnFiOGNHVkRVRUFCTTkxdk9jd0pDWEYtNk9kR3NUcDJmZ1pfdENvOXRGNWk0UVN0VU1ZdmJDc0dDcDRQaWVHODkyWEY5MnF1OGd1Y0JhUk9lSTR1OE1iOV82TUpCd2NxeUdoZDZmV3VBM0piZ1oxTFE1OVNJQXhNa29OU3BXeHpWSGRtYW9TYjlPbGoxNUZxVFhGQWlOaWtXV0FOcENJT2NpRGc",
-      "description": "'Somos todos alemães', diz governador de extrema direita em 1ª reunião em Berlim &nbsp;&nbsp; Folha de S.Paulo",
-      "imageUrl": null,
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-11T00:41:00.000Z",
-      "firstSeenAt": "2026-12-11T08:18:49.398Z",
-      "lastSeenAt": "2026-12-11T08:18:49.398Z"
-    },
-    {
-      "id": "event-82c33bed",
-      "category": "brasil",
-      "title": "Câmara começa a analisar PEC do ajuste fiscal",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
-      "description": "A Câmara dos Deputados começou há pouco a análise da proposta de Emenda à Constituição (PEC) 26/2026, que trata do ajuste fiscal. O texto, que foi aprovado pelo Senado no início da tarde desta quinta-feira (10), muda regras fiscais, orçamentárias e administrativas, quando a dívida pública aumenta em relação ao Produto Interno Bruto (PIB). Na Câmara, o texto foi apensado a outra proposta, a PEC 287/2016, que trata da reforma da Previdência. Notícias relacionadas: Senado aprova PEC do ajuste fiscal; texto segue para Câmara . “Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal. O presidente da Câmara, Hugo Motta (Republicanos-PB), argumentou que o apensamento foi feito para dar maior agilidade na votação do texto, uma vez que a proposta não teria que passar por comissões, a exemplo de comissões especiais que se destinam a analisar as PECs e a Comissão de Constituição e Justiça (CCJ), que trata da constitucionalidade das propostas analisadas pela Casa. Deputados da base aliada e da oposição questionaram a manobra com o argumento de que o apensamento não abriria a possibilidad",
-      "imageUrl": "https://imagens.ebc.com.br/xg63ffWZFN6A7kZ0IX8m6antcJI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/img20261210205144559med.jpg?itok=xDUbSOGg",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-11T00:39:00.000Z",
-      "firstSeenAt": "2026-12-11T08:18:49.398Z",
-      "lastSeenAt": "2026-12-11T08:18:49.398Z"
-    },
-    {
-      "id": "event-6fb9625a",
-      "category": "brasil",
-      "title": "Mega-Sena acumula para R$ 12 milhões; confira os números sorteados",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-12-milhoes-confira-os-numeros-sorteados",
-      "description": "Nenhum apostador acertou as seis dezenas do Concurso 3.097 da Mega-Sena, realizado nesta quinta-feira (10). O prêmio acumulou e está estimado em R$ 12 milhões para o próximo sorteio. Os números sorteados foram: 08 - 12 - 33 - 37 - 39 - 60 38 apostas acertaram cinco dezenas e irão receber R$ 23.349,62 cada 2.382 apostas acertaram quatro dezenas e irão receber R$ 532,13 cada Apostas Notícias relacionadas: Mega da Virada: Caixa anuncia que prêmio deve superar R$ 1 bilhão. O próximo concurso será realizado no domingo (13), às 11h. As apostas podem ser feitas até às 22h de sábado (12) em qualquer lotérica do país ou pela internet, no site ou aplicativo da Caixa. A aposta simples, com seis dezenas, custa R$ 6. >> Siga o canal da Agência Brasil no WhatsApp",
-      "imageUrl": "https://imagens.ebc.com.br/NI0hmU2ObG3i_RPjHekxclU6KSE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mega_sena-111220202168.jpg?itok=h3fJuH0H",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-11T00:34:00.000Z",
-      "firstSeenAt": "2026-12-11T08:18:49.398Z",
-      "lastSeenAt": "2026-12-11T08:18:49.398Z"
-    },
-    {
-      "id": "event-1228b902",
-      "category": "santa-catarina",
-      "title": "Chuvas deixam duas mortes no Paraná e causam danos em dez cidades do RS",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS0tMZF9Lc0NLVkVNa2hhSUM1SkFuVEFYb2tQQ0FTSGVScVYtSkFjbmNWOGEwRU0yZHd1cDhfZF91ZmhQeTVWTFNsUnJsdGpjSnpjVEdNa01VY25QMkY1NjczeXdYb1RvNXhwQzBocWVrV0JYY01yU1BwR1Q2TTItOWxtQ3B1b1BhcDV6RWZCb2pncGo3QXJDRGVGakdBOGR6ZXRTNmgxMTVUV2hKM3Fveg",
-      "description": "Chuvas deixam duas mortes no Paraná e causam danos em dez cidades do RS &nbsp;&nbsp; Canal Rural",
-      "imageUrl": null,
-      "source": "Canal Rural",
-      "publishedAt": "2026-12-11T00:34:00.000Z",
-      "firstSeenAt": "2026-12-11T08:18:49.398Z",
-      "lastSeenAt": "2026-12-11T08:18:49.398Z"
-    },
-    {
-      "id": "event-e8be61ed",
-      "category": "santa-catarina",
-      "title": "Paraná confirma duas mortes em acidentes relacionados às chuvas",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOalJHNzJlVEJ3Q2d3Y1dWYlBxMlZVY0V4THdqT0M5YTlOQzRjc2hJQ19IUEdhdEFNZnI1bHFYdklkMnAzbWRfRGlZSjE4NVJMaEM4RENSeW1mYl9lel8zOHJIQUlka0t5bllaNENqVmdFZ0x6YWhuWjZTOFlEN3o0eXhOaTFaekFDVVEtNDVDM0syX2pXSmkzT3dKdkxyeHQ0STFMTEFGT2xBX1XSAa8BQVVfeXFMTUNHdXpCcm5nNEF0ZVlxSlMzeWtNZ2RuZUg1aWxTMG1pREstdWthWE5aX3N3SEFaVW4xQmdWUHM0THNqWkxWSmZleUpFM01ONXRzOXZSNmF2YmcxZGlVMnVOeEtvOXBsbkExOEhET29vbWxsV1poTGFNdDhPWThuX25LeHk0U3FHaE9SNS03T0Zod01qR2lpaFhteUdwTWZXanZuVllENzNXVFh3UkdWUQ",
-      "description": "Paraná confirma duas mortes em acidentes relacionados às chuvas &nbsp;&nbsp; Folha PE",
-      "imageUrl": null,
-      "source": "Folha PE",
-      "publishedAt": "2026-12-11T00:20:00.000Z",
-      "firstSeenAt": "2026-12-11T08:18:49.398Z",
-      "lastSeenAt": "2026-12-11T08:18:49.398Z"
-    },
-    {
-      "id": "event-485060b4",
-      "category": "mundo",
-      "title": "Salvador recebe um dos maiores eventos de chocolate do mundo",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUVAzVDNIeldDUVplQ2dFTXBvdTlTRmRudENIVVlyYkZySFBDcnVUVWR3Vlc5ams1MGdNY0NZTDJhRFNDY1JDQU9SeWFwZXA5enZJODBaOERxYWVYX3BydmZsNDB3bmtXcjBMd1g5WFI1cEFrRVppWU92cWs4NE91TkZEdWpaWUZKdk0xUGhKY3pSNjZLdmNwaURYWjF4X1ZYOFVRa0E3ZjYxdFFNR25fWXBkQ3I1NmpvcFNybkFldTVaZ2k0bF8xMVpYanBqeVZa",
-      "description": "Salvador recebe um dos maiores eventos de chocolate do mundo &nbsp;&nbsp; Agência Brasil",
-      "imageUrl": null,
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-11T00:18:00.000Z",
-      "firstSeenAt": "2026-12-11T08:18:49.398Z",
-      "lastSeenAt": "2026-12-11T08:18:49.398Z"
-    },
-    {
-      "id": "event-2470c618",
-      "category": "santa-catarina",
-      "title": "Pomerode pode ter mais de 60 mm de chuva nesta sexta-feira",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNakZ6UmVYbW1uald2WnBTdE16cWFHYm95a3NiaXU5UEV3N1NoUVhpYXBycEd4OGlPTDVCZF9UZXIySi1uV0pPZ092dDN5VzUxYWtnOTVVVTJ6YUdWUUtFTTY2aXFMVnlzdkwwaVRTSWlCN0F1cjFfUEdfRTMtS1dQazFEMA",
-      "description": "Pomerode pode ter mais de 60 mm de chuva nesta sexta-feira &nbsp;&nbsp; Testo Notícias",
-      "imageUrl": null,
-      "source": "Testo Notícias",
-      "publishedAt": "2026-12-10T22:32:14.000Z",
-      "firstSeenAt": "2026-12-11T08:18:49.398Z",
-      "lastSeenAt": "2026-12-11T08:18:49.398Z"
-    },
-    {
-      "id": "event-951690b3",
-      "category": "clima",
-      "title": "El Niño terá pico em até dois meses e deve seguir forte até março",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWUySTQ3ZG5feHRHc2RnbUtJMHJYRTJEYVM2WU82bFB5VG12cmVQTGk2WDlZeksyanpkaWJOajhmRTB0RzhYcXdoQ2dKSEVDN0VvTWhoVVlyX3ZBU1NUREtLM1hOQ1E3cU82SDRxY2VLeE1JY3F0X2lzcFV1MEZYd25PMERqUlpQeEZDZ190TWpQTHljaTMyclQ0ajNNc1ptTDN0RjMtRFZkNlU0ZVJUS2xQONIBuAFBVV95cUxNUGVvdHJzSjJFTjd6ZmE4Z2tZR1JnNWRFNm9oUGdDdjRMX0dfMVFwQzFycEZXMnRVREhtVUREMFBRTHd4cVg5b0JnR1hXOTNWYjgyUUpOYnNVUFJnQ2hJUEVQZTJ5dHc1YXhXZnBmY3h1ODRQZE5oTFM1REVNNm93S0p2ekdGdUFadkJHb2w1Z3NuOHFEWDhpWHp2bkpCUEhOYkgxTHJMR3NIbEEyR2hxTDNpeFVfTVAw",
-      "description": "El Niño terá pico em até dois meses e deve seguir forte até março &nbsp;&nbsp; iG Último Segundo",
-      "imageUrl": null,
-      "source": "iG Último Segundo",
-      "publishedAt": "2026-12-10T22:00:00.000Z",
-      "firstSeenAt": "2026-12-11T08:18:49.398Z",
-      "lastSeenAt": "2026-12-11T08:18:49.398Z"
-    },
-    {
-      "id": "event-c21f1486",
-      "category": "clima",
-      "title": "El Niño deve seguir forte ou muito forte até março de 2027, segundo a Noaa",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXBmZG9CaXEwUzlnZ0JXcVBONjA1YnM5eTV0U2c0QVZuRkRydGVPS3REc0FpQXNpb25JTDdrT2RKMWJ0RnFJVEMzeDNhRlBrTFpxQkpSV2xfRFo2cV9mUGttdnNWT3lPVGpwVlpzZG9Ma2VMQmM0RFA4Sm9YQ2NKNTdUVy16bG55dzJRUFVWQ2g5SHZfM3Q4QXF1SGdwMFFlc1dMVjUxTFFKaDkwRHpPYmVfY1c1VHkySVM4LQ",
-      "description": "El Niño deve seguir forte ou muito forte até março de 2027, segundo a Noaa &nbsp;&nbsp; www.radio96fmns.com.br",
-      "imageUrl": null,
-      "source": "www.radio96fmns.com.br",
-      "publishedAt": "2026-12-10T19:36:43.000Z",
-      "firstSeenAt": "2026-12-11T08:18:49.398Z",
-      "lastSeenAt": "2026-12-11T08:18:49.398Z"
-    },
-    {
-      "id": "event-3b9bba60",
-      "category": "mundo",
-      "title": "Eisenkot promete novo capítulo na história de Israel para curar nação 'profundamente dividida'",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcTMwTHpxOWxONmRVdnYtd1duV1lScWFkYjlDQlBjdV9RbHdSUUhfWk96aXgxb0ZEcHl5NThaWkpRcFZ0WXVrZFM0XzlqWVR2amw0SlBCY2Mtd3AyNEhSVHR3MmtFRGNmMlo5U2ZNZnJ3a1RiVjU3TDdIQ1VtV0hWZzUyc2lDSHpUb1pDOHo4NVA2VW14UVVnYk1MYXF6aG94YTN0YVNsRjRTckVEZUVQQzQySVZFVTJzTGJSeHdtZWV4ZGpCaVBpWTBTZ3c5czNWZ1Z5WE5qSXJmUQ",
-      "description": "Eisenkot promete novo capítulo na história de Israel para curar nação 'profundamente dividida' &nbsp;&nbsp; Folha de S.Paulo",
-      "imageUrl": null,
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-10T16:35:00.000Z",
-      "firstSeenAt": "2026-12-10T16:49:55.672Z",
-      "lastSeenAt": "2026-12-10T16:49:55.672Z"
-    },
-    {
-      "id": "event-6e88def8",
-      "category": "clima",
-      "title": "El Niño deve atingir pico em janeiro e permanecer intenso até março de 2027",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcVgxakJYdzBuQnBlUk0yU0RLY3gzRTJxS0ZBbzBoa2U4Q3p1czNYSUc1SkdfeU1NV1NXTmdUdE1RUU1JZms4cHplck5PTWx1dXYzbE5rNVYxdHZTZ1hXZVVMWVBBWUdJSDg5WE9URXpCVS1venlORHVpSDFnTW9kM3NKUHQ2alRaSGtDQnh2OHJQVmhFakw4cTgtT3BycUtRWFc2SzlIbFg",
-      "description": "El Niño deve atingir pico em janeiro e permanecer intenso até março de 2027 &nbsp;&nbsp; ClicRDC",
-      "imageUrl": null,
-      "source": "ClicRDC",
-      "publishedAt": "2026-12-10T16:28:06.000Z",
-      "firstSeenAt": "2026-12-10T16:49:55.672Z",
-      "lastSeenAt": "2026-12-10T16:49:55.672Z"
-    },
-    {
-      "id": "event-fb6638f3",
-      "category": "clima",
-      "title": "El Niño deve seguir forte até março de 2027, diz Noaa",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEhpeDFyZC1STTlpN1F4SWJHanVTUk5PSVF1cWFFQXVoZENSRU5KeDV4Z0txX0k5QlFtWFEzZE9ONkxCZlNyNVA1SEhfd0xiUXdQa3BZSVp2SDc2UzFLUk5yTzZQcGJiMWdPYWE0NUxMR0t0aTJHOUtnUURwVGFIN0J4aEY1LTlQZENkaGlORzBxWFltdU14QTZRMzQzaE1r",
-      "description": "El Niño deve seguir forte até março de 2027, diz Noaa &nbsp;&nbsp; Poder360",
-      "imageUrl": null,
-      "source": "Poder360",
-      "publishedAt": "2026-12-10T16:03:33.000Z",
-      "firstSeenAt": "2026-12-10T16:49:55.672Z",
-      "lastSeenAt": "2026-12-10T16:49:55.672Z"
-    },
-    {
-      "id": "event-d8908866",
-      "category": "santa-catarina",
-      "title": "Calor de 35°C hoje, temporais na sexta e ciclone na segunda: veja a previsão para SC",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb0JHWHU5UXBqTDYyUnpvVkdmckk5NlpHMENlQkM2TzRxRGYyeWtwUmhEMUFqWVE0Y01ENTBTR3NpaDRyX3JQVXcxMzlpaE1yVGx4QXp0bmRZSTlKd05IVDd1Zl9PTmVXdDdRRFNSTmlSOENsd0tHZmdZbzlMNmRPbEVBU3pWOVpHS25NRGlpMlF6SXRJaU9KQzhoeTM4cnNTc3lCR2FRTmpJUjYzMFp3QkhFQmI2OC1qakln",
-      "description": "Calor de 35°C hoje, temporais na sexta e ciclone na segunda: veja a previsão para SC &nbsp;&nbsp; TopElegance",
-      "imageUrl": null,
-      "source": "TopElegance",
-      "publishedAt": "2026-12-10T15:55:03.000Z",
-      "firstSeenAt": "2026-12-10T16:49:55.672Z",
-      "lastSeenAt": "2026-12-10T16:49:55.672Z"
-    },
-    {
-      "id": "event-7382b108",
-      "category": "mundo",
-      "title": "Coreia do Norte desafia EUA e Coreia do Sul e promete manter armas nucleares",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQzE4Wmo2M2dZLTNuSjJKQXk5N01zUnpUa0JvY3pfNzRfN1ZDY2JQYjNNZ3U3eUs3NkdSRVFOWUtraHAyczhybnUyeVhJWGFSUGdCQ3IxZHFQUXJSWVdOTGxYUGhCY0lSVFMzQ1lXY28xQVoyNUZreGt2NmV5cEpRYWE0eGUwMXB5VEpRUEEtMGNXOHdmSVAxeXROeHMwZ2FaVVZuWF9ZcllabkNuWGIydGF6eW81dw",
-      "description": "Coreia do Norte desafia EUA e Coreia do Sul e promete manter armas nucleares &nbsp;&nbsp; CartaCapital",
-      "imageUrl": null,
-      "source": "CartaCapital",
-      "publishedAt": "2026-12-10T15:26:00.000Z",
-      "firstSeenAt": "2026-12-10T16:49:55.672Z",
-      "lastSeenAt": "2026-12-10T16:49:55.672Z"
-    },
-    {
-      "id": "event-e84d18d0",
-      "category": "brasil",
-      "title": "Novas reservas particulares naturais protegem 5,3 mil hectares",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-reservas-particulares-naturais-protegem-53-mil-hectares",
-      "description": "Mais de 5,3 mil hectares na Amazônia, no Cerrado e na Mata Atlântica receberam, nesta quarta-feira (9), proteção integral a partir da criação de 12 novas reservas Particulares do Patrimônio Natural (RPPNs) pelo Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio). Os proprietários das áreas protegidas receberam a certificação pelas mãos do ministro do Meio Ambiente e Mudança do Clima (MMA), João Paulo Capobianco, em Pirenópolis, no estado de Goiás, no Santuário Ecológico Vagafogo, uma das primeiras RPPN do Brasil, criada em 1990. Com o documento, os proprietários das fazendas Tapeti, em Aragoiânia (GO); Chapada, em Jequitaí (MG); Castanheira, em Novo Mundo (MT); Chácara dos Horizontes, em Cavalcante (GO); e Arroio Espraiado, em Urubici (SC) passam a ter a garantia de conservação voluntária da diversidade biológica de seus territórios para sempre. Também tiveram a proteção ampliada, cinco glebas que compõem a Reserva do Pinhal, uma área da Reserva La Figueira, ambas em Piracaia (SP), e a RPPN Fazenda Macedônia, em Ipaba (MG). Segundo Capobianco, as novas unidades de conser",
-      "imageUrl": "https://imagens.ebc.com.br/CbJPJq20oDoQgbVrUIQKPshPwGg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/55699699787_efb9fad25e_6k.jpg?itok=aMCmq1bU",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-10T15:21:00.000Z",
-      "firstSeenAt": "2026-12-10T16:49:55.672Z",
-      "lastSeenAt": "2026-12-10T16:49:55.672Z"
-    },
-    {
-      "id": "event-cea55673",
-      "category": "brasil",
-      "title": "Energia elétrica: o melhor remédio contra os eventos climáticos",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQlluYmRuX0JSX3RmZzlOQWFqeE12WHRQUHhiMV92WmpNcFc1NmNoVEtPU3JCV3RZWkVWZ21ydkF2MDBORTcyWDViSmkzbEdTTkFfU0ROVkZ1X3VpaGp2elFOTWk0LTdHWkF1VmJTWW1md3RhUWI1MmZ4QzVrSEdXRWZvQmpZRm1VSDhlaHh3eWRfbFR3ZDJlOFpPdHppZldacjFiN2d2cnpSQjZraEFJcG9RY3hvNDl3OHFnSlRaSUlneVZlbWZwdUF5OA",
-      "description": "Energia elétrica: o melhor remédio contra os eventos climáticos &nbsp;&nbsp; Brasil de Fato",
-      "imageUrl": null,
-      "source": "Brasil de Fato",
-      "publishedAt": "2026-12-10T15:11:00.000Z",
-      "firstSeenAt": "2026-12-10T16:49:55.672Z",
-      "lastSeenAt": "2026-12-10T16:49:55.672Z"
-    },
-    {
-      "id": "event-52126ffc",
-      "category": "brasil",
-      "title": "COB avança nas práticas sustentáveis em seus eventos",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTXlGZVBheVNEeXRaVHZwWDN1MEZueExIRUFoVFZ0dUc5bDl0aVdkaDc3Njc3cmVUbm5mUGRNbVFaTUNBRXlwc3NpWnhYN1I0SF9TSXlrZXdJWWR4NFE4bjBKT0ZvRldKRmd4bzJOdjhadE0xalJFUnZyeTBuLU1WZDFBRmJDenBINDc3ZzVPRHp5bDZ4Z1lCWGdzUGI",
-      "description": "COB avança nas práticas sustentáveis em seus eventos &nbsp;&nbsp; Comitê Olímpico do Brasil",
-      "imageUrl": null,
-      "source": "Comitê Olímpico do Brasil",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "firstSeenAt": "2026-12-10T16:49:55.672Z",
-      "lastSeenAt": "2026-12-10T16:49:55.672Z"
-    },
-    {
-      "id": "event-d51b7ee1",
-      "category": "brasil",
-      "title": "Governo envia ajuda emergencial por fumaça de queimadas no Pará",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-envia-ajuda-emergencial-por-fumaca-de-queimadas-no-para",
-      "description": "O governo federal divulgou nesta quinta-feira (10) ter enviado ajuda emergencial em dinheiro e agentes de Saúde para lidar com a situação de emergência causada pela cobertura de fumaça oriunda de queimadas que encobrem cidades do Pará. Na quarta (9), a prefeitura de Santarém (PA) confirmou a primeira morte causada pela intoxicação pela fumaça de queimadas na Região Norte do país. No mesmo dia, dez pessoas foram atendidas no município pelo mesmo motivo: sete na faixa etária de 20 a 59 anos, duas na faixa etária de 1 a 19 anos, e uma com menos de 1 ano. Notícias relacionadas: Ministério da Defesa aumenta efetivo de combate a incêndios no Pará. Força Nacional do SUS reforça atendimento a atingidos por incêndios. Justiça determina que PF investigue incêndios criminosos no Pará. Segundo o governo federal, o Ministério da Saúde liberou R$ 1,08 milhão para a resposta à emergência de Saúde no município, que declarou estado de emergência em decorrência dos incêndios florestais e da consequência do impacto da fumaça sobre a saúde da população. Nesta semana, foi determinado também o envio de 45",
-      "imageUrl": "https://imagens.ebc.com.br/vSehmNufbY6PGHjn_CZu85O2vG8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/55698130796_ae7604c3c5_o.jpg?itok=i-7tio5J",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-10T14:58:00.000Z",
-      "firstSeenAt": "2026-12-10T16:49:55.672Z",
-      "lastSeenAt": "2026-12-10T16:49:55.672Z"
-    },
-    {
-      "id": "event-77315e4b",
-      "category": "mundo",
-      "title": "Clima, geopolítica e saúde: novo estudo elenca preocupações dos brasileiros",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcm9FMkxOU1kzeFRvZFMxM1dHTy1nWTBVV3Bqai1wT0lpWFIxdkpnc1NwOVVDYUU1LUVDd0FscVNwQzhjanZUZkRSSXU5MGJHT1piSGlsSWlRX1JwWWl2WW1GU1NxcDBfMHlBWWt3czVYT2hYeFBQdTBCcDJXUERIXzFfTXh6dF9sOE45Y1FmVzdBcUtuOWc0ZERZc1NNTUU0UC1Rc0dmVWttbnJYZUpOc0pQdXZaa3V1R21z",
-      "description": "Clima, geopolítica e saúde: novo estudo elenca preocupações dos brasileiros &nbsp;&nbsp; CNN Brasil",
-      "imageUrl": null,
-      "source": "CNN Brasil",
-      "publishedAt": "2026-12-10T13:00:35.000Z",
-      "firstSeenAt": "2026-12-10T16:49:55.672Z",
-      "lastSeenAt": "2026-12-10T16:49:55.672Z"
-    },
-    {
-      "id": "event-b2dbc0a7",
-      "category": "santa-catarina",
-      "title": "Quinta-feira quente em Santa Catarina, com temporais isolados nos próximos dias",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVFRUGJMVXpIOVBBY2F1TTdkeWVvTVFCVGpCdEtubV9sM0NFeEtCZjY2ZjJZZmp5VEZqZzNkbXBtbnpvamRwTTc4NEpnNksxZFNHU0o1V0l6VEQtVkVYcU5iM1pEajNULWRQUGd4YjVsalkxWnFsUnNrQ1BYUE5LcFVxT0g2YW1MdkloOFN5WklzRHh5R1FsTVVEa1QzaVRZSlVsOG9VVlVTaVZyYkllQkJB",
-      "description": "Quinta-feira quente em Santa Catarina, com temporais isolados nos próximos dias &nbsp;&nbsp; Notícia Já",
-      "imageUrl": null,
-      "source": "Notícia Já",
-      "publishedAt": "2026-12-10T12:41:00.000Z",
-      "firstSeenAt": "2026-12-10T16:49:55.672Z",
-      "lastSeenAt": "2026-12-10T16:49:55.672Z"
-    },
-    {
-      "id": "event-5c332819",
-      "category": "santa-catarina",
-      "title": "Temporais e chuva intensa devem atingir SC nos próximos dias",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3R1Y1RfeGtIMWRtWkowUThyMDQ1UWJUaFF2dVJ4cnRyX25TVWJ2Vmg4SmloZ0lMWlZlQk04QzJoZTh3d1AwOTRCaWU3QXAwM1FyRkk3bEFIeUpPX3JIaVl1ZzE3OG9iU1FscnhPNmgxZEpwTm5zWFg0STFsT1hxNHBLM0pwOVhSX0pTQXVLRFhBekNVUDZfaHhsNTc",
-      "description": "Temporais e chuva intensa devem atingir SC nos próximos dias &nbsp;&nbsp; Jornal Extra SC",
-      "imageUrl": null,
-      "source": "Jornal Extra SC",
-      "publishedAt": "2026-12-10T12:24:27.000Z",
-      "firstSeenAt": "2026-12-10T16:49:55.672Z",
-      "lastSeenAt": "2026-12-10T16:49:55.672Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-10T16:49:55.672Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 12,
-      "newArticles": 12,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina",
-        "europa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-11T08:18:49.398Z",
       "ok": true,
@@ -342,14 +193,29 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-12T01:44:48.252Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 13,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 2,
-  "lastSuccessfulAt": "2026-12-11T08:18:49.398Z",
+  "lastSuccessfulAt": "2026-12-12T01:44:48.252Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-11T08:18:49.398Z",
+      "checkedAt": "2026-12-12T01:44:48.252Z",
       "warnings": [
         {
           "id": "56663",
@@ -377,35 +243,6 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56669",
-          "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO"
-          ],
-          "startsAt": "2026-12-12T00:00:00.000Z",
-          "endsAt": "2026-12-12T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56668",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-12T00:00:00.000Z",
-          "endsAt": "2026-12-12T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
           "id": "56670",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
@@ -421,7 +258,22 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56672",
+          "id": "56679",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-15T00:00:00.000Z",
+          "endsAt": "2026-12-15T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56682",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
@@ -439,7 +291,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-11T08:18:49.398Z",
+      "checkedAt": "2026-12-12T01:44:48.252Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
