@@ -4,10 +4,130 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-13T22:02:14.105Z",
-  "oldestEventAt": "2026-12-12T22:41:06.000Z",
-  "windowStartAt": "2026-12-12T22:02:14.105Z",
+  "updatedAt": "2026-12-14T09:58:49.012Z",
+  "oldestEventAt": "2026-12-13T12:32:16.000Z",
+  "windowStartAt": "2026-12-13T09:58:49.012Z",
   "events": [
+    {
+      "id": "event-2a7d4e95",
+      "category": "mundo",
+      "title": "Instagram, Whatsapp e Facebook apresentam instabilidade nesta segunda-feira",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdk9GNXdzdko5U0ZjdzVjY1BDNFFOdnNuQXJ0N3BsYmNzdlJsb1pMSWdQa21TUzJNc1Q3ZG5RcElZOEJMZGNxMkRCdGxpSlpycmtVaEwzTUVSVjFLVFVKb1BxZXlDRDViUDNscjgwN3VFbFl0ZUdZU1lBQlJuNUhTYXFuSktYMENWQnl5TzlDTkxYbm13WjlSeFQydC1ZMGI3eDA5blpEdFJZTXhnQ1pncjRhMA",
+      "description": "Instagram, Whatsapp e Facebook apresentam instabilidade nesta segunda-feira &nbsp;&nbsp; CartaCapital",
+      "imageUrl": null,
+      "source": "CartaCapital",
+      "publishedAt": "2026-12-14T09:50:00.000Z",
+      "firstSeenAt": "2026-12-14T09:58:49.012Z",
+      "lastSeenAt": "2026-12-14T09:58:49.012Z"
+    },
+    {
+      "id": "event-68603ff6",
+      "category": "santa-catarina",
+      "title": "RS tem alerta vermelho de tempestade até as 9h",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tal84OThsVnpWYXlBYlZ6UGdxN0JKSUU1UE45M001V0ZxQk50eGtxNjJpRjE0VllLUVhPQUUyY2pDRlFGWVdEcDBKLUdWVHBMWUNiN0RvRHZEZ2p0My1VVFg5aVdBWXVVQkREaTJWZ3p5bm1E",
+      "description": "RS tem alerta vermelho de tempestade até as 9h &nbsp;&nbsp; Real News",
+      "imageUrl": null,
+      "source": "Real News",
+      "publishedAt": "2026-12-14T09:33:23.000Z",
+      "firstSeenAt": "2026-12-14T09:58:49.012Z",
+      "lastSeenAt": "2026-12-14T09:58:49.012Z"
+    },
+    {
+      "id": "event-cf69522b",
+      "category": "santa-catarina",
+      "title": "Temporais avançam por Santa Catarina nesta segunda-feira e Defesa Civil alerta para risco de ocorrências",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUnhNQl8zUHY3OUVtTURDUnU1ajJ3bU5iRDRmeUNPV0hGS2FiS2ZvOTMxT09YcElCXzlJTVF4alpJZDlBRlR2ZGZBczdFQzBaQmlFdEVibXJobE9nczYzeS04bFB6STQ2VjJBQVJXZkt3WVhvaFRDZExxSzhnZlZVRlNneHlVeE1teXZsVnpncmNqVFlmNzBqcUNXbnRHZ1p6VXZ3MFpDOXFxWWY5czAxa0ZZWmlFS0UtODdoa09QQWJxdGVkOUY1XzFJbjVDMFVsNmpnNE1NSGo",
+      "description": "Temporais avançam por Santa Catarina nesta segunda-feira e Defesa Civil alerta para risco de ocorrências &nbsp;&nbsp; No Ponto SC",
+      "imageUrl": null,
+      "source": "No Ponto SC",
+      "publishedAt": "2026-12-14T09:32:10.000Z",
+      "firstSeenAt": "2026-12-14T09:58:49.012Z",
+      "lastSeenAt": "2026-12-14T09:58:49.012Z"
+    },
+    {
+      "id": "event-d9fb70ee",
+      "category": "mundo",
+      "title": "Dilma completa 79 anos à frente de uma das principais instituições multilaterais do mundo",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVlV1eHU1SEpLenFDdS1uQmxVS2twNUdjVlJNT2ZHdzJ0dUJWSW5tWFl3N01HajU1TnNZd0F4NXh3ZXFLMWJ2bGVzSDBrQjJndEpfYk52LWlKc2V5VkZSTFNpeFZLQk9PTFg2NS1ySjBFaHJQMkF6VGNaUlJ5eXluaHpqdXROOHhoUF9ZdWRQTnFQb2drSDB0MThiQ3cweXEweTFwc1hlcDhNcl85dzNKX1dfdHVjLWs4cWFMLThBcw",
+      "description": "Dilma completa 79 anos à frente de uma das principais instituições multilaterais do mundo &nbsp;&nbsp; Brasil 247",
+      "imageUrl": null,
+      "source": "Brasil 247",
+      "publishedAt": "2026-12-14T09:19:25.000Z",
+      "firstSeenAt": "2026-12-14T09:58:49.012Z",
+      "lastSeenAt": "2026-12-14T09:58:49.012Z"
+    },
+    {
+      "id": "event-a9681ff8",
+      "category": "brasil",
+      "title": "O que você precisa saber para começar o dia",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU1VzUEZwNG13VjN2V3huWkVpUEVNNS04RDQ1TWRTbmRycEJsY0FsU0FRdkpXY3JOWEpJMDg4VEN5QnRCNWR6dTRfdW9QRE0xdS1kdFg1T1FwSEY5SVNtdC16bmhXMU16RUdlU3I5aDlGeGtMXzI2Nk1NTmd0dTNaSFc0c2ZLdGp1Z3JDNUc0eWVyUmlRSm8w",
+      "description": "O que você precisa saber para começar o dia &nbsp;&nbsp; Rádio Metrópole",
+      "imageUrl": null,
+      "source": "Rádio Metrópole",
+      "publishedAt": "2026-12-14T09:00:00.000Z",
+      "firstSeenAt": "2026-12-14T09:58:49.012Z",
+      "lastSeenAt": "2026-12-14T09:58:49.012Z"
+    },
+    {
+      "id": "event-d20e0072",
+      "category": "brasil",
+      "title": "Doutor Cria quer ser professor e ajudar mais pessoas “das quebradas”",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/doutor-cria-quer-ser-professor-e-ajudar-mais-pessoas-das-quebradas",
+      "description": "“Eu vou procurar, sei que vou encontrar / Você não bota uma fé, mas eu vou atrás / Da minha fórmula mágica da paz”. A música predileta do engenheiro físico Gregory Alexandre Ferreira, paulista de 32 anos, ajuda a traduzir o caminho dele, que ficou conhecido como Dr. Cria. O apelido remete a ser “cria da favela”. Os versos de rap, dos Racionais MCs, ajudam a traduzir um caminho que não ocorreu por mágica, mas pela busca obstinada e complexa como as teorias quânticas que estuda. “Para tudo o que os versos falam, parece que eu vivi a mesma coisa”, disse à Agência Brasil o rapaz que ficou conhecido por uma foto informal na chamada para a defesa da tese de doutorado em física na Universidade Estadual de Campinas (Unicamp). Notícias relacionadas: Em encontro com Lula, estudantes destacam programas de acesso a ensino. Estudantes usam tecnologia para enfrentar problemas locais . Lula diz que continuará a investir em educação no quarto mandato . O Cria Greg quer ser professor universitário. O próximo passo é o pós-doutorado. Ele aguarda ansiosamente, ainda neste ano, o resultado da Fundação d",
+      "imageUrl": "https://imagens.ebc.com.br/iE3zbebxg8KnOJyP17MF43gEnec=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/_raf8755-7-7.jpg?itok=wIp41xmC",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-14T09:00:00.000Z",
+      "firstSeenAt": "2026-12-14T09:58:49.012Z",
+      "lastSeenAt": "2026-12-14T09:58:49.012Z"
+    },
+    {
+      "id": "event-425ae625",
+      "category": "mundo",
+      "title": "Quem Ama Cuida: Mirtes sequestra Camilo",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOEVEY1puMFFVYXRqZ3R0VTNSTnBYMlBLeUJpUGZGd056a2dVSXFtWkstUlpUdU9ZcVpKQXdfUGxiS3RUTkZ4c0NJU21URXdoSVdRTklNSGtCaC1LMFp6d0ZnNHExRHB2cjh3SkpYbHEtMGRqY2o2dFFFbXZxMXVxMFk3WjdTcWZTcHQ1aTQyNnR3QlVPcjMwZk9HZDJ2cEYzTGlaVV9ISjFFOW10bmo40gG-AUFVX3lxTFByN0R4dm9VUE5SaEF2R1ExOGhQYjZLR0pzQTktdnFyMF90c0c3MUIwN0FFLXlpYjZzU2pfeG1CZWVKVHRpaDdhdXRjOG9YdHh5YzVVYW1aUXhJSFZpQUVDb1IwTl9HWDlNMHdHNGE4el9nSVRPSFBacEhCTlVaMWhUb3J3b01yUU1jMy1uVFhJQlh2Y0lVTWVPeTZsSW01N2ppbGVBNmMzeWdpRjg1YjlHdVptRWU3djFjcDQ2enc",
+      "description": "Quem Ama Cuida: Mirtes sequestra Camilo &nbsp;&nbsp; Gshow",
+      "imageUrl": null,
+      "source": "Gshow",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "firstSeenAt": "2026-12-14T09:58:49.012Z",
+      "lastSeenAt": "2026-12-14T09:58:49.012Z"
+    },
+    {
+      "id": "event-47ab0fd4",
+      "category": "santa-catarina",
+      "title": "SC tem alerta de tempestade em todo o estado e ventos podem chegar a 100 km/h",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNERXWjlMTTRGNTlESklrR0FwcGpRcHVWX2RfcmZpVUVaeXlkSGtfcl9kM3pfZVltMHVQNGxVemxRa1o4N2hhbDlndU5RREVlWVhybmNhS1NHZVdFTWFqSWxiOHBUdHd6eFNmQ3paSU16X3JGRGluUFl4MkhLVTkyS1BXaVlKTVZ3R0l1YVlIckZuVHNRRU5HOUU2SUhrcDA1NWQ0bWF0Ulp3OHREUlI2MUdiV0pTdVU",
+      "description": "SC tem alerta de tempestade em todo o estado e ventos podem chegar a 100 km/h &nbsp;&nbsp; HC Notícias",
+      "imageUrl": null,
+      "source": "HC Notícias",
+      "publishedAt": "2026-12-14T05:24:56.000Z",
+      "firstSeenAt": "2026-12-14T09:58:49.012Z",
+      "lastSeenAt": "2026-12-14T09:58:49.012Z"
+    },
+    {
+      "id": "event-de2c2c5e",
+      "category": "brasil",
+      "title": "Alternativa F conquista quatro troféus no Prêmio Caio 2026 e soma 99 prêmios no setor de eventos",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTjhHSjFOaFY4WmY0Q01wQm8zZjhiVlN5aUR1RVY0eTBXdVQ1VjlMTE5wMElSTVJwamt5ZTJ0Yl92bzVTcEdTa2F2TzBFcEVqeWhtcElYS3VVUUpzSVRqN0hIemNfbXlES0lMTV9sdnNVWkgwUXhoZXZUM0tLWld6djlUOXBvVnM2TFB6QkM0LXlrRnVVWUJ5SGhrRm9MdlJZV2RENmRJdnNGcVhNNjJCeVRSTHZCUnBsSmdlY3RLcTNWa3I0MFE",
+      "description": "Alternativa F conquista quatro troféus no Prêmio Caio 2026 e soma 99 prêmios no setor de eventos &nbsp;&nbsp; Brasil Inovador",
+      "imageUrl": null,
+      "source": "Brasil Inovador",
+      "publishedAt": "2026-12-14T05:10:09.000Z",
+      "firstSeenAt": "2026-12-14T09:58:49.012Z",
+      "lastSeenAt": "2026-12-14T09:58:49.012Z"
+    },
+    {
+      "id": "event-591a10b9",
+      "category": "brasil",
+      "title": "Intervenção artística resgata memória das lavadeiras em túnel de BH",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaF9lZlVfdDNLQnczbDkwWHhvU2dGSDJvcDRfSVNUUWZXVEpFajd5LThZd1VmZ21ScnJ2Z0ctWlpuSDVrcVpGaHg0WDQ2ZmRaQlo0UVZnbFBLUGZZaW1adHVnRmstS3FaU0ZvOFNxMFRrbDJlSklvMHdYN21ZS2psT1IycnZkRDh6Y0tKQjkxX1JtUUtYQ0NhVVI3VDBNc3Q2WEJDRGR4NURFYk5zNHZ5U1FTbG9fLVcx",
+      "description": "Intervenção artística resgata memória das lavadeiras em túnel de BH &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-14T01:23:49.000Z",
+      "firstSeenAt": "2026-12-14T09:58:49.012Z",
+      "lastSeenAt": "2026-12-14T09:58:49.012Z"
+    },
     {
       "id": "event-db3c391c",
       "category": "brasil",
@@ -138,134 +258,10 @@
       "source": "Revista Amazônia",
       "publishedAt": "2026-12-13T12:32:16.000Z",
       "firstSeenAt": "2026-12-13T22:02:14.105Z",
-      "lastSeenAt": "2026-12-13T22:02:14.105Z"
-    },
-    {
-      "id": "event-f20889cc",
-      "category": "brasil",
-      "title": "Luarlindo Ernesto morre aos 82 anos após carreira histórica",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnRfTXdObHdHZm5NYklHY0xIZFRqbFpyNDA5d1ptbUZkYmR3c2p5VWlrYzJoZGM3XzdUVFV6T1F5TWVBdGwxQWhON25IQms2RmYyaXYyOHpLb3lxdnoxZEtxR1V6bzBkQUYzQ2liZ1lHVG9kUEl1elRSN1FaaFVUaFB3ZWtQRVR1NmotejhSMDNJZU5aYzdzamVzT0s4LUZRYm9NZ1EwckVfQVFPUXhn",
-      "description": "Luarlindo Ernesto morre aos 82 anos após carreira histórica &nbsp;&nbsp; Correio do Povo Penedo",
-      "imageUrl": null,
-      "source": "Correio do Povo Penedo",
-      "publishedAt": "2026-12-13T06:12:04.000Z",
-      "firstSeenAt": "2026-12-13T06:24:41.438Z",
-      "lastSeenAt": "2026-12-13T06:24:41.438Z"
-    },
-    {
-      "id": "event-dc9583d8",
-      "category": "santa-catarina",
-      "title": "Defesa Civil de SP alerta para temporais e chuva forte até domingo (13)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNGxBU3QwNk9oSjAxT005UUtOelZfU1QtMDdCQ0ZCdDNDZ0tQM2RHdUpKLTVrNlFmSGhyWUx5UHVTVVAzRldSVHdxSDZyM1kwbnR4b2pNV3BVZnVMUGpRbnZ3UnVVSVNtN3lPeUNyTGczd0xhdkFpc3VINXNkb0pERVRBNXVnM3paQmw1RlBLVWZ2MW5nVS1HaHlsMHgyaWs2eGdJdXl0c0MxVDBsQ1FDcQ",
-      "description": "Defesa Civil de SP alerta para temporais e chuva forte até domingo (13) &nbsp;&nbsp; www.bra1.com.br",
-      "imageUrl": null,
-      "source": "www.bra1.com.br",
-      "publishedAt": "2026-12-13T05:16:30.000Z",
-      "firstSeenAt": "2026-12-13T06:24:41.438Z",
-      "lastSeenAt": "2026-12-13T06:24:41.438Z"
-    },
-    {
-      "id": "event-bf0dddf9",
-      "category": "mundo",
-      "title": "Dor lombar é a principal causa de incapacidade no mundo; uma médica comenta o que fazer",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS2xCT3FfZ3JOT3lRVEU3WVZEa1ZYR1h6dVN1dlRleHFrMDJEb01UeVpsaURTX0NDbWdLUi1uUjFqWWFEYnZUaUN2RUkyWmd3NENpOHBIMExmRlNBNi1lLXo0dV9GSUtIZWF4SDg0cURJX2c3bklkRm4wVFl2dVVxTWlzajJISFkxMlpSOS1wc1RvM3lydDFBRXVKZnpocnpKRWVlQ2VMS0ZpWENZZ1ZRMS0zcjV3aFd4a09oWlRFNk1oUnNl",
-      "description": "Dor lombar é a principal causa de incapacidade no mundo; uma médica comenta o que fazer &nbsp;&nbsp; R7",
-      "imageUrl": null,
-      "source": "R7",
-      "publishedAt": "2026-12-13T05:00:00.000Z",
-      "firstSeenAt": "2026-12-13T06:24:41.438Z",
-      "lastSeenAt": "2026-12-13T06:24:41.438Z"
-    },
-    {
-      "id": "event-e09c3d62",
-      "category": "mundo",
-      "title": ".: Mariana do Nascimento Ramos investiga o que vem depois da tragédia",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdGxiN3RZd01OaFFhWndnUXRDbmdSaHBQa3NXTW1Ednl0WENLOEE4Z25vQ09xTkRKNG1LU3I1VDRuX295Y1A4eFpQRFhtd3o1UloyZzEyY2dHemtKUWR4ekpjbmpRSjhzX2R1Ty1WckpQSzd3ZzNnenJKWnpFNVJ2M0h0SkU",
-      "description": ".: Mariana do Nascimento Ramos investiga o que vem depois da tragédia &nbsp;&nbsp; Resenhando",
-      "imageUrl": null,
-      "source": "Resenhando",
-      "publishedAt": "2026-12-13T03:15:00.000Z",
-      "firstSeenAt": "2026-12-13T06:24:41.438Z",
-      "lastSeenAt": "2026-12-13T06:24:41.438Z"
-    },
-    {
-      "id": "event-558f2c18",
-      "category": "brasil",
-      "title": "Opinião - Elio Gaspari: Relação do Brasil com ferrovias é história de fracassos provocados por ignorância",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVkY0NW9FSFZVcFk5ekk0S1FsTTRhZDg5SG9SRDc1N1FSTE5iTnJpVUZNZ0xMUHhReld6T0ZlUWctY29RYVpidHFNcmd4WElKQXdTc0g5SUlPSHlLeWZqVUd6VnhsY3Y2UDJuaDlaaGlpSTFGZUM5UThmX04taEtmamJxVzY0cWRkOFVacXhBSGtkTUxfZmlsTjlnazFBalh2UUdtMDZJUkpLWDR3TFczaDJQRmFHcEc3cW5pSzh0ZzNnUWEwdTNBbldrVnlyUXl0Q3k1QlEya05hT001dnc",
-      "description": "Opinião - Elio Gaspari: Relação do Brasil com ferrovias é história de fracassos provocados por ignorância &nbsp;&nbsp; Folha de S.Paulo",
-      "imageUrl": null,
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-13T02:00:00.000Z",
-      "firstSeenAt": "2026-12-13T06:24:41.438Z",
-      "lastSeenAt": "2026-12-13T06:24:41.438Z"
-    },
-    {
-      "id": "event-42cdee25",
-      "category": "mundo",
-      "title": "Trump tenta moldar G20 à sua imagem em cúpula marcada pelo personalismo",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNjVoclBqaGotaVZZVlR4SWdKeXF0aWJZSl9JMTJMckpUUm9jejlxbncxUzhZamRqODRjREU2eDFqczRISnREZmtOZ0hTbUVhcGJvQWpEMDhIaHNFMG1Nb3hvLVctOTBPRkZLYUV1WnFXUEszYl9odlhhX2Nzd2NwT2dxdnNfby1zYWsyWVpjMGxPUUdDamQ0UXF5RmpEZnl5TjJXc3JyeHdzcDJXY29NQUNnNTFDQzNZdzNpUDhB",
-      "description": "Trump tenta moldar G20 à sua imagem em cúpula marcada pelo personalismo &nbsp;&nbsp; Folha de S.Paulo",
-      "imageUrl": null,
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-13T02:00:00.000Z",
-      "firstSeenAt": "2026-12-13T06:24:41.438Z",
-      "lastSeenAt": "2026-12-13T06:24:41.438Z"
-    },
-    {
-      "id": "event-da1a3e31",
-      "category": "brasil",
-      "title": "O ladrão responsável pelo roubo de arte mais famoso da história da Europa: 'A divina Mona Lisa apareceu'",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mRmZMQzhkRHhxS1hnSzlQZDlUd0c2dGZvc1czWVhLREw2dFFibUZZLUc5T1hKcWY2VmZhc1JyUUlpVUZmQXRCNjYxYVozc09uOHRZX2d4ZHQ3RGdRR2tvdXFRMNIBaEFVX3lxTE5qZExPOTBkbl9jRnQ3eDZPZ012dktiY3JmNHA4bS1jV2ptZXRHbDNXS3hLc0Q2UTY2eDNmanpNZnJZQUJ5Xzkza3l6eENkRG5lQ0RaREJCOXltQk1pUUpCaFFlbmw0ZmNf",
-      "description": "O ladrão responsável pelo roubo de arte mais famoso da história da Europa: 'A divina Mona Lisa apareceu' &nbsp;&nbsp; BBC",
-      "imageUrl": null,
-      "source": "BBC",
-      "publishedAt": "2026-12-13T00:41:09.000Z",
-      "firstSeenAt": "2026-12-13T06:24:41.438Z",
-      "lastSeenAt": "2026-12-13T06:24:41.438Z"
-    },
-    {
-      "id": "event-f6fb7525",
-      "category": "brasil",
-      "title": "Palácio do Alvorada inaugura árvore e programação especial de Natal",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-inaugura-arvore-e-programacao-especial-de-natal",
-      "description": "A área de visitação do Palácio da Alvorada, em Brasília, recebeu neste sábado (12), pela primeira vez, uma programação especial de Natal, gratuita e aberta ao público. O projeto acontece a céu aberto e contou com apresentações da Banda Pé do Cerrado e da Orquestra Ouro Preto. A proposta é transformar a área de visitação do prédio, localizado às margens do Lago Paranoá, em um espaço de cultura e convivência para moradores do Distrito Federal e visitantes. As apresentações seguem até o dia 5 de janeiro, aos fins de semana e em feriados. A aposentada Rita de Cássia Fernandes participa de inauguração do Natal do Alvorada - Bruno Peres/Agência Brasil Notícias relacionadas: Prefeitura de SP desliga enfeites natalinos após MP apontar risco. Compras de Natal de última hora exigem atenção contra golpes online. Natal Alvorada: palácio terá agenda musical gratuita aberta ao público. A aposentada Rita de Cássia Fernandes, 60 anos, chegou ao local por volta das 18h, acompanhada da irmã Anízia, de 71 anos. Animada com tudo o que via, ela disse não se lembrar da última vez que Brasília recebeu um e",
-      "imageUrl": "https://imagens.ebc.com.br/ZqYYlxLCi098cQ-FjHrHHZvF5s4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/_mg_6289_0.jpg?itok=3d1bXnd-",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-13T00:32:00.000Z",
-      "firstSeenAt": "2026-12-13T06:24:41.438Z",
-      "lastSeenAt": "2026-12-13T06:24:41.438Z"
-    },
-    {
-      "id": "event-f2cbd10b",
-      "category": "santa-catarina",
-      "title": "Domingo terá temporais com granizo e ventos de até 100 km/h em quatro estados do Brasil; veja as regiões atingidas",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaUNwZEJYV0Jzd1pfTkMyeDI4NFAzTzNyM1A3T2FKTHhsVUJFdkFfd055R19jdzJXMi1zaFpsMERYUUhHR1BEMy1ZWWl4dTRwYkxDVnRjYmRhUVpOWllCT1llaXNkWEgzZjduV09rdWdQWHE5LTgwTHhsZTJSTHBRZFhqQ210aEkyS2otdnp1b2VaLXNscWxjbmQ4aDk1YzVWS1R3bS0yRnNMaWQ4RzRkMmRrOXRGbnphUzI1NGZqVFdvdnVrYWRB",
-      "description": "Domingo terá temporais com granizo e ventos de até 100 km/h em quatro estados do Brasil; veja as regiões atingidas &nbsp;&nbsp; NSC Total",
-      "imageUrl": null,
-      "source": "NSC Total",
-      "publishedAt": "2026-12-12T22:41:06.000Z",
-      "firstSeenAt": "2026-12-13T06:24:41.438Z",
-      "lastSeenAt": "2026-12-13T06:24:41.438Z"
+      "lastSeenAt": "2026-12-14T09:58:49.012Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-13T06:24:41.438Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 11,
-      "newArticles": 11,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "oceania"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-13T22:02:14.105Z",
       "ok": true,
@@ -281,66 +277,31 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-14T09:58:49.012Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 11,
+      "newArticles": 10,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "oceania"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 2,
-  "lastSuccessfulAt": "2026-12-13T22:02:14.105Z",
+  "lastSuccessfulAt": "2026-12-14T09:58:49.012Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-13T22:02:14.105Z",
+      "checkedAt": "2026-12-14T09:58:49.012Z",
       "warnings": [
-        {
-          "id": "56663",
-          "title": "Onda de Calor",
-          "severity": "Grande Perigo",
-          "phase": "vigente",
-          "regions": [],
-          "startsAt": "2026-12-09T00:00:00.000Z",
-          "endsAt": "2026-12-14T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56696",
-          "title": "Tempestade",
-          "severity": "Grande Perigo",
-          "phase": "vigente",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-13T00:00:00.000Z",
-          "endsAt": "2026-12-14T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56690",
-          "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-14T00:00:00.000Z",
-          "endsAt": "2026-12-14T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56692",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "vigente",
-          "regions": [
-            "DO",
-            "DO"
-          ],
-          "startsAt": "2026-12-13T00:00:00.000Z",
-          "endsAt": "2026-12-14T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
         {
           "id": "56698",
           "title": "Tempestade",
@@ -360,7 +321,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-13T22:02:14.105Z",
+      "checkedAt": "2026-12-14T09:58:49.012Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
