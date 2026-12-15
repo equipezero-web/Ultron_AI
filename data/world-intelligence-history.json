@@ -4,10 +4,154 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-14T09:58:49.012Z",
-  "oldestEventAt": "2026-12-13T12:32:16.000Z",
-  "windowStartAt": "2026-12-13T09:58:49.012Z",
+  "updatedAt": "2026-12-15T07:27:10.616Z",
+  "oldestEventAt": "2026-12-14T08:00:00.000Z",
+  "windowStartAt": "2026-12-14T07:27:10.616Z",
   "events": [
+    {
+      "id": "event-1cce2032",
+      "category": "brasil",
+      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 15-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLTdOaTd1SHdYVGttYm9FOHJieUNJamhrNUgxdE1sZ2UzM005cDVzcWowdENLcjE1eEZ2T21qdFFQNzdfSno5TmNNUFo3UEZVTXlFV0I3Ry1kSzRUaHFYbk9ad3VQRWR1UTRuRU1XODFrbjAtVjZQWmJGNnNtdkV1dkp1b1RFakZNMkE1bjZmQTI3dUMwNEwzeFp2aF9SX0R4N0FPVGdGTDdyeXpvYnNWdA",
+      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 15-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-15T03:04:05.000Z",
+      "firstSeenAt": "2026-12-15T07:27:10.616Z",
+      "lastSeenAt": "2026-12-15T07:27:10.616Z"
+    },
+    {
+      "id": "event-4d434a59",
+      "category": "santa-catarina",
+      "title": "Temporais atingem SC nesta segunda-feira e aumentam risco de alagamentos e enxurradas",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYy12Mm1RZDlUN1lqRUN0TEpFMGFJUDQ3Rnd4WWlnQ1lCVzhJZGxNdjUyNm8wdUxHaWR0bGcyeVRiR25lcGp6aGlTMllxWmJNX1p5YjN2czdaNHp6RWFsVHNIQnYwMTlVR2xyOGNNQzE5dkFQYTREcnZTdWJQY3NCMUM4RHBnMkZkTG5qYlAtUFc",
+      "description": "Temporais atingem SC nesta segunda-feira e aumentam risco de alagamentos e enxurradas &nbsp;&nbsp; Testo Notícias",
+      "imageUrl": null,
+      "source": "Testo Notícias",
+      "publishedAt": "2026-12-15T01:03:17.000Z",
+      "firstSeenAt": "2026-12-15T07:27:10.616Z",
+      "lastSeenAt": "2026-12-15T07:27:10.616Z"
+    },
+    {
+      "id": "event-67b7e88b",
+      "category": "brasil",
+      "title": "Raoni ensinou que alegria também é forma de resistência, diz professor",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-ensinou-que-alegria-tambem-e-forma-de-resistencia-diz-professor",
+      "description": "Durante uma viagem ao Reino Unido, em 2020, o cacique Raoni Metuktire encontrou diferentes autoridades do governo e do parlamento para ampliar a visibilidade internacional das lutas indígenas. A agenda também fazia parte de uma mobilização para que ele fosse indicado ao Prêmio Nobel da Paz. O professor brasileiro Marcos Colón, que hoje leciona na área de Mídias e Comunicação Indígena na Universidade Estadual do Arizona, foi um dos idealizadores da articulação e acompanhou o cacique como tradutor. Notícias relacionadas: Raoni morre aos 94 anos e deixa legado de luta pelos povos indígenas. Lula decreta luto oficial de três dias pela morte do cacique Raoni. Colón lamentou a morte de Raoni nesta segunda-feira (14), mas destacou uma lição deixada pelo líder kayapó: a alegria também é uma forma de resistência. “Ele deixou claro que é possível lutar sem perder a ternura. Enfrentar injustiça sem perder a capacidade de sorrir. Não era ausência de sofrimento. Raoni carregava o peso de uma história de violência, mas não deixava de celebrar a beleza da vida. Essa é uma das essências do povo Kaya",
+      "imageUrl": "https://imagens.ebc.com.br/AMqBUexsbi1LF8QMP05syFJI43M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/indigenas-e-zack-goldman4-ministro-meio-ambiente-inglaterra-com-marcos-colon-768x433.jpg?itok=T9tT58mb",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-15T00:42:00.000Z",
+      "firstSeenAt": "2026-12-15T07:27:10.616Z",
+      "lastSeenAt": "2026-12-15T07:27:10.616Z"
+    },
+    {
+      "id": "event-e5201a7b",
+      "category": "clima",
+      "title": "Super El Niño: fenômeno pode atingir intensidade máxima no início de 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWWw4cHVFdDlLRHA1VW5tMFR2ekQzc1FmT2t4NTdxbi1SRjU0djdJMGhrZ3NZbHRNOHMxQ3c4YVJVUXBoUGw2ZGwyQmtpamxscENVbXZCdG5SbVVxQ1JfWU1wTkpNYTVPVjliUVVYTENYTXQ3NnZkcWZuY0FWTlRYNVBXU2tZUzAxazYtYlU1MmIxVDVCRW1MdXVSb0hUbEpvdy1uTGhKNEQ2QQ",
+      "description": "Super El Niño: fenômeno pode atingir intensidade máxima no início de 2027 &nbsp;&nbsp; Notícia Já",
+      "imageUrl": null,
+      "source": "Notícia Já",
+      "publishedAt": "2026-12-15T00:36:08.000Z",
+      "firstSeenAt": "2026-12-15T07:27:10.616Z",
+      "lastSeenAt": "2026-12-15T07:27:10.616Z"
+    },
+    {
+      "id": "event-ebea81d1",
+      "category": "brasil",
+      "title": "Assassinatos de crianças superam média global na América Latina",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/assassinatos-de-criancas-superam-media-global-na-america-latina",
+      "description": "A taxa de homicídios de crianças e adolescentes na América Latina e no Caribe é três vezes maior do que a média global, de acordo com o relatório Infância em Perigo, divulgado nesta segunda-feira (14) pelo Fundo das Nações Unidas para a Infância (Unicef). São cerca de sete homicídios a cada 100 mil habitantes na região, contra a taxa mundial de aproximadamente dois a cada 100 mil. Notícias relacionadas: Maioria das mulheres já sofreu assédio ou violência no trabalho. Homicídios dolosos e estupros aumentam no estado de São Paulo. O informe destaca como a violência armada compromete a infância e a juventude. Além da letalidade, o Unicef enfatiza que outras práticas de grupos criminosos como recrutamento, intimidação e violência sexual afetam a qualidade de vida de crianças e adolescentes. \"As mortes de crianças e adolescentes são apenas a face mais visível de uma crise muito mais ampla. Grupos armados se infiltram em comunidades, escolas e lares, expondo meninas e meninos ao recrutamento, à exploração, à violência sexual, ao deslocamento forçado e à intimidação\", diz a publicação. No B",
+      "imageUrl": "https://imagens.ebc.com.br/w6HEQd6hV10f1dqQ8sSNWJiogME=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/30/_rbr0571.jpg?itok=EtqvyCCr",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-15T00:01:00.000Z",
+      "firstSeenAt": "2026-12-15T07:27:10.616Z",
+      "lastSeenAt": "2026-12-15T07:27:10.616Z"
+    },
+    {
+      "id": "event-6926cdbe",
+      "category": "santa-catarina",
+      "title": "Chuva forte atinge SC e mantém alerta para Florianópolis; veja quando o tempo melhora",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTZmMVBOSUpVSEFFVElXUTVLd1RLRFUxMDlGRTU5ajJCay1SQjhMT2o1eVdIWTN0Yks0X0ZhVEhOLTIwZDB3ejRUdXFFWDNuSVhWMVB2SGxXMnVRVEU0SW95Rk9DVERTYmVfMjNuV2tiWERreVY4cDE2aC1EMXA4OUpfMlpqVkVmdmVOclB1SDVYem9PT0pDUnh4UmZ1eEd5OUlqbXdaZkJVeEp2cmF6a0hEWQ",
+      "description": "Chuva forte atinge SC e mantém alerta para Florianópolis; veja quando o tempo melhora &nbsp;&nbsp; Agora Floripa",
+      "imageUrl": null,
+      "source": "Agora Floripa",
+      "publishedAt": "2026-12-14T23:52:38.000Z",
+      "firstSeenAt": "2026-12-15T07:27:10.616Z",
+      "lastSeenAt": "2026-12-15T07:27:10.616Z"
+    },
+    {
+      "id": "event-c70a9d3e",
+      "category": "brasil",
+      "title": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao",
+      "description": "O Estado brasileiro pediu desculpas pela Chacina da Candelária, ocorrida em 1993, e por atentados contra sobreviventes. Em evento na sede do Ministério Público Federal (MPF), no Rio de Janeiro, nesta segunda-feira (14), autoridades de órgãos federais e estaduais pactuaram uma série de medidas de reparação, como o pagamento de indenizações em dinheiro aos sobreviventes e familiares de vítimas e a formalização de políticas públicas. Notícias relacionadas: Chacina em Natal pode estar ligada a guerra entre facções criminosas. Operações na Baixada Santista deixaram trauma duradouro, diz estudo. O evento reuniu representantes do governo federal, estadual, órgãos do sistema de justiça, além de organizações da sociedade civil que, desde 1998, acompanham o desenrolar do processo na Comissão Interamericana de Direitos Humanos. Ao condenar o Brasil, a comissão determinou que o país adotasse medidas de reparação às vítimas e para impedir crimes semelhantes. Foram pactuadas ações de defesa de direitos de crianças e adolescentes e dos próprios defensores de direitos humanos. >> Siga o canal da Agê",
+      "imageUrl": "https://imagens.ebc.com.br/3bM5ZqV43zlInsxI9wXlY9UhwjA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/1000017150.jpg?itok=30GTUmW4",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-14T23:37:00.000Z",
+      "firstSeenAt": "2026-12-15T07:27:10.616Z",
+      "lastSeenAt": "2026-12-15T07:27:10.616Z"
+    },
+    {
+      "id": "event-3d538529",
+      "category": "santa-catarina",
+      "title": "Chuvas e temporais causam estragos em 12 municípios de SC, aponta Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYWNSX2h1UnhHN3huTWo2aXRpeXBxaU1WT2RiclVlUGdDVFZrX2RZWjZmc2JLVHhmYm5US2NxZGhBaVd1RWRHeVNyRUR6VmEydXZ5R2tsNFpacDl2YjlVM2FCN3NGU0F0SWlKTkQ5V0NjcWdPWFRPUWNiRjNYdXFRYjVvMEVtZC1abHFPNXVBSnlhQ3BaWE5qMU5VN3c2ZlNrLU5tVVFQYktwdjZQTmF1OF9WbE9qNUxT",
+      "description": "Chuvas e temporais causam estragos em 12 municípios de SC, aponta Defesa Civil &nbsp;&nbsp; AJ Notícias",
+      "imageUrl": null,
+      "source": "AJ Notícias",
+      "publishedAt": "2026-12-14T21:42:47.000Z",
+      "firstSeenAt": "2026-12-15T07:27:10.616Z",
+      "lastSeenAt": "2026-12-15T07:27:10.616Z"
+    },
+    {
+      "id": "event-5c28491e",
+      "category": "clima",
+      "title": "El Niño deixa mais de 100 cidades baianas em estado de alerta",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUDNsd2F2bHI2RVM1VjRCYTJvUGhFV2hDcG83NEdjaTgwaXZOaFY1ZEtuZnE2YW4waEFsZXVoSkdlQjd2QmhxOE1NdzFCaFQtTlZnbnUyTXZQYlR1Z0VZZnQ4QlNfX3FYY0NHbEI2MWNfWk5BbUFfTjEtYjBEbGJYZ0FZWElKeFYxS01uTVBhektPaXlsOVRCNlF6Sk5GT004bXNCeGdxRzdvQ0ZLZVE",
+      "description": "El Niño deixa mais de 100 cidades baianas em estado de alerta &nbsp;&nbsp; Folha do Estado da Bahia",
+      "imageUrl": null,
+      "source": "Folha do Estado da Bahia",
+      "publishedAt": "2026-12-14T20:45:54.000Z",
+      "firstSeenAt": "2026-12-15T07:27:10.616Z",
+      "lastSeenAt": "2026-12-15T07:27:10.616Z"
+    },
+    {
+      "id": "event-7ebc6c32",
+      "category": "clima",
+      "title": "EL NIÑO EM SP | A poucos dias do início oficial do verão (em 21 de dezembro), o Estado de São Paulo convive com temperaturas elevadas e sensação de abafamento, impulsionadas por um",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsOXh5S1BtbTZwSEhqZXdGQUtWel9ZUjhQVWtrbEQ1WGJRT25BNTloM2x5aUR1SnBwdDRVTnhDc0ZRazFkZzU0dlRyel9Ha1doeWc",
+      "description": "EL NIÑO EM SP | A poucos dias do início oficial do verão (em 21 de dezembro), o Estado de São Paulo convive com temperaturas elevadas e sensação de abafamento, impulsionadas por um episódio de El Niño classificado como “muito forte” pelos centros &nbsp;&nbsp; Instagram",
+      "imageUrl": null,
+      "source": "Instagram",
+      "publishedAt": "2026-12-14T20:00:20.000Z",
+      "firstSeenAt": "2026-12-15T07:27:10.616Z",
+      "lastSeenAt": "2026-12-15T07:27:10.616Z"
+    },
+    {
+      "id": "event-bf264178",
+      "category": "mundo",
+      "title": "Lula no G20: \"Apostar na desregulamentação é receita para catástrofe\"",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
+      "description": "O presidente Luiz Inácio Lula da Silva criticou a defesa da desregulamentação das grandes economias mundiais para acelerar o desenvolvimento global, defendida pelo atual presidente do G20, o presidente dos Estados Unidos (EUA), Donald Trump. \"Apostar na desregulamentação é receita para catástrofe\", disse Lula ao discursar na primeira rodada da sessão plenária da Cúpula do G20, que tratou sobre Crescimento e Desregulamentação. Notícias relacionadas: Lula viaja para o G20 e prevê reuniões com China, México e Canadá. IA pode ajudar a responder desastres naturais, dizem cientistas ao G20. O brasileiro destacou que transações comerciais devem pautar-se por benefícios mútuos e que, ao aceitar a continuidade de guerras e discriminações tarifárias, o G20 se afasta de sua principal finalidade de impulsionar o crescimento econômico global. “Ações unilaterais são condenáveis não apenas porque afrontam regras internacionais. Elas também geram graves consequências práticas: desabastecimento, inflação e desemprego”. Em cinco minutos de fala, Lula criticou as decisões do grupo que reúne as 19 maior",
+      "imageUrl": "https://imagens.ebc.com.br/uTXysiLPMk8tiiKpoXwrSkOkpBU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/lulag20.jpg?itok=KOe4kwiq",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-14T18:34:00.000Z",
+      "firstSeenAt": "2026-12-15T07:27:10.616Z",
+      "lastSeenAt": "2026-12-15T07:27:10.616Z"
+    },
+    {
+      "id": "event-6e2eb39c",
+      "category": "mundo",
+      "title": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
+      "description": "Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas, feriu mais de 100 e danificou milhares de casas no noroeste da China nesta segunda-feira (14), informou a mídia estatal. O terremoto atingiu uma área rural e montanhosa na província de Gansu às 5h13 de hoje, perto da fronteira com a região de Ningxia, a uma profundidade de 10 km, informou o Centro de Redes Sísmicas da China (Cenc). Notícias relacionadas: Forte terremoto atinge o México; não há relatos imediatos de danos. Alerta de tsunami no Alasca é suspenso após forte terremoto. Pelo menos 59 pessoas morreram em Gansu e 116 ficaram feridas até o meio-dia de hoje (horário local), segundo as autoridades locais. Duas pessoas morreram em Ningxia, e cinco ficaram feridas. >> Siga o canal da Agência Brasil no WhatsApp As operações de busca e resgate estão praticamente concluídas em Gansu, informou a agência de notícias estatal Xinhua, citando autoridades locais. Um levantamento preliminar confirmou que mais de 6.300 casas foram danificadas ou destruídas na província. As avaliações continuam para determinar a extensão total dos da",
+      "imageUrl": "https://imagens.ebc.com.br/ujfmI04RVyOEiM7bYNHAOLiuWEI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/2026-12-14t105205z_1_lynxnpembd0wi_rtroptp_4_china-quake.jpg?itok=cPeUfBHu",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-14T12:39:00.000Z",
+      "firstSeenAt": "2026-12-15T07:27:10.616Z",
+      "lastSeenAt": "2026-12-15T07:27:10.616Z"
+    },
     {
       "id": "event-2a7d4e95",
       "category": "mundo",
@@ -91,193 +235,9 @@
       "publishedAt": "2026-12-14T08:00:00.000Z",
       "firstSeenAt": "2026-12-14T09:58:49.012Z",
       "lastSeenAt": "2026-12-14T09:58:49.012Z"
-    },
-    {
-      "id": "event-47ab0fd4",
-      "category": "santa-catarina",
-      "title": "SC tem alerta de tempestade em todo o estado e ventos podem chegar a 100 km/h",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNERXWjlMTTRGNTlESklrR0FwcGpRcHVWX2RfcmZpVUVaeXlkSGtfcl9kM3pfZVltMHVQNGxVemxRa1o4N2hhbDlndU5RREVlWVhybmNhS1NHZVdFTWFqSWxiOHBUdHd6eFNmQ3paSU16X3JGRGluUFl4MkhLVTkyS1BXaVlKTVZ3R0l1YVlIckZuVHNRRU5HOUU2SUhrcDA1NWQ0bWF0Ulp3OHREUlI2MUdiV0pTdVU",
-      "description": "SC tem alerta de tempestade em todo o estado e ventos podem chegar a 100 km/h &nbsp;&nbsp; HC Notícias",
-      "imageUrl": null,
-      "source": "HC Notícias",
-      "publishedAt": "2026-12-14T05:24:56.000Z",
-      "firstSeenAt": "2026-12-14T09:58:49.012Z",
-      "lastSeenAt": "2026-12-14T09:58:49.012Z"
-    },
-    {
-      "id": "event-de2c2c5e",
-      "category": "brasil",
-      "title": "Alternativa F conquista quatro troféus no Prêmio Caio 2026 e soma 99 prêmios no setor de eventos",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTjhHSjFOaFY4WmY0Q01wQm8zZjhiVlN5aUR1RVY0eTBXdVQ1VjlMTE5wMElSTVJwamt5ZTJ0Yl92bzVTcEdTa2F2TzBFcEVqeWhtcElYS3VVUUpzSVRqN0hIemNfbXlES0lMTV9sdnNVWkgwUXhoZXZUM0tLWld6djlUOXBvVnM2TFB6QkM0LXlrRnVVWUJ5SGhrRm9MdlJZV2RENmRJdnNGcVhNNjJCeVRSTHZCUnBsSmdlY3RLcTNWa3I0MFE",
-      "description": "Alternativa F conquista quatro troféus no Prêmio Caio 2026 e soma 99 prêmios no setor de eventos &nbsp;&nbsp; Brasil Inovador",
-      "imageUrl": null,
-      "source": "Brasil Inovador",
-      "publishedAt": "2026-12-14T05:10:09.000Z",
-      "firstSeenAt": "2026-12-14T09:58:49.012Z",
-      "lastSeenAt": "2026-12-14T09:58:49.012Z"
-    },
-    {
-      "id": "event-591a10b9",
-      "category": "brasil",
-      "title": "Intervenção artística resgata memória das lavadeiras em túnel de BH",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaF9lZlVfdDNLQnczbDkwWHhvU2dGSDJvcDRfSVNUUWZXVEpFajd5LThZd1VmZ21ScnJ2Z0ctWlpuSDVrcVpGaHg0WDQ2ZmRaQlo0UVZnbFBLUGZZaW1adHVnRmstS3FaU0ZvOFNxMFRrbDJlSklvMHdYN21ZS2psT1IycnZkRDh6Y0tKQjkxX1JtUUtYQ0NhVVI3VDBNc3Q2WEJDRGR4NURFYk5zNHZ5U1FTbG9fLVcx",
-      "description": "Intervenção artística resgata memória das lavadeiras em túnel de BH &nbsp;&nbsp; CNN Brasil",
-      "imageUrl": null,
-      "source": "CNN Brasil",
-      "publishedAt": "2026-12-14T01:23:49.000Z",
-      "firstSeenAt": "2026-12-14T09:58:49.012Z",
-      "lastSeenAt": "2026-12-14T09:58:49.012Z"
-    },
-    {
-      "id": "event-db3c391c",
-      "category": "brasil",
-      "title": "Título da Copinha coroa ano histórico da Ferroviária na base feminina",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
-      "description": "A conquista do título inédito da Copinha F Petrobras no último sábado (12), ao golear o Fluminense por 4 a 0 no Canindé, em São Paulo, corou uma temporada histórica da Associação Ferroviária de Esportes no futebol feminino de base. Foram seis finais em sete possíveis e quatro títulos – sendo um nacional e três estaduais – atingidos pelo tradicional clube de Araraquara (SP), que é dono de dois títulos brasileiros (2014 e 2019) e da Libertadores (2015 e 2020) e de uma Copa do Brasil (2014) na modalidade. As Guerreiras Grenás chegaram a todas as finais dos torneios de base organizados pela Federação Paulista de Futebol (FPF). Ergueram a taça nos estaduais sub-13 e sub-20 e na própria Copinha F e ficaram com o vice no sub-15 e no sub-17. Nos campeonatos brasileiros, o time do interior foi campeão sub-17 e semifinalista no sub-20 – única competição em que não alcançou a decisão. A trajetória da Ferrinha foi acompanhada de perto pela TV Brasil . A Tela do Futebol Feminino transmitiu as finais do Brasileirão sub-17, dos estaduais sub-15 e sub-17, as semifinais e a decisão do sub-20, além da",
-      "imageUrl": "https://imagens.ebc.com.br/L1xdz8_XP00Z4EA_Bp4xlpLFBmQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/13/hzx_toqwyaa8u0k.jpg?itok=k4fPw3kn",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-13T21:02:00.000Z",
-      "firstSeenAt": "2026-12-13T22:02:14.105Z",
-      "lastSeenAt": "2026-12-13T22:02:14.105Z"
-    },
-    {
-      "id": "event-76352546",
-      "category": "brasil",
-      "title": "China habilita mais sete frigoríficos brasileiros para exportação",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
-      "description": "A China autorizou mais sete estabelecimentos brasileiros a exportar carnes para o mercado asiático. O anúncio foi feito na última sexta-feira (11) pela Administração-Geral de Aduanas da China (GACC) e contempla três unidades produtoras de carne bovina, três de carne de aves e uma de carne suína, distribuídas em cinco estados. De 17 a 23 de setembro, o governo chinês avaliou remotamente 17 unidades. Logo após as auditorias sanitárias, quatro haviam recebido autorização inicial para exportar: duas de carne bovina e duas de aves. Com as novas liberações, chega a 11 o número de estabelecimentos brasileiros habilitados. Exigências sanitárias Notícias relacionadas: Governo e produtores repudiam crítica de Macron à carne brasileira. Para conseguir a habilitação, os frigoríficos precisaram atender a exigências complementares apresentadas pelas autoridades chinesas. As adequações foram organizadas em planos de ação elaborados pelas empresas em conjunto com o Ministério da Agricultura e Pecuária (Mapa). Segundo o ministério, as autorizações refletem a cooperação técnica entre Brasil e China e",
-      "imageUrl": "https://imagens.ebc.com.br/jZfeom7USQd1hTRBaVSagosPtKM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/13/d8d51559-7e12-4cb4-9174-efda21e786a6_0.jpeg?itok=0EgUElI2",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-13T20:44:00.000Z",
-      "firstSeenAt": "2026-12-13T22:02:14.105Z",
-      "lastSeenAt": "2026-12-13T22:02:14.105Z"
-    },
-    {
-      "id": "event-5190e74d",
-      "category": "santa-catarina",
-      "title": "Santa Catarina tem alerta para temporais com ventos de até 100 km/h e risco de granizo",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2VMRzdRUnVmQjRfeHhzbjFPcGIxYlB2Zy1SQ2gzT01rMnhSd1RwZzV1Mk50Njd3VWFpdmQxUXA5Vy13Wmx1Vm5tRklSTDBQTThkRWhEejJ6Qy1oNEpwY3ZtTzBjc2M2OWJPQm5HRE95VWR3c1VnMDFILUdNZVF4MVVlZThCMnNBdGE4cVpTMFZxV2VMQThOVkFTR0owTnM5OVh5bzZUdElMUXpDQW1hVEFfcTA",
-      "description": "Santa Catarina tem alerta para temporais com ventos de até 100 km/h e risco de granizo &nbsp;&nbsp; Notiserra SC",
-      "imageUrl": null,
-      "source": "Notiserra SC",
-      "publishedAt": "2026-12-13T20:38:52.000Z",
-      "firstSeenAt": "2026-12-13T22:02:14.105Z",
-      "lastSeenAt": "2026-12-13T22:02:14.105Z"
-    },
-    {
-      "id": "event-f03a934f",
-      "category": "brasil",
-      "title": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
-      "description": "As populações afetadas pelas queimadas e pela estiagem em Santarém, no oeste do Pará, contam desde sábado (12) com o auxílio de mais 34 profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS). Com isso, o efetivo totaliza 44 pessoas destinadas à missão, incluindo os dez que já atuam em territórios indígenas. Os profissionais têm experiência no atendimento a comunidades tradicionais e populações de áreas remotas, As equipes atuam no reforço da atenção primária à saúde (APS), priorizando indígenas, ribeirinhos, quilombolas e comunidades de pescadores, e considera os impactos das queimadas e da estiagem sobre a saúde e as dificuldades de acesso aos serviços da rede local. Notícias relacionadas: Santarém tem segunda morte por intoxicação causada por queimadas. Pesquisadora defende trabalho permanente contra incêndios na Amazônia. Pará tem recorde de área queimada em novembro: 1,19 milhão de hectares. O Ministério da Saúde também liberou mais de R$ 1 milhão em recursos emergenciais para o município, para ações de enfrentamento aos impactos da exposição à fumaça das queimadas so",
-      "imageUrl": "https://imagens.ebc.com.br/R8O2fgLuswLfgTINwcgnIBo2Bik=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/13/fnsus.jpeg?itok=Kwt6T4mU",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-13T20:25:00.000Z",
-      "firstSeenAt": "2026-12-13T22:02:14.105Z",
-      "lastSeenAt": "2026-12-13T22:02:14.105Z"
-    },
-    {
-      "id": "event-dbe74c98",
-      "category": "santa-catarina",
-      "title": "Defesa Civil alerta para temporais e chuva pontualmente intensa entre o domingo e terça-feira",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWWI3RFFCaDBVeE1FTS0ySmlocVVwZGV3a3JZV1Y0V1RidDJSVDlEVXFaN1UyMUQ2WnRfcUVfNnYyMnpSa21zU1pDRTR6ZnpMMXl2bU44NWRPTmNUdkVvLTg4Qzd3OGlyNUVJSUJsbFNjVDhQdGR4eHE0QjI5XzhVemxIZUpZbXZJaWVzS2JEcGxYWDZFS0VfY09DakVfcE4tUHdwU0RrVU16RjNfTWRZUlA1aF9jcV9Wb0pYRjhhVlBmeG9PbzNaRXhqcTFCeVIzYjQtdzBR",
-      "description": "Defesa Civil alerta para temporais e chuva pontualmente intensa entre o domingo e terça-feira &nbsp;&nbsp; Folha do Oeste",
-      "imageUrl": null,
-      "source": "Folha do Oeste",
-      "publishedAt": "2026-12-13T20:02:00.000Z",
-      "firstSeenAt": "2026-12-13T22:02:14.105Z",
-      "lastSeenAt": "2026-12-13T22:02:14.105Z"
-    },
-    {
-      "id": "event-fb7158a3",
-      "category": "brasil",
-      "title": "Brasil terá CEP Digital para identificar endereços com mais precisão",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao",
-      "description": "O Brasil terá um novo sistema de identificação de endereços, chamado CEP Digital. A iniciativa foi regulamentada pelo Ministério das Comunicações por meio de uma portaria publicada na última quinta-feira (10). A proposta é ampliar a precisão na localização de residências e estabelecimentos e modernizar os serviços postais, logísticos e públicos. A ferramenta prevê o uso de tecnologias de geolocalização e geoprocessamento para integrar o Código de Endereçamento Postal (CEP) a informações geográficas, demográficas, socioeconômicas e comerciais. Na prática, o sistema permitirá associar um endereço a dados mais detalhados sobre a região onde está localizado. Como vai funcionar? Atualmente, o CEP é utilizado para identificar ruas, avenidas, bairros e localidades, facilitando o encaminhamento e a entrega de correspondências e encomendas. Com o CEP Digital, a proposta é ampliar essa capacidade por meio de tecnologias conhecidas como Sistemas de Informações Geográficas (GIS). Esses recursos permitem reunir, organizar e analisar informações sobre determinado território. Assim, além de localiz",
-      "imageUrl": "https://imagens.ebc.com.br/nzX9hPRdL3GMDv5Op_HnnOqhIBo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/22/_mg_4758.jpg?itok=x-zzdliP",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-13T19:51:00.000Z",
-      "firstSeenAt": "2026-12-13T22:02:14.105Z",
-      "lastSeenAt": "2026-12-13T22:02:14.105Z"
-    },
-    {
-      "id": "event-d78ed46a",
-      "category": "santa-catarina",
-      "title": "Temporais e chuva pontualmente intensa entre o domingo (13) e o início da terça-feira (15)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRTVSZjNUcWlQLV9jTk1rUWpWaHpHZi13MW96c0RHVnlWS1JSdGhYeVhuTFRhOUpCaVA1YzVQclNuRWpsRHVGOEN5VWsxc1JjNlUtTGhFSTdXbUUwbDljeC1lZVVaa09JeTFGNC1XckZGUF94dkpueXpia3A2MVgydHVEMzNvbmFvWjhHWTNqVVNoRzFRSGVGSEtpRG5rcXNUS3hUR1NxZ1lnZFN2UVNVUg",
-      "description": "Temporais e chuva pontualmente intensa entre o domingo (13) e o início da terça-feira (15) &nbsp;&nbsp; Morro da Fumaça Notícias",
-      "imageUrl": null,
-      "source": "Morro da Fumaça Notícias",
-      "publishedAt": "2026-12-13T19:37:33.000Z",
-      "firstSeenAt": "2026-12-13T22:02:14.105Z",
-      "lastSeenAt": "2026-12-13T22:02:14.105Z"
-    },
-    {
-      "id": "event-b4d6777",
-      "category": "mundo",
-      "title": "Noerl e Nirani-Pereira ganham a segunda etapa de Cervinia da Copa do Mundo de Snowboard Cross",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0lyVU5lTVByZGRFUnhRZVJ3SWJrb3N3MzZoWmNDNUE0eG0yS29lR3g0SjJBS2syeHZDQTFLcDUwS1lsSXNrbkZHLUNzd0REVEZpZWNpdG1IUHBnOTU1RlVJM1lZQnoyVnY1S08tOS1DSjk1R2Y3NUE3STNBX0JvSDVOdFlzb0RiQWJaV09lWFdXWGhDb3NYeFVqdzVXNmM2ZzRRV092bzF0cktfNEZrWE1uYnFUN1VFWjVmb0xoNTVTNnVINEVZTlhmMF9zZw",
-      "description": "Noerl e Nirani-Pereira ganham a segunda etapa de Cervinia da Copa do Mundo de Snowboard Cross &nbsp;&nbsp; Surto Olímpico",
-      "imageUrl": null,
-      "source": "Surto Olímpico",
-      "publishedAt": "2026-12-13T19:30:00.000Z",
-      "firstSeenAt": "2026-12-13T22:02:14.105Z",
-      "lastSeenAt": "2026-12-13T22:02:14.105Z"
-    },
-    {
-      "id": "event-eefee388",
-      "category": "mundo",
-      "title": "Principais notícias do mundo na tarde de hoje (13)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWUN0cEVsS1VKeEdQM1FDcFhRcFBkMWd4NHlrRV8yMGJqdDZMOXhIOUxweHFwbjFIVXA4UTBhOHVNbVhoQlVnSHk2SGVfMVg0dExCekhieFdQVHdIUXJpdnh5UVA5YVZ2dkhGSTRTWjltYUNlT09INVItRG9GN0tPQjRiUEJhR1Y4Ti1sMjZEbmhRUlRwX2J0NVQway1tRWc0b096R3NMbk9UMXpI",
-      "description": "Principais notícias do mundo na tarde de hoje (13) &nbsp;&nbsp; Tribuna do Sertão",
-      "imageUrl": null,
-      "source": "Tribuna do Sertão",
-      "publishedAt": "2026-12-13T18:01:00.000Z",
-      "firstSeenAt": "2026-12-13T22:02:14.105Z",
-      "lastSeenAt": "2026-12-13T22:02:14.105Z"
-    },
-    {
-      "id": "event-3eedb77e",
-      "category": "mundo",
-      "title": "Vigília e protestos em NY homenageiam chinês morto por adolescentes no metrô",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmlyQzU2R1R5YVdOSlpvWnhQS1lVMUJybldlck1xTzE0RjlGVG8zSzNYYmpWRkdHZ0xDZHBVMEgxYlgzNWdod2dRZm9kcUNvTzNXeE16eTVrYTNvcU9pVnpzR1NQclM0WHd6NmpoOXpLN2dfbTJGQ1Z0SnJ4RUxjUS15SWd1NFRiekppSlFnWllFOXJGNy1kdTNfVU9HR001QWpMSlpvUTFXcFUtVy1ENHpoVVI4Z2NmallPMm92VEJyOG82",
-      "description": "Vigília e protestos em NY homenageiam chinês morto por adolescentes no metrô &nbsp;&nbsp; Folha de S.Paulo",
-      "imageUrl": null,
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-13T16:22:00.000Z",
-      "firstSeenAt": "2026-12-13T22:02:14.105Z",
-      "lastSeenAt": "2026-12-13T22:02:14.105Z"
-    },
-    {
-      "id": "event-8bf1c8a0",
-      "category": "clima",
-      "title": "El Niño forte até março ameaça deixar a Amazônia com 200 mm a menos de chuva",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNemhGRmNXTEtvZlR3V25wRVZPZFBtT2tUX3F2T1Z2VC1uVUtFMXJXdENzRVdMQ01nZE5Fa2pQeXBZdTZlRjZ4YlJwaDNzdDd5OTdWTldraW5JMHZfUFpKUG1aVlBNa0IxVU1lcUdLZ1U0a3d3Q2dnY1FLVWx2TjFaM09qRTQ1WUF1N0NYZUtjUQ",
-      "description": "El Niño forte até março ameaça deixar a Amazônia com 200 mm a menos de chuva &nbsp;&nbsp; Revista Amazônia",
-      "imageUrl": null,
-      "source": "Revista Amazônia",
-      "publishedAt": "2026-12-13T12:32:16.000Z",
-      "firstSeenAt": "2026-12-13T22:02:14.105Z",
-      "lastSeenAt": "2026-12-14T09:58:49.012Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-13T22:02:14.105Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 11,
-      "newArticles": 11,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "oceania"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-14T09:58:49.012Z",
       "ok": true,
@@ -293,27 +253,66 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-15T07:27:10.616Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 12,
+      "newArticles": 12,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 2,
-  "lastSuccessfulAt": "2026-12-14T09:58:49.012Z",
+  "lastSuccessfulAt": "2026-12-15T07:27:10.616Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-14T09:58:49.012Z",
+      "checkedAt": "2026-12-15T07:27:10.616Z",
       "warnings": [
         {
-          "id": "56698",
+          "id": "56700",
+          "title": "Onda de Calor",
+          "severity": "Grande Perigo",
+          "phase": "vigente",
+          "regions": [],
+          "startsAt": "2026-12-09T00:00:00.000Z",
+          "endsAt": "2026-12-16T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56709",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
           "regions": [
             "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-16T00:00:00.000Z",
+          "endsAt": "2026-12-16T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56710",
+          "title": "Chuvas Intensas",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
             "DO",
             "DE"
           ],
-          "startsAt": "2026-12-15T00:00:00.000Z",
-          "endsAt": "2026-12-15T00:00:00.000Z",
+          "startsAt": "2026-12-17T00:00:00.000Z",
+          "endsAt": "2026-12-17T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         }
@@ -321,7 +320,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-14T09:58:49.012Z",
+      "checkedAt": "2026-12-15T07:27:10.616Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
