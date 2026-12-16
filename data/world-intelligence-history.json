@@ -4,10 +4,154 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-16T14:17:52.340Z",
-  "oldestEventAt": "2026-12-15T14:26:06.000Z",
-  "windowStartAt": "2026-12-15T14:17:52.340Z",
+  "updatedAt": "2026-12-16T22:15:47.681Z",
+  "oldestEventAt": "2026-12-15T23:23:56.000Z",
+  "windowStartAt": "2026-12-15T22:15:47.681Z",
   "events": [
+    {
+      "id": "event-2c6e0d76",
+      "category": "brasil",
+      "title": "Senado aprova política nacional de economia circular",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-politica-nacional-de-economia-circular",
+      "description": "O Senado aprovou nesta quarta-feira (16) o projeto de Lei (PL) 1.874/2022, que cria a Política Nacional de Economia Circular. A proposta tem por objetivo a promoção de um modelo econômico sustentável e regenerativo. Entre outros pontos, a política nacional de economia circular, que agora vai a sanção presidencial, estabelece mecanismos para estimular a responsabilidade na gestão corporativa e incentiva a produção e o consumo sustentáveis. Notícias relacionadas: Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial. Lula contesta pedidos de adiamento da escala 5x2. Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai. O projeto caracteriza como economia circular, aquela que prioriza o reaproveitamento de resíduos - a exemplo das ações de reciclagem -, o reparo, o reuso e a remanufatura, “conservando o valor dos recursos extraídos e produzidos, mantendo-os em circulação por meio de cadeias produtivas integradas”. >> Siga o canal da Agência Brasil no WhatsApp Aprovado anteriormente pelo Senado, em março de 2024, o projeto sofreu alterações na Câmara dos Deputad",
+      "imageUrl": "https://imagens.ebc.com.br/FHkbMGunIJ6RFGKERKYOMfE9E00=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/03/24/coopcatadoresdfrecicleavida.jpg?itok=aeR_lha_",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-16T21:33:00.000Z",
+      "firstSeenAt": "2026-12-16T22:15:47.681Z",
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+    },
+    {
+      "id": "event-6f418305",
+      "category": "clima",
+      "title": "Quando acaba o El Niño? Fenômeno pode ter novo pico em 2027, mas já tem data para chegar ao fim",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPajljZVRKY0UwWUJwX2RaYUs4SV9HSEE1Y19iM0RUeC1Nd3ROcUo0LS1md1NaWXFiZXY2dDhOSXVVRVRjcjk2TkdZQkJ2M3lxVm1FaU9NRXA0TWwzVWEzUl9xRGY3MERkWE5jbUFtcWFxWDNUMHRrZWFOLVpXTFNNOUJjS2JnOVhfeEtNZVpIQXg",
+      "description": "Quando acaba o El Niño? Fenômeno pode ter novo pico em 2027, mas já tem data para chegar ao fim &nbsp;&nbsp; ND Mais",
+      "imageUrl": null,
+      "source": "ND Mais",
+      "publishedAt": "2026-12-16T21:30:58.000Z",
+      "firstSeenAt": "2026-12-16T22:15:47.681Z",
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+    },
+    {
+      "id": "event-6ad0ca5a",
+      "category": "brasil",
+      "title": "Cacique Raoni é enterrado em aldeia depois de dois dias de cerimônias",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/cacique-raoni-e-enterrado-em-aldeia-depois-de-dois-dias-de-cerimonias",
+      "description": "O corpo do cacique Raoni Metuktire foi enterrado nesta quarta-feira (16) na aldeia Piaraçú, na Terra Indígena Capoto/Jarinã, no estado de Mato Grosso. O líder Mẽbêngôkre (Kayapó) morreu na segunda-feira (14) , aos 94 anos, depois de enfrentar complicações de saúde decorrentes de um câncer no aparelho digestório. Durante o dia, autoridades estiveram na aldeia para prestar homenagens ao cacique. Entre elas, o ministro dos Povos Indígenas, Eloy Terena, a deputada federal Sônia Guajajara (PSOL/SP), a ministra dos Direitos Humanos e Cidadania, Janine Mello, a presidente da Fundação Nacional dos Povos Indígenas (Funai), Lúcia Alberta Baré, e o presidente do Superior Tribunal de Justiça (STJ), Benjamin Herman. Notícias relacionadas: Lula decreta luto oficial de três dias pela morte do cacique Raoni. Raoni ensinou que alegria também é forma de resistência, diz professor. Imprensa internacional destaca legado de Raoni na defesa da Amazônia. As cerimônias fúnebres duraram quase dois dias . Depois de ser velado na noite de segunda-feira (14), na Câmara Municipal de Peixoto de Azevedo (MT), o co",
+      "imageUrl": "https://imagens.ebc.com.br/PuwTDXou_YKavWm4UtQSH2LKe48=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/16/2026-12-16t180918z_286044915_rc229pao1uuc_rtrmadp_3_people-raoni-metuktire-wake.jpg?itok=lToxv7fa",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-16T21:17:00.000Z",
+      "firstSeenAt": "2026-12-16T22:15:47.681Z",
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+    },
+    {
+      "id": "event-21086943",
+      "category": "brasil",
+      "title": "Esqui cross-country: Ribera é ouro e Aline Rocha prata na Finlândia",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/esqui-cross-country-ribera-e-ouro-e-aline-rocha-prata-na-finlandia",
+      "description": "Os esquiadores brasileiros Cristian Ribera e Aline Rocha arremataram ouro e prata, respectivamente, na estreia da etapa da Copa do Mundo de esqui cross-country, em Vuokatti (Finlândia). Ambos competiram na tarde de terça-feira (15) na prova de sprint da classe sitting (atletas que disputam sentados). A competição segue até a próxima sexta (18). Atual vice-campeão olímpico no sprint, Ribera conquistou o ouro Vuokatti ao cruzar a linha de chegada em 1min42s74, impondo quase cinco segundos de vantagem sobre o segundo colocado, o cazaque Yerbol Khamitov (1min48s37). O norte-americano Joshua Sweeney (1min49s81) completou o pódio com o bronze. Notícias relacionadas: Aline Rocha leva medalha inédita para o país no Mundial do parabiatlo. Fifa rejeita revisão independente de plano de investimento abandonado. Inter contrata técnico Jair Ventura para campanha na Série B de 2027. >> Siga o canal da Agência Brasil no WhatsApp Ver esse post no Instagram Um post compartilhado por CBDN / BrasilNaNeve (@brasilnaneve) “Foi uma prova bem rápida, bem difícil, mas conseguimos a vitória. Orgulho de toda a",
+      "imageUrl": "https://imagens.ebc.com.br/D3CXfNdENzLqIvhCcY7GIW-T4xY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/16/cristian_ribera_ouro_e_aline_rocha_prata_finlandia_2026.jpg?itok=idkinBW9",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-16T21:01:00.000Z",
+      "firstSeenAt": "2026-12-16T22:15:47.681Z",
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+    },
+    {
+      "id": "event-27005463",
+      "category": "brasil",
+      "title": "Acervo da Biblioteca Nacional será usado para criar IA brasileira",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira",
+      "description": "O vasto acervo da Fundação Biblioteca Nacional (FBN) será usado na criação de uma inteligência artificial (IA) brasileira. O protocolo de intenções que marca o início do projeto foi firmado nesta semana, em Brasília, entre a FBN, a Agência Brasileira de Inteligência (ABIN) e o Laboratório Nacional de Computação Científica (LNCC). A proposta utilizará mais de 3 milhões de documentos de livre acesso , incluindo mais de 8 mil títulos de periódicos digitalizados, o que representa milhões de páginas de informação, além de um acervo com mais de 10 milhões de itens. Notícias relacionadas: Festival discute uso de inteligência artificial na montagem de filmes. Alckmin sanciona lei que institui imposto para big techs. Mostra na Biblioteca Nacional marca 150 anos da Divisão de Iconografia. De acordo com o Ministério da Cultura (MinC), ao qual a FBN é vinculada, a IA vai ajudar a integrar o patrimônio da memória brasileira, ampliando seus níveis e possibilidades de consulta e acesso. >> Siga o canal da Agência Brasil no WhatsApp Segundo o protocolo, caberá ao LNCC e à Abin produzir, em conjunto,",
+      "imageUrl": "https://imagens.ebc.com.br/tarA72f1qMx3-SRCbNMVxkOV-1M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_82t3959_1.jpg?itok=hjWSPrGI",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-16T20:16:00.000Z",
+      "firstSeenAt": "2026-12-16T22:15:47.681Z",
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+    },
+    {
+      "id": "event-1e4585d",
+      "category": "mundo",
+      "title": "Em impasse histórico, ONU não consegue eleger próximo secretário-geral",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLURjM2IwTWF5SnZIejFrTWJ5SmE5ZnFGeTc2WGkwTHJOSWV3eGtRZnlSNlc3SS1ZWlhVTWtGVkpZYkhjY1g2N0VjUy1XTmlVUjlQclhqeGNPay1jWkZJdFZlYTNtZnZjNDBKXzZjamRKS2pSalg3dllxdlpRLUQ4MUNqMEdsSEhDQnB4WU04ZTRZV1AyUkpJZlNPbFhlSXkyb2JFcjlKVWQ3ZXpoWVhRNUMyNlNHbWxBTVZJ",
+      "description": "Em impasse histórico, ONU não consegue eleger próximo secretário-geral &nbsp;&nbsp; Folha de S.Paulo",
+      "imageUrl": null,
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-16T19:58:00.000Z",
+      "firstSeenAt": "2026-12-16T22:15:47.681Z",
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+    },
+    {
+      "id": "event-1c8982d9",
+      "category": "mundo",
+      "title": "CBF presta apoio à reeleição de Gianni Infantino na presidência da Fifa",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcUl1S0trYXJiRklxVzEtMV9fRUtNU2hnZ2xXcWJ2dUNMUkZzX3AxOGt2cFg5dzQ3amRiSjZxTEVhVGgxY2ZnZV9rbXBHQ1UxWnlIcko4RHFTODlOUWxPNmNqNndMbVcyekEtSWJHeXdwcEZJdFJ5VHNHMEpCbVBPRFI1aWJFaExfTGpkZ3YzbHVvS0tsamJFQm1KR0NDd3JEOE1lU2FacXBIYlU",
+      "description": "CBF presta apoio à reeleição de Gianni Infantino na presidência da Fifa &nbsp;&nbsp; Metrópoles",
+      "imageUrl": null,
+      "source": "Metrópoles",
+      "publishedAt": "2026-12-16T19:52:00.000Z",
+      "firstSeenAt": "2026-12-16T22:15:47.681Z",
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+    },
+    {
+      "id": "event-4dd46429",
+      "category": "mundo",
+      "title": "CBF declara apoio à reeleição de Gianni Infantino como presidente da Fifa",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2VEUGd0YUJ3N0lfbmszamFsZFFDWnV5RzRQMVFUamp0MVdFSGJ2RnhHZnM2MDk4SEUtck42Y0dsdnlLcEJVal9CYlRIQm5naHppaFdCQTl3OWlZcnRfV1AzcmRVLW5BbTR4YzN4YW1YRk8ycjg4YWRycllhVGE4V1EyREJGU1BaMmZkcjdUUmtoTkYyR3JfallYSlU3eHRPSWhoMm9LQWJWcXpUNHdNLUt5WUVGb3ducTFmSw",
+      "description": "CBF declara apoio à reeleição de Gianni Infantino como presidente da Fifa &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-16T18:52:17.000Z",
+      "firstSeenAt": "2026-12-16T22:15:47.681Z",
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+    },
+    {
+      "id": "event-5b02e093",
+      "category": "clima",
+      "title": "El Niño intensifica extremos climáticos e ameaça a agricultura em 2027",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTGNrbzRVd1BlaXZHaUVReTkwT3JURzN1c1BTQ1VpNjAwNmhLU0YxSTZvZFV4R2p2bzFaSkk1LXZJTllZbklnQUhsclJRa0FteXRNSDNzdUtsMFJfUWJVbkltSGtwWWwxU3FzWlN0S1RGeHhQSi1mNEFOUVhhSnVqU0RBM01TZjh3WXIya29VcV9kOHRBNHdrc0taQktkRmxnd0RXRW9YVC0wS2ZwbFdr",
+      "description": "El Niño intensifica extremos climáticos e ameaça a agricultura em 2027 &nbsp;&nbsp; Revista Cultivar",
+      "imageUrl": null,
+      "source": "Revista Cultivar",
+      "publishedAt": "2026-12-16T17:38:38.000Z",
+      "firstSeenAt": "2026-12-16T22:15:47.681Z",
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+    },
+    {
+      "id": "event-1796f5d0",
+      "category": "clima",
+      "title": "El Niño deve atingir o pico entre dezembro e janeiro; veja a previsão para o Brasil e o ES",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQno4UGwxajZLblpoLUpfNlRGVEpEdFFydUwxcDcxRmZGWTFPVjdvMk14eWdiYkhJbl9tVXZ1NmRQMFAtcU9hMG1wUnlZWXR5UWxXRUVGdVB0OWVmRGZFNTZXd3M0TDVQZUF1a01Ka0Z2dTFsTmZnalE4bENYdjU3TElCMExvOEoyR0xRaVFuQkN4U0dnM1g1MndsVlRrMmRPTWJZSzlaZ2Q0NHQzdk9NOW13",
+      "description": "El Niño deve atingir o pico entre dezembro e janeiro; veja a previsão para o Brasil e o ES &nbsp;&nbsp; Folha do ES",
+      "imageUrl": null,
+      "source": "Folha do ES",
+      "publishedAt": "2026-12-16T16:31:34.000Z",
+      "firstSeenAt": "2026-12-16T22:15:47.681Z",
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+    },
+    {
+      "id": "event-c75e20a4",
+      "category": "africa",
+      "title": "Afreximbank apoia importação de combustíveis em moeda local em África - Notícias ao Minuto",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYzAtdnBubHBIM3BOUGMyamtVX1ZCeC12YTR5eFg5MlJrUHVXdGZkMEg2OVIwVEVpOEdtLW41TnVVYVJNS3NpaGJjVWlCdVdjWHhvOVY1M3Y1MDlZcGJxeU1vTjlvTm11eTZ4dVYxSXN6UTVMLTJhc2d6YzRxMzFFaFg4QXhUNE9ENFBQR3FVWXZWNms3NlpiV2MzemxoQ2FHOWUtbkhzS190TUZSekZDc0dlTGlWcEdaSFhn",
+      "description": "Afreximbank apoia importação de combustíveis em moeda local em África &nbsp;&nbsp; Notícias ao Minuto",
+      "imageUrl": null,
+      "source": "Notícias ao Minuto",
+      "publishedAt": "2026-12-16T16:14:00.000Z",
+      "firstSeenAt": "2026-12-16T22:15:47.681Z",
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+    },
+    {
+      "id": "event-8467949d",
+      "category": "santa-catarina",
+      "title": "Sul: chuva dá trégua no RS, mas mantém alerta no Paraná e em SC",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaUJLd3RaNHVPTks5ekpYRjQwMHdIVHRGVGhtY3J1U1k2dU1CS3dVelZjMXQ4UFhHUGVFWTNsR2VXclllakxYQ2gtMEpkaEV4UDk4akRNWERnOHVEdVVud1FtdVUzWGp0cU1yZVFPaDZSdGJaakRFNVMxaGNoX0ZQMDczWVRocENhOTk4NHZsYnBFakN0eG04NGZYMGpBZjFhWWVibjRzXzc4aGtQNFNUY3N4T29SNG1fYkVMMlVwOFMyWGFVZEVUNmJXb3NWd9IB0wFBVV95cUxPaDRmOExDWUFBMkJ3QXJnbnhMR1NENmtUdDBFeFBmNjh0SGN5UlpySVR6NjVTQ00xbXpURUVzaEthX2dWU0Q0YW9xMGZEa2dpSVVSSzZ6MmlUQXUyNjJyVzBaMkVDODFQYkM5cXhKM0JIWThyd0p3OFpGMEZNNHJPaXRCNFdIXzRpY1ZDRWtFT0RCYnNsR2k2aE9Wbk5nbV9LUVdvd2pLTXh6eFZMWWtveE5rUnV2NElBQzVob2Zsc3ZyOE9XQUFxMnhPNTB0VFpCX2E0",
+      "description": "Sul: chuva dá trégua no RS, mas mantém alerta no Paraná e em SC &nbsp;&nbsp; Notícias Agrícolas",
+      "imageUrl": null,
+      "source": "Notícias Agrícolas",
+      "publishedAt": "2026-12-16T14:33:48.000Z",
+      "firstSeenAt": "2026-12-16T22:15:47.681Z",
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+    },
     {
       "id": "event-9fcdee02",
       "category": "santa-catarina",
@@ -18,7 +162,7 @@
       "source": "NSC Total",
       "publishedAt": "2026-12-16T13:34:00.000Z",
       "firstSeenAt": "2026-12-16T14:17:52.340Z",
-      "lastSeenAt": "2026-12-16T14:17:52.340Z"
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
     },
     {
       "id": "event-343a43fd",
@@ -90,7 +234,7 @@
       "source": "Notícia Já",
       "publishedAt": "2026-12-16T12:34:00.000Z",
       "firstSeenAt": "2026-12-16T14:17:52.340Z",
-      "lastSeenAt": "2026-12-16T14:17:52.340Z"
+      "lastSeenAt": "2026-12-16T22:15:47.681Z"
     },
     {
       "id": "event-b0ad861d",
@@ -235,30 +379,6 @@
       "publishedAt": "2026-12-15T23:23:56.000Z",
       "firstSeenAt": "2026-12-16T03:04:21.162Z",
       "lastSeenAt": "2026-12-16T03:04:21.162Z"
-    },
-    {
-      "id": "event-e8357efb",
-      "category": "santa-catarina",
-      "title": "Pontes destruídas, casas alagadas e estradas bloqueadas: temporais atingem 20 municípios de SC",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYzRILU53NFlxbWpPM19oSTNpSU8wVWZOaFA0Zmp4VkNxVjljd2xPbnM4QU1YemFQSXhsTWxpV3lxMC1zc2tTdml6Sjh3dkZzZElUTF9MU3lPZ3JiRXgxVzNCS1RTel9kZWdMNTdRMlNpNFJ6ZHRRcGhHZ09sR2RGUA",
-      "description": "Pontes destruídas, casas alagadas e estradas bloqueadas: temporais atingem 20 municípios de SC &nbsp;&nbsp; SCC10",
-      "imageUrl": null,
-      "source": "SCC10",
-      "publishedAt": "2026-12-15T15:49:14.000Z",
-      "firstSeenAt": "2026-12-16T03:04:21.162Z",
-      "lastSeenAt": "2026-12-16T03:04:21.162Z"
-    },
-    {
-      "id": "event-8023e98b",
-      "category": "clima",
-      "title": "Super El Niño: fenômeno pode atingir intensidade máxima no início de 2027",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN19DdjN6czBqTnNfa0lLVjJZMTdaQm8yb0o5Z1hwZlE5alVtdkRQT0ljYmxGR0JfZmxPdnFZTDF6RThKaExUbFhFUG9yajRtczJKWjlsbTloWFJzVXZHRFZmNWt5SW44YnhRdHhXQzhuNTlRSHFodG4zblhRbTA4SmRqWktYWDdCMjFFREk5TXRVUFR1aUFTZjVkY3JfcFNpdVBya1UzbnVGNVotdU1aaA",
-      "description": "Super El Niño: fenômeno pode atingir intensidade máxima no início de 2027 &nbsp;&nbsp; www.almeidanews.com.br",
-      "imageUrl": null,
-      "source": "www.almeidanews.com.br",
-      "publishedAt": "2026-12-15T14:26:06.000Z",
-      "firstSeenAt": "2026-12-16T03:04:21.162Z",
-      "lastSeenAt": "2026-12-16T14:17:52.340Z"
     }
   ],
   "checks": [
@@ -291,14 +411,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-16T22:15:47.681Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 12,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
-  "checkCount": 2,
-  "lastSuccessfulAt": "2026-12-16T14:17:52.340Z",
+  "checkCount": 3,
+  "lastSuccessfulAt": "2026-12-16T22:15:47.681Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-16T14:17:52.340Z",
+      "checkedAt": "2026-12-16T22:15:47.681Z",
       "warnings": [
         {
           "id": "56732",
@@ -382,7 +518,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-16T14:17:52.340Z",
+      "checkedAt": "2026-12-16T22:15:47.681Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
