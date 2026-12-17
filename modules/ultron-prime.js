@@ -6,7 +6,7 @@ const $=id=>document.getElementById(id);
 const BACKEND=String(API_CONFIG?.backendUrl||"").replace(/\/$/,"");
 const STORAGE="ultron-prime-web-v1";
 const IDENTITY="ultron-prime-operator-key-v1";
-const MAX_CHATS=40,MAX_MESSAGES=120,MAX_TEXT=8000;
+const MAX_CHATS=40,MAX_MESSAGES=120,MAX_TEXT=18000;
 const state={chats:[],activeId:null,busy:false,controller:null,generation:0};
 let canvas=null;
 const makeId=()=>crypto.randomUUID();
@@ -233,6 +233,7 @@ function init(){
     canvas.close();$("prompt").focus();
   }});
 
+  $("canvas-toggle").addEventListener("click",()=>{if(!active()){const c=ensureChat();canvas.selectChat(c.id);}}, {capture:true});
   $("composer").addEventListener("submit",event=>{event.preventDefault();void sendMessage();});
   $("prompt").addEventListener("input",resizePrompt);
   $("prompt").addEventListener("keydown",event=>{
