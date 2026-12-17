@@ -4,6 +4,26 @@ Sistema multimodal com interface holográfica 3D, Voice Match, Optical Sensor, m
 
 > O repositório mantém o nome técnico `Ultron_AI` e alguns identificadores internos `ULTRON_*` por compatibilidade com versões anteriores, mas a marca e a interface oficial do sistema são **J.A.R.V.I.S** a partir da v4.31.0.
 
+## Ultron Prime Web (beta)
+
+A versão **Ultron Prime** oferece uma interface de conversas inspirada em assistentes
+conversacionais modernos, sem substituir o painel holográfico existente.
+
+- **Acesso web:** https://equipezero-web.github.io/Ultron_AI/prime.html
+- **Backend:** mesmo Cloudflare Worker canônico em `/api/ai`; inferência por provedores
+  configurados, circuito de fallback e roteamento dinâmico de mensagens em linguagem natural.
+- **Conversas:** histórico local com criação, busca por título, renomeação, exclusão,
+  cópia de respostas, edição via nova mensagem e cancelamento de solicitação.
+- **Contexto:** uma chave aleatória do navegador permite continuidade no D1
+  entre mensagens da mesma conversa; não é autenticação de conta ou sincronização
+  multi-dispositivo. Apagar o histórico do navegador **não** apaga dados do D1.
+- **Segurança:** respostas externas são exibidas como texto não confiável, sem injeção de
+  HTML. Execução de alterações externas exige ferramentas específicas e permissão;
+  o assistente não se autoatribui autoridade para alterar repositórios ou dispositivos.
+- **Fora do escopo desta entrega:** APK/app nativo, streaming real de tokens,
+  upload de arquivos, voz (em manutenção), agente autônomo com ações ilimitadas,
+  conta/sincronização entre dispositivos, homologação integral dos módulos.
+
 ## Endereço público
 
 https://equipezero-web.github.io/Ultron_AI/
