@@ -113,11 +113,11 @@ function promptFrom(message, telemetry) {
 
 // Allow complete multi-part answers without requesting an excessive generation
 // on every greeting. These are ceilings; providers charge actual output.
-export function jarvisResponseTokenBudget(message){
+export function jarvisResponseTokenBudget(message,telemetry={}){
  const current=String(message||"").split("MENSAGEM ATUAL DO OPERADOR:\n").pop()
    .normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
  const complex=/\b(?:analise|analise a arquitetura|compare|comparar|plano|planeje|planejar|etapas|prioridades|criterios de validacao|relatorio|auditoria|projeto|revisao interna limitada|revise|revisar|reescreva|documento|canvas|codigo|programacao|desenvolva|implemente|construa|pesquisa profunda)\b/.test(current);
- return complex?2400:850;
+ return telemetry?.primeMode===true?(complex?2400:850):(complex?1400:720);
 }
 // Ultron Prime is a distinct conversational presentation of the SAME gateway.
 // No second model, secret, memory store, voice activation or fabricated tools.
@@ -301,7 +301,7 @@ async function callGroq(env, message, telemetry) {
         model,
         messages: chatMessages(message, telemetry),
         temperature: 0.45,
-        max_completion_tokens: jarvisResponseTokenBudget(message)
+        max_completion_tokens: jarvisResponseTokenBudget(message,telemetry)
       })
     }
   );
@@ -332,7 +332,7 @@ async function callOpenRouter(env, message, telemetry) {
         model,
         messages: chatMessages(message, telemetry),
         temperature: 0.45,
-        max_tokens: jarvisResponseTokenBudget(message)
+        max_tokens: jarvisResponseTokenBudget(message,telemetry)
       })
     }
   );
@@ -383,7 +383,7 @@ async function callCloudflare(env, message, telemetry, aiBinding, timeoutMs = 90
   const input = {
     messages: chatMessages(message, telemetry),
     temperature: 0.45,
-    max_tokens: jarvisResponseTokenBudget(message)
+    max_tokens: jarvisResponseTokenBudget(message,telemetry)
   };
 
   if (aiBinding && typeof aiBinding.run === "function") {
@@ -432,7 +432,7 @@ async function callCohere(env, message, telemetry) {
         model,
         messages: chatMessages(message, telemetry),
         temperature: 0.45,
-        max_tokens: jarvisResponseTokenBudget(message)
+        max_tokens: jarvisResponseTokenBudget(message,telemetry)
       })
     }
   );
