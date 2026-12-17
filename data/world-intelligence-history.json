@@ -4,10 +4,166 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-17T08:53:07.771Z",
-  "oldestEventAt": "2026-12-16T09:07:00.000Z",
-  "windowStartAt": "2026-12-16T08:53:07.771Z",
+  "updatedAt": "2026-12-17T15:34:02.199Z",
+  "oldestEventAt": "2026-12-16T16:14:00.000Z",
+  "windowStartAt": "2026-12-16T15:34:02.199Z",
   "events": [
+    {
+      "id": "event-f78c4ca4",
+      "category": "brasil",
+      "title": "Polícia de São Paulo faz operações contra lavagem de dinheiro",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policia-de-sao-paulo-faz-operacoes-contra-lavagem-de-dinheiro",
+      "description": "A Polícia Civil paulista está fazendo, nesta quinta-feira (17), duas operações contra lavagem de dinheiro. Uma das ações tem como alvo um grupo acusado de desviar R$ 8 milhões de uma instituição financeira e lavar os recursos em criptoativos. A operação Ciber Noel cumpre quatro mandados de prisão preventiva e 13 de busca e apreensão, nos estados de São Paulo, Goiás e Ceará. Os alvos são acusados de usar credenciais, de forma ilícita, para acessar a infraestrutura de uma financeira responsável pela administração de fundos de investimento. Notícias relacionadas: Polícia Civil de São Paulo faz operação contra Grupo Fictor. Em três horas, o grupo teria realizado 19 transferências indevidas de oito fundos, em um total de R$ 8 milhões, no dia 19 de agosto deste ano. Os recursos furtados foram então direcionados a cinco empresas e a uma pessoa física, através de uma simulação para dar aparência de legalidade às transações. O dinheiro foi distribuído entre diferentes contas e convertidos em criptoativos. A investigação conseguiu garantir o congelamento de R$ 2,4 milhões. >> Siga o canal da A",
+      "imageUrl": "https://imagens.ebc.com.br/LoHxBcfPhqxm8A6ZAfgpl1vyZZc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/design-sem-nome-2026-12-17t095030.735.jpg_copy.jpg?itok=UddMcMrB",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-17T14:44:00.000Z",
+      "firstSeenAt": "2026-12-17T15:34:02.199Z",
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+    },
+    {
+      "id": "event-592df477",
+      "category": "brasil",
+      "title": "TSE aprova registro de federação partidária formada por PSB e PDT",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt",
+      "description": "O plenário do Tribunal Superior Eleitoral (TSE) autorizou nesta quinta-feira (17), por unanimidade, o registro da sexta federação partidária do país, dessa vez unindo PSB e PDT, que passam agora, em grande medida, a atuar como se fossem um único partido. Os dois partidos anunciaram a nova federação em novembro , após aprovação do estatuto, que estabelece as regras de funcionamento da federação, o programa político e a composição da direção. Notícias relacionadas: Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa. Câmara aprova PL que proíbe recusa de abertura de conta a políticos. PL dos Mercados Digitais é aprovado no Senado e segue para sanção. Em seguida, foi feito o pedido de registro junto ao TSE, que o aprovou nesta quinta. Todos os ministros seguiram o parecer do relator, Ricardo Villas Bôas Cueva, que atestou a regularidade da documentação apresentada. Os parlamentares de ambos os partidos passam agora a compor uma única bancada, com 21 deputados e 5 senadores. A composição tem reflexo na formação de comissões e na atuação de lideranças, além somar tempo de r",
+      "imageUrl": "https://imagens.ebc.com.br/r3YgluyLijfaV0pS_suj6Ok2IYc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/predio-tse_mcamgo_abr_22062023-4.jpg?itok=oLtXuATp",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-17T14:27:00.000Z",
+      "firstSeenAt": "2026-12-17T15:34:02.199Z",
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+    },
+    {
+      "id": "event-3c238dea",
+      "category": "clima",
+      "title": "Calor leva país ao terceiro recorde de demanda de energia em três semanas",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeUNGNVJ0S1BLdzVXdjNaN0JFS3ZHTnlheHVxWHpIbnZNRWV2OVljcXdVOWt0WFpTWDNiUGhEMXJXM2JlYnh2Qk1uMlQxLVhXei0xN21TR2NpLUVmdnN5OEp6Rk1OTEJYTjl0eERCRE05YTBGSWlKLWlvY3RxZWZpWUpVa1hiNUxXUndMQjBvWlFBNVh5RGU0Z0pwNXNyeHlMSHpPUEExaVpTcW80RE4wWQ",
+      "description": "Calor leva país ao terceiro recorde de demanda de energia em três semanas &nbsp;&nbsp; Muzambinho.com",
+      "imageUrl": null,
+      "source": "Muzambinho.com",
+      "publishedAt": "2026-12-17T14:21:35.000Z",
+      "firstSeenAt": "2026-12-17T15:34:02.199Z",
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+    },
+    {
+      "id": "event-a64fa745",
+      "category": "brasil",
+      "title": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa",
+      "description": "O presidente Luiz Inácio Lula da Silva convidou o atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), Márcio Fernando Elias Rosa, para assumir o comando do Ministério da Defesa a partir de janeiro de 2027. O anúncio oficial foi feito pelo Palácio do Planalto nesta quinta-feira (17), por meio de nota à imprensa. Com a nomeação, Rosa deixará a área econômica para liderar a pasta responsável por coordenar as políticas de defesa nacional e a interlocução política entre o governo federal e as Forças Armadas (Aeronáutica, Exército e Marinha), sucedendo o atual ministro José Múcio Monteiro . Notícias relacionadas: Alckmin vai comandar o Ministério da Segurança Pública . Trabuco aceita convite de Lula para comandar a Fazenda, diz Planalto. Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN. Paulista de Ibiúna, Márcio Fernando Elias Rosa é advogado e doutor em Direito do Estado. Já atuou como professor universitário e como promotor de Justiça de Direitos Difusos e Coletivos e de justiça e Cidadania do Ministério Público de São Paulo (MPSP), instituição na qual",
+      "imageUrl": "https://imagens.ebc.com.br/P4fkb92W2p6-Ey8TrYvGbtHbaQ8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/02/toms2629.jpg?itok=I75v-H40",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-17T14:15:00.000Z",
+      "firstSeenAt": "2026-12-17T15:34:02.199Z",
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+    },
+    {
+      "id": "event-956758b5",
+      "category": "brasil",
+      "title": "PGR tem 15 dias para dar parecer sobre julgamento de ministros do STF",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-tem-15-dias-para-dar-parecer-sobre-julgamento-de-ministros-do-stf",
+      "description": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, determinou nesta quinta-feira (17) que a Procuradoria-Geral da República (PGR) manifeste, no prazo regimental de 15 dias, sua opinião sobre o julgamento de dois pedidos de investigação contra ministros do próprio STF - Alexandre de Moraes e André Mendonça. O procurador-geral da República, Paulo Gonet, deverá dar um parecer também sobre o rito a ser seguido para se processar ministros do STF. A resposta, contudo, deve ficar só para fevereiro, devido ao recesso judiciário, que começa em 20 de dezembro e segue até 31 de janeiro, interrompendo a contagem de prazos. Notícias relacionadas: Fachin devolve a André Mendonça relatoria do Caso Master no STF. Caso Master: Fachin encaminha à PGR citações a quatro ministros do STF. “Entendo que a pendência de apreciação da questão de ordem se coloca como oportunidade propícia a essa manifestação, inclusive à vista de sua potencial repercussão nos demais procedimentos que tramitam nesta presidência e do tempo decorrido desde o início do julgamento”, escreveu Fachin. Os temas são objeto d",
+      "imageUrl": "https://imagens.ebc.com.br/EvAF8s7JLu3dAOSTG8vSm2eG1K0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mca_abr_numero_de_serie_de_4_digitos_090620_5.jpg?itok=7lrtpBjg",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-17T14:13:00.000Z",
+      "firstSeenAt": "2026-12-17T15:34:02.199Z",
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+    },
+    {
+      "id": "event-e67eb99e",
+      "category": "mundo",
+      "title": "STTP apresenta balanço de ações de 2026 com avanços na mobilidade, sinalização, fiscalização e educação para o trânsito em Campina Grande",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcXNXeVhJeEdmQlBZN1NhaWpkSzB1UWN2RG1Od0hmSGdKVjlWNk9RTWp3N3RBandIaUxTUmRVS1c4TlFvYXlHZGlBRnV0bGxkcW44WHFCdnVyT1hpYU5faUxjRV9lbV9XWGw3ekpzWjUyVTNCdndDT2h1MGFSUmRZR1F0SGRwUk02T2RSZ2NxYVZEUFVaRG5HTWhud2VteVc1dlR1TV82UmY1d3JCNFNUaWJ6akw3aGEwc3FZeDRZYU53T2hUdmdYcEFQX1pYekpia0FkcHJ6UmRfSzItV0c2ckxJclJGSThoZmlxelJNa1p1MVROTFFLVGdYdFE",
+      "description": "STTP apresenta balanço de ações de 2026 com avanços na mobilidade, sinalização, fiscalização e educação para o trânsito em Campina Grande &nbsp;&nbsp; Prefeitura de Campina Grande",
+      "imageUrl": null,
+      "source": "Prefeitura de Campina Grande",
+      "publishedAt": "2026-12-17T14:00:47.000Z",
+      "firstSeenAt": "2026-12-17T15:34:02.199Z",
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+    },
+    {
+      "id": "event-77483ff9",
+      "category": "santa-catarina",
+      "title": "Sol, calor e mudança do tempo no fim de semana",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeHU2dk9vWlBNaEZDV0pTVEhiNDJKMnJ5dWdEbHZ2c0wyTUt2YzhKR1JqRXhpS3Z2RmdsdThhcTlhM1dXbkZVSEx0b2tIY0tpZlRwSl9wd2RLSFZxek5nVE1VVHB1eG1ha2IyRHBmRVFWQ2RybklyNDJKWm1jN19PNjFLcnNFb0pi",
+      "description": "Sol, calor e mudança do tempo no fim de semana &nbsp;&nbsp; Agora Laguna",
+      "imageUrl": null,
+      "source": "Agora Laguna",
+      "publishedAt": "2026-12-17T12:48:24.000Z",
+      "firstSeenAt": "2026-12-17T15:34:02.199Z",
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+    },
+    {
+      "id": "event-c8e1f3d0",
+      "category": "mundo",
+      "title": "Do maior Réveillon do mundo à posse presidencial, pequenos negócios se preparam para ampliar faturamento",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdUkzRW8tT1ZTSE9oWWhEek1JS1RyNGFGTnRXVUo4QzlkLUh3M1J5cDVsYnFySmxaQ0NxeDI5aHpJdHZQamhVRmNmRjdWbERwcVp2TnVfUU5TTzFLRzBjMGJUWWIxZXoxT3RzRXVDSDFpRGp2NzZDMVNNQ1V4MlZER25xUHBzWUI2SVlsQzlLeFhYc1RvblppOGZlaUhBSzlsMlFwdjEwYmFaM3hrTkZuMXA5S05tOGJ5WXozRGFyZjVOUjNWY3hHZGZWbTBTNjdLcHN2TFVMcW9EeGdtZEpWR0gwUEFnTVhQZ3Bn",
+      "description": "Do maior Réveillon do mundo à posse presidencial, pequenos negócios se preparam para ampliar faturamento &nbsp;&nbsp; Agência Sebrae de Notícias",
+      "imageUrl": null,
+      "source": "Agência Sebrae de Notícias",
+      "publishedAt": "2026-12-17T12:45:00.000Z",
+      "firstSeenAt": "2026-12-17T15:34:02.199Z",
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+    },
+    {
+      "id": "event-61e922aa",
+      "category": "mundo",
+      "title": "# 220 Igreja em Notícias — 18/12/2026",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUVdlcmNOU0I4Yk9iNVRBM0pnc2ZVREZDZVBLSUNDYVU2NVpPbnRDTTRJbGNmTjVtMmxKUGQyX25Oc0ZyXzc5eTJaSkRFQ2g4alRZYTIxWVJiTlphbVJ1ZjN4WVZCQjJCaGtWN2lfb05MVmVEWGZOd3hlWlVpdU5FbHJB",
+      "description": "# 220 Igreja em Notícias — 18/12/2026 &nbsp;&nbsp; Arquidiocese de Mariana",
+      "imageUrl": null,
+      "source": "Arquidiocese de Mariana",
+      "publishedAt": "2026-12-17T12:41:09.000Z",
+      "firstSeenAt": "2026-12-17T15:34:02.199Z",
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+    },
+    {
+      "id": "event-6e527dcc",
+      "category": "clima",
+      "title": "Quando acaba o El Niño? Fenômeno deve perder força ao longo de 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaTcwdkQwTUkzWDE0bzRScDk3NDRocGZPR0lCbkltTjFFcXJ4cFR3TXk2SjdwdXgxcndYYVpMQkhZLTlRTXpJR2RJcEhZSXdFczlrYllnZXd3ZEs4Z0I5cWhUVkdFSExfVzR3cG10UXZqellWYXFHcTlFSnlnZlJJRkNlNHl0R3R0LS1UWTZWRGtESm5hT0pFdG9aX3hMN2tZWTZfT3VIUFA5Zw",
+      "description": "Quando acaba o El Niño? Fenômeno deve perder força ao longo de 2027 &nbsp;&nbsp; Rádio Clube de Canoinhas",
+      "imageUrl": null,
+      "source": "Rádio Clube de Canoinhas",
+      "publishedAt": "2026-12-17T12:19:01.000Z",
+      "firstSeenAt": "2026-12-17T15:34:02.199Z",
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+    },
+    {
+      "id": "event-21f11026",
+      "category": "santa-catarina",
+      "title": "Massa de ar seco eleva temperaturas aos 35ºC, mas frente fria já tem data para retornar com temporais e coloca 295 cidades em alerta de perigo em SC",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbTFFaUpjbWJjTFh1SFRrOU5WaklwSC1FU0xVMUgwQ2trUHNuWUZxeHdQMHB3ZzY0Mzc1M3BGN1FnMVhsdXpBTTM3TkkybkN5NnVDdHpuUnVTS1hPYTl6bkU5RVU1akZNcDZkZ3VUYUhpS3hraGRBQWo4WmxXQ1R1NVItN2NmVk44YWJVdEx0cjFvdFd2WHJNNmUwR1ZkT21xLWVDZkxwZmpNZkdmMXBhXzM3X2JIYTlESVEwQlJNaUJhVl9vOHVvNmF5Znp2ZVdCeG03OTJ6N0Jka0ppUFAzeDRrR2p0cllET0NLOWVzQW52YWtyR0xuV2tMTkVYNUUyWTlsVGc2VQ",
+      "description": "Massa de ar seco eleva temperaturas aos 35ºC, mas frente fria já tem data para retornar com temporais e coloca 295 cidades em alerta de perigo em SC &nbsp;&nbsp; ND Mais",
+      "imageUrl": null,
+      "source": "ND Mais",
+      "publishedAt": "2026-12-17T12:14:48.000Z",
+      "firstSeenAt": "2026-12-17T15:34:02.199Z",
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+    },
+    {
+      "id": "event-25b8bfd2",
+      "category": "santa-catarina",
+      "title": "Temporais no Sul geram quase 8 mil acionamentos de seguro e R$ 52,7 milhões em indenizações",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGRNckVTWGFNYVhncXRDUmZ6ejA2Z1UtVTdpOVlQcThTMkRhZV9PNVg5al9QckxPQm1rZlpvcHlhZWxXdzVIOGxJQWtfRkJrZlJQbm5QenJ6WlAtbXFxSG5yQmpETHJSLXFQQVBpZVF2cWNNeUZ1VndlLVFad1BaZTNtUk5jZU15cHRVRFktcmpnZUY3VHNHV3RyYmtmS05OLVFrVTJYazRDUVEtdEdTZUplYjRxQnA3cWc",
+      "description": "Temporais no Sul geram quase 8 mil acionamentos de seguro e R$ 52,7 milhões em indenizações &nbsp;&nbsp; CQCS",
+      "imageUrl": null,
+      "source": "CQCS",
+      "publishedAt": "2026-12-17T11:26:31.000Z",
+      "firstSeenAt": "2026-12-17T15:34:02.199Z",
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+    },
+    {
+      "id": "event-5674b619",
+      "category": "clima",
+      "title": "2026, o ano em que o El Niño antecipou o clima da próxima década",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY3ZyUVFZT2FwLTRNXzBqOEo4OTVTWjdqeXF5Um0zWGJub3VrYnZtNFpCWVRHWG05QUpjUUNTT2RsTnlNN2Z5WllZNDRVVHdNVktJVWRYUjJYX1Z1TkhLU1NDX1dLbWx1NmlYQmFtNTE5TGdYZ3psODkyTWNRNVI5WjlSMnpmRzZPckRrc0NQc1Bid01NaTdaRnlaNHRWREdGX3lIYjhGX1BvSHM",
+      "description": "2026, o ano em que o El Niño antecipou o clima da próxima década &nbsp;&nbsp; Cana Online",
+      "imageUrl": null,
+      "source": "Cana Online",
+      "publishedAt": "2026-12-17T11:16:16.000Z",
+      "firstSeenAt": "2026-12-17T15:34:02.199Z",
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+    },
     {
       "id": "event-b2feca50",
       "category": "clima",
@@ -222,7 +378,7 @@
       "source": "NOVO CANTU NOTÍCIAS",
       "publishedAt": "2026-12-16T20:46:16.000Z",
       "firstSeenAt": "2026-12-17T08:53:07.771Z",
-      "lastSeenAt": "2026-12-17T08:53:07.771Z"
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
     },
     {
       "id": "event-27005463",
@@ -318,169 +474,10 @@
       "source": "Notícias ao Minuto",
       "publishedAt": "2026-12-16T16:14:00.000Z",
       "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-17T08:53:07.771Z"
-    },
-    {
-      "id": "event-8467949d",
-      "category": "santa-catarina",
-      "title": "Sul: chuva dá trégua no RS, mas mantém alerta no Paraná e em SC",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaUJLd3RaNHVPTks5ekpYRjQwMHdIVHRGVGhtY3J1U1k2dU1CS3dVelZjMXQ4UFhHUGVFWTNsR2VXclllakxYQ2gtMEpkaEV4UDk4akRNWERnOHVEdVVud1FtdVUzWGp0cU1yZVFPaDZSdGJaakRFNVMxaGNoX0ZQMDczWVRocENhOTk4NHZsYnBFakN0eG04NGZYMGpBZjFhWWVibjRzXzc4aGtQNFNUY3N4T29SNG1fYkVMMlVwOFMyWGFVZEVUNmJXb3NWd9IB0wFBVV95cUxPaDRmOExDWUFBMkJ3QXJnbnhMR1NENmtUdDBFeFBmNjh0SGN5UlpySVR6NjVTQ00xbXpURUVzaEthX2dWU0Q0YW9xMGZEa2dpSVVSSzZ6MmlUQXUyNjJyVzBaMkVDODFQYkM5cXhKM0JIWThyd0p3OFpGMEZNNHJPaXRCNFdIXzRpY1ZDRWtFT0RCYnNsR2k2aE9Wbk5nbV9LUVdvd2pLTXh6eFZMWWtveE5rUnV2NElBQzVob2Zsc3ZyOE9XQUFxMnhPNTB0VFpCX2E0",
-      "description": "Sul: chuva dá trégua no RS, mas mantém alerta no Paraná e em SC &nbsp;&nbsp; Notícias Agrícolas",
-      "imageUrl": null,
-      "source": "Notícias Agrícolas",
-      "publishedAt": "2026-12-16T14:33:48.000Z",
-      "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-17T02:39:05.759Z"
-    },
-    {
-      "id": "event-9fcdee02",
-      "category": "santa-catarina",
-      "title": "Calor acima de 33°C e sol aberto garantem a SC um raro dia de praia antes do início do verão",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSDE3QlVuVmhnV0NqdEdqRlBiS1RpYnZvbG9YZ05aVVNwNmp0Uk9zZmltaE1IUmxRMGVpVkZaS3poT0tzYTIxRXRobUJLLUhpVDg3R3JwaTFiMmNleE9MaU5BWFdCcEJtTTJqOVJRMWNfeGRBU195Uy12WmpHMUJEX0d1MzIycHlqMVk1U3psNnIyQ0t6aDFsOE5oRjFUZEFVX21WSGhadjFtSHVaSGJTcHVMUHBBOXhVNk5pWFFxcVN1dW8",
-      "description": "Calor acima de 33°C e sol aberto garantem a SC um raro dia de praia antes do início do verão &nbsp;&nbsp; NSC Total",
-      "imageUrl": null,
-      "source": "NSC Total",
-      "publishedAt": "2026-12-16T13:34:00.000Z",
-      "firstSeenAt": "2026-12-16T14:17:52.340Z",
-      "lastSeenAt": "2026-12-16T22:15:47.681Z"
-    },
-    {
-      "id": "event-343a43fd",
-      "category": "brasil",
-      "title": "Um em cada 6 cursos de medicina tem conceito insatisfatório",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-1-em-cada-6-cursos-de-medicina-tem-conceito-insatisfatorio",
-      "description": "Ao todo, 58 cursos de medicina tiveram conceitos insatisfatórios no Exame Nacional de Avaliação da Formação Médica (Enamed), informou o Ministério da Educação nesta quarta-feira (16). A pior nota (1) ficou com seis cursos. Outras 52 faculdades tiveram nota 2. No entanto, esses números são menores do que no ano passado, quando 107 cursos (24 com nota 1 e outros 83 com a nota 2) tiveram esses conceitos considerados insatisfatórios. Notícias relacionadas: SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos. Lula sanciona exame que irá avaliar qualidade de alunos de medicina . Em 2026, ficaram com a nota 1 o Centro Universitário Alfredo Nasser, de Aparecida de Goiânia (GO), Universidade Unigranrio, de Duque de Caxias (RJ), a Universidade do Contestado, de Mafra (SC), o Centro Universitário de Adamantina (SP), a Faculdade de Filosofia, Ciências e Letras de Penápolis (SP) e União das Faculdades dos Grandes Lagos, de São José do Rio Preto (SP). Possíveis sanções Segundo portaria do MEC (nº 836) publicada no último dia 2 de dezembro, os cursos de medicina que tirarem concei",
-      "imageUrl": "https://imagens.ebc.com.br/w5ckJ8kCof7_xzanHf4o1eAdtSE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/21/national-cancer-institute-l8twzt4ccvq-unsplash.jpg?itok=l4CkHpfm",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-16T13:32:00.000Z",
-      "firstSeenAt": "2026-12-16T14:17:52.340Z",
-      "lastSeenAt": "2026-12-16T14:17:52.340Z"
-    },
-    {
-      "id": "event-2d58f10c",
-      "category": "brasil",
-      "title": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-49-cursos-de-medicina-ficam-com-nota-maxima-no-exame",
-      "description": "O Ministério da Educação (MEC) informou, nesta quarta-feira (16), que 49 cursos de medicina no país tiveram nota máxima (5) no Exame Nacional de Avaliação da Formação Médica (Enamed). Ao todo, estudantes de 352 cursos fizeram a prova. O exame é obrigatório para o exercício da profissão no Brasil. Entre os cursos com nota máxima, 36 são de faculdades públicas (19 federais e 17 estaduais), o equivalente a 73,5% do total dos mais bem avaliados. Entre todas as instituições de ensino superior, 114 públicas fizeram a prova ou 32,4% do total. Ainda, entre aqueles com notas máximas, dez foram de instituições privadas e três comunitárias. Notícias relacionadas: Hospitais privados oferecem vagas em cursos de medicina em 2027. Lula sanciona exame que irá avaliar qualidade de alunos de medicina . Os 49 cursos com nota máxima no Enamed estão distribuídos por 16 estados e o Distrito Federal. São Paulo (com 12), Minas Gerais (com sete), Paraná (com seis), Pernambuco (com quatro), Distrito Federal e Rio Grande do Sul (ambos com três) foram as unidades federativas que tiveram mais cursos com a nota m",
-      "imageUrl": "https://imagens.ebc.com.br/iwjM3bweOlN6oKyaJnL6eTFA9Xk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/revalida_mcamgo_abr_100720211818-7.jpg?itok=jU_Zku-t",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-16T13:31:00.000Z",
-      "firstSeenAt": "2026-12-16T14:17:52.340Z",
-      "lastSeenAt": "2026-12-16T14:17:52.340Z"
-    },
-    {
-      "id": "event-5db6cef9",
-      "category": "brasil",
-      "title": "STF conclui julgamento sobre escala 5x2 com flexibilização de regra",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra",
-      "description": "O plenário do Supremo Tribunal Federal (STF) decidiu, por 8 votos a 2, manter a entrada em vigor nesta quarta-feira (16) da nova escala 5x2, com cinco dias de trabalho e dois dias de folga na semana e uma jornada semanal de 40h. Prevaleceu o voto do relator, ministro Flávio Dino, no sentido de manter a entrada em vigor da nova escala, embora com a flexibilização de algumas regras previstas para o período de transição de um ano em que deve vigorar a jornada semanal intermediária de 42h. Notícias relacionadas: EBC adota medidas para implantar escala 5x2 para todos os empregados. A um dia da mudança, mais da metade de acordos prevê escala 5x2. Escala 5x2: veja o que muda a partir desta quarta-feira. Seguiram Dino os ministros Alexandre de Moraes, Cármen Lúcia, Cristiano Zanin, Gilmar Mendes, Dias Toffoli e Nunes Marques. O presidente do STF, Edson Fachin, votou a favor da entrada em vigor imediata da nova escala, mas foi contrário à flexibilização. Já os ministros André Mendonça e Luiz Fux ficaram vencidos ao votar pelo adiamento da adoção das novas regras trabalhistas. Para os dois, fo",
-      "imageUrl": "https://imagens.ebc.com.br/EvAF8s7JLu3dAOSTG8vSm2eG1K0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mca_abr_numero_de_serie_de_4_digitos_090620_5.jpg?itok=7lrtpBjg",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-16T13:29:00.000Z",
-      "firstSeenAt": "2026-12-16T14:17:52.340Z",
-      "lastSeenAt": "2026-12-16T14:17:52.340Z"
-    },
-    {
-      "id": "event-1518320",
-      "category": "mundo",
-      "title": "América do Sul poderá classificar até oito seleções para a Copa do Mundo",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYVk2dmpLQkFTalozZGRHT1Vxc1FsajlXN3prRGM4SGNEMXNTbmZsblNYcDZPM0oxLTVUUjNXQnZFX3pnVUxXRjZsTGQ4MDFhWXJYNzY0Qjl1T0g2Znh3aDk4QnFwQ1ZNNTRNRU5oa3d1aURaSlZTTDBnZlNwZG1fSGtCWEFmdUoxX0lzZTVDRDdkN2E1WjdDeHBCaDdLTUdMLWh3cllLQ2NfSnl0Sm8tU0hFZTZtdVE",
-      "description": "América do Sul poderá classificar até oito seleções para a Copa do Mundo &nbsp;&nbsp; LANCE!",
-      "imageUrl": null,
-      "source": "LANCE!",
-      "publishedAt": "2026-12-16T13:18:33.000Z",
-      "firstSeenAt": "2026-12-16T14:17:52.340Z",
-      "lastSeenAt": "2026-12-16T14:17:52.340Z"
-    },
-    {
-      "id": "event-5066af68",
-      "category": "brasil",
-      "title": "Alckmin sanciona lei que institui imposto para big techs",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
-      "description": "O governo federal sancionou, sem vetos, a Lei nº 15.588 , que institui a Cide-Digital – tributação que vai incidir sobre as grandes plataformas digitais ou big techs. A legislação também amplia a contribuição do setor financeiro e estabelece novas regras para a tributação de aplicações financeiras. Aprovada na Câmara na última sexta-feira (11), o texto foi assinado pelo presidente em exercício Geraldo Alckmin e publicado na edição desta quarta-feira (16) do Diário Oficial da União. Notícias relacionadas: Ajuste Fiscal: Câmara conclui votação de projeto que taxa big techs. Congresso promulga emenda constitucional do ajuste fiscal . A Lei integra a segunda fase do ajuste fiscal do governo, que reúne medidas para aumentar a arrecadação e reduzir despesas. >> Siga o canal da Agência Brasil no WhatsApp Big techs A Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (Cide-Digital) terá alíquota de 5% sobre a receita bruta mensal obtida no Brasil por grandes empresas de tecnologia. A cobrança atingirá empresas que, no ano anterior, tenham registrado receita global de pe",
-      "imageUrl": "https://imagens.ebc.com.br/NnqNkgJYNvFBFrniysE1ahzRxvc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/big_10.jpg?itok=nZdBSzsc",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-16T13:09:00.000Z",
-      "firstSeenAt": "2026-12-16T14:17:52.340Z",
-      "lastSeenAt": "2026-12-16T14:17:52.340Z"
-    },
-    {
-      "id": "event-ded4af94",
-      "category": "santa-catarina",
-      "title": "Tempo mais firme e calor em Santa Catarina",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQlVsRnhYZTFHa3FVT1liNXlCS3piZjRvM2NvLVVJV0V2SzRJcXY3TDRPV2RKNVlrRzV1TjhmN25ab2ROZ1dWR0xDbzZmYnZJcWNWbm1BSGVjMXdhTTREbkJ6aTMxQld6dnNkeGRySEVKVFN2WWtGcGR5bEI0SHpmUUJR",
-      "description": "Tempo mais firme e calor em Santa Catarina &nbsp;&nbsp; Notícia Já",
-      "imageUrl": null,
-      "source": "Notícia Já",
-      "publishedAt": "2026-12-16T12:34:00.000Z",
-      "firstSeenAt": "2026-12-16T14:17:52.340Z",
-      "lastSeenAt": "2026-12-16T22:15:47.681Z"
-    },
-    {
-      "id": "event-b0ad861d",
-      "category": "santa-catarina",
-      "title": "Chuva perde força no Sul; temporais pelo Centro-Oeste e Sudeste marcam quarta-feira (16)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ycDVhM296bFRqZjhMb3BwN0VoVjItNGhZTjZlRFJkeVZwd3p0ci1ZQ0R0SW1tVWYxYXBPMjQxeTNqYWYxS0JjRGZXYzFZblY4TG5qeHEzZ2t1NTM4TUtzLW13cXhXVWo2QUlvYTlacFJ0OWowNklrVlE2cjg",
-      "description": "Chuva perde força no Sul; temporais pelo Centro-Oeste e Sudeste marcam quarta-feira (16) &nbsp;&nbsp; ICL Notícias",
-      "imageUrl": null,
-      "source": "ICL Notícias",
-      "publishedAt": "2026-12-16T12:24:09.000Z",
-      "firstSeenAt": "2026-12-16T14:17:52.340Z",
-      "lastSeenAt": "2026-12-16T14:17:52.340Z"
-    },
-    {
-      "id": "event-af7a63a2",
-      "category": "mundo",
-      "title": "Confira os principais destaques do Jornal O Dia desta quarta (16)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMGRQSTVfS2dkRk4xS2JfQnZmbUpteml0T01pVkNXUGlENF9qQUVIZFRqc1VSZlBPQUJBZzRSMUZmMU82aFRDeE1idktqbVZoZ2w4d3ltbkYzeU40Mm14TWhPSUJWdTdZWF9iMFItcGhiSHgyQWQ5V1F2V1UzTHRTWTBMWkpNbVFHRUdMRDM1X29VNUZSTlNmbkxtWVhNdzFOcEtSb1RKNU03Q3NEMEZBeHpuS04xaVE",
-      "description": "Confira os principais destaques do Jornal O Dia desta quarta (16) &nbsp;&nbsp; Portal O Dia",
-      "imageUrl": null,
-      "source": "Portal O Dia",
-      "publishedAt": "2026-12-16T11:07:26.000Z",
-      "firstSeenAt": "2026-12-16T14:17:52.340Z",
-      "lastSeenAt": "2026-12-16T14:17:52.340Z"
-    },
-    {
-      "id": "event-2e1ed575",
-      "category": "mundo",
-      "title": "Mulheres podem curar antigas feridas do futebol masculino e renovar confiança com a Copa de 2027",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbnhwUVNTbmdPNnVNbE8xampNd1pOUVVlcDZNVmRnNmVpOG1mdXdQUG9FTUZkbkd3NXJNTjhyZzlyckNHU0c1SC1VNG04NFR4ZXNlVmNwRk5IT1daUm5WQjRWLV9NWU1tSFlITkJfTXBudDBJQXhjbGs3RVk1MVBaSm45VUVkYWRWOXdzYl9QVTNGOWhLYVEzTThqbnFDUVREaG9zOGhkLW1abG1PTU1ZWU5wbHJCalYwUDQ2NDJHRUs4eHRfbGRnUFlwWDlzWTFqZ290VWU5YkLSAd4BQVVfeXFMUFNXWXVDU0xGdkRyaFI1WFpmUXBDejV6WEIxT3ByYVlkbkFUWVE3NEdrY3FBdVoydGY4elEzb04tRHozRVpZVmRvT3F3dWs4OWtXbDNsZHBvelMxeWxwd3ZfY0JyV0ZJcXVTQ1FvcG04Tlo3SmdZOGJnUnBRM2RYZHpZSFNNR3BOa2R5QlEtT3hjNXF1YzJxRjk4TjJ1dEl4cDZndEpreUlWbTBRblRwa05IYnQ3cnU5MU1aVDRTeUVyQnlKdURKR3IyMkZOcnVLR1lBTVQ5Z0xhMWRvZkxn",
-      "description": "Mulheres podem curar antigas feridas do futebol masculino e renovar confiança com a Copa de 2027 &nbsp;&nbsp; Estadão",
-      "imageUrl": null,
-      "source": "Estadão",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeenAt": "2026-12-16T14:17:52.340Z",
-      "lastSeenAt": "2026-12-16T14:17:52.340Z"
-    },
-    {
-      "id": "event-88d82f57",
-      "category": "clima",
-      "title": "Verão começa no dia 21 sob influência de um El Niño forte: por que o dia mais longo do ano quase nunca é o dia mais quente do verão",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdjl1Ri1xS3VLcm43S2s5c0FNa1dUNXpIMjN2dEk4TFo5QTJxTlhTSGRMb0tLTGE1MnA0ZjdMZkd1cHNpdm4xbE1hbDZfR0t1QXdaX2lwbGd6VHZFYnpwV2ZFdnJGUkpGbmRrZHF4elAzUWVaa1NkMFNPNzhqUGpZNzd0M3Z2TjFIcFoyRHBMOW9YS2pyNEd1SU9yTDd4bTJtU0FBU2h2WWp3T09GY1FhQWNPMTlRclFXNVJFUlJRc2FOU1Rfa1lteUh2MlpPZnJzSktRSmlpZEtrbXc4QnBHQkxYeDkzYjhUNDRDeHJZWWttVXg1eEZiX3p3d3RLRVo1aldTYU1RY3B3a0YzdnZUZw",
-      "description": "Verão começa no dia 21 sob influência de um El Niño forte: por que o dia mais longo do ano quase nunca é o dia mais quente do verão &nbsp;&nbsp; Olhar Digital",
-      "imageUrl": null,
-      "source": "Olhar Digital",
-      "publishedAt": "2026-12-16T09:07:00.000Z",
-      "firstSeenAt": "2026-12-16T14:17:52.340Z",
-      "lastSeenAt": "2026-12-16T14:17:52.340Z"
+      "lastSeenAt": "2026-12-17T15:34:02.199Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-16T14:17:52.340Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 12,
-      "newArticles": 11,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-16T22:15:47.681Z",
       "ok": true,
@@ -529,31 +526,58 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-17T15:34:02.199Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 15,
+      "newArticles": 13,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-17T08:53:07.771Z",
+  "lastSuccessfulAt": "2026-12-17T15:34:02.199Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-17T08:53:07.771Z",
+      "checkedAt": "2026-12-17T15:34:02.199Z",
       "warnings": [
         {
-          "id": "56736",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-20T00:00:00.000Z",
-          "endsAt": "2026-12-20T00:00:00.000Z",
+          "id": "56743",
+          "title": "Onda de Calor",
+          "severity": "Grande Perigo",
+          "phase": "vigente",
+          "regions": [],
+          "startsAt": "2026-12-09T00:00:00.000Z",
+          "endsAt": "2026-12-18T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56721",
+          "id": "56741",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DE"
+          ],
+          "startsAt": "2026-12-18T00:00:00.000Z",
+          "endsAt": "2026-12-18T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56742",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
@@ -568,14 +592,38 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56734",
+          "id": "56744",
+          "title": "Chuvas Intensas",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [],
+          "startsAt": "2026-12-18T00:00:00.000Z",
+          "endsAt": "2026-12-18T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56748",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
           "regions": [
             "DO",
-            "DO",
             "DE"
+          ],
+          "startsAt": "2026-12-18T00:00:00.000Z",
+          "endsAt": "2026-12-18T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56749",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO"
           ],
           "startsAt": "2026-12-18T00:00:00.000Z",
           "endsAt": "2026-12-18T00:00:00.000Z",
@@ -586,7 +634,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-17T08:53:07.771Z",
+      "checkedAt": "2026-12-17T15:34:02.199Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
