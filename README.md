@@ -20,6 +20,16 @@ conversacionais modernos, sem substituir o painel holográfico existente.
 - **Segurança:** respostas externas são exibidas como texto não confiável, sem injeção de
   HTML. Execução de alterações externas exige ferramentas específicas e permissão;
   o assistente não se autoatribui autoridade para alterar repositórios ou dispositivos.
+- **Canvas de trabalho (v1.1):** editor de documentos Markdown, texto, HTML, CSS e
+  JavaScript, ao lado do chat no desktop e em tela inteira no celular. Permite abrir
+  respostas e blocos de código, editar, criar versões, restaurar, copiar, exportar
+  e enviar o conteúdo à IA para revisão. A prévia de código roda somente em iframe
+  isolado, com rede, formulários e acesso ao host bloqueados; não é um IDE com
+  terminal, compilação remota ou deploy automático.
+- **Respostas mais legíveis:** renderização segura de cabeçalhos, listas,
+  ênfase, links HTTP(S), citações e blocos de código. Instruções adicionais pedem
+  precisão e distinção entre fatos observados e hipóteses, mas não garantem
+  respostas sempre corretas.
 - **Fora do escopo desta entrega:** APK/app nativo, streaming real de tokens,
   upload de arquivos, voz (em manutenção), agente autônomo com ações ilimitadas,
   conta/sincronização entre dispositivos, homologação integral dos módulos.

@@ -97,6 +97,9 @@ jobs:
           node tests/jarvis-stage-a-project-opinion.mjs
           node --check modules/ultron-prime.js
           node tests/ultron-prime-web.test.mjs
+          node --check modules/ultron-prime-canvas.js
+          node --check modules/ultron-prime-markdown.js
+          node tests/ultron-prime-canvas.test.mjs
           node tests/jarvis-stage-a-frontend-response.mjs
           node tests/jarvis-technical-evidence-ui.mjs
 

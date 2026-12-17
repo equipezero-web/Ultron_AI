@@ -17,3 +17,35 @@ button:disabled{cursor:not-allowed;opacity:.45}.sr-only{position:absolute;width:
 @media(max-width:840px){.prime-shell{display:block}.prime-side{position:fixed;top:0;bottom:0;left:0;z-index:40;width:min(304px,87vw);transform:translateX(-105%);transition:transform .2s ease;box-shadow:14px 0 50px #0009}.prime-side.open{transform:translateX(0)}.mobile-backdrop:not([hidden]){display:block;position:fixed;inset:0;background:#000a;z-index:30}.mobile-only{display:grid;place-items:center}.prime-main{height:100dvh}.prime-top{padding:0 15px;height:60px}.text-status{display:none}.messages{padding:25px 18px 35px}.composer-area{padding:10px 12px max(10px,env(safe-area-inset-bottom))}.composer-tip{font-size:10px}.welcome{padding:0 10px}}
 @media(max-width:390px){.composer-tip{font-size:9px}.model-heading strong{font-size:14px}.welcome p{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;transition-duration:.001ms!important}}
+
+
+/* Prime Canvas: full-height adjustable working pane beside the conversation. */
+.prime-shell:has(.prime-canvas:not([hidden])){grid-template-columns:242px minmax(330px,1fr) minmax(390px,46vw)}
+.prime-canvas[hidden]{display:none!important}
+.prime-canvas{min-width:0;min-height:0;border-left:1px solid var(--line);background:#13161c;display:flex;flex-direction:column}
+.canvas-heading{display:flex;align-items:center;justify-content:space-between;padding:20px 22px 14px;border-bottom:1px solid #262b33}
+.canvas-kicker{font-size:10px;font-weight:750;letter-spacing:.16em;color:var(--accent)}
+.canvas-heading h2{font-size:19px;margin:5px 0 0}.canvas-heading small{font-weight:400;font-size:11px;color:#99a5ac;margin-left:5px}
+.canvas-toggle{padding:9px 12px;border:1px solid #35483f;background:#172922;color:#a8eed1;border-radius:11px;font-size:12px;font-weight:680}
+.canvas-toggle:hover,.canvas-ai-action:hover{background:#224638}
+.canvas-toolbar{padding:17px 19px 12px;display:flex;gap:8px}.canvas-toolbar input,.canvas-toolbar select,.canvas-bottom select{min-width:0;background:#20242b;border:1px solid #3b4149;border-radius:9px;color:var(--fg);padding:10px 9px;font-size:12px}
+.canvas-toolbar input{flex:1}.canvas-toolbar select{width:170px}
+.canvas-tabs{padding:0 19px;display:flex;align-items:center;border-bottom:1px solid #30343d;gap:15px}.canvas-tabs button{border:0;background:transparent;color:#98a2ad;padding:12px 4px;font-size:12px;font-weight:700}
+.canvas-tabs button[aria-selected="true"]{color:var(--accent);border-bottom:2px solid var(--accent)}.canvas-length{font-size:10px;color:#85919a;margin-left:auto}
+.canvas-content{flex:1;min-height:0;display:flex;overflow:auto}.canvas-content textarea,.canvas-preview{width:100%;height:100%;flex:1;min-width:0;background:transparent;border:0;outline:none;color:#e9edf1;line-height:1.65;font-size:13px;padding:20px;resize:none;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.canvas-preview{overflow:auto}.canvas-preview iframe{width:100%;height:100%;border:0;background:#fff;border-radius:10px;min-height:240px}
+.canvas-preview .canvas-document{font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.75;color:#e5e9ef;overflow-wrap:anywhere}
+.canvas-document h2,.canvas-document h3,.canvas-document h4{line-height:1.3;margin:20px 0 10px}.canvas-document p{margin:0 0 14px}.canvas-document code,.message-bubble code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#282e34;border-radius:4px;padding:2px 5px;font-size:.92em}
+.canvas-document pre code,.prime-code-block code{background:transparent;padding:0}.canvas-document pre,.prime-code-block pre{overflow:auto;background:#171a20;border-radius:10px;padding:14px;line-height:1.55;font-size:12px}
+.canvas-document a,.message-bubble a{color:#82e1b8;text-decoration:underline;text-underline-offset:3px}.canvas-document ul,.canvas-document ol,.message-bubble ul,.message-bubble ol{padding-left:25px;margin:8px 0 14px}.canvas-document li,.message-bubble li{margin:5px 0}
+.canvas-document blockquote,.message-bubble blockquote{margin:12px 0;border-left:3px solid #62cfa8;padding:8px 14px;background:#1a2422;color:#d3e3dc;border-radius:5px}
+.canvas-document hr,.message-bubble hr{border:0;border-top:1px solid #414951;margin:20px 0}
+.canvas-bottom{padding:12px 18px 16px;border-top:1px solid #30353e;display:flex;flex-direction:column;gap:10px}
+.canvas-actions{display:flex;gap:7px;flex-wrap:wrap}.canvas-actions button{border:1px solid #353f43;background:#20262c;border-radius:8px;color:#dfe5e8;padding:8px 10px;font-size:11px}
+.canvas-actions .canvas-ai-action{color:#b8f9df;border-color:#3b7259;background:#1a3529}.canvas-statusline{display:flex;justify-content:space-between;gap:9px;font-size:10px;color:#89969a}
+.prime-code-block{border:1px solid #303640;border-radius:12px;margin:12px 0;overflow:hidden}.prime-code-header{display:flex;justify-content:space-between;align-items:center;padding:8px 13px;background:#23272e;font-size:11px;color:#bcc5cc}
+.prime-code-header button,.prime-answer-canvas{background:#1e352b;border:1px solid #396b55;color:#bbefd9;padding:5px 10px;border-radius:8px;font-size:11px}
+.message-bubble h2,.message-bubble h3,.message-bubble h4,.message-bubble h5{font-weight:700;line-height:1.35;margin:17px 0 8px}.message-bubble p{margin:0 0 12px!important;white-space:normal!important}.message-bubble strong{font-weight:720}.message-bubble .prime-code-block pre{margin:0}
+@media(max-width:1200px){.prime-shell:has(.prime-canvas:not([hidden])){grid-template-columns:225px minmax(300px,1fr) minmax(330px,46vw)}}
+@media(max-width:1000px){.prime-shell:has(.prime-canvas:not([hidden])){grid-template-columns:minmax(0,1fr) minmax(330px,52vw)}}
+@media(max-width:840px){.prime-shell:has(.prime-canvas:not([hidden])){display:block}.prime-canvas{position:fixed;inset:0;z-index:25;border-left:0}.prime-canvas .canvas-heading{padding-top:max(14px,env(safe-area-inset-top))}.canvas-toolbar{flex-wrap:wrap}.canvas-toolbar select{width:auto;flex:1}.canvas-toolbar input{flex:2}.canvas-toggle{font-size:11px}.prime-canvas-open .prime-main{visibility:hidden}}
