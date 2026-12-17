@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": "1.0",
-  "fetchedAt": "2026-12-17T02:39:05.759Z",
+  "fetchedAt": "2026-12-17T08:53:07.771Z",
   "priority": [
     "Brasil",
     "Santa Catarina",
@@ -22,6 +22,14 @@
       "label": "Brasil",
       "articles": [
         {
+          "title": "Bora Brasil: Assista às principais notícias e análises do dia - 17-12-2026",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcWF1V3RGSjdveVpnWFRydUotdTkxU3JSN1JMX2pMVkxrTml0NWRxSUF0VzZiMDRrOTdZOHBOUmV4R3pXaWtpbEtsQkQyTjRWZEE4dUNuN3UySTF6aDJCVVFYMWFEb1JuTW9sWWgzM1ZRZGhnV3NWdElQVXNUSXAxeC1BR2xEcUh1bmM1aUFTcURfZ0VPQm1aTk1TdmZIVG5pSHBVSmMwNnNiZFRKY29ZZw?oc=5",
+          "publishedAt": "2026-12-17T03:04:09.000Z",
+          "description": "Bora Brasil: Assista às principais notícias e análises do dia - 17-12-2026 &nbsp;&nbsp; Band",
+          "source": "Band",
+          "imageUrl": null
+        },
+        {
           "title": "CNN Brasil encerra 2026 com recordes de audiência e 14 prêmios",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGYwTzNhV0xybXA4c1luTDNpVHhDMzEwTGtzTmUtckJKQ3EzdmI2NjdTaE5RT196bnNrdFJRTUFJbmtEejZSWWNnd2pwenE0ckRmdldEZkdNblRFenUxRUtEM0Vna2h5NXZKcXFGbkdGamRTSzVxUXI0eW1QUnVtRVBTME5jMUVrNFlQdUxENWlTd0Y4YldKRm9vM1V6YWl6bUVYeWc4bFI4UVAx?oc=5",
           "publishedAt": "2026-12-17T00:57:47.000Z",
@@ -30,28 +38,20 @@
           "imageUrl": null
         },
         {
+          "title": "Professor André Aires, espancado no Rio, recebe alta hospitalar",
+          "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar",
+          "publishedAt": "2026-12-17T00:30:00.000Z",
+          "description": "Depois de passar 32 dias internado, o professor e escritor André Aires, de 42 anos, recebeu alta nesta quarta-feira (16) do Hospital Municipal Miguel Couto, na Gávea, zona sul da cidade. O educador foi barbaramente espancado por vários homens , após tentar defender uma mulher, que era espancada e ligar para a polícia. A Polícia Militar foi acionada, ficou poucos minutos no local e foi embora. Notícias relacionadas: Professor André Aires, espancado no Rio, deixa a CTI após 18 dias. Manifestantes reúnem-se na Lapa para cobrar justiça por André Aires. Assim que os policiais saíram, o grupo ligado ao agressor perseguiu André e o companheiro, fizeram ofensas homofóbicas e iniciaram o espancamento. A vítima levou chutes, socos, cadeiradas e foi arrastado para fora praticamente desacordado. André Aires foi levado em estado grave ao Hospital Municipal Miguel Couto, onde passou por cirurgia, ficou em coma induzido, precisou de traqueostomia. Ele deixou o CTI no início do mês . Em comunicado divulgado nas redes sociais, a família e apoiadores celebraram a recuperação do professor, mas informar",
+          "source": "Agência Brasil",
+          "imageUrl": "https://imagens.ebc.com.br/m_sDBccfOB43jE0GHmEqMA-0Jko=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/1000013963.jpg?itok=vIAB1tA8"
+        },
+        {
           "title": "Chuva e ventos fortes provocam transtornos em municípios do Rio",
           "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio",
           "publishedAt": "2026-12-17T00:22:00.000Z",
           "description": "A Secretaria de Estado de Defesa Civil (Sedec-RJ) e o Centro Estadual de Monitoramento e Alerta de Desastres Naturais (Cemaden-RJ), estão acompanhando a situação das cidades fluminenses atingidas pelo temporal que teve início na tarde desta quarta-feira (16), com temporal, ventania e quedas de árvores em vários municípios. Ao longo do dia, foram enviados 37 alertas de nível severo, por meio do sistema Defesa Civil Alerta a 34 municípios do estado. Também foram feitos cinco toques de aviso de chuva, com 71 sirenes acionadas. Notícias relacionadas: Chuva bloqueia Marginal Tietê e prefeitura suspende rodízio em SP. Dos alertas enviados, 21 foram de chuvas intensas, 10 de alagamento, 1 de inundação e 1 de deslizamento. A cidade de Guapimirim, na região metropolitana do Rio, também recebeu alertas de enxurrada e de chuvas intensas. Já Barra do Piraí, na região do Médio Paraíba, os alertas foram para alagamentos e deslizamento em todo o município. Em Petrópolis, na região serrana do Rio, choveu forte à tarde, com ventania e queda de árvores em vários pontos do município. Várias ruas estão ",
           "source": "Agência Brasil",
           "imageUrl": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png"
-        },
-        {
-          "title": "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro",
-          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro",
-          "publishedAt": "2026-12-17T00:04:00.000Z",
-          "description": "A partir de janeiro, profissionais do Sistema Único de Saúde (SUS) poderão usar desenhos e vídeos nas receitas médicas para orientar pacientes com baixo letramento ou deficiência visual. A iniciativa foi anunciada nesta quarta-feira (16) pelo Ministério da Saúde. Um acordo do governo federal com uma plataforma chamada Cuidado para Todos , de Petrolina (PE), prevê a adoção de um modelo para que as prescrições sejam melhor compreendidas. O responsável pela plataforma é o médico de família Lucas Cardim. Notícias relacionadas: Anvisa proíbe importação de insumos para canetas emagrecedoras. São Paulo confirma segunda morte por mpox em 2026. Fachin recebe alta após noite em hospital e preside sessão do STF. A secretária de Atenção Primária à Saúde, Ana Luíza Caldas, informou que a plataforma vai estar disponível nas unidades de saúde a partir de janeiro. Essas funcionalidades vão estar dentro do prontuário eletrônico. “O médico, no seu consultório, vai poder acessar e disponibilizar para os pacientes, que já saem com as medicações, horários e orientações para ofertas de cuidado integrado\",",
-          "source": "Agência Brasil",
-          "imageUrl": "https://imagens.ebc.com.br/F95GDvyYmeX-AcmVWtzl8ImaSqc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc8182_2.jpg?itok=HQrvFG9I"
-        },
-        {
-          "title": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
-          "publishedAt": "2026-12-16T23:47:00.000Z",
-          "description": "O Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex-Camex) decidiu nesta quarta-feira (16) manter em 12% a alíquota do Imposto de Exportação sobre petróleo bruto e minerais betuminosos (rochas e substâncias ricas em hidrocarbonetos). Anunciada pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), a medida terá validade de até 60 dias. Originalmente, o Imposto de Exportação sobre o petróleo acabaria em 31 de dezembro. Notícias relacionadas: Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias. Governo conclui Portal Único para simplificar comércio exterior. A decisão foi motivada pela deterioração da situação geopolítica no Oriente Médio , especialmente após a retomada das tensões entre Estados Unidos e Irã e os novos episódios de instabilidade no Estreito de Ormuz. Nesta quarta, o barril do petróleo do tipo Brent fechou a US$ 86,18, com alta de 3,62%. Contexto O imposto sobre a exportação de petróleo foi criado por meio de uma medida provisória editada em março para compensar a redução de tributos federais sobre o diesel, adotada pelo go",
-          "source": "Agência Brasil",
-          "imageUrl": "https://imagens.ebc.com.br/V5WL292Q01UNoelEsxdAE3teWWM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2021-10-07t022744z_853964439_rc2q4q92al4e_rtrmadp_3_brazil-oil-auction.jpg?itok=eYqgGsFl"
         }
       ],
       "checked": true,
@@ -62,6 +62,14 @@
       "label": "Santa Catarina",
       "articles": [
         {
+          "title": "Chuva e ventos fortes provocam transtornos em municípios do Rio",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaEwyS1lhS1Q2VVNtOW1mLVVXZlEtTTdaUnN4ZDRaalhORzJIdGJORGQxaU82YjRma3NtTFBCbERDUEszWEVDVWV6THJJSUt2bEprOHJCV2loVmtUcU9lQV9ESWMtNENfWW5GaU9uaEdsQURfMUFGeFQxODdrYUtnZVFrSnUta0ZMSUNnbklrUEFtdE5IcEV4UGRQSmJMTDJmbDZR?oc=5",
+          "publishedAt": "2026-12-17T04:00:46.000Z",
+          "description": "Chuva e ventos fortes provocam transtornos em municípios do Rio &nbsp;&nbsp; Grupo Portal de Notícias",
+          "source": "Grupo Portal de Notícias",
+          "imageUrl": null
+        },
+        {
           "title": "Temporais na Região Sul geram 7,9 mil acionamentos de seguros, aponta FenSeg",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0NueVVDYkdxdUZ4X2w4b3RwaEVJYlNJa2l4TFpLb0dsWjRuNUJMUXE0ZXNUZHhiUndpblREcVVLZlhHZTRpU3VRd2FFRDdsaW42ZHY3eWs4T180QnZKbVRzTG9ySFlUT3VEUG5iZFV6ZHdDY3JOeDhIaDhTN21EajQ5YmpPNGFfZXIxQlpYSHVkSGdzXzI0Y2RmOXRxYlNnOUJ1NEppRjVXaFljZUlieTBmam4?oc=5",
           "publishedAt": "2026-12-17T01:30:58.000Z",
@@ -70,19 +78,11 @@
           "imageUrl": null
         },
         {
-          "title": "Ciclone extratropical favorece temporais com risco de granizo em Imbituba, Garopaba e região",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU1yWlhWZTdLYjZtVUhSaVFsbENfeDFsalhYcHJiaTJwa29aczJsTU41WF9aZEhMSEFBWDVMajYwZVVvR1hnaXk0VkRTYUpDZW5hamFEb2l4T3RfckR4dnktYzFUcElFMlJtcGU5eTN3RktVUmJyWXBEY01qMEpJMGxYQURmUW9kdG1JN2syVl80SjlXSTlXSm5yWnFDeGt3ejhwU2liZm8wbUMyOTkyeURvdGZvR2xkemdfRHdkaXdsVGlTUVR3?oc=5",
-          "publishedAt": "2026-12-16T22:19:02.000Z",
-          "description": "Ciclone extratropical favorece temporais com risco de granizo em Imbituba, Garopaba e região &nbsp;&nbsp; Portal AHora",
-          "source": "Portal AHora",
-          "imageUrl": null
-        },
-        {
-          "title": "Sul: chuva dá trégua no RS, mas mantém alerta no Paraná e em SC",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaUJLd3RaNHVPTks5ekpYRjQwMHdIVHRGVGhtY3J1U1k2dU1CS3dVelZjMXQ4UFhHUGVFWTNsR2VXclllakxYQ2gtMEpkaEV4UDk4akRNWERnOHVEdVVud1FtdVUzWGp0cU1yZVFPaDZSdGJaakRFNVMxaGNoX0ZQMDczWVRocENhOTk4NHZsYnBFakN0eG04NGZYMGpBZjFhWWVibjRzXzc4aGtQNFNUY3N4T29SNG1fYkVMMlVwOFMyWGFVZEVUNmJXb3NWd9IB0wFBVV95cUxPaDRmOExDWUFBMkJ3QXJnbnhMR1NENmtUdDBFeFBmNjh0SGN5UlpySVR6NjVTQ00xbXpURUVzaEthX2dWU0Q0YW9xMGZEa2dpSVVSSzZ6MmlUQXUyNjJyVzBaMkVDODFQYkM5cXhKM0JIWThyd0p3OFpGMEZNNHJPaXRCNFdIXzRpY1ZDRWtFT0RCYnNsR2k2aE9Wbk5nbV9LUVdvd2pLTXh6eFZMWWtveE5rUnV2NElBQzVob2Zsc3ZyOE9XQUFxMnhPNTB0VFpCX2E0?oc=5",
-          "publishedAt": "2026-12-16T14:33:48.000Z",
-          "description": "Sul: chuva dá trégua no RS, mas mantém alerta no Paraná e em SC &nbsp;&nbsp; Notícias Agrícolas",
-          "source": "Notícias Agrícolas",
+          "title": "SP acumula em 72 horas chuva prevista para 20 dias e tem 3 alertas da Defesa Civil no mesmo dia; rio Tietê transbordou",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOLUxHVnJJcXk5MFIxRTN6cFB0bWpEUThFTUE1WS1uQUxYN3h6cDd6Sy1sTmNMVG9USFVNNlFMS29IbVprOHdFZHdseHJQYnRDa0xaT0FLZGRfaHc2OUFRNURDOHd1Y2pzUksxTkdlN004b2dxSzJCN2x3bERJWDlqZGhuaHVXaW5maTZBblNlbk9pTHFva3pHZk9xQWtQOXRGeEFpdlYzM2trRXVTN29iLXlVQlpYdkUwWXJlQzNaSEQyYk9qZU5kQjhPbXYtbGNTMnlBZUJNMFI0U3FISk9Tc3lkMzBTb1Y5YmpXVEJWcjRHdExLUnZMbTlqblhfajBjcVFzRkw0aDBmaTFnN0duWUgtTjNYc2FLQ01ZS0tNZGpVU19XNEZVX19qMUpfdFFrTHVr0gHCAkFVX3lxTE51ZWlRVFgtYzRaQU9DaUdReFR6T2FwbzlBNXExTWRocUthbHVhRVJDQ09Na3BBeEFibEEwY2k2NVlsUmIzWVIyZk1oRy1ROWlPVUptN3VOYWwycWFmWGhSMFktMkU4ekRfTk5ROXItLVh3TzJzYWZPX2tLOWxqNmRmN0NYSWlNMWFtVlF6eXQ0N0JWRFRSaDFndDJ0SDRMMDVLd1ZzeXl6QUFqR0FyRTlzbVZkbXU4ZzNXQ3JxTU9wM3JRLTVhTFAxQXFWRklEUFpPYWZSb05EVUhKWF9FRWVhNGF4ZVQ2ZlNLUjI4STgtaUNZZHNzMV9OaV8yUWMxVEV1dkJpTE1tY0tlRmxRRFlGU1dvWTRmSG9OaGxTUlNKVy11OGs3Skk2dFlUYmZIUFVmSDJQeWljc0cwNlkzZF9OQmc?oc=5",
+          "publishedAt": "2026-12-16T19:32:05.000Z",
+          "description": "SP acumula em 72 horas chuva prevista para 20 dias e tem 3 alertas da Defesa Civil no mesmo dia; rio Tietê transbordou &nbsp;&nbsp; G1",
+          "source": "G1",
           "imageUrl": null
         }
       ],
@@ -93,6 +93,14 @@
       "id": "clima",
       "label": "Clima e El Niño",
       "articles": [
+        {
+          "title": "92% dos recifes do Indo-Pacífico podem branquear, e o El Niño é só o fósforo",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObXhpWk1LenNHd0pJRTRweGJNZDdEcGhsQ1ZnVkVHTmgxODNCeEltS1BKRXh1bTJCWi1BRjRaZWkzVFNaNkdIR2pvTTZnSHRiMzFZSGlFZkRhM0VlS19IOWJQNS1fMkQ3VmMtdnBkOHBrb1pkV29HT2RIc3FDTk9vV3k1Y0JvazlDWTNFWm9wbDZQMmhwMDE3aUVoZ1lMeXJpUG1LRE1na295SkpSOVdEWThXWQ?oc=5",
+          "publishedAt": "2026-12-17T08:19:50.000Z",
+          "description": "92% dos recifes do Indo-Pacífico podem branquear, e o El Niño é só o fósforo &nbsp;&nbsp; Neo Mondo",
+          "source": "Neo Mondo",
+          "imageUrl": null
+        },
         {
           "title": "Quando acaba o El Niño? Fenômeno pode ter novo pico em 2027, mas já tem data para chegar ao fim",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPajljZVRKY0UwWUJwX2RaYUs4SV9HSEE1Y19iM0RUeC1Nd3ROcUo0LS1md1NaWXFiZXY2dDhOSXVVRVRjcjk2TkdZQkJ2M3lxVm1FaU9NRXA0TWwzVWEzUl9xRGY3MERkWE5jbUFtcWFxWDNUMHRrZWFOLVpXTFNNOUJjS2JnOVhfeEtNZVpIQXg?oc=5",
@@ -108,14 +116,6 @@
           "description": "El Niño intensifica extremos climáticos e ameaça a agricultura em 2027 &nbsp;&nbsp; Revista Cultivar",
           "source": "Revista Cultivar",
           "imageUrl": null
-        },
-        {
-          "title": "El Niño deve atingir o pico entre dezembro e janeiro; veja a previsão para o Brasil e o ES",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQno4UGwxajZLblpoLUpfNlRGVEpEdFFydUwxcDcxRmZGWTFPVjdvMk14eWdiYkhJbl9tVXZ1NmRQMFAtcU9hMG1wUnlZWXR5UWxXRUVGdVB0OWVmRGZFNTZXd3M0TDVQZUF1a01Ka0Z2dTFsTmZnalE4bENYdjU3TElCMExvOEoyR0xRaVFuQkN4U0dnM1g1MndsVlRrMmRPTWJZSzlaZ2Q0NHQzdk9NOW13?oc=5",
-          "publishedAt": "2026-12-16T16:31:34.000Z",
-          "description": "El Niño deve atingir o pico entre dezembro e janeiro; veja a previsão para o Brasil e o ES &nbsp;&nbsp; Folha do ES",
-          "source": "Folha do ES",
-          "imageUrl": null
         }
       ],
       "checked": true,
@@ -126,27 +126,27 @@
       "label": "Mundo",
       "articles": [
         {
+          "title": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – quinta-feira (17/12/2026)",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbnVIQ205WUJudy0yUGNSVUNiTnh3S2U5VURuQkdqd2JWM1FZQlRJRlFRWjBHMkRRSnIteG1BT1pqTFFkMXd1bXEtV1cwaUh2emtLRHhGUGlkUHZkQlAzaTZUZ015NjR2WUFpVFFwTHh4T3NyUFA1RTdiOFEwRERyVHkyVk9yVlBoc1RJckd3RDZ2NUpBZW1nR29oSXNrTzl6ekE1dndPUVhST0pKTkJ1WHJJd2FfMkNwTUtVcUozb04tSnVC?oc=5",
+          "publishedAt": "2026-12-17T08:00:00.000Z",
+          "description": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – quinta-feira (17/12/2026) &nbsp;&nbsp; LANCE!",
+          "source": "LANCE!",
+          "imageUrl": null
+        },
+        {
+          "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 17-12-2026",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLThwQ3VIMTdYQ2p0UTB2SG54Uk5JSEVqYTFoZkRsZ3Yzdm9LWm0wazZJZjVBWjhLTGpkaGotSzJOWWRpOVVEOGVIUTJPV1JVMjdHTnIwQ05PeXpPejFuTWtoQjN6cWttdlhCc3paRXdRN0RiTUh3R0cySWhxNGN3eUdNamNVbWRjNmJPUl91bW9mazR6NGswQm5mU2V6dnQyQ3EtTWYwUHFSdFpkMWRMTVdBUG0yMFA3ZjNpdTFwNkJldUk?oc=5",
+          "publishedAt": "2026-12-17T03:04:05.000Z",
+          "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 17-12-2026 &nbsp;&nbsp; Band",
+          "source": "Band",
+          "imageUrl": null
+        },
+        {
           "title": "CNN Brasil encerra 2026 com recordes de audiência e 14 prêmios",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGYwTzNhV0xybXA4c1luTDNpVHhDMzEwTGtzTmUtckJKQ3EzdmI2NjdTaE5RT196bnNrdFJRTUFJbmtEejZSWWNnd2pwenE0ckRmdldEZkdNblRFenUxRUtEM0Vna2h5NXZKcXFGbkdGamRTSzVxUXI0eW1QUnVtRVBTME5jMUVrNFlQdUxENWlTd0Y4YldKRm9vM1V6YWl6bUVYeWc4bFI4UVAx?oc=5",
           "publishedAt": "2026-12-17T00:57:47.000Z",
           "description": "CNN Brasil encerra 2026 com recordes de audiência e 14 prêmios &nbsp;&nbsp; CNN Brasil",
           "source": "CNN Brasil",
-          "imageUrl": null
-        },
-        {
-          "title": "Principais notícias do mundo na noite de hoje (17)",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdllkVThmT29wcC1Eb3ZHTnUzMGdIb1o3RG5jZ3lsRG9ZcTBlcUduQTJsNFhrNGNzQVowNTJFWXd0MkM2M2VQWGw5VFV0OHlqNmtkSG1HNnU5YWxYVkdCVWdSanJmcy1DZGJIMUd5NEc4aFFXSnVkMXBFYzk0ZDdTV09Ya3dZRXBuLUN2THExa3FJQktsYmNnSzhFX05HcTZBdHNvc3ZoTmVvcGFh?oc=5",
-          "publishedAt": "2026-12-16T23:32:01.000Z",
-          "description": "Principais notícias do mundo na noite de hoje (17) &nbsp;&nbsp; Tribuna do Sertão",
-          "source": "Tribuna do Sertão",
-          "imageUrl": null
-        },
-        {
-          "title": "CBF presta apoio à reeleição de Gianni Infantino na presidência da Fifa",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcUl1S0trYXJiRklxVzEtMV9fRUtNU2hnZ2xXcWJ2dUNMUkZzX3AxOGt2cFg5dzQ3amRiSjZxTEVhVGgxY2ZnZV9rbXBHQ1UxWnlIcko4RHFTODlOUWxPNmNqNndMbVcyekEtSWJHeXdwcEZJdFJ5VHNHMEpCbVBPRFI1aWJFaExfTGpkZ3YzbHVvS0tsamJFQm1KR0NDd3JEOE1lU2FacXBIYlU?oc=5",
-          "publishedAt": "2026-12-16T19:52:00.000Z",
-          "description": "CBF presta apoio à reeleição de Gianni Infantino na presidência da Fifa &nbsp;&nbsp; Metrópoles",
-          "source": "Metrópoles",
           "imageUrl": null
         }
       ],
@@ -156,7 +156,16 @@
     {
       "id": "america-latina",
       "label": "América Latina",
-      "articles": [],
+      "articles": [
+        {
+          "title": "CBMPR integra equipe brasileira em exercício internacional da ONU de resposta a terremotos - NOVO CANTU NOTÍCIAS",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWmE0VHVzY0RxOVFhYUU4SE9PWEpDUWQ4Q0ViTzM3eGpfUFZhUlVjMXBFczFob241VUtsaUtLSWxmUGVJbWl4OTF0cG5maUZoeG51Rkh6amxkYTBmclF0bHpTNE5UZkJrS0dqTFNSdHozT296Vkh6dEhLMlN0REo1UzRIMjNlSFROamNENmJ6YzFPV2JUTjFVQVdXWlZ5elBBNVBadDlRWmJQd3NfV1dGOUVqZzRfb1lPYUEzZVE0QXl4UE9va2RMdi1B?oc=5",
+          "publishedAt": "2026-12-16T20:46:16.000Z",
+          "description": "CBMPR integra equipe brasileira em exercício internacional da ONU de resposta a terremotos &nbsp;&nbsp; NOVO CANTU NOTÍCIAS",
+          "source": "NOVO CANTU NOTÍCIAS",
+          "imageUrl": null
+        }
+      ],
       "checked": true,
       "error": null
     },

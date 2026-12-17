@@ -4,10 +4,70 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-17T02:39:05.759Z",
-  "oldestEventAt": "2026-12-16T02:54:35.000Z",
-  "windowStartAt": "2026-12-16T02:39:05.759Z",
+  "updatedAt": "2026-12-17T08:53:07.771Z",
+  "oldestEventAt": "2026-12-16T09:07:00.000Z",
+  "windowStartAt": "2026-12-16T08:53:07.771Z",
   "events": [
+    {
+      "id": "event-b2feca50",
+      "category": "clima",
+      "title": "92% dos recifes do Indo-Pacífico podem branquear, e o El Niño é só o fósforo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObXhpWk1LenNHd0pJRTRweGJNZDdEcGhsQ1ZnVkVHTmgxODNCeEltS1BKRXh1bTJCWi1BRjRaZWkzVFNaNkdIR2pvTTZnSHRiMzFZSGlFZkRhM0VlS19IOWJQNS1fMkQ3VmMtdnBkOHBrb1pkV29HT2RIc3FDTk9vV3k1Y0JvazlDWTNFWm9wbDZQMmhwMDE3aUVoZ1lMeXJpUG1LRE1na295SkpSOVdEWThXWQ",
+      "description": "92% dos recifes do Indo-Pacífico podem branquear, e o El Niño é só o fósforo &nbsp;&nbsp; Neo Mondo",
+      "imageUrl": null,
+      "source": "Neo Mondo",
+      "publishedAt": "2026-12-17T08:19:50.000Z",
+      "firstSeenAt": "2026-12-17T08:53:07.771Z",
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
+    },
+    {
+      "id": "event-b60ee922",
+      "category": "mundo",
+      "title": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – quinta-feira (17/12/2026)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbnVIQ205WUJudy0yUGNSVUNiTnh3S2U5VURuQkdqd2JWM1FZQlRJRlFRWjBHMkRRSnIteG1BT1pqTFFkMXd1bXEtV1cwaUh2emtLRHhGUGlkUHZkQlAzaTZUZ015NjR2WUFpVFFwTHh4T3NyUFA1RTdiOFEwRERyVHkyVk9yVlBoc1RJckd3RDZ2NUpBZW1nR29oSXNrTzl6ekE1dndPUVhST0pKTkJ1WHJJd2FfMkNwTUtVcUozb04tSnVC",
+      "description": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – quinta-feira (17/12/2026) &nbsp;&nbsp; LANCE!",
+      "imageUrl": null,
+      "source": "LANCE!",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "firstSeenAt": "2026-12-17T08:53:07.771Z",
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
+    },
+    {
+      "id": "event-816f4cc",
+      "category": "santa-catarina",
+      "title": "Chuva e ventos fortes provocam transtornos em municípios do Rio",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaEwyS1lhS1Q2VVNtOW1mLVVXZlEtTTdaUnN4ZDRaalhORzJIdGJORGQxaU82YjRma3NtTFBCbERDUEszWEVDVWV6THJJSUt2bEprOHJCV2loVmtUcU9lQV9ESWMtNENfWW5GaU9uaEdsQURfMUFGeFQxODdrYUtnZVFrSnUta0ZMSUNnbklrUEFtdE5IcEV4UGRQSmJMTDJmbDZR",
+      "description": "Chuva e ventos fortes provocam transtornos em municípios do Rio &nbsp;&nbsp; Grupo Portal de Notícias",
+      "imageUrl": null,
+      "source": "Grupo Portal de Notícias",
+      "publishedAt": "2026-12-17T04:00:46.000Z",
+      "firstSeenAt": "2026-12-17T08:53:07.771Z",
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
+    },
+    {
+      "id": "event-27f9160b",
+      "category": "brasil",
+      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 17-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcWF1V3RGSjdveVpnWFRydUotdTkxU3JSN1JMX2pMVkxrTml0NWRxSUF0VzZiMDRrOTdZOHBOUmV4R3pXaWtpbEtsQkQyTjRWZEE4dUNuN3UySTF6aDJCVVFYMWFEb1JuTW9sWWgzM1ZRZGhnV3NWdElQVXNUSXAxeC1BR2xEcUh1bmM1aUFTcURfZ0VPQm1aTk1TdmZIVG5pSHBVSmMwNnNiZFRKY29ZZw",
+      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 17-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-17T03:04:09.000Z",
+      "firstSeenAt": "2026-12-17T08:53:07.771Z",
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
+    },
+    {
+      "id": "event-11b77f47",
+      "category": "mundo",
+      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 17-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLThwQ3VIMTdYQ2p0UTB2SG54Uk5JSEVqYTFoZkRsZ3Yzdm9LWm0wazZJZjVBWjhLTGpkaGotSzJOWWRpOVVEOGVIUTJPV1JVMjdHTnIwQ05PeXpPejFuTWtoQjN6cWttdlhCc3paRXdRN0RiTUh3R0cySWhxNGN3eUdNamNVbWRjNmJPUl91bW9mazR6NGswQm5mU2V6dnQyQ3EtTWYwUHFSdFpkMWRMTVdBUG0yMFA3ZjNpdTFwNkJldUk",
+      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 17-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-17T03:04:05.000Z",
+      "firstSeenAt": "2026-12-17T08:53:07.771Z",
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
+    },
     {
       "id": "event-accb86df",
       "category": "santa-catarina",
@@ -18,7 +78,7 @@
       "source": "Sonho Seguro",
       "publishedAt": "2026-12-17T01:30:58.000Z",
       "firstSeenAt": "2026-12-17T02:39:05.759Z",
-      "lastSeenAt": "2026-12-17T02:39:05.759Z"
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
     },
     {
       "id": "event-b9c60bff",
@@ -30,7 +90,19 @@
       "source": "CNN Brasil",
       "publishedAt": "2026-12-17T00:57:47.000Z",
       "firstSeenAt": "2026-12-17T02:39:05.759Z",
-      "lastSeenAt": "2026-12-17T02:39:05.759Z"
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
+    },
+    {
+      "id": "event-ac4dd86f",
+      "category": "brasil",
+      "title": "Professor André Aires, espancado no Rio, recebe alta hospitalar",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar",
+      "description": "Depois de passar 32 dias internado, o professor e escritor André Aires, de 42 anos, recebeu alta nesta quarta-feira (16) do Hospital Municipal Miguel Couto, na Gávea, zona sul da cidade. O educador foi barbaramente espancado por vários homens , após tentar defender uma mulher, que era espancada e ligar para a polícia. A Polícia Militar foi acionada, ficou poucos minutos no local e foi embora. Notícias relacionadas: Professor André Aires, espancado no Rio, deixa a CTI após 18 dias. Manifestantes reúnem-se na Lapa para cobrar justiça por André Aires. Assim que os policiais saíram, o grupo ligado ao agressor perseguiu André e o companheiro, fizeram ofensas homofóbicas e iniciaram o espancamento. A vítima levou chutes, socos, cadeiradas e foi arrastado para fora praticamente desacordado. André Aires foi levado em estado grave ao Hospital Municipal Miguel Couto, onde passou por cirurgia, ficou em coma induzido, precisou de traqueostomia. Ele deixou o CTI no início do mês . Em comunicado divulgado nas redes sociais, a família e apoiadores celebraram a recuperação do professor, mas informar",
+      "imageUrl": "https://imagens.ebc.com.br/m_sDBccfOB43jE0GHmEqMA-0Jko=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/1000013963.jpg?itok=vIAB1tA8",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-17T00:30:00.000Z",
+      "firstSeenAt": "2026-12-17T08:53:07.771Z",
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
     },
     {
       "id": "event-9c60fc3b",
@@ -42,7 +114,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-17T00:22:00.000Z",
       "firstSeenAt": "2026-12-17T02:39:05.759Z",
-      "lastSeenAt": "2026-12-17T02:39:05.759Z"
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
     },
     {
       "id": "event-9c11d911",
@@ -114,7 +186,7 @@
       "source": "ND Mais",
       "publishedAt": "2026-12-16T21:30:58.000Z",
       "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-17T02:39:05.759Z"
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
     },
     {
       "id": "event-6ad0ca5a",
@@ -139,6 +211,18 @@
       "publishedAt": "2026-12-16T21:01:00.000Z",
       "firstSeenAt": "2026-12-16T22:15:47.681Z",
       "lastSeenAt": "2026-12-16T22:15:47.681Z"
+    },
+    {
+      "id": "event-6ae2ec87",
+      "category": "america-latina",
+      "title": "CBMPR integra equipe brasileira em exercício internacional da ONU de resposta a terremotos - NOVO CANTU NOTÍCIAS",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWmE0VHVzY0RxOVFhYUU4SE9PWEpDUWQ4Q0ViTzM3eGpfUFZhUlVjMXBFczFob241VUtsaUtLSWxmUGVJbWl4OTF0cG5maUZoeG51Rkh6amxkYTBmclF0bHpTNE5UZkJrS0dqTFNSdHozT296Vkh6dEhLMlN0REo1UzRIMjNlSFROamNENmJ6YzFPV2JUTjFVQVdXWlZ5elBBNVBadDlRWmJQd3NfV1dGOUVqZzRfb1lPYUEzZVE0QXl4UE9va2RMdi1B",
+      "description": "CBMPR integra equipe brasileira em exercício internacional da ONU de resposta a terremotos &nbsp;&nbsp; NOVO CANTU NOTÍCIAS",
+      "imageUrl": null,
+      "source": "NOVO CANTU NOTÍCIAS",
+      "publishedAt": "2026-12-16T20:46:16.000Z",
+      "firstSeenAt": "2026-12-17T08:53:07.771Z",
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
     },
     {
       "id": "event-27005463",
@@ -177,6 +261,18 @@
       "lastSeenAt": "2026-12-17T02:39:05.759Z"
     },
     {
+      "id": "event-cdae2a9b",
+      "category": "santa-catarina",
+      "title": "SP acumula em 72 horas chuva prevista para 20 dias e tem 3 alertas da Defesa Civil no mesmo dia; rio Tietê transbordou",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOLUxHVnJJcXk5MFIxRTN6cFB0bWpEUThFTUE1WS1uQUxYN3h6cDd6Sy1sTmNMVG9USFVNNlFMS29IbVprOHdFZHdseHJQYnRDa0xaT0FLZGRfaHc2OUFRNURDOHd1Y2pzUksxTkdlN004b2dxSzJCN2x3bERJWDlqZGhuaHVXaW5maTZBblNlbk9pTHFva3pHZk9xQWtQOXRGeEFpdlYzM2trRXVTN29iLXlVQlpYdkUwWXJlQzNaSEQyYk9qZU5kQjhPbXYtbGNTMnlBZUJNMFI0U3FISk9Tc3lkMzBTb1Y5YmpXVEJWcjRHdExLUnZMbTlqblhfajBjcVFzRkw0aDBmaTFnN0duWUgtTjNYc2FLQ01ZS0tNZGpVU19XNEZVX19qMUpfdFFrTHVr0gHCAkFVX3lxTE51ZWlRVFgtYzRaQU9DaUdReFR6T2FwbzlBNXExTWRocUthbHVhRVJDQ09Na3BBeEFibEEwY2k2NVlsUmIzWVIyZk1oRy1ROWlPVUptN3VOYWwycWFmWGhSMFktMkU4ekRfTk5ROXItLVh3TzJzYWZPX2tLOWxqNmRmN0NYSWlNMWFtVlF6eXQ0N0JWRFRSaDFndDJ0SDRMMDVLd1ZzeXl6QUFqR0FyRTlzbVZkbXU4ZzNXQ3JxTU9wM3JRLTVhTFAxQXFWRklEUFpPYWZSb05EVUhKWF9FRWVhNGF4ZVQ2ZlNLUjI4STgtaUNZZHNzMV9OaV8yUWMxVEV1dkJpTE1tY0tlRmxRRFlGU1dvWTRmSG9OaGxTUlNKVy11OGs3Skk2dFlUYmZIUFVmSDJQeWljc0cwNlkzZF9OQmc",
+      "description": "SP acumula em 72 horas chuva prevista para 20 dias e tem 3 alertas da Defesa Civil no mesmo dia; rio Tietê transbordou &nbsp;&nbsp; G1",
+      "imageUrl": null,
+      "source": "G1",
+      "publishedAt": "2026-12-16T19:32:05.000Z",
+      "firstSeenAt": "2026-12-17T08:53:07.771Z",
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
+    },
+    {
       "id": "event-4dd46429",
       "category": "mundo",
       "title": "CBF declara apoio à reeleição de Gianni Infantino como presidente da Fifa",
@@ -198,7 +294,7 @@
       "source": "Revista Cultivar",
       "publishedAt": "2026-12-16T17:38:38.000Z",
       "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-17T02:39:05.759Z"
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
     },
     {
       "id": "event-1796f5d0",
@@ -222,7 +318,7 @@
       "source": "Notícias ao Minuto",
       "publishedAt": "2026-12-16T16:14:00.000Z",
       "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-17T02:39:05.759Z"
+      "lastSeenAt": "2026-12-17T08:53:07.771Z"
     },
     {
       "id": "event-8467949d",
@@ -367,36 +463,9 @@
       "publishedAt": "2026-12-16T09:07:00.000Z",
       "firstSeenAt": "2026-12-16T14:17:52.340Z",
       "lastSeenAt": "2026-12-16T14:17:52.340Z"
-    },
-    {
-      "id": "event-e97a600a",
-      "category": "brasil",
-      "title": "Brasil não foi consultado e não reconhece declaração conjunta do G20",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ2UxNFN5ZHZXd3VJODNYYU5obW9VejhOYU5BUG9PWXlfZi1KNUdFQlVzSjhScFRITjE3REZQUlVQSkVjaXU1Yml3aU8xRVhsSFRXQVdUSE12WnNyTlI2cVZiZGUyOXVZUWZqS1IwMTZ4a3FCMUk3OVBCVVdmZkxDM1ZGMWppbGZ5RV9xMmo1SEw5c1o4V2xuMXZ0Rnk1Tkd4Z1JGZWJxOXUwM3BvYklwZngtVVlTU01ZakF5QkpRVVl4QUExZmFleWNKclVyTkZidVZZRw",
-      "description": "Brasil não foi consultado e não reconhece declaração conjunta do G20 &nbsp;&nbsp; UOL Notícias",
-      "imageUrl": null,
-      "source": "UOL Notícias",
-      "publishedAt": "2026-12-16T02:54:35.000Z",
-      "firstSeenAt": "2026-12-16T03:04:21.162Z",
-      "lastSeenAt": "2026-12-16T03:04:21.162Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-16T03:04:21.162Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 11,
-      "newArticles": 11,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-16T14:17:52.340Z",
       "ok": true,
@@ -443,14 +512,31 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-17T08:53:07.771Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 15,
+      "newArticles": 8,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-17T02:39:05.759Z",
+  "lastSuccessfulAt": "2026-12-17T08:53:07.771Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-17T02:39:05.759Z",
+      "checkedAt": "2026-12-17T08:53:07.771Z",
       "warnings": [
         {
           "id": "56736",
@@ -500,7 +586,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-17T02:39:05.759Z",
+      "checkedAt": "2026-12-17T08:53:07.771Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
