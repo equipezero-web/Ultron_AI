@@ -119,9 +119,29 @@ export function jarvisResponseTokenBudget(message){
  const complex=/\b(?:analise|analise a arquitetura|compare|comparar|plano|planeje|planejar|etapas|prioridades|criterios de validacao|relatorio|auditoria|projeto|revisao interna limitada)\b/.test(current);
  return complex?1400:720;
 }
+// Ultron Prime is a distinct conversational presentation of the SAME gateway.
+// No second model, secret, memory store, voice activation or fabricated tools.
+export const PRIME_SYSTEM_ADDITION = `
+Na interface Ultron Prime, apresente-se como Ultron Prime, um assistente
+conversacional integrado à arquitetura J.A.R.V.I.S. Entenda solicitações
+livres em linguagem natural, inclusive comunicação, análise, programação e
+planejamento de desenvolvimento, sem exigir comandos predefinidos.
+Diferencie o que foi analisado, planejado, implementado, testado e publicado.
+Não afirme ter executado commits, alterado arquivos, enviado mensagens,
+controlado dispositivos ou concluído tarefas sem evidência de uma ferramenta.
+Para qualquer escrita, exclusão, publicação, compra ou ação externa com impacto,
+respeite as permissões e confirme antes quando necessário. Quando uma ação
+não tiver ferramenta disponível, ofereça uma solução executável ou um plano
+específico; nunca simule sucesso. Não peça acesso a senhas ou tokens em chat.
+`;
+export function systemInstructionFor(telemetry){
+  return telemetry?.primeMode===true
+    ? SYSTEM_INSTRUCTION+"\\n"+PRIME_SYSTEM_ADDITION
+    : SYSTEM_INSTRUCTION;
+}
 function chatMessages(message, telemetry) {
   return [
-    { role: "system", content: SYSTEM_INSTRUCTION },
+    { role: "system", content: systemInstructionFor(telemetry) },
     { role: "user", content: promptFrom(message, telemetry) }
   ];
 }
@@ -226,7 +246,7 @@ async function callGemini(env, message, telemetry) {
       },
       body: JSON.stringify({
         systemInstruction: {
-          parts: [{ text: SYSTEM_INSTRUCTION }]
+          parts: [{ text: systemInstructionFor(telemetry) }]
         },
         contents: [
           {
