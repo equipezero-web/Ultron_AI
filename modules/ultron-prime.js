@@ -199,7 +199,7 @@ async function sendMessage(){
     if(!BACKEND)throw Error("Backend não configurado.");
     const res=await fetch(BACKEND+"/api/ai",{
       method:"POST",headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({message,conversationId:chat.id,memoryKey:operatorKey()||undefined}),
+      body:JSON.stringify({message,conversationId:chat.id,memoryKey:operatorKey()||undefined,telemetry:{primeMode:true}}),
       signal:controller.signal
     });
     const data=await res.json().catch(()=>({}));
