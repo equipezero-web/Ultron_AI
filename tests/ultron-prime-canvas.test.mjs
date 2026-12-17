@@ -45,7 +45,8 @@ try{
   renderMarkdown(root,"## Título\n\nResumo **forte** e [fonte](https://example.com/artigo).\n\n- item A\n- item B\n\n```js\nconsole.log(1)\n```");
   assert.ok(root.children.some(x=>x.tag==="h3"));
   assert.ok(root.children.some(x=>x.tag==="ul"));
-  assert.ok(root.children.some(x=>x.attrs?.href==="https://example.com/artigo"));
+  const descend=entry=>[entry,...(entry.children||[]).flatMap(descend)];
+  assert.ok(descend(root).some(x=>x.attrs?.href==="https://example.com/artigo"));
   assert.ok(root.children.some(x=>x.tag==="div"));
   const unsafe=fakeNode("div");
   renderMarkdown(unsafe,"<script>alert(1)</script>");
