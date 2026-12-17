@@ -103,7 +103,7 @@ export function createPrimeCanvas({chatId,onAskAI}={}){
     doc.title=String(nextTitle||doc.title||"Documento sem título").slice(0,100);
     persist();open();
   }
-  function selectChat(nextId){if(revisionTimer)clearTimeout(revisionTimer);id=nextId||null;doc=restore(id);if(opened)sync();}
+  function selectChat(nextId){if(revisionTimer)clearTimeout(revisionTimer);if(id)remember(id,doc);id=nextId||null;doc=restore(id);if(opened)sync();}
   $("canvas-toggle").addEventListener("click",()=>opened?close():open());
   $("canvas-close").addEventListener("click",close);
   title.addEventListener("change",()=>{doc.title=title.value.slice(0,100);persist();});
