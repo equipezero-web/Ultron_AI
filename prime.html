@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0c0d10">
 <meta name="description" content="Ultron Prime — conversas naturais, memória de contexto e inteligência multi-IA.">
 <title>Ultron Prime — Inteligência conversacional</title>
-<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.0.0">
+<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.1.0">
 </head>
 <body>
 <div class="prime-shell" id="app">
@@ -32,7 +32,7 @@
         <button id="open-sidebar" class="icon-button mobile-only" aria-label="Abrir menu">☰</button>
         <div class="model-heading"><strong>Ultron Prime</strong><span class="model-tag">WEB · BETA</span></div>
       </div>
-      <div class="top-right"><span class="text-status" id="model-status">Multi-IA · modo texto</span><button id="top-new-chat" class="icon-button" title="Nova conversa" aria-label="Nova conversa">✎</button></div>
+      <div class="top-right"><button id="canvas-toggle" class="canvas-toggle" type="button" aria-controls="prime-canvas" aria-expanded="false">◫ Canvas</button><span class="text-status" id="model-status">Multi-IA · modo texto</span><button id="top-new-chat" class="icon-button" title="Nova conversa" aria-label="Nova conversa">✎</button></div>
     </header>
     <section class="prime-conversation" id="conversation-scroll" aria-label="Conversa" aria-live="polite" aria-relevant="additions">
       <div id="messages" class="messages">
@@ -56,7 +56,41 @@
       <p class="fineprint">Ultron Prime pode cometer erros. Verifique informações importantes. Conversas ficam neste navegador e podem ser usadas como contexto na memória D1.</p>
     </div>
   </main>
+  <section class="prime-canvas" id="prime-canvas" aria-label="Canvas do Ultron Prime" hidden>
+    <div class="canvas-heading">
+      <div><span class="canvas-kicker">ESPAÇO DE TRABALHO</span><h2>Canvas <small>Ultron Prime</small></h2></div>
+      <button id="canvas-close" class="icon-button" type="button" title="Fechar Canvas" aria-label="Fechar Canvas">×</button>
+    </div>
+    <div class="canvas-toolbar">
+      <label class="sr-only" for="canvas-title">Título do documento</label>
+      <input id="canvas-title" type="text" maxlength="100" placeholder="Título do documento">
+      <label class="sr-only" for="canvas-type">Tipo de documento</label>
+      <select id="canvas-type"><option value="document">Documento Markdown</option><option value="html">HTML</option><option value="css">CSS</option><option value="javascript">JavaScript</option><option value="text">Texto simples</option></select>
+    </div>
+    <div class="canvas-tabs" role="tablist" aria-label="Visualização do Canvas">
+      <button type="button" role="tab" id="canvas-editor-tab" aria-selected="true">Editar</button>
+      <button type="button" role="tab" id="canvas-preview-tab" aria-selected="false">Prévia</button>
+      <span id="canvas-length" class="canvas-length">0 caracteres</span>
+    </div>
+    <div class="canvas-content">
+      <label class="sr-only" for="canvas-editor">Conteúdo editável</label>
+      <textarea id="canvas-editor" spellcheck="false" aria-label="Documento editável no Canvas" placeholder="Escreva seu documento, HTML, CSS ou código aqui..."></textarea>
+      <div id="canvas-preview" class="canvas-preview" hidden></div>
+    </div>
+    <div class="canvas-bottom">
+      <div class="canvas-actions">
+        <button type="button" id="canvas-new">Novo</button>
+        <button type="button" id="canvas-save-version">Salvar versão</button>
+        <button type="button" id="canvas-copy">Copiar</button>
+        <button type="button" id="canvas-download">Exportar</button>
+        <button type="button" id="canvas-ask-ai" class="canvas-ai-action">Pedir revisão à IA</button>
+      </div>
+      <label class="sr-only" for="canvas-version">Restaurar versão anterior</label>
+      <select id="canvas-version" aria-label="Histórico de versões"><option value="">Histórico de versões</option></select>
+      <div class="canvas-statusline"><span id="canvas-state">O Canvas está vazio.</span><span id="canvas-status">Salvo neste navegador</span></div>
+    </div>
+  </section>
 </div>
-<script type="module" src="./modules/ultron-prime.js?v=1.0.0"></script>
+<script type="module" src="./modules/ultron-prime.js?v=1.1.0"></script>
 </body>
 </html>
