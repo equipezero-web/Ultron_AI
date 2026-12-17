@@ -4,10 +4,94 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-16T22:15:47.681Z",
-  "oldestEventAt": "2026-12-15T23:23:56.000Z",
-  "windowStartAt": "2026-12-15T22:15:47.681Z",
+  "updatedAt": "2026-12-17T02:39:05.759Z",
+  "oldestEventAt": "2026-12-16T02:54:35.000Z",
+  "windowStartAt": "2026-12-16T02:39:05.759Z",
   "events": [
+    {
+      "id": "event-accb86df",
+      "category": "santa-catarina",
+      "title": "Temporais na Região Sul geram 7,9 mil acionamentos de seguros, aponta FenSeg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0NueVVDYkdxdUZ4X2w4b3RwaEVJYlNJa2l4TFpLb0dsWjRuNUJMUXE0ZXNUZHhiUndpblREcVVLZlhHZTRpU3VRd2FFRDdsaW42ZHY3eWs4T180QnZKbVRzTG9ySFlUT3VEUG5iZFV6ZHdDY3JOeDhIaDhTN21EajQ5YmpPNGFfZXIxQlpYSHVkSGdzXzI0Y2RmOXRxYlNnOUJ1NEppRjVXaFljZUlieTBmam4",
+      "description": "Temporais na Região Sul geram 7,9 mil acionamentos de seguros, aponta FenSeg &nbsp;&nbsp; Sonho Seguro",
+      "imageUrl": null,
+      "source": "Sonho Seguro",
+      "publishedAt": "2026-12-17T01:30:58.000Z",
+      "firstSeenAt": "2026-12-17T02:39:05.759Z",
+      "lastSeenAt": "2026-12-17T02:39:05.759Z"
+    },
+    {
+      "id": "event-b9c60bff",
+      "category": "brasil",
+      "title": "CNN Brasil encerra 2026 com recordes de audiência e 14 prêmios",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGYwTzNhV0xybXA4c1luTDNpVHhDMzEwTGtzTmUtckJKQ3EzdmI2NjdTaE5RT196bnNrdFJRTUFJbmtEejZSWWNnd2pwenE0ckRmdldEZkdNblRFenUxRUtEM0Vna2h5NXZKcXFGbkdGamRTSzVxUXI0eW1QUnVtRVBTME5jMUVrNFlQdUxENWlTd0Y4YldKRm9vM1V6YWl6bUVYeWc4bFI4UVAx",
+      "description": "CNN Brasil encerra 2026 com recordes de audiência e 14 prêmios &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-17T00:57:47.000Z",
+      "firstSeenAt": "2026-12-17T02:39:05.759Z",
+      "lastSeenAt": "2026-12-17T02:39:05.759Z"
+    },
+    {
+      "id": "event-9c60fc3b",
+      "category": "brasil",
+      "title": "Chuva e ventos fortes provocam transtornos em municípios do Rio",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio",
+      "description": "A Secretaria de Estado de Defesa Civil (Sedec-RJ) e o Centro Estadual de Monitoramento e Alerta de Desastres Naturais (Cemaden-RJ), estão acompanhando a situação das cidades fluminenses atingidas pelo temporal que teve início na tarde desta quarta-feira (16), com temporal, ventania e quedas de árvores em vários municípios. Ao longo do dia, foram enviados 37 alertas de nível severo, por meio do sistema Defesa Civil Alerta a 34 municípios do estado. Também foram feitos cinco toques de aviso de chuva, com 71 sirenes acionadas. Notícias relacionadas: Chuva bloqueia Marginal Tietê e prefeitura suspende rodízio em SP. Dos alertas enviados, 21 foram de chuvas intensas, 10 de alagamento, 1 de inundação e 1 de deslizamento. A cidade de Guapimirim, na região metropolitana do Rio, também recebeu alertas de enxurrada e de chuvas intensas. Já Barra do Piraí, na região do Médio Paraíba, os alertas foram para alagamentos e deslizamento em todo o município. Em Petrópolis, na região serrana do Rio, choveu forte à tarde, com ventania e queda de árvores em vários pontos do município. Várias ruas estão",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-17T00:22:00.000Z",
+      "firstSeenAt": "2026-12-17T02:39:05.759Z",
+      "lastSeenAt": "2026-12-17T02:39:05.759Z"
+    },
+    {
+      "id": "event-9c11d911",
+      "category": "brasil",
+      "title": "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro",
+      "description": "A partir de janeiro, profissionais do Sistema Único de Saúde (SUS) poderão usar desenhos e vídeos nas receitas médicas para orientar pacientes com baixo letramento ou deficiência visual. A iniciativa foi anunciada nesta quarta-feira (16) pelo Ministério da Saúde. Um acordo do governo federal com uma plataforma chamada Cuidado para Todos , de Petrolina (PE), prevê a adoção de um modelo para que as prescrições sejam melhor compreendidas. O responsável pela plataforma é o médico de família Lucas Cardim. Notícias relacionadas: Anvisa proíbe importação de insumos para canetas emagrecedoras. São Paulo confirma segunda morte por mpox em 2026. Fachin recebe alta após noite em hospital e preside sessão do STF. A secretária de Atenção Primária à Saúde, Ana Luíza Caldas, informou que a plataforma vai estar disponível nas unidades de saúde a partir de janeiro. Essas funcionalidades vão estar dentro do prontuário eletrônico. “O médico, no seu consultório, vai poder acessar e disponibilizar para os pacientes, que já saem com as medicações, horários e orientações para ofertas de cuidado integrado\",",
+      "imageUrl": "https://imagens.ebc.com.br/F95GDvyYmeX-AcmVWtzl8ImaSqc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc8182_2.jpg?itok=HQrvFG9I",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-17T00:04:00.000Z",
+      "firstSeenAt": "2026-12-17T02:39:05.759Z",
+      "lastSeenAt": "2026-12-17T02:39:05.759Z"
+    },
+    {
+      "id": "event-45e98a68",
+      "category": "brasil",
+      "title": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
+      "description": "O Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex-Camex) decidiu nesta quarta-feira (16) manter em 12% a alíquota do Imposto de Exportação sobre petróleo bruto e minerais betuminosos (rochas e substâncias ricas em hidrocarbonetos). Anunciada pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), a medida terá validade de até 60 dias. Originalmente, o Imposto de Exportação sobre o petróleo acabaria em 31 de dezembro. Notícias relacionadas: Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias. Governo conclui Portal Único para simplificar comércio exterior. A decisão foi motivada pela deterioração da situação geopolítica no Oriente Médio , especialmente após a retomada das tensões entre Estados Unidos e Irã e os novos episódios de instabilidade no Estreito de Ormuz. Nesta quarta, o barril do petróleo do tipo Brent fechou a US$ 86,18, com alta de 3,62%. Contexto O imposto sobre a exportação de petróleo foi criado por meio de uma medida provisória editada em março para compensar a redução de tributos federais sobre o diesel, adotada pelo go",
+      "imageUrl": "https://imagens.ebc.com.br/V5WL292Q01UNoelEsxdAE3teWWM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2021-10-07t022744z_853964439_rc2q4q92al4e_rtrmadp_3_brazil-oil-auction.jpg?itok=eYqgGsFl",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-16T23:47:00.000Z",
+      "firstSeenAt": "2026-12-17T02:39:05.759Z",
+      "lastSeenAt": "2026-12-17T02:39:05.759Z"
+    },
+    {
+      "id": "event-9d0b0ad3",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na noite de hoje (17)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdllkVThmT29wcC1Eb3ZHTnUzMGdIb1o3RG5jZ3lsRG9ZcTBlcUduQTJsNFhrNGNzQVowNTJFWXd0MkM2M2VQWGw5VFV0OHlqNmtkSG1HNnU5YWxYVkdCVWdSanJmcy1DZGJIMUd5NEc4aFFXSnVkMXBFYzk0ZDdTV09Ya3dZRXBuLUN2THExa3FJQktsYmNnSzhFX05HcTZBdHNvc3ZoTmVvcGFh",
+      "description": "Principais notícias do mundo na noite de hoje (17) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-16T23:32:01.000Z",
+      "firstSeenAt": "2026-12-17T02:39:05.759Z",
+      "lastSeenAt": "2026-12-17T02:39:05.759Z"
+    },
+    {
+      "id": "event-fa216bea",
+      "category": "santa-catarina",
+      "title": "Ciclone extratropical favorece temporais com risco de granizo em Imbituba, Garopaba e região",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU1yWlhWZTdLYjZtVUhSaVFsbENfeDFsalhYcHJiaTJwa29aczJsTU41WF9aZEhMSEFBWDVMajYwZVVvR1hnaXk0VkRTYUpDZW5hamFEb2l4T3RfckR4dnktYzFUcElFMlJtcGU5eTN3RktVUmJyWXBEY01qMEpJMGxYQURmUW9kdG1JN2syVl80SjlXSTlXSm5yWnFDeGt3ejhwU2liZm8wbUMyOTkyeURvdGZvR2xkemdfRHdkaXdsVGlTUVR3",
+      "description": "Ciclone extratropical favorece temporais com risco de granizo em Imbituba, Garopaba e região &nbsp;&nbsp; Portal AHora",
+      "imageUrl": null,
+      "source": "Portal AHora",
+      "publishedAt": "2026-12-16T22:19:02.000Z",
+      "firstSeenAt": "2026-12-17T02:39:05.759Z",
+      "lastSeenAt": "2026-12-17T02:39:05.759Z"
+    },
     {
       "id": "event-2c6e0d76",
       "category": "brasil",
@@ -30,7 +114,7 @@
       "source": "ND Mais",
       "publishedAt": "2026-12-16T21:30:58.000Z",
       "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+      "lastSeenAt": "2026-12-17T02:39:05.759Z"
     },
     {
       "id": "event-6ad0ca5a",
@@ -90,7 +174,7 @@
       "source": "Metrópoles",
       "publishedAt": "2026-12-16T19:52:00.000Z",
       "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+      "lastSeenAt": "2026-12-17T02:39:05.759Z"
     },
     {
       "id": "event-4dd46429",
@@ -114,7 +198,7 @@
       "source": "Revista Cultivar",
       "publishedAt": "2026-12-16T17:38:38.000Z",
       "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+      "lastSeenAt": "2026-12-17T02:39:05.759Z"
     },
     {
       "id": "event-1796f5d0",
@@ -126,7 +210,7 @@
       "source": "Folha do ES",
       "publishedAt": "2026-12-16T16:31:34.000Z",
       "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+      "lastSeenAt": "2026-12-17T02:39:05.759Z"
     },
     {
       "id": "event-c75e20a4",
@@ -138,7 +222,7 @@
       "source": "Notícias ao Minuto",
       "publishedAt": "2026-12-16T16:14:00.000Z",
       "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+      "lastSeenAt": "2026-12-17T02:39:05.759Z"
     },
     {
       "id": "event-8467949d",
@@ -150,7 +234,7 @@
       "source": "Notícias Agrícolas",
       "publishedAt": "2026-12-16T14:33:48.000Z",
       "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-16T22:15:47.681Z"
+      "lastSeenAt": "2026-12-17T02:39:05.759Z"
     },
     {
       "id": "event-9fcdee02",
@@ -295,90 +379,6 @@
       "publishedAt": "2026-12-16T02:54:35.000Z",
       "firstSeenAt": "2026-12-16T03:04:21.162Z",
       "lastSeenAt": "2026-12-16T03:04:21.162Z"
-    },
-    {
-      "id": "event-4c830646",
-      "category": "mundo",
-      "title": "Líderes mundiais ignoram Trump no G20, em reunião que tinha o presidente como foco",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZDRZcFd1R3lxNkxJZGlfdVFYNm5zZGtxUTQ1VDl5dnV0eXR6cU1FQUUyNDVBY0VWbnhyVkpEVmlCclgxNjlxdTRnWWNYNXRFNHZfek1VRE9kT2Fkc2ZNYWpEaXBsTnN4c2VkaU90eFZHNGswbEJLWmRSbjhpZ0xtV1ZXNUhUUFAxRlFxc0N3LWlnS25qR0hidXg5azFjTmFHTlZJcnFMejVDdHlnNUJJbHlWVC1WVXpKTHNFSUpMVFVSN2JxdDNmdlN30gHeAUFVX3lxTE1RYkZpT0ZMcWRuU3BwU2VWUjBkcVVWa1lDcWNrTjZWcDdKcWpMNDl3TUVkYUc5eDZCRmFQTlc5TkkxeEV0S29XXzFCdUNxTWpaSzhKekw0MDBiODlZbWNXNEEtaVlESFNYVzR3dkJ3N2hOZU81blVVX0ZVVlNRNHZ5cVQtZlBkRmpvYmFBOGJXcDAxa1RlLTVjblBFaVl6YnVRRzF0VGl0NHpUOWVTNk1ja0thZFRnYXI3eFJWT3BVcFhyLWxta05IU0IwaG5ZWWYxaGFJUUZnVk5SWHdFQQ",
-      "description": "Líderes mundiais ignoram Trump no G20, em reunião que tinha o presidente como foco &nbsp;&nbsp; Bloomberg Línea Brasil",
-      "imageUrl": null,
-      "source": "Bloomberg Línea Brasil",
-      "publishedAt": "2026-12-16T01:36:00.000Z",
-      "firstSeenAt": "2026-12-16T03:04:21.162Z",
-      "lastSeenAt": "2026-12-16T03:04:21.162Z"
-    },
-    {
-      "id": "event-2f9a99c1",
-      "category": "brasil",
-      "title": "Filipinas abrem mercado para ovos processados do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR2NYNmpzQjhiVm83S1dDdHptXzNwcldFTWxiQ3BDdEdmV1I3MDIyTU5aQ2R4VU5SQUNJLTlFczdUNkxKTFFtNENaWS1FSWVhSVlyY09XcFFWT0IwT00za0ZFWnBfSEpkOUFvNzdTVDE2dkFtNUVqaHVtNDdBTEV5U0VqUnVieXhXbXh6bGR3SEtnWjNz",
-      "description": "Filipinas abrem mercado para ovos processados do Brasil &nbsp;&nbsp; Vero Notícias",
-      "imageUrl": null,
-      "source": "Vero Notícias",
-      "publishedAt": "2026-12-16T01:15:00.000Z",
-      "firstSeenAt": "2026-12-16T03:04:21.162Z",
-      "lastSeenAt": "2026-12-16T03:04:21.162Z"
-    },
-    {
-      "id": "event-74158d48",
-      "category": "mundo",
-      "title": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
-      "description": "O presidente Lula disse nesta terça-feira (15) que nenhum país deve buscar supremacia sobre os outros. E que o Brasil precisa ser respeitado, da mesma forma como respeita países ricos como Estados Unidos e China. As declarações foram dadas durante entrevista coletiva em Miami (EUA), após a Cúpula do G20, o encontro que reúne as maiores economias do mundo. Notícias relacionadas: Brasil não assina documento final do G20 divulgado pela Casa Branca. Lula critica ausência de debate sobre crise climática no G20. Durante sua fala, Lula voltou a criticar a ausência de temas como mudanças climáticas entre os assuntos debatidos da Cúpula e reafirmou que não concorda com a declaração divulgada pelos Estados Unidos , especialmente no que diz respeito às justificativas para a aplicação de tarifas, como as impostas por Washington a diversos países, inclusive o Brasil. O presidente brasileiro lembrou que o G20 foi criado para resolver uma crise causada pelos países ricos na década de 1990 e que deveria se preocupar com questões da humanidade, mas lamentou que as principais decisões tomadas pelo gru",
-      "imageUrl": "https://imagens.ebc.com.br/hSP_Blk1V3kdH-15XkQ05o56of8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/15/lulag20.jpg?itok=9UqRnCMs",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-16T01:08:00.000Z",
-      "firstSeenAt": "2026-12-16T03:04:21.162Z",
-      "lastSeenAt": "2026-12-16T03:04:21.162Z"
-    },
-    {
-      "id": "event-cbbddd88",
-      "category": "brasil",
-      "title": "Aposta de Campo Grande leva R$ 15 milhões na Mega-Sena, veja números",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros",
-      "description": "Uma aposta simples feita em Campo Grande (MS), acertou as seis dezenas do Concurso 3.099 da Mega-Sena sorteadas nesta terça-feira (15). O ganhador receberá o prêmio de R$ 15.317.036,35. Os números sorteados são: 28 - 30 - 33 - 43 - 51 - 57 18 apostas acertaram cinco dezenas e irão receber R$ 58.231,21 cada; 1.883 apostas acertaram quatro dezenas e irão receber R$ 795,20 cada. Mega da Virada Notícias relacionadas: Mega da Virada: Caixa anuncia que prêmio deve superar R$ 1 bilhão. Esse foi o último sorteio regular do ano. O próximo será a Mega da Virada, com sorteio no dia 1º de janeiro de 2027. O prêmio deve superar o valor de R$ 1 bilhão . As apostas para o concurso especial 3100 podem ser feitas até às 22h do dia 31 de dezembro.",
-      "imageUrl": "https://imagens.ebc.com.br/ZknnHaJ1JX0ZFgm3I3cbvuQ5tQg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/20230622_182751.jpg?itok=QnjfS3G4",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-16T00:56:00.000Z",
-      "firstSeenAt": "2026-12-16T03:04:21.162Z",
-      "lastSeenAt": "2026-12-16T03:04:21.162Z"
-    },
-    {
-      "id": "event-f4bf66ea",
-      "category": "brasil",
-      "title": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
-      "description": "A Diretoria Executiva da Empresa Brasil de Comunicação (EBC) publicou portaria, nesta terça-feira (15), estabelecendo os procedimentos internos para garantir o fim da escala 6x1 desde o primeiro dia de validade da Emenda Constitucional nº 141. Promulgada pelo Congresso Nacional em 16 de outubro deste ano, a Emenda determina que todas as categorias passem a ter 2 dias de descanso semanal dentro do prazo de 60 dias após a promulgação. Notícias relacionadas: Maioria do STF mantém para amanhã início da escala 5x2 . A um dia da mudança, mais da metade de acordos prevê escala 5x2. “Essa é uma conquista de todos os trabalhadores do Brasil e a EBC está assegurando a todos os seus funcionários desde o primeiro dia de validade, garantindo melhor qualidade de vida a todos os profissionais que atuam nos nossos veículos”, afirma a diretora-presidente da EBC , Antonia Pellegrino. A medida, de caráter transitório, vale até que um acordo coletivo ou nova norma gere uma forma definitiva com maior segurança jurídica para funcionários e gestores. Com isso, a empresa garante a aplicação da nova norma co",
-      "imageUrl": "https://imagens.ebc.com.br/YLSmJ4LPqWLMhPbUYGJBwBrbpJc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/19/_mg_4873.jpg?itok=u35BX7dR",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-16T00:55:00.000Z",
-      "firstSeenAt": "2026-12-16T03:04:21.162Z",
-      "lastSeenAt": "2026-12-16T03:04:21.162Z"
-    },
-    {
-      "id": "event-113c946f",
-      "category": "mundo",
-      "title": "Dieta ruim está associada a 7,34 milhões de mortes em um ano, diz estudo dos EUA",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM0t2LW41Zm9heEREejdnS3paaTA3Z2ZYcFFjRkZoRnhWN185Sms5WWQ4QkFrTzlvWHVESmxBalFVdnJXOUtNMXdXS2ZqTEI2RXgzczhHU1E4QUN4OHZOeXN5VEc0U25QZGhzUXU2OUFkTlhudDJ2OHQ3S081YXB1UEthM2VlZE5wdzlESXQyTHhsT05LVHI4OHc1N2o0Y1lPYVlpT2dpYlhQUlJYNFBkb0RFZDJQY0xCVy14Ny1lV0Jud3VCS1hwYXBMeE9VTzUySG80",
-      "description": "Dieta ruim está associada a 7,34 milhões de mortes em um ano, diz estudo dos EUA &nbsp;&nbsp; UOL Notícias",
-      "imageUrl": null,
-      "source": "UOL Notícias",
-      "publishedAt": "2026-12-16T00:19:21.000Z",
-      "firstSeenAt": "2026-12-16T03:04:21.162Z",
-      "lastSeenAt": "2026-12-16T03:04:21.162Z"
-    },
-    {
-      "id": "event-19b77c46",
-      "category": "santa-catarina",
-      "title": "Chuva, sol e calor: confira a previsão do tempo para Pomerode até sábado",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1NnbHFKNms3eWVzNGp2bENidUVpUEJSLVlSUFJaSGF5QlVPTmhRVF9MYUx3SkNaR1BGZC1LREtmUk54emFnaGVDdlpZbmZubHpUSUk2M18xWVVjTThjRFBOX2FJd2NLWGgwRGpvSF9ab2lvVWs3Z2lWeDZLWjhrazl4VEZyVFRRMDgxalRxcVlDUVMx",
-      "description": "Chuva, sol e calor: confira a previsão do tempo para Pomerode até sábado &nbsp;&nbsp; Testo Notícias",
-      "imageUrl": null,
-      "source": "Testo Notícias",
-      "publishedAt": "2026-12-15T23:23:56.000Z",
-      "firstSeenAt": "2026-12-16T03:04:21.162Z",
-      "lastSeenAt": "2026-12-16T03:04:21.162Z"
     }
   ],
   "checks": [
@@ -427,39 +427,31 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-17T02:39:05.759Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 7,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
-  "checkCount": 3,
-  "lastSuccessfulAt": "2026-12-16T22:15:47.681Z",
+  "checkCount": 4,
+  "lastSuccessfulAt": "2026-12-17T02:39:05.759Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-16T22:15:47.681Z",
+      "checkedAt": "2026-12-17T02:39:05.759Z",
       "warnings": [
-        {
-          "id": "56732",
-          "title": "Onda de Calor",
-          "severity": "Grande Perigo",
-          "phase": "vigente",
-          "regions": [],
-          "startsAt": "2026-12-09T00:00:00.000Z",
-          "endsAt": "2026-12-17T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56731",
-          "title": "Chuvas Intensas",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DE"
-          ],
-          "startsAt": "2026-12-17T00:00:00.000Z",
-          "endsAt": "2026-12-17T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
         {
           "id": "56736",
           "title": "Tempestade",
@@ -490,27 +482,17 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56729",
+          "id": "56734",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
           "regions": [
             "DO",
+            "DO",
             "DE"
           ],
-          "startsAt": "2026-12-17T00:00:00.000Z",
-          "endsAt": "2026-12-17T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56733",
-          "title": "Baixa Umidade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2026-12-17T00:00:00.000Z",
-          "endsAt": "2026-12-17T00:00:00.000Z",
+          "startsAt": "2026-12-18T00:00:00.000Z",
+          "endsAt": "2026-12-18T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         }
@@ -518,7 +500,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-16T22:15:47.681Z",
+      "checkedAt": "2026-12-17T02:39:05.759Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
