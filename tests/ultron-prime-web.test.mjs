@@ -1,0 +1,35 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {SYSTEM_INSTRUCTION,PRIME_SYSTEM_ADDITION,systemInstructionFor} from "../backend/providers.js";
+
+const html=readFileSync(new URL("../prime.html",import.meta.url),"utf8");
+const js=readFileSync(new URL("../modules/ultron-prime.js",import.meta.url),"utf8");
+const css=readFileSync(new URL("../modules/ultron-prime.css",import.meta.url),"utf8");
+
+assert.match(html,/<html lang="pt-BR">/);
+assert.match(html,/Ultron Prime/);
+assert.match(html,/id="chat-list"/);
+assert.match(html,/id="composer"/);
+assert.match(html,/id="prompt"/);
+assert.match(html,/id="stop"/);
+assert.match(html,/ultron-prime\.js/);
+assert.match(html,/ultron-prime\.css/);
+assert.doesNotMatch(html,/<script[^>]+https?:/);
+assert.match(js,/BACKEND\+"\/api\/ai"/);
+assert.match(js,/conversationId:chat.id,memoryKey:operatorKey\(\)/);
+assert.match(js,/telemetry:\{primeMode:true\}/);
+assert.match(js,/state\.controller\?\.abort\(\)/);
+assert.match(js,/navigator\.clipboard/);
+assert.match(js,/\.replaceChildren\(/);
+assert.doesNotMatch(js,(/\.innerHTML\s*=/),"Never interpolate upstream model HTML");
+assert.doesNotMatch(js,(/eval\s*\(|new Function\s*\(/));
+assert.doesNotMatch(js,(/localStorage\.setItem\([^,]+,\s*JSON\.stringify\([^)]*token/i));
+assert.match(css,/@media\(max-width:840px\)/);
+assert.match(css, /prefers-reduced-motion/);
+assert.ok(!systemInstructionFor({}).includes("Na interface Ultron Prime"));
+assert.equal(systemInstructionFor({}),SYSTEM_INSTRUCTION);
+assert.ok(systemInstructionFor({primeMode:true}).includes(PRIME_SYSTEM_ADDITION));
+assert.match(PRIME_SYSTEM_ADDITION,/sem exigir comandos predefinidos/);
+assert.match(PRIME_SYSTEM_ADDITION,/Não afirme ter executado commits/);
+assert.match(PRIME_SYSTEM_ADDITION,/respeite as permissões/);
+console.log("ULTRON PRIME WEB PASS: browser UI, natural language, session continuity, safe DOM, explicit operation boundaries");
