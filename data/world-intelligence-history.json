@@ -4,10 +4,130 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-17T15:34:02.199Z",
-  "oldestEventAt": "2026-12-16T16:14:00.000Z",
-  "windowStartAt": "2026-12-16T15:34:02.199Z",
+  "updatedAt": "2026-12-17T19:58:33.738Z",
+  "oldestEventAt": "2026-12-16T20:16:00.000Z",
+  "windowStartAt": "2026-12-16T19:58:33.738Z",
   "events": [
+    {
+      "id": "event-9378cfd7",
+      "category": "brasil",
+      "title": "CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/cmo-aprova-orcamento-de-2027-texto-sera-votado-ainda-hoje-no-plenario",
+      "description": "A Comissão Mista de Orçamento do Congresso Nacional (CMO) aprovou nesta quinta-feira (17) o relatório do Orçamento de 2027 (PLN 24/26), que prevê despesas de R$ 7,5 trilhões. O relatório final foi aprovado no começo da tarde e deve ser votado ainda hoje pelo Congresso Nacional. Notícias relacionadas: Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi . Durigan estima impacto de R$ 100 bi de aumento do teto do Simples. O texto estabelece o salário mínimo no valor R$ 1.741 , mas o valor definitivo será fixado por decreto presidencial. Entre outros pontos, o relatório do Orçamento prevê que as contas fechem com receitas maiores que despesas em R$ 108,5 bilhões, resultado das medidas de ajuste aprovadas recentemente e de revisão de parâmetros econômicos. A Lei de Diretrizes Orçamentárias (LDO) indicou que a meta fiscal no próximo ano será de R$ 73,2 bilhões, o equivalente a 0,5% do Produto Interno Bruto (PIB), com margem de tolerância de R$ 36,61 bilhões para mais ou para menos. Do montante total de despesas do Orçamento, R$ 2,2 trilhões compõem as emissões de títulos pú",
+      "imageUrl": "https://imagens.ebc.com.br/G9-M_9I8W3JxuswgG5j5P3B_XCE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img20261217132716827.jpeg?itok=gSZmwWDJ",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-17T19:18:00.000Z",
+      "firstSeenAt": "2026-12-17T19:58:33.738Z",
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
+    },
+    {
+      "id": "event-1f44c250",
+      "category": "mundo",
+      "title": "Futebol feminino terá calendário ampliado em 2027; veja as principais datas",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMnlfX0ZacENzUE0yYjRRU0x1OW5DeGk1bUtBVHdsRjFIcVFFVldER3FNeTk2OTB6WlpiOUZlSEhkSTNwWUJWTHBFeEFVNjQ4Y3VDSTdQWjdaeG5Ec3pxVWlrcG5TLWJ1cUFYNmxOX0R5djh6OUNQbUV2THllb1F6OUN2RGxsOUdwS3M5MHpZYk9tSlk2eXlzN0kzUnk2M2JpaXA3NTNjOGpwQ2FmNFROOUk5cXFKQzlwQlcxNw",
+      "description": "Futebol feminino terá calendário ampliado em 2027; veja as principais datas &nbsp;&nbsp; Capital News",
+      "imageUrl": null,
+      "source": "Capital News",
+      "publishedAt": "2026-12-17T19:09:00.000Z",
+      "firstSeenAt": "2026-12-17T19:58:33.738Z",
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
+    },
+    {
+      "id": "event-fd218a5d",
+      "category": "brasil",
+      "title": "Fazenda defende limitar verbas indenizatórias a 20% acima do teto",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto",
+      "description": "O ministro da Fazenda, Dario Durigan, propôs estabelecer um limite adicional de 20% sobre o teto constitucional para restringir os pagamentos de verbas indenizatórias a servidores públicos e autoridades dos Três Poderes. Chamada por ele de “regra de segunda ordem”, a medida busca impedir que benefícios e penduricalhos sejam utilizados para elevar os salários acima do limite previsto na Constituição . Pela sugestão do ministro, apenas rendimentos como férias e diárias de viagens, de natureza indenizatória, ficariam acima do teto. Notícias relacionadas: Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil. Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026. Durigan estima impacto de R$ 100 bi de aumento do teto do Simples. Durigan apresentou a proposta em café da manhã com jornalistas para o balanço de sua gestão. Na quarta-feira (16), o presidente do Senado, Davi Alcolumbre, desistiu de pautar a discussão dos supersalários na Casa. Regra alternativa Durigan defendeu que a criação de uma regra geral seria uma alternativa mais simples do que discutir individua",
+      "imageUrl": "https://imagens.ebc.com.br/Qw7U2xgExErYupbjMKrPNc-1Hgc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/pzzb3112.jpg?itok=XU7CngiC",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-17T19:07:00.000Z",
+      "firstSeenAt": "2026-12-17T19:58:33.738Z",
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
+    },
+    {
+      "id": "event-87951f3b",
+      "category": "brasil",
+      "title": "Dois terços dos resíduos plásticos coletados deixam de ser reciclados",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/dois-tercos-dos-residuos-plasticos-coletados-deixam-de-ser-reciclados",
+      "description": "A cada três quilos de resíduos plásticos que chegam à triagem para comercialização e reciclagem, apenas um quilo chega a ser reaproveitado. Outros dois quilos são descartados e vão parar em aterros sanitários e lixões. A constatação está no estudo A Conta Não Fecha: um retrato dos rejeitos plásticos nas organizações brasileiras de catadores , encomendado pela Associação Nacional de Catadores de Materiais Recicláveis (Ancat) com o apoio da Oceana Brasil, do WWF-Brasil e da Coalizão Vida Sem Plástico. Notícias relacionadas: Catálogo reúne informações de quase 190 mil espécies da biodiversidade. Caatinga, Pampa e Pantanal: 60% da flora analisada está sob ameaça. Pampa: agricultura avança sobre campos nativos usados como pastos. Segundo Rafael Eudes, integrante da Coalizão Vida Sem Plástico, o estudo mostra que é preciso pensar em soluções que vão além da capacidade de lidar com resíduos e que também é necessário pensar a geração deles. “Reduzir a geração de rejeitos plásticos exige políticas públicas integradas e o comprometimento de toda a cadeia produtiva. Fabricantes e importadores d",
+      "imageUrl": "https://imagens.ebc.com.br/D-rwtzPTALArLms77ijudCi6dWc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_9004.jpg?itok=3ASYGdiQ",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-17T18:53:00.000Z",
+      "firstSeenAt": "2026-12-17T19:58:33.738Z",
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
+    },
+    {
+      "id": "event-9b00bbda",
+      "category": "brasil",
+      "title": "Governo institucionaliza Força Nacional do SUS e premia cientistas",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-institucionaliza-forca-nacional-do-sus-e-premia-cientistas",
+      "description": "O presidente Luiz Inácio Lula da Silva sancionou, nesta quinta-feira (17), a lei que incorpora oficialmente a Força Nacional do SUS ao Sistema Único de Saúde. A iniciativa dá mais segurança jurídica ao programa de resposta a emergências sanitárias e desastres criado em 2011, por meio de decreto presidencial. Na prática, a nova legislação transforma o programa em uma ação permanente de Estado. Dessa forma, futuros governantes só poderão extinguir ou modificar o caráter da Força Nacional do SUS com a aprovação do Congresso Nacional. Notícias relacionadas: Médicos do SUS poderão usar receitas com desenhos a partir de janeiro. PA: Força Nacional do SUS amplia assistência a atingidos por queimadas. Fundo Amazônia destina R$ 96 milhões para projetos sustentáveis. Segundo o governo federal, desde que foi criado como resposta ao desastre de 2011 na Região Serrana do Rio de Janeiro, o programa já realizou mais de 170 missões em todo o país, incluindo o rompimento de barragens em Mariana e Brumadinho, em Minas Gerais; o incêndio na Boate Kiss, em Santa Maria (RS), e tragédias climáticas como a",
+      "imageUrl": "https://imagens.ebc.com.br/AMGo9ofga8AMghfPNA-YCHBMcfI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img_0349.jpg_1.jpg?itok=3JfCHKPB",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-17T18:50:00.000Z",
+      "firstSeenAt": "2026-12-17T19:58:33.738Z",
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
+    },
+    {
+      "id": "event-20ac0f39",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na tarde de hoje (16)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUl6c2txc2dKQWp4NXpzWWxaUGJ0c0RBY0NzNTVFLXlDYkVnWXZhUVJfLTVRZVA4ODlJWHFaSGhfWlRIRzVjTUpubWRfOTcyQ0ZzVHdHa1A4dVg1UlJJUUxseEI3Y2lDS0E5NFdrM2p0QlpCLVJnb3Y1TlY2aW42NC02RGRRWG03Y0RUNFEwS0dpNTRpbXhSYngya0s3d3ZJTHF5QVgySTlLM2Ew",
+      "description": "Principais notícias do mundo na tarde de hoje (16) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-17T18:03:00.000Z",
+      "firstSeenAt": "2026-12-17T19:58:33.738Z",
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
+    },
+    {
+      "id": "event-1a35b4e7",
+      "category": "clima",
+      "title": "Agenda de festivais 2027 ajuda a planejar coleções",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMjZuNEtXY1V6amt1dmNwWU5HVjIyMFRqUlZKX1NfQlhtMFBTSHcxTFREWUUzUFlmVnl2WFNST1d1d3ctNURBNTAwaVU0aF9HYXZkNVduOWp6QWVvWmRsdy1KVTU0LXFwbjBha2xzNlJUbnZNRFo5SVV3cDhsYlJ0QmhYdEVJdkJMQi1MQnlhTVQzOUxKcVFz",
+      "description": "Agenda de festivais 2027 ajuda a planejar coleções &nbsp;&nbsp; GBLJeans",
+      "imageUrl": null,
+      "source": "GBLJeans",
+      "publishedAt": "2026-12-17T16:32:58.000Z",
+      "firstSeenAt": "2026-12-17T19:58:33.738Z",
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
+    },
+    {
+      "id": "event-99000f71",
+      "category": "mundo",
+      "title": "CBF anuncia apoio à reeleição de Infantino à presidência da Fifa",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdkhwMzRWXy10WGhpYnV0aENydDdBbkp4a2pYNUtDMC1ZSHUzYWZ2OW05MVUzZ2xGbnE1d216ZnJ1Q19DQUJHWGFJbWh3SHlKa2J4ZnNxMmN4aWlpdGdReVMwOXhGaHA5V01oZ1BwMzE3Z1h4bTB5NUpqNWFrVVpPLWo2NmJQTUw3bzAwN0xtbkx5VGdUM2o0UDFlS2pKZFFsRlRlcWtwN0xVRjQzLTlySkRKdllvMW5jVW1WUA",
+      "description": "CBF anuncia apoio à reeleição de Infantino à presidência da Fifa &nbsp;&nbsp; Agência Brasil",
+      "imageUrl": null,
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-17T16:20:00.000Z",
+      "firstSeenAt": "2026-12-17T19:58:33.738Z",
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
+    },
+    {
+      "id": "event-1c9a6407",
+      "category": "santa-catarina",
+      "title": "Temporal deixa mais de 2,1 mil pessoas desalojadas em SP",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHhMb29ESlFvQmRKNnpJY2E2SnVoY3FWRkpfLWpKQzhhVE9tbEo3MC1EdlV6R3FXSm0xaE1yTFpDejdZdnJaTXh4azF1djBpMjdvRE5HTEVqQ0pHbDNVM085aDZFVUVoVnJUT3p6R3Y0dXplSHV4RnF4TWpTam9JdVIzRkNya1lvZmpV",
+      "description": "Temporal deixa mais de 2,1 mil pessoas desalojadas em SP &nbsp;&nbsp; Jornal Correio do Brasil",
+      "imageUrl": null,
+      "source": "Jornal Correio do Brasil",
+      "publishedAt": "2026-12-17T15:36:29.000Z",
+      "firstSeenAt": "2026-12-17T19:58:33.738Z",
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
+    },
+    {
+      "id": "event-f5f0ef85",
+      "category": "santa-catarina",
+      "title": "Temporal provoca morte, alagamentos e deslizamentos em cidades do RJ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW9Zekp3Y2JORzltLW9GcFVqaWJvTzU1VTY5bTNyMVdyOEdVTDVkd3NGM0QtRC1ZeU1LZFd5VUJodG1WUUhxdHFaaFp2U1lQendzYkstY05nVWtPNnM2Z3pRNkU1QS1yLXFLM3NTcUtuUXh6UXdTbEVUbnZrMG1lYW5qYUhuWDlWbU85RnRHejNPR1V5VUQ1MXRaV28yY09QX2c",
+      "description": "Temporal provoca morte, alagamentos e deslizamentos em cidades do RJ &nbsp;&nbsp; ErreJota Notícias",
+      "imageUrl": null,
+      "source": "ErreJota Notícias",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "firstSeenAt": "2026-12-17T19:58:33.738Z",
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
+    },
     {
       "id": "event-f78c4ca4",
       "category": "brasil",
@@ -42,7 +162,7 @@
       "source": "Muzambinho.com",
       "publishedAt": "2026-12-17T14:21:35.000Z",
       "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
     },
     {
       "id": "event-a64fa745",
@@ -126,7 +246,7 @@
       "source": "Rádio Clube de Canoinhas",
       "publishedAt": "2026-12-17T12:19:01.000Z",
       "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
     },
     {
       "id": "event-21f11026",
@@ -150,7 +270,7 @@
       "source": "CQCS",
       "publishedAt": "2026-12-17T11:26:31.000Z",
       "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
     },
     {
       "id": "event-5674b619",
@@ -378,7 +498,7 @@
       "source": "NOVO CANTU NOTÍCIAS",
       "publishedAt": "2026-12-16T20:46:16.000Z",
       "firstSeenAt": "2026-12-17T08:53:07.771Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
+      "lastSeenAt": "2026-12-17T19:58:33.738Z"
     },
     {
       "id": "event-27005463",
@@ -391,90 +511,6 @@
       "publishedAt": "2026-12-16T20:16:00.000Z",
       "firstSeenAt": "2026-12-16T22:15:47.681Z",
       "lastSeenAt": "2026-12-16T22:15:47.681Z"
-    },
-    {
-      "id": "event-1e4585d",
-      "category": "mundo",
-      "title": "Em impasse histórico, ONU não consegue eleger próximo secretário-geral",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLURjM2IwTWF5SnZIejFrTWJ5SmE5ZnFGeTc2WGkwTHJOSWV3eGtRZnlSNlc3SS1ZWlhVTWtGVkpZYkhjY1g2N0VjUy1XTmlVUjlQclhqeGNPay1jWkZJdFZlYTNtZnZjNDBKXzZjamRKS2pSalg3dllxdlpRLUQ4MUNqMEdsSEhDQnB4WU04ZTRZV1AyUkpJZlNPbFhlSXkyb2JFcjlKVWQ3ZXpoWVhRNUMyNlNHbWxBTVZJ",
-      "description": "Em impasse histórico, ONU não consegue eleger próximo secretário-geral &nbsp;&nbsp; Folha de S.Paulo",
-      "imageUrl": null,
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-16T19:58:00.000Z",
-      "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-16T22:15:47.681Z"
-    },
-    {
-      "id": "event-1c8982d9",
-      "category": "mundo",
-      "title": "CBF presta apoio à reeleição de Gianni Infantino na presidência da Fifa",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcUl1S0trYXJiRklxVzEtMV9fRUtNU2hnZ2xXcWJ2dUNMUkZzX3AxOGt2cFg5dzQ3amRiSjZxTEVhVGgxY2ZnZV9rbXBHQ1UxWnlIcko4RHFTODlOUWxPNmNqNndMbVcyekEtSWJHeXdwcEZJdFJ5VHNHMEpCbVBPRFI1aWJFaExfTGpkZ3YzbHVvS0tsamJFQm1KR0NDd3JEOE1lU2FacXBIYlU",
-      "description": "CBF presta apoio à reeleição de Gianni Infantino na presidência da Fifa &nbsp;&nbsp; Metrópoles",
-      "imageUrl": null,
-      "source": "Metrópoles",
-      "publishedAt": "2026-12-16T19:52:00.000Z",
-      "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-17T02:39:05.759Z"
-    },
-    {
-      "id": "event-cdae2a9b",
-      "category": "santa-catarina",
-      "title": "SP acumula em 72 horas chuva prevista para 20 dias e tem 3 alertas da Defesa Civil no mesmo dia; rio Tietê transbordou",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOLUxHVnJJcXk5MFIxRTN6cFB0bWpEUThFTUE1WS1uQUxYN3h6cDd6Sy1sTmNMVG9USFVNNlFMS29IbVprOHdFZHdseHJQYnRDa0xaT0FLZGRfaHc2OUFRNURDOHd1Y2pzUksxTkdlN004b2dxSzJCN2x3bERJWDlqZGhuaHVXaW5maTZBblNlbk9pTHFva3pHZk9xQWtQOXRGeEFpdlYzM2trRXVTN29iLXlVQlpYdkUwWXJlQzNaSEQyYk9qZU5kQjhPbXYtbGNTMnlBZUJNMFI0U3FISk9Tc3lkMzBTb1Y5YmpXVEJWcjRHdExLUnZMbTlqblhfajBjcVFzRkw0aDBmaTFnN0duWUgtTjNYc2FLQ01ZS0tNZGpVU19XNEZVX19qMUpfdFFrTHVr0gHCAkFVX3lxTE51ZWlRVFgtYzRaQU9DaUdReFR6T2FwbzlBNXExTWRocUthbHVhRVJDQ09Na3BBeEFibEEwY2k2NVlsUmIzWVIyZk1oRy1ROWlPVUptN3VOYWwycWFmWGhSMFktMkU4ekRfTk5ROXItLVh3TzJzYWZPX2tLOWxqNmRmN0NYSWlNMWFtVlF6eXQ0N0JWRFRSaDFndDJ0SDRMMDVLd1ZzeXl6QUFqR0FyRTlzbVZkbXU4ZzNXQ3JxTU9wM3JRLTVhTFAxQXFWRklEUFpPYWZSb05EVUhKWF9FRWVhNGF4ZVQ2ZlNLUjI4STgtaUNZZHNzMV9OaV8yUWMxVEV1dkJpTE1tY0tlRmxRRFlGU1dvWTRmSG9OaGxTUlNKVy11OGs3Skk2dFlUYmZIUFVmSDJQeWljc0cwNlkzZF9OQmc",
-      "description": "SP acumula em 72 horas chuva prevista para 20 dias e tem 3 alertas da Defesa Civil no mesmo dia; rio Tietê transbordou &nbsp;&nbsp; G1",
-      "imageUrl": null,
-      "source": "G1",
-      "publishedAt": "2026-12-16T19:32:05.000Z",
-      "firstSeenAt": "2026-12-17T08:53:07.771Z",
-      "lastSeenAt": "2026-12-17T08:53:07.771Z"
-    },
-    {
-      "id": "event-4dd46429",
-      "category": "mundo",
-      "title": "CBF declara apoio à reeleição de Gianni Infantino como presidente da Fifa",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2VEUGd0YUJ3N0lfbmszamFsZFFDWnV5RzRQMVFUamp0MVdFSGJ2RnhHZnM2MDk4SEUtck42Y0dsdnlLcEJVal9CYlRIQm5naHppaFdCQTl3OWlZcnRfV1AzcmRVLW5BbTR4YzN4YW1YRk8ycjg4YWRycllhVGE4V1EyREJGU1BaMmZkcjdUUmtoTkYyR3JfallYSlU3eHRPSWhoMm9LQWJWcXpUNHdNLUt5WUVGb3ducTFmSw",
-      "description": "CBF declara apoio à reeleição de Gianni Infantino como presidente da Fifa &nbsp;&nbsp; CNN Brasil",
-      "imageUrl": null,
-      "source": "CNN Brasil",
-      "publishedAt": "2026-12-16T18:52:17.000Z",
-      "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-16T22:15:47.681Z"
-    },
-    {
-      "id": "event-5b02e093",
-      "category": "clima",
-      "title": "El Niño intensifica extremos climáticos e ameaça a agricultura em 2027",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTGNrbzRVd1BlaXZHaUVReTkwT3JURzN1c1BTQ1VpNjAwNmhLU0YxSTZvZFV4R2p2bzFaSkk1LXZJTllZbklnQUhsclJRa0FteXRNSDNzdUtsMFJfUWJVbkltSGtwWWwxU3FzWlN0S1RGeHhQSi1mNEFOUVhhSnVqU0RBM01TZjh3WXIya29VcV9kOHRBNHdrc0taQktkRmxnd0RXRW9YVC0wS2ZwbFdr",
-      "description": "El Niño intensifica extremos climáticos e ameaça a agricultura em 2027 &nbsp;&nbsp; Revista Cultivar",
-      "imageUrl": null,
-      "source": "Revista Cultivar",
-      "publishedAt": "2026-12-16T17:38:38.000Z",
-      "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-17T08:53:07.771Z"
-    },
-    {
-      "id": "event-1796f5d0",
-      "category": "clima",
-      "title": "El Niño deve atingir o pico entre dezembro e janeiro; veja a previsão para o Brasil e o ES",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQno4UGwxajZLblpoLUpfNlRGVEpEdFFydUwxcDcxRmZGWTFPVjdvMk14eWdiYkhJbl9tVXZ1NmRQMFAtcU9hMG1wUnlZWXR5UWxXRUVGdVB0OWVmRGZFNTZXd3M0TDVQZUF1a01Ka0Z2dTFsTmZnalE4bENYdjU3TElCMExvOEoyR0xRaVFuQkN4U0dnM1g1MndsVlRrMmRPTWJZSzlaZ2Q0NHQzdk9NOW13",
-      "description": "El Niño deve atingir o pico entre dezembro e janeiro; veja a previsão para o Brasil e o ES &nbsp;&nbsp; Folha do ES",
-      "imageUrl": null,
-      "source": "Folha do ES",
-      "publishedAt": "2026-12-16T16:31:34.000Z",
-      "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-17T02:39:05.759Z"
-    },
-    {
-      "id": "event-c75e20a4",
-      "category": "africa",
-      "title": "Afreximbank apoia importação de combustíveis em moeda local em África - Notícias ao Minuto",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYzAtdnBubHBIM3BOUGMyamtVX1ZCeC12YTR5eFg5MlJrUHVXdGZkMEg2OVIwVEVpOEdtLW41TnVVYVJNS3NpaGJjVWlCdVdjWHhvOVY1M3Y1MDlZcGJxeU1vTjlvTm11eTZ4dVYxSXN6UTVMLTJhc2d6YzRxMzFFaFg4QXhUNE9ENFBQR3FVWXZWNms3NlpiV2MzemxoQ2FHOWUtbkhzS190TUZSekZDc0dlTGlWcEdaSFhn",
-      "description": "Afreximbank apoia importação de combustíveis em moeda local em África &nbsp;&nbsp; Notícias ao Minuto",
-      "imageUrl": null,
-      "source": "Notícias ao Minuto",
-      "publishedAt": "2026-12-16T16:14:00.000Z",
-      "firstSeenAt": "2026-12-16T22:15:47.681Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
     }
   ],
   "checks": [
@@ -543,14 +579,31 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-17T19:58:33.738Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 10,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
-  "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-17T15:34:02.199Z",
+  "checkCount": 5,
+  "lastSuccessfulAt": "2026-12-17T19:58:33.738Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-17T15:34:02.199Z",
+      "checkedAt": "2026-12-17T19:58:33.738Z",
       "warnings": [
         {
           "id": "56743",
@@ -634,7 +687,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-17T15:34:02.199Z",
+      "checkedAt": "2026-12-17T19:58:33.738Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
