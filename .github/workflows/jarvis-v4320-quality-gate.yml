@@ -95,6 +95,8 @@ jobs:
           node tests/jarvis-architecture-snapshot.mjs
           node tests/jarvis-stage-a-conversation-d1-proof.mjs
           node tests/jarvis-stage-a-project-opinion.mjs
+          node --check modules/ultron-prime.js
+          node tests/ultron-prime-web.test.mjs
           node tests/jarvis-stage-a-frontend-response.mjs
           node tests/jarvis-technical-evidence-ui.mjs
 
