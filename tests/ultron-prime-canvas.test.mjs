@@ -27,7 +27,7 @@ assert.match(css,/prime-canvas-open/);
 assert.match(css,/max-width:840px/);
 assert.match(PRIME_SYSTEM_ADDITION,/Distinga fatos observados/);
 assert.match(PRIME_SYSTEM_ADDITION,/títulos curtos Markdown/);
-assert.match(PRIME_SYSTEM_ADDITION,/não invente/);
+assert.match(PRIME_SYSTEM_ADDITION,/Não fabrique|em vez de inventar/);
 assert.ok(jarvisResponseTokenBudget("Revise o conteúdo do Canvas e desenvolva o código",{primeMode:true})>=2000);
 
 const fakeNode=tag=>({
