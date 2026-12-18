@@ -4,10 +4,118 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-18T20:03:30.620Z",
-  "oldestEventAt": "2026-12-17T20:08:33.000Z",
-  "windowStartAt": "2026-12-17T20:03:30.620Z",
+  "updatedAt": "2026-12-18T23:41:15.460Z",
+  "oldestEventAt": "2026-12-18T00:15:00.000Z",
+  "windowStartAt": "2026-12-17T23:41:15.460Z",
   "events": [
+    {
+      "id": "event-19946526",
+      "category": "brasil",
+      "title": "BC limita repasses de dinheiro à noite e nos fins de semana",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
+      "description": "A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil. O Banco Central (BC) aprovou resolução com limites para a transferência de recursos recebidos nesses horários. Pelas novas regras, as transações realizadas com dinheiro nesses períodos terão limite acumulado de R$ 7 mil para pessoas físicas, incluindo empresários individuais, e de R$ 30 mil para pessoas jurídicas não autorizadas a funcionar pelo Banco Central (empresas que não sejam instituições financeiras reguladas pelo BC). Notícias relacionadas: BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027. Os valores que ultrapassarem esses limites só poderão ser movimentados a partir das 6h do primeiro dia útil seguinte. >> Siga o canal da Agência Brasil no WhatsApp Em nota, o BC informou que a medida pretende dificultar a transferência rápida de valores obtidos por meio de golpes e aumentar as chances de identificação de operações suspeitas e recuperação dos recursos. Como funcionarão os limit",
+      "imageUrl": "https://imagens.ebc.com.br/voll0v2UWNvDmquNcnT9CodBuVA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moeda_dinheiro_mcajr_2904223671.jpg?itok=aw5KJz5a",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T22:46:00.000Z",
+      "firstSeenAt": "2026-12-18T23:41:15.460Z",
+      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+    },
+    {
+      "id": "event-302088de",
+      "category": "brasil",
+      "title": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVnJkbGktU3UyX2E5MWtKczNPY015Q3pMNnNFaWpmTV9Oam03bXoza3h3OXJnSE9ZemNNWGx6eHA3WGo4SkNnUTBhbHBSMEx5YlBucEh4V3ZqNGFFdG1WaFpRM2dfb1RDSDhjRVNwNXNOT3MyZnJlcERndTR1RHlZNmdnSHJUVUtWNVVVaERSRTBfa0lwM1dxd2IxU3VFN1dk",
+      "description": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65 &nbsp;&nbsp; Agência Brasil",
+      "imageUrl": null,
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T22:20:00.000Z",
+      "firstSeenAt": "2026-12-18T23:41:15.460Z",
+      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+    },
+    {
+      "id": "event-cb55a1f0",
+      "category": "brasil",
+      "title": "Homicídio e feminicídio registram queda em 2026, aponta ministério",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio",
+      "description": "Entre janeiro e novembro de 2016 o Brasil registrou 25.936 homicídios dolosos, quando há intenção de matar. De acordo com o levantamento do Ministérios da Justiça e da Segurança Pública, o índice é 10,3% menor que o mesmo período do ano passado , quando foram contabilizados 28.907 crimes desse tipo. Ao todo, foram 2.971 vítimas a menos. De acordo com o governo, o acumulado de 2026 é o menor número da série histórica, iniciada em 2015. O ano com maior número de crimes desse tipo foi em 2017, quando foram registrados 51.136 homicídios no país. Notícias relacionadas: Senado aprova proposta que torna feminicídio e estupro imprescritíveis. IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos. >> Siga o canal da Agência Brasil no WhatsApp Apesar da redução, a taxa de homicídios no Brasil ainda é alta comparada com países vizinhos . Aqui, a taxa de homicídios intencionais é de 12,11 vítimas por 100 mil habitantes. Dados das Nações Unidas de 2024 apontam que o índice brasileiro é maior que nações como Bolívia (4,4 por 100 mil habitantes), Argentina (4,5), Paraguai (6,8) e P",
+      "imageUrl": "https://imagens.ebc.com.br/e1itVWeJtdwPKMyfy4SKVEtegQ4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/31/pint2551.jpg?itok=UIJWHcZ3",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T22:12:00.000Z",
+      "firstSeenAt": "2026-12-18T23:41:15.460Z",
+      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+    },
+    {
+      "id": "event-92826eef",
+      "category": "brasil",
+      "title": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+      "description": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país. Também foi registrado um leve crescimento dos casos de SRAG por influenza A, impulsionado pelo crescimento das hospitalizações pela doença no Rio de Janeiro. Os demais vírus respiratórios, como influenza B, vírus sincicial respiratório (VSR), rinovírus e metapneumovírus, apresentam tendência de queda ou estabilidade em níveis muito baixos. Os dados são do boletim InfoGripe divulgado nesta quinta-feira (17) pela Fundação Oswaldo Cruz (Fiocruz). Notícias relacionadas: Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026. Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta. De acordo com o Ministério da Saúde (MS), em um ano, o Sistema Único de Saúde (SUS) vacinou mais de 2 milhões de gestantes contra o vírus VSR. >> Siga o canal da Agência Brasil no WhatsApp Regiões De acordo com dados da Fiocruz referentes à semana epidemiológica 49 (6/12 a 12/12), o crescimento de casos de SRAG por covid-19 segue na região Centro-Sul e em parte da região Nordeste . O boletim não",
+      "imageUrl": "https://imagens.ebc.com.br/MynwIHjHqZSfGf55DwUY9mWcs0k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/marcelo-queiroga-testagem-covid_mcamgo_abr_140820211818-3.jpg?itok=6-Bi3cgd",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T22:04:00.000Z",
+      "firstSeenAt": "2026-12-18T23:41:15.460Z",
+      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+    },
+    {
+      "id": "event-b53b7479",
+      "category": "clima",
+      "title": "Super El Niño: fenômeno pode atingir intensidade máxima no início de 2027",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3pBaS0tZktvU0xQbzNVOWpDd2tmVFVJNHVZUG9JWkxkUFJ4U0VLYnoydTFCaTE1dHVJVTJ2a3RoSVZKUWxORG1LR0dsN3VkV0VLRTZ2NGxzVlRuWXdYYVkyMEpBX2ZiTWI4YV83eW8yemlWUnhOQ0RyOEpsREhVWUJocGNqOHBtenVCRXh3REtiRWR5bTFGRFZ2V24zRTlSNC1WbnZ6OXlqa0xPa2xKbA",
+      "description": "Super El Niño: fenômeno pode atingir intensidade máxima no início de 2027 &nbsp;&nbsp; Site da Serra",
+      "imageUrl": null,
+      "source": "Site da Serra",
+      "publishedAt": "2026-12-18T21:18:00.000Z",
+      "firstSeenAt": "2026-12-18T23:41:15.460Z",
+      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+    },
+    {
+      "id": "event-2e2c1d38",
+      "category": "mundo",
+      "title": "Zelensky propõe nova rodada de negociações após festas de fim de ano",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcFNTZ3ltcG13aGJYZ2k0U0oyVVR2eGRZUVBGTmxNRDFYOEpSaGliZ3NRUFJWNGtRNGwzNlJHbmdkek5qSk1DZXpOQXV2eEtVcG1rZzV1UnY5cWc0YkFINXIxSVJPbGp6elFOOUEzUmxwMXM1ZVZYRExCdlViaVI1WFAzNVM5Z0NBdEFXbDBnZlE4aHdkOV9uaUxVX3BQQ1Uyc2JqX3EzNDF3V3dERVE",
+      "description": "Zelensky propõe nova rodada de negociações após festas de fim de ano &nbsp;&nbsp; SBT News",
+      "imageUrl": null,
+      "source": "SBT News",
+      "publishedAt": "2026-12-18T21:09:01.000Z",
+      "firstSeenAt": "2026-12-18T23:41:15.460Z",
+      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+    },
+    {
+      "id": "event-9cbd41cb",
+      "category": "clima",
+      "title": "Calor, chuva ou tempo seco? Veja como será o verão de Norte a Sul do país",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQclVkX2hKTU4yc0lzWlFuUWJhdkhOb3k3RjF6SDhvSTRQS1FqTDhtQVVPM3MwVTN6RGU2QlNqVTFnY2ZHWG5kb1hQNElWQTN5Yl95MDdtRkRUUnp6QXJRMVZTcGFsOVo1UWM5b2N2M25VWmRUWVdGVTdYd3JDVElhSXU3YTVIMDUtb1Zjb3REek0tZWlSb3A2LUl3cWlGRld3UHZ3",
+      "description": "Calor, chuva ou tempo seco? Veja como será o verão de Norte a Sul do país &nbsp;&nbsp; Litoral na Rede",
+      "imageUrl": null,
+      "source": "Litoral na Rede",
+      "publishedAt": "2026-12-18T20:49:00.000Z",
+      "firstSeenAt": "2026-12-18T23:41:15.460Z",
+      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+    },
+    {
+      "id": "event-80da5081",
+      "category": "mundo",
+      "title": "Lula decide substituir Mauro Vieira e escolhe diplomata assessor da Presidência para Itamaraty",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUF8yUTZkdE5zWlpRWks3M1pSU3lDWmFsenBtbERMTzFYSlBfcS0xbTBZMkk3bFhMMEtJb1ZBOFFxY2FhQlhwY3E2d2VFLWJVM0tUOHVvTE9MTDUyVU5ZZkxoSzU2dWVkckNHeUpOdjdBQ1JvQWtEQlRmRDFjbnVvNEswNmtRNE5uT293R1lvUjhhYzRSR2VISnluVkFTaDd0LWZwZGZFdktXNUV6dE9GOFRDb1lRQm1PQ3daVDd1RWtTWmpZOVpTc2xIemRKWTZpb2ROa0hpQ2lBcmEt",
+      "description": "Lula decide substituir Mauro Vieira e escolhe diplomata assessor da Presidência para Itamaraty &nbsp;&nbsp; Folha de S.Paulo",
+      "imageUrl": null,
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-18T20:26:00.000Z",
+      "firstSeenAt": "2026-12-18T23:41:15.460Z",
+      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+    },
+    {
+      "id": "event-74a4e7db",
+      "category": "mundo",
+      "title": "Inés Santos: a mulher que transformou a própria casa em refúgio contra a violência em uma das regiões mais perigosas do Equador",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vMGV5bUw0anBJYlJYT0Zxdm1UaTE5bkh6bFBnVzEzQXdETXlsX090Yk0xZUhDejRhY3Z3M0FJaXNicW1hRjBIREU4U0ZtSDdIcFB4MGZDOXU2b0xyeWY2R1lja9IBaEFVX3lxTE1fU1pOeFp6WDdWRXkxYnJYSVlFQW8xTENBRFJzR0lSWjJJdjhjU2pCSGlMdkRGOU1RZUhqS3FRTDdJNjdHOGs0MzhpTVpteDQzQ3NXSHgxMmpBVjlhN1ZkbDNvdTZhVnkx",
+      "description": "Inés Santos: a mulher que transformou a própria casa em refúgio contra a violência em uma das regiões mais perigosas do Equador &nbsp;&nbsp; BBC",
+      "imageUrl": null,
+      "source": "BBC",
+      "publishedAt": "2026-12-18T19:22:34.000Z",
+      "firstSeenAt": "2026-12-18T23:41:15.460Z",
+      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+    },
     {
       "id": "event-8aa82f8b",
       "category": "brasil",
@@ -114,7 +222,7 @@
       "source": "Notícias ao Minuto",
       "publishedAt": "2026-12-18T17:14:00.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+      "lastSeenAt": "2026-12-18T23:41:15.460Z"
     },
     {
       "id": "event-2a4e0dd3",
@@ -126,7 +234,7 @@
       "source": "Fan F1",
       "publishedAt": "2026-12-18T16:18:00.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+      "lastSeenAt": "2026-12-18T23:41:15.460Z"
     },
     {
       "id": "event-a34583b2",
@@ -355,170 +463,9 @@
       "publishedAt": "2026-12-18T00:15:00.000Z",
       "firstSeenAt": "2026-12-18T02:35:34.992Z",
       "lastSeenAt": "2026-12-18T08:47:28.404Z"
-    },
-    {
-      "id": "event-3351eb27",
-      "category": "brasil",
-      "title": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12NEd3VnV4TkdpaGtBdFRmcTFwclB2MnJXeGtkMkx4a3lTQzRCZ0JrVzhMSXNDQkdiRjluQnhGa0xVWm1RREFZZFljR3ZrTDVETXhoTm1ueHFyek1RQVZGR2piVdIBaEFVX3lxTE9RSnlBOUc2Y21HckdUcGsxbnJHZmpCUmtDWmdnb21RSlpjZ1FRTU5FUUtVaFlnNnBqV3QyWV9BRGVERUtseTU5R0RtQnVoeGNnY1BwdkxGOE1SekFqeTJVOGFfV2lNNEpF",
-      "description": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça &nbsp;&nbsp; BBC",
-      "imageUrl": null,
-      "source": "BBC",
-      "publishedAt": "2026-12-17T23:40:55.000Z",
-      "firstSeenAt": "2026-12-18T02:35:34.992Z",
-      "lastSeenAt": "2026-12-18T02:35:34.992Z"
-    },
-    {
-      "id": "event-954f7365",
-      "category": "brasil",
-      "title": "Congresso derruba 18 vetos e restabelece reajustes de servidores",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores",
-      "description": "A sessão do Congresso Nacional desta quinta-feira (17) manteve 23 e derrubou 18 vetos presidenciais, dos quais seis foram integrais. Os textos restabelecidos seguem para promulgação. Os parlamentares devem votar ainda hoje o Orçamento de 2027, aprovado mais cedo na Comissão Mista de Orçamento . Notícias relacionadas: CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário. O Congresso Nacional derrubou quatro vetos presidenciais a reajustes salariais e benefícios de servidores do Judiciário, do Ministério Público da União, do Senado e do Tribunal de Contas da União (TCU). Com a derrubada, foram restabelecidos os reajustes de 8% em julho de 2027 e de mais 8% em julho de 2028 para os servidores do Judiciário e do MPU. No caso dos servidores do Senado e do TCU, a derrubada foi parcial. Ficam valendo os reajustes escalonados de 2027 a 2029, mas foram mantidos os vetos aos efeitos financeiros retroativos a fevereiro de 2026, no Senado, e a janeiro de 2026, no TCU. Também foi derrubado o veto que impedia os municípios de até 65 mil habitantes de serem dispensados de comprova",
-      "imageUrl": "https://imagens.ebc.com.br/Yu6rPRSVIe-D3LGp5D2cz19MpEs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img20261217165629790.jpg?itok=Ix1RRQR_",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T23:31:00.000Z",
-      "firstSeenAt": "2026-12-18T02:35:34.992Z",
-      "lastSeenAt": "2026-12-18T08:47:28.404Z"
-    },
-    {
-      "id": "event-a6964af5",
-      "category": "mundo",
-      "title": "El Niño, embates políticos, futebol e eclipse solar: 5 fatos para acompanhar de perto em 2027",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOeXVhLS1yanFqV1psamNwbWlHZzdJTUxtS3RjckQxVEI0aG1tVU43bEVyWlhXdFQ2ZjJyX1VuSVBJbFUtemxtMDBJdC1CdnBOVDVhTS01WTFPUEs0WWRVU1RpRnYycmltUE83VjFyTGNmbzBCNGNfblMyWjk1dFFnUl9NRml4aWRZN3lJOFJFUDBzMFJFMl9falU4c3RwZzcyZkVSX1Y1QXN4cnZRbzBqMnhjeFVCbGR3S0QwbndoVXdzY1JKdlNseHE4enBqck9oNERCRnQxUnZ6Ry1EZjlBR25qOEtWVzhvSVpmTFkwSThmOHdfUlpSV0tLclU3YTJ5YzgwNzlsZUZQV3NMWTljYzM3R2NjUQ",
-      "description": "El Niño, embates políticos, futebol e eclipse solar: 5 fatos para acompanhar de perto em 2027 &nbsp;&nbsp; O Tempo",
-      "imageUrl": null,
-      "source": "O Tempo",
-      "publishedAt": "2026-12-17T23:20:56.000Z",
-      "firstSeenAt": "2026-12-18T02:35:34.992Z",
-      "lastSeenAt": "2026-12-18T02:35:34.992Z"
-    },
-    {
-      "id": "event-5b51e505",
-      "category": "mundo",
-      "title": "Fifa oficializa venda da transmissão das Copas de 2030 e 2034 para Netflix",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZGFsaFRSeWVOM2VQOWRpXzZ5TGFpXzZ5TmgyRTc4LUxaQkphczJTWXVWQXlKU0s3VGsyUEhNYm1McjdWR0RmSUtlZ3Q5SEdibFY3WXZ3ODlyREI1RE1DaEQxaVpTZllTZklzWWpTdE9IQkdhcU1LNmRzSThaWmQ3M3RIUEQ3alBzdDFGdHRkLTlKR3NubVBBSFI0TUhzclhrY21teFlpc3lJUk9zNUtHX0p5aS1QMnJtTEg0bE1zVWZXZFBwbEFDUg",
-      "description": "Fifa oficializa venda da transmissão das Copas de 2030 e 2034 para Netflix &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-17T23:07:00.000Z",
-      "firstSeenAt": "2026-12-18T02:35:34.992Z",
-      "lastSeenAt": "2026-12-18T02:35:34.992Z"
-    },
-    {
-      "id": "event-97b7585c",
-      "category": "clima",
-      "title": "El Niño até 2027: veja quando acaba e por que o calor pode durar",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXNwaFk1QWxlZlg5VXhQd0JySDVLLTY1Mmdob0dYU0ZBcE9qUWxMdmZPenY4cmNzWUtZd3YzTmpmUFdKR1Uwbm56YVlFdjFxY3JIa282TjRlcV9HZjZYb05CV2UtQk03NVNyQ1JTQzgtMThaMVBsQ29jZE41MmRqWFgxMDVzd09SWjFZVXpuZk1DSTg3NkZkcDUydndiOGFH",
-      "description": "El Niño até 2027: veja quando acaba e por que o calor pode durar &nbsp;&nbsp; Paranaíba Mais",
-      "imageUrl": null,
-      "source": "Paranaíba Mais",
-      "publishedAt": "2026-12-17T22:48:58.000Z",
-      "firstSeenAt": "2026-12-18T02:35:34.992Z",
-      "lastSeenAt": "2026-12-18T02:35:34.992Z"
-    },
-    {
-      "id": "event-9be83f4c",
-      "category": "santa-catarina",
-      "title": "Barragem Oeste terá primeira reforma da história e ganhará controle automatizado",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZFFFVkVaSkxRVVZFV3ROSi1PWi1fSVdzVnBxc0R0cEQ5Vl8yODM1SlBZOUZUOHV1cWY0OEVqOUtpYW1rRTFGOTJyb1d1emctS3BEN0UxTGF1YU9WalQ0MWJobzVpaml5VlhTNG8wNndSVUl1QUdjS3lXMV9rcWdMUXR4ODBGRk1zb0tkdGRsZVl1anprZ0lhVlgyam9KS2hhQmVxd3JnSXplWS1rbC1ONA",
-      "description": "Barragem Oeste terá primeira reforma da história e ganhará controle automatizado &nbsp;&nbsp; Defesa Civil de SC",
-      "imageUrl": null,
-      "source": "Defesa Civil de SC",
-      "publishedAt": "2026-12-17T22:40:16.000Z",
-      "firstSeenAt": "2026-12-18T02:35:34.992Z",
-      "lastSeenAt": "2026-12-18T02:35:34.992Z"
-    },
-    {
-      "id": "event-84830359",
-      "category": "brasil",
-      "title": "Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa",
-      "description": "As crianças brasileiras estão no centro da segunda edição do Seleção TV Brasil. O edital, lançado nesta quinta-feira (17) no NordesteLAB, em Salvador (BA), vai destinar R$ 70 milhões do Fundo Setorial do Audiovisual (FSA), via Agência Nacional do Cinema (Ancine), à produção de séries independentes para a televisão pública, nas linhas infantil, infantojuvenil e sociedade e cultura. O anúncio foi feito pela diretora-presidente da EBC, Antonia Pellegrino, e pela diretora de Conteúdo e Programação, Maria Augusta Ramos, no Teatro do Goethe-Institut. Diretora-presidente da EBC, Antonia Pellegrino, disse que a escolha de Salvador reflete o compromisso da TV pública com a diversidade . Foto: Dandara Lima/EBC Notícias relacionadas: EBC e Ancine lançam edital para produções audiovisuais independentes. Seleção TV Brasil: conheça os 12 contemplados na linha sobre natureza. A escolha de Salvador, segundo Antonia, reflete o compromisso da TV pública com a diversidade brasileira, com os muitos sotaques e com a multiplicidade da cultura do país. A diretora-presidente lembrou que a parceria com a Anc",
-      "imageUrl": "https://imagens.ebc.com.br/iPOjKlJwYQ7wiN6U2xFqLfwTTZI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/whatsapp_image_2026-12-17_at_17.01.52.jpeg?itok=y_LC0vCQ",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T22:22:00.000Z",
-      "firstSeenAt": "2026-12-17T23:26:02.424Z",
-      "lastSeenAt": "2026-12-17T23:26:02.424Z"
-    },
-    {
-      "id": "event-89d1fc3d",
-      "category": "brasil",
-      "title": "Operação da PF e do MPRJ mira núcleo financeiro de milícia no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-e-do-mprj-mira-nucleo-financeiro-de-milicia-no-rio",
-      "description": "A Polícia Federal e o Ministério Público do Rio de Janeiro (MPRJ) deflagraram nesta quinta-feira (17) a Operação Casta, para desarticular o núcleo financeiro de uma milícia que atua na zona oeste do Rio de Janeiro. O Grupo de Atuação Especializada de Combate ao Crime Organizado do Ministério Público do Estado do Rio de Janeiro (Gaeco) denunciou nove integrantes da milícia Tropa do Mais pelos crimes de lavagem de dinheiro e favorecimento ao domínio social estruturado. Notícias relacionadas: STM mantém penas de militares por furto de armas do Exército em SP. Moraes inicia revisão de penas de condenados pelo 8 de janeiro. TSE suspende diplomação de Deltan Dallagnol . A Polícia Federal cumpriu cinco mandados de prisão e dez de busca e apreensão contra os denunciados, expedidos pela 2ª Vara Especializada em Organização Criminosa do Tribunal de Justiça do Rio. >> Siga o canal da A gência Brasil no WhatsApp Para ocultar a origem do dinheiro, os investigados teriam misturado valores obtidos com as extorsões à receita de estabelecimentos comerciais. A Polícia Federal também identificou transf",
-      "imageUrl": "https://imagens.ebc.com.br/TxmXNaskb81BV12hGTbEWBCyaVk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/operacao-2.jpg?itok=TrewgeoW",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T22:21:00.000Z",
-      "firstSeenAt": "2026-12-17T23:26:02.424Z",
-      "lastSeenAt": "2026-12-17T23:26:02.424Z"
-    },
-    {
-      "id": "event-5772f74b",
-      "category": "brasil",
-      "title": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
-      "description": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e obrigou autoridades a reforçarem ações de vigilância. De acordo com o Ministério da Saúde, são 3 mil casos confirmados neste ano, além das cinco mortes. O número ainda é bem menor do que o registrado em 2022, quando o país teve um pico de contaminação, com 10,6 mil casos e 14 óbitos. Este ano, as unidades da Federação com mais diagnósticos confirmados são São Paulo (972), Rio de Janeiro (865), Ceará (428), Minas Gerais (133) e Distrito Federal (131) . Notícias relacionadas: Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta. São Paulo confirma segunda morte por mpox em 2026. Brasil chega a quase 3 mil casos de mpox em 2026. >> Siga o canal da Agência Brasil no WhatsApp Para enfrentar as transmissões, o ministério comprou 25 mil doses de vacina, capazes de imunizar 60 mil pessoas. Todas as doses disponíveis para a venda ao Brasil foram adquiridas e serão distribuídas entre os grupos de maior risco.",
-      "imageUrl": "https://imagens.ebc.com.br/88048JBaC1x5yvRS9W1amTyADjE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/22/2024-08-20t140130z_1463373049_rc2pj9a34q6t_rtrmadp_3_health-mpox.jpg?itok=RyIgHy6K",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T22:11:00.000Z",
-      "firstSeenAt": "2026-12-17T23:26:02.424Z",
-      "lastSeenAt": "2026-12-17T23:26:02.424Z"
-    },
-    {
-      "id": "event-86c9d953",
-      "category": "mundo",
-      "title": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55bXNGVllhYy1SM2lhLUx3V2xuNFR3bGlmUFpZRXFCTVVMeXZrSUVQZTlhNUJpbTZRX2J0eHBsX2hyVHJFb1B0bW1MM1hUZHRHWVY4aG1RU21feE5yMV9mWVM1NNIBaEFVX3lxTFBGTDF0QnlwbEplUEJXeExKRVNueEoxX1lKbzhkbUE0aHA4NWZ0MnBrS3B6SVpHWkVvS1NEX0VIc2JWdEt1ckNQTEktTmpXMkNPSlFpV2FuN3VSTG1XSUpPQVFWVEFpcUNw",
-      "description": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando &nbsp;&nbsp; BBC",
-      "imageUrl": null,
-      "source": "BBC",
-      "publishedAt": "2026-12-17T22:01:14.000Z",
-      "firstSeenAt": "2026-12-18T02:35:34.992Z",
-      "lastSeenAt": "2026-12-18T02:35:34.992Z"
-    },
-    {
-      "id": "event-433f3698",
-      "category": "brasil",
-      "title": "TSE suspende diplomação de Deltan Dallagnol",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol",
-      "description": "O ministro Floriano de Azevedo Marques, do Tribunal Superior Eleitoral (TSE), tornou sem efeito a diplomação do ex-procurador e senador eleito pelo Paraná Deltan Dallagnol (Novo) e dos suplentes Wilson Picler (PL) e Markenson Marques dos Santos (Novo). O ministro atendeu a um pedido das coligações Paraná Para Todos e Federação Brasil da Esperança. Dallagnol foi diplomado nesta quinta-feira (17) pelo Tribunal Regional Eleitoral (TRE) do Paraná. No mesmo dia, porém, o TSE já havia formado maioria para negar o registro de candidatura do ex-procurador. O julgamento, no entanto, foi adiado após um pedido de vista do ministro André Mendonça. Notícias relacionadas: Gilmar pede sessão urgente para limitar decisões individuais no STF. PGR tem 15 dias para dar parecer sobre julgamento de ministros do STF. TSE: maioria vota contra candidatura de Dallagnol; Mendonça pede vista. Na decisão, o ministro do TSE Floriano Marques argumenta que, mesmo com o pedido de vista, a Corte “ formou maioria para, pela terceira vez, declarar a inelegibilidade do Sr. Deltan Martinazzo Dallagnol, por violação à Le",
-      "imageUrl": "https://imagens.ebc.com.br/t4uBH0v7VDf0hpFnGZNmuBZLTRU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/sem_titulo-2_46.jpg?itok=wX3fB8Mc",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T21:54:00.000Z",
-      "firstSeenAt": "2026-12-17T23:26:02.424Z",
-      "lastSeenAt": "2026-12-17T23:26:02.424Z"
-    },
-    {
-      "id": "event-89c2d369",
-      "category": "santa-catarina",
-      "title": "Massa de ar seco eleva temperaturas aos 35ºC, mas frente fria já tem data para retornar com temporais e coloca 295 cidades em alerta de perigo em SC",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbXl5eVJuTU1FcG8zR0xpVnJIMjhZWXVoQ1lxUnlIamd0eW5WOGtMTUYzbTN5OVdEWGllWExtdUdpOGVWZk4xdkROcE1qNkRHLWRyMmNnRnk2WTByc2Q4NmktMXZFNU1ZTnpqTGVVaXpjTTlQNDNJQzJvWExJblBDWHJkVldBbTFvWmU0LU5NZTdJbmM0dDJSYVJnN2d2ekhIeDlEZzZFQWFHTnBZdW9mNjJ6TmNzVmVrbDJ2QVdKRzE1d2RsU01VaG9sNFgzUDNyWW1ISmhDQzJTUkJPU2MyaVhwMmV0M3d1NFJoMlpHZ1UzQVBnd3BmeGZwdVJrbndoeHBfSm55S0JMMW1wTExtSURJbXc",
-      "description": "Massa de ar seco eleva temperaturas aos 35ºC, mas frente fria já tem data para retornar com temporais e coloca 295 cidades em alerta de perigo em SC &nbsp;&nbsp; HC Notícias",
-      "imageUrl": null,
-      "source": "HC Notícias",
-      "publishedAt": "2026-12-17T20:08:33.000Z",
-      "firstSeenAt": "2026-12-17T23:26:02.424Z",
-      "lastSeenAt": "2026-12-18T02:35:34.992Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-17T23:26:02.424Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 10,
-      "newArticles": 8,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-18T02:35:34.992Z",
       "ok": true,
@@ -578,14 +525,29 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-18T23:41:15.460Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 11,
+      "newArticles": 9,
+      "categories": [
+        "brasil",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-18T20:03:30.620Z",
+  "lastSuccessfulAt": "2026-12-18T23:41:15.460Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-18T20:03:30.620Z",
+      "checkedAt": "2026-12-18T23:41:15.460Z",
       "warnings": [
         {
           "id": "56750",
@@ -659,7 +621,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-18T20:03:30.620Z",
+      "checkedAt": "2026-12-18T23:41:15.460Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
