@@ -4,10 +4,142 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-18T15:33:09.402Z",
-  "oldestEventAt": "2026-12-17T15:36:29.000Z",
-  "windowStartAt": "2026-12-17T15:33:09.402Z",
+  "updatedAt": "2026-12-18T20:03:30.620Z",
+  "oldestEventAt": "2026-12-17T20:08:33.000Z",
+  "windowStartAt": "2026-12-17T20:03:30.620Z",
   "events": [
+    {
+      "id": "event-8aa82f8b",
+      "category": "brasil",
+      "title": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
+      "description": "Atualmente acima de R$ 9,5 trilhões e em nível recorde, a Dívida Pública Federal (DPF) deverá somar entre R$ 10,9 trilhões e R$ 11,5 trilhões ao fim do ano de 2027. Os números foram divulgados nesta sexta-feira (18) pelo Tesouro Nacional, que apresentou o Plano Anual de Financiamento (PAF) da dívida pública para 2027 . Notícias relacionadas: Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic. Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida. Tesouro anuncia primeira oferta de títulos da dívida no mercado chinês. O documento apresenta metas para a dívida pública no próximo ano. Tradicionalmente divulgado no fim de janeiro do ano de referência, o PAF passou a ser divulgado em dezembro do ano anterior. >> Siga o canal da Agência Brasil no WhatsApp O novo PAF pretende manter estável a composição da dívida pública, com leve redução do peso dos papéis corrigidos pela Taxa Selic (juros básicos da economia) . A opção difere de 2025 e 2026, quando o governo aumentou a participação dos papeis atrelados à Selic e diminuiu a fatia de títulos prefixados (co",
+      "imageUrl": "https://imagens.ebc.com.br/kxSjxUyU-01X_1jVsu-y6ME5JTI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf0993_1.jpg?itok=gmgF85eh",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T19:05:00.000Z",
+      "firstSeenAt": "2026-12-18T20:03:30.620Z",
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+    },
+    {
+      "id": "event-b21637e7",
+      "category": "brasil",
+      "title": "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf",
+      "description": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou nesta sexta-feira (18) o arquivamento do inquérito em que o ex-presidente Jair Bolsonaro era investigado por suposta interferência na Polícia Federal (PF). Moraes seguiu parecer da Procuradoria-Geral da República (PGR), que disse não haver provas suficientes para embasar uma denúncia contra o ex-presidente. Notícias relacionadas: Moraes autoriza investigação sobre interferência de Bolsonaro na PF. O caso está relacionado ao episódio de 2020 que resultou na saída do então ministro da Justiça Sergio Moro do governo de Jair Bolsonaro, a quem acusou de tentar interferir na PF por meio da troca de diretores e da manipulação de investigações sobre seus familiares. >> Siga o canal da Agência Brasil no WhatsApp Entenda Após as acusações de Moro, a PF abriu um inquérito, mas em 2022 disse não ter encontrado “nenhuma prova consistente” de conduta criminosa por parte de Bolsonaro. Na ocasião, os investigadores também descartaram indiciar o ex-ministro da Justiça por denunciação caluniosa. O processo, no entanto, foi r",
+      "imageUrl": "https://imagens.ebc.com.br/Cd-UbzNvzZPkxn4G8bMVjmqN90A=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/inauguracao-sede-pf_mcamgo_abr_250320221818-23.jpg?itok=F0QMOI6Y",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T19:03:00.000Z",
+      "firstSeenAt": "2026-12-18T20:03:30.620Z",
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+    },
+    {
+      "id": "event-d37d9c5a",
+      "category": "santa-catarina",
+      "title": "Verão começa na segunda-feira com previsão de calor e temporais em Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSEdqQlREVzFwTGEtLUdFdjhIejJ0dFRyRGxIVDgzZ29iWUxrMDdGUVB6ZUhoeUlNNWJBOGpFYUl6ZHAxbnd6V19SVzBYSFdSLU5vQ21VS2VfbENaR1hWVDhtdzdsSHJYb0RkZ2FwMVdBNDlqSnRzQnhJTmdHY1dLV20zanVjVG5SVmVkUGM1ZEZfRnFPR1ZYM0d5bDVKVTZyVmFXREtGRjZFdm9GU2xzQzlYTkQzU0dkTjhn",
+      "description": "Verão começa na segunda-feira com previsão de calor e temporais em Santa Catarina &nbsp;&nbsp; Hora Hiper",
+      "imageUrl": null,
+      "source": "Hora Hiper",
+      "publishedAt": "2026-12-18T18:59:53.000Z",
+      "firstSeenAt": "2026-12-18T20:03:30.620Z",
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+    },
+    {
+      "id": "event-d1feabbb",
+      "category": "brasil",
+      "title": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo",
+      "description": "A categoria dos catadores de materiais recicláveis se reuniu para a tradicional comemoração de Natal nesta sexta-feira (18) em São Paulo. Compareceram o presidente Luiz Inácio Lula da Silva, além de ministros e parlamentares. Promovido pela Associação Nacional dos Catadores e Catadoras de Materiais Recicláveis (Ancat), o Movimento Nacional dos Catadores de Materiais Recicláveis (MNCR) e a Unicatadores, o evento encerra a 13ª Expocatadores , iniciada no último dia 16. O evento apresentou debates sobre reciclagem popular, distribuição de renda para quem coleta, separa e vende materiais. Neste ano foram comemorados também os 25 anos do MNCR. Notícias relacionadas: Salário mínimo deve chegar a R$ 1.743 em 2027. Governo entrega 2.254 moradias em dez cidades de oito estados. Contas externas têm déficit de US$ 4,4 bilhões em novembro. O presidente participa do Natal com os catadores e catadoras desde 2003. No palco, ele destacou a importância de políticas públicas que façam a diferença para garantir cidadania e melhoria real de vida para os trabalhadores do setor. >> Siga o canal da Agência",
+      "imageUrl": "https://imagens.ebc.com.br/aXWGtjjQidS26lO0zRt2KwhvPEE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/_int6468-7.jpg?itok=sucB_bKn",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T18:43:00.000Z",
+      "firstSeenAt": "2026-12-18T20:03:30.620Z",
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+    },
+    {
+      "id": "event-a5c8c008",
+      "category": "brasil",
+      "title": "Receita Federal terá concurso com 146 vagas e salário de R$ 22 mil",
+      "url": "https://agenciabrasil.ebc.com.br/concursos/noticia/2026-12/receita-tera-concurso-com-146-vagas-e-salario-de-ate-r-22-mil",
+      "description": "A Receita Federal abriu concurso para os cargos de auditor-fiscal e analista tributário. Serão 30 vagas para Auditor, com remuneração básica de R$ 22.921,71 e 116 vagas para o cargo de analista, cuja remuneração inicial básica é de R$ 12.735,99. Nos dois casos, os candidatos devem ter diploma de graduação em curso superior reconhecido pelo Ministério da Educação (MEC). As inscrições começam na próxima segunda-feira (21), às 16h e vão até as 16h do dia 4 de fevereiro de 2027. As taxas de inscrição custam R$ 230,00 para o cargo de auditor-fiscal e R$ 130,00 para o cargo de analista-tributário. Notícias relacionadas: Enamed 2026: Inep divulga gabarito preliminar da reaplicação da prova. CNU 2: servidor pode indicar órgão de preferência a partir de quinta. CNU 1: prazo da lista de espera se encerra nesta sexta-feira. A banca responsável pela prova será a Fundação Getúlio Vargas (FGV). Acesse o edital completo . >> Siga o canal da Agência Brasil no WhatsApp Entre as vagas, 30% são destinadas a pessoas com deficiência, negras, indígenas e quilombolas, da seguinte forma: 5% para pessoas com",
+      "imageUrl": "https://imagens.ebc.com.br/i8-U63GK0zQ025QbVX117GYIsg4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/vestibular.jpg?itok=X3CwEJwf",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T18:40:00.000Z",
+      "firstSeenAt": "2026-12-18T20:03:30.620Z",
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+    },
+    {
+      "id": "event-2f965b3e",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na tarde de hoje (18)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM25iaEtoVUE5dmRUb1Y1cFN6MjF6NWR4bEZuYVhPVkVzNUZvLThTMVViNzZMazQ4NHZOUjRJT0JuUmgzWS1Fa1owX2FZN1Q2UlhuMTFCaUhtbVo0WUdSeloxN3VSeWtkS09IcjByQVpYWUNma0pCMFF5NWZGYkZRMUUwM3Q4UmRQMlRKbTFqRVdEMW1ZRmNXXzVLZzNKVm1qMHUxT18wQ2ozSDNl",
+      "description": "Principais notícias do mundo na tarde de hoje (18) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-18T18:20:24.000Z",
+      "firstSeenAt": "2026-12-18T20:03:30.620Z",
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+    },
+    {
+      "id": "event-7e60be0",
+      "category": "santa-catarina",
+      "title": "Verão começa em Santa Catarina com previsão de chuva dentro da média, apesar de El Niño forte",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNlZIcXVXUThXcHJtaTBPai01LW9keTN6dVVnVnVNZHNDV3FMbmJoeERMUmFrSE5SRFFfdW1HWGhwaG9jSVJ6UFdXTjB4NGpmSmR6bU4xZ2JmUlNrTXcyNDFSLW9meDBfMTNmbm1Wd1BZZEJzQW53NHgxVXdRTlF2UUg4REZ0eEtiOWFubldPQ1o2MzN1WWZUQkJXdU9fa0w4OGY1U29Wd241OEstR0lWVHlOME9VMEpva0NqVTdBYzA2Q2tpY3hRenhGMGZFQ1hoUVE",
+      "description": "Verão começa em Santa Catarina com previsão de chuva dentro da média, apesar de El Niño forte &nbsp;&nbsp; TV Brusque",
+      "imageUrl": null,
+      "source": "TV Brusque",
+      "publishedAt": "2026-12-18T18:04:45.000Z",
+      "firstSeenAt": "2026-12-18T20:03:30.620Z",
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+    },
+    {
+      "id": "event-daf8a834",
+      "category": "santa-catarina",
+      "title": "Verão começa em Santa Catarina com previsão de chuva próxima da média e risco de alagamentos",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcWkxZEh2ZTlvTnl4WGJia1U5MkpsOGxlWmM2TWFIYmNPWEo5YXpYUTk3Z1VTU2Jvb1hFeV9HWllvWVJTbV94T0xRNU9aUDlqN3dfWktfX3VHY2Q0N2tGLUhTWUxCNFdybjBTcGxSdWIwb3FZQ2ZjNERZZGhoMVZBVlhFeGc5YW5DQ0x3WXJyWV9JMW1SaTlOUmgzVXgweEpKeDFoWE96LU1LN0dfNlNuTzVqSk1OeTA0VFduSnR4a080SVFtM0JnMVEweUJ4RF9LZng5VURYZVVpSl9r",
+      "description": "Verão começa em Santa Catarina com previsão de chuva próxima da média e risco de alagamentos &nbsp;&nbsp; Santa Catarina em Pauta",
+      "imageUrl": null,
+      "source": "Santa Catarina em Pauta",
+      "publishedAt": "2026-12-18T17:33:00.000Z",
+      "firstSeenAt": "2026-12-18T20:03:30.620Z",
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+    },
+    {
+      "id": "event-91ebf233",
+      "category": "africa",
+      "title": "Mota-Engil e Banco Mundial assinam acordo para investimentos em África - Notícias ao Minuto",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcFdKUGdqdUJaNW12bnhna0M5R1NtbG9hY3FxSTRhNGlmcm9uSUdmRUE1NTNWbzgwRFpxTkFlZmpDdE9sSUhReWYtYXM1QVlybV9VelZZVUFJUmNLdWtnN0JPeFgwM1NpRDBHUzh0Z3d3YTExTTR2b1dIdWRidmVBU1RHQ0E0SU1kUlhmLXdTUjQweHlmUHRHd2lScks0cE12TnljRVJ2SzNwZ3hTQ0Y1eWsyTTV5Z2hFeHV2VWpzb0JWeTJhTUE",
+      "description": "Mota-Engil e Banco Mundial assinam acordo para investimentos em África &nbsp;&nbsp; Notícias ao Minuto",
+      "imageUrl": null,
+      "source": "Notícias ao Minuto",
+      "publishedAt": "2026-12-18T17:14:00.000Z",
+      "firstSeenAt": "2026-12-18T20:03:30.620Z",
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+    },
+    {
+      "id": "event-2a4e0dd3",
+      "category": "clima",
+      "title": "Verão em Sergipe terá calor acima da média e previsão de chuvas abaixo do esperado",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMnlWaHdRbHM4LUdHdl9NcnNBQ1gwc0NXZy1FSXhJaFN4M2dUeW0xa3laMmUyZjZRUnpfdnNiSE5vaDB1Nmdqd0tUTDVDZndvOVR1N2RNTllQclJLb0FtVzhMbVZkN2hZeHpURllLYndzRXVON3M5NHRkb1hKRnJaZExMNUZxaFRUcTM5NWR3bFdpZGVrTlhTcTNYVnVEelJSZjRDQ1F1TjJpRFg0anVhZ05nSGpDZw",
+      "description": "Verão em Sergipe terá calor acima da média e previsão de chuvas abaixo do esperado &nbsp;&nbsp; Fan F1",
+      "imageUrl": null,
+      "source": "Fan F1",
+      "publishedAt": "2026-12-18T16:18:00.000Z",
+      "firstSeenAt": "2026-12-18T20:03:30.620Z",
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+    },
+    {
+      "id": "event-a34583b2",
+      "category": "mundo",
+      "title": "Orçamento tem recorde de R$ 68,7 bi para parlamentares; Dino x Fux: guerra no STF; SP ainda alagada",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdEQ0YXVZcHNzYXRqUEpncFhxR3paU0dXTGVCM2RKRy1aQ1h4ejV6NmdNS3ZJdVV5QjVyTUNWdWNuamllOGE2UU9uZ0ZVRV9KczVfSW54RTZzalQwVllSWjJET3NBbWJqUTlodVYzbmExalpKcGQ1bzBfUmc0MGJ1Rjl5c3R3TTZmNFF4eUpSSGZHZ1NaTks3OU5PbW9PeE5NTlZ6MXlzRHg3QmJRSlRZeEF6UVVZeXc0WUFSSEREUjNMVU13YVVkME8wa9IB0AFBVV95cUxNbWdDUTN2MDMwZld0cEtqQ1FGbWROTDlRWXNuRmZtSE5DZjZzNFhOclFqRmZQeTdCSm5FRzlCR0gzTXB3RUFMNGRWamFLNTZBX05weW9kNE5RNzIwSW95VzR3dDc0VXBMdmZfeHdTbDdvb3lsa1BOMW9DR3VYdlQ1UmRaR0p0QnYwNDROWURoZUhvaV9qcHdZdXBDVmluaUNwcXFCck5tLU9LeE9zekdJVUtrUFhuREs3c2FucEtGeFBfT3QtWXhEZGUyODVnMF9w",
+      "description": "Orçamento tem recorde de R$ 68,7 bi para parlamentares; Dino x Fux: guerra no STF; SP ainda alagada &nbsp;&nbsp; Estadão",
+      "imageUrl": null,
+      "source": "Estadão",
+      "publishedAt": "2026-12-18T15:35:13.000Z",
+      "firstSeenAt": "2026-12-18T20:03:30.620Z",
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+    },
     {
       "id": "event-9bf71f0f",
       "category": "mundo",
@@ -43,6 +175,18 @@
       "publishedAt": "2026-12-18T14:52:00.000Z",
       "firstSeenAt": "2026-12-18T15:33:09.402Z",
       "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
+    {
+      "id": "event-5b1271e",
+      "category": "mundo",
+      "title": "Aliados de Trump se voltam uns contra os outros enquanto presidente perde controle sobre Washington",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM1VoVE1QU0c1NHVWSmhqdU80eVB5dDFrd1BiSTNub21wY2NRUzFWVkZvQXJrbDZ4QmRLYWFLN1A2dmZZVWJpc2ZWbTVXbkhJNGIwdWZWa1JHSmNDUVJNSUlSREJndDA1Um16b1QtRlRKX0M2RTBrVE5aUkpIckZ1Zkd4Y0l4c21BNmhSeW9CNEpvNksweHVVdGRFalhUSE11anB3NlUwd2ZTbnhxUTgwcXp4NkhaNTNPYlptWWE3SmFnX1RLWnBSRlB2LVRtRFpSM29QdFhqZGlVWldBT2EyaTNKbw",
+      "description": "Aliados de Trump se voltam uns contra os outros enquanto presidente perde controle sobre Washington &nbsp;&nbsp; Folha de S.Paulo",
+      "imageUrl": null,
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-18T14:49:00.000Z",
+      "firstSeenAt": "2026-12-18T20:03:30.620Z",
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
     },
     {
       "id": "event-17783c78",
@@ -126,7 +270,7 @@
       "source": "INMET",
       "publishedAt": "2026-12-18T13:20:00.000Z",
       "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
     },
     {
       "id": "event-be41c9",
@@ -150,7 +294,7 @@
       "source": "Natal em Foco",
       "publishedAt": "2026-12-18T12:56:45.000Z",
       "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+      "lastSeenAt": "2026-12-18T20:03:30.620Z"
     },
     {
       "id": "event-ac297d6e",
@@ -355,187 +499,9 @@
       "publishedAt": "2026-12-17T20:08:33.000Z",
       "firstSeenAt": "2026-12-17T23:26:02.424Z",
       "lastSeenAt": "2026-12-18T02:35:34.992Z"
-    },
-    {
-      "id": "event-9378cfd7",
-      "category": "brasil",
-      "title": "CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/cmo-aprova-orcamento-de-2027-texto-sera-votado-ainda-hoje-no-plenario",
-      "description": "A Comissão Mista de Orçamento do Congresso Nacional (CMO) aprovou nesta quinta-feira (17) o relatório do Orçamento de 2027 (PLN 24/26), que prevê despesas de R$ 7,5 trilhões. O relatório final foi aprovado no começo da tarde e deve ser votado ainda hoje pelo Congresso Nacional. Notícias relacionadas: Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi . Durigan estima impacto de R$ 100 bi de aumento do teto do Simples. O texto estabelece o salário mínimo no valor R$ 1.741 , mas o valor definitivo será fixado por decreto presidencial. Entre outros pontos, o relatório do Orçamento prevê que as contas fechem com receitas maiores que despesas em R$ 108,5 bilhões, resultado das medidas de ajuste aprovadas recentemente e de revisão de parâmetros econômicos. A Lei de Diretrizes Orçamentárias (LDO) indicou que a meta fiscal no próximo ano será de R$ 73,2 bilhões, o equivalente a 0,5% do Produto Interno Bruto (PIB), com margem de tolerância de R$ 36,61 bilhões para mais ou para menos. Do montante total de despesas do Orçamento, R$ 2,2 trilhões compõem as emissões de títulos pú",
-      "imageUrl": "https://imagens.ebc.com.br/G9-M_9I8W3JxuswgG5j5P3B_XCE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img20261217132716827.jpeg?itok=gSZmwWDJ",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T19:18:00.000Z",
-      "firstSeenAt": "2026-12-17T19:58:33.738Z",
-      "lastSeenAt": "2026-12-17T19:58:33.738Z"
-    },
-    {
-      "id": "event-1f44c250",
-      "category": "mundo",
-      "title": "Futebol feminino terá calendário ampliado em 2027; veja as principais datas",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMnlfX0ZacENzUE0yYjRRU0x1OW5DeGk1bUtBVHdsRjFIcVFFVldER3FNeTk2OTB6WlpiOUZlSEhkSTNwWUJWTHBFeEFVNjQ4Y3VDSTdQWjdaeG5Ec3pxVWlrcG5TLWJ1cUFYNmxOX0R5djh6OUNQbUV2THllb1F6OUN2RGxsOUdwS3M5MHpZYk9tSlk2eXlzN0kzUnk2M2JpaXA3NTNjOGpwQ2FmNFROOUk5cXFKQzlwQlcxNw",
-      "description": "Futebol feminino terá calendário ampliado em 2027; veja as principais datas &nbsp;&nbsp; Capital News",
-      "imageUrl": null,
-      "source": "Capital News",
-      "publishedAt": "2026-12-17T19:09:00.000Z",
-      "firstSeenAt": "2026-12-17T19:58:33.738Z",
-      "lastSeenAt": "2026-12-17T19:58:33.738Z"
-    },
-    {
-      "id": "event-fd218a5d",
-      "category": "brasil",
-      "title": "Fazenda defende limitar verbas indenizatórias a 20% acima do teto",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto",
-      "description": "O ministro da Fazenda, Dario Durigan, propôs estabelecer um limite adicional de 20% sobre o teto constitucional para restringir os pagamentos de verbas indenizatórias a servidores públicos e autoridades dos Três Poderes. Chamada por ele de “regra de segunda ordem”, a medida busca impedir que benefícios e penduricalhos sejam utilizados para elevar os salários acima do limite previsto na Constituição . Pela sugestão do ministro, apenas rendimentos como férias e diárias de viagens, de natureza indenizatória, ficariam acima do teto. Notícias relacionadas: Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil. Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026. Durigan estima impacto de R$ 100 bi de aumento do teto do Simples. Durigan apresentou a proposta em café da manhã com jornalistas para o balanço de sua gestão. Na quarta-feira (16), o presidente do Senado, Davi Alcolumbre, desistiu de pautar a discussão dos supersalários na Casa. Regra alternativa Durigan defendeu que a criação de uma regra geral seria uma alternativa mais simples do que discutir individua",
-      "imageUrl": "https://imagens.ebc.com.br/Qw7U2xgExErYupbjMKrPNc-1Hgc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/pzzb3112.jpg?itok=XU7CngiC",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T19:07:00.000Z",
-      "firstSeenAt": "2026-12-17T19:58:33.738Z",
-      "lastSeenAt": "2026-12-17T19:58:33.738Z"
-    },
-    {
-      "id": "event-87951f3b",
-      "category": "brasil",
-      "title": "Dois terços dos resíduos plásticos coletados deixam de ser reciclados",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/dois-tercos-dos-residuos-plasticos-coletados-deixam-de-ser-reciclados",
-      "description": "A cada três quilos de resíduos plásticos que chegam à triagem para comercialização e reciclagem, apenas um quilo chega a ser reaproveitado. Outros dois quilos são descartados e vão parar em aterros sanitários e lixões. A constatação está no estudo A Conta Não Fecha: um retrato dos rejeitos plásticos nas organizações brasileiras de catadores , encomendado pela Associação Nacional de Catadores de Materiais Recicláveis (Ancat) com o apoio da Oceana Brasil, do WWF-Brasil e da Coalizão Vida Sem Plástico. Notícias relacionadas: Catálogo reúne informações de quase 190 mil espécies da biodiversidade. Caatinga, Pampa e Pantanal: 60% da flora analisada está sob ameaça. Pampa: agricultura avança sobre campos nativos usados como pastos. Segundo Rafael Eudes, integrante da Coalizão Vida Sem Plástico, o estudo mostra que é preciso pensar em soluções que vão além da capacidade de lidar com resíduos e que também é necessário pensar a geração deles. “Reduzir a geração de rejeitos plásticos exige políticas públicas integradas e o comprometimento de toda a cadeia produtiva. Fabricantes e importadores d",
-      "imageUrl": "https://imagens.ebc.com.br/D-rwtzPTALArLms77ijudCi6dWc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_9004.jpg?itok=3ASYGdiQ",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T18:53:00.000Z",
-      "firstSeenAt": "2026-12-17T19:58:33.738Z",
-      "lastSeenAt": "2026-12-17T19:58:33.738Z"
-    },
-    {
-      "id": "event-9b00bbda",
-      "category": "brasil",
-      "title": "Governo institucionaliza Força Nacional do SUS e premia cientistas",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-institucionaliza-forca-nacional-do-sus-e-premia-cientistas",
-      "description": "O presidente Luiz Inácio Lula da Silva sancionou, nesta quinta-feira (17), a lei que incorpora oficialmente a Força Nacional do SUS ao Sistema Único de Saúde. A iniciativa dá mais segurança jurídica ao programa de resposta a emergências sanitárias e desastres criado em 2011, por meio de decreto presidencial. Na prática, a nova legislação transforma o programa em uma ação permanente de Estado. Dessa forma, futuros governantes só poderão extinguir ou modificar o caráter da Força Nacional do SUS com a aprovação do Congresso Nacional. Notícias relacionadas: Médicos do SUS poderão usar receitas com desenhos a partir de janeiro. PA: Força Nacional do SUS amplia assistência a atingidos por queimadas. Fundo Amazônia destina R$ 96 milhões para projetos sustentáveis. Segundo o governo federal, desde que foi criado como resposta ao desastre de 2011 na Região Serrana do Rio de Janeiro, o programa já realizou mais de 170 missões em todo o país, incluindo o rompimento de barragens em Mariana e Brumadinho, em Minas Gerais; o incêndio na Boate Kiss, em Santa Maria (RS), e tragédias climáticas como a",
-      "imageUrl": "https://imagens.ebc.com.br/AMGo9ofga8AMghfPNA-YCHBMcfI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img_0349.jpg_1.jpg?itok=3JfCHKPB",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T18:50:00.000Z",
-      "firstSeenAt": "2026-12-17T19:58:33.738Z",
-      "lastSeenAt": "2026-12-17T19:58:33.738Z"
-    },
-    {
-      "id": "event-5455d119",
-      "category": "santa-catarina",
-      "title": "Frente fria se afasta, mas alertas de temporais continuam para 14 estados; confira a previsão",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTGE5eXlPR3hvVXlDQkkxRjd5a0JOZTkwR255b2JKR21rbmNiNmJRekw2U19semZPLTRDd1NyTVg3ZTZYZ1NrUllISGJKV2cxdFl2cHA2ZFFjc3hSSFo5NmN3WEQ5VHVlYWZEMm5Ga3FEeG5VT1B5MkthMEN0SWdSYUVSbFpXNXZKSEJOV29nWkladVFLSDJGZXptemhoWlo2RVREaURyV3phYlo3WlMtQ0xQbkptOEd5djZFS3g1eUE4RG9CaGt4WHdJNVJOZGpOM3NGS243Rjg5Zw",
-      "description": "Frente fria se afasta, mas alertas de temporais continuam para 14 estados; confira a previsão &nbsp;&nbsp; www.meteored.com.br",
-      "imageUrl": null,
-      "source": "www.meteored.com.br",
-      "publishedAt": "2026-12-17T18:03:12.000Z",
-      "firstSeenAt": "2026-12-17T23:26:02.424Z",
-      "lastSeenAt": "2026-12-17T23:26:02.424Z"
-    },
-    {
-      "id": "event-20ac0f39",
-      "category": "mundo",
-      "title": "Principais notícias do mundo na tarde de hoje (16)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUl6c2txc2dKQWp4NXpzWWxaUGJ0c0RBY0NzNTVFLXlDYkVnWXZhUVJfLTVRZVA4ODlJWHFaSGhfWlRIRzVjTUpubWRfOTcyQ0ZzVHdHa1A4dVg1UlJJUUxseEI3Y2lDS0E5NFdrM2p0QlpCLVJnb3Y1TlY2aW42NC02RGRRWG03Y0RUNFEwS0dpNTRpbXhSYngya0s3d3ZJTHF5QVgySTlLM2Ew",
-      "description": "Principais notícias do mundo na tarde de hoje (16) &nbsp;&nbsp; Tribuna do Sertão",
-      "imageUrl": null,
-      "source": "Tribuna do Sertão",
-      "publishedAt": "2026-12-17T18:03:00.000Z",
-      "firstSeenAt": "2026-12-17T19:58:33.738Z",
-      "lastSeenAt": "2026-12-17T19:58:33.738Z"
-    },
-    {
-      "id": "event-1a35b4e7",
-      "category": "clima",
-      "title": "Agenda de festivais 2027 ajuda a planejar coleções",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMjZuNEtXY1V6amt1dmNwWU5HVjIyMFRqUlZKX1NfQlhtMFBTSHcxTFREWUUzUFlmVnl2WFNST1d1d3ctNURBNTAwaVU0aF9HYXZkNVduOWp6QWVvWmRsdy1KVTU0LXFwbjBha2xzNlJUbnZNRFo5SVV3cDhsYlJ0QmhYdEVJdkJMQi1MQnlhTVQzOUxKcVFz",
-      "description": "Agenda de festivais 2027 ajuda a planejar coleções &nbsp;&nbsp; GBLJeans",
-      "imageUrl": null,
-      "source": "GBLJeans",
-      "publishedAt": "2026-12-17T16:32:58.000Z",
-      "firstSeenAt": "2026-12-17T19:58:33.738Z",
-      "lastSeenAt": "2026-12-18T02:35:34.992Z"
-    },
-    {
-      "id": "event-99000f71",
-      "category": "mundo",
-      "title": "CBF anuncia apoio à reeleição de Infantino à presidência da Fifa",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdkhwMzRWXy10WGhpYnV0aENydDdBbkp4a2pYNUtDMC1ZSHUzYWZ2OW05MVUzZ2xGbnE1d216ZnJ1Q19DQUJHWGFJbWh3SHlKa2J4ZnNxMmN4aWlpdGdReVMwOXhGaHA5V01oZ1BwMzE3Z1h4bTB5NUpqNWFrVVpPLWo2NmJQTUw3bzAwN0xtbkx5VGdUM2o0UDFlS2pKZFFsRlRlcWtwN0xVRjQzLTlySkRKdllvMW5jVW1WUA",
-      "description": "CBF anuncia apoio à reeleição de Infantino à presidência da Fifa &nbsp;&nbsp; Agência Brasil",
-      "imageUrl": null,
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T16:20:00.000Z",
-      "firstSeenAt": "2026-12-17T19:58:33.738Z",
-      "lastSeenAt": "2026-12-17T19:58:33.738Z"
-    },
-    {
-      "id": "event-c1191c5e",
-      "category": "santa-catarina",
-      "title": "Chuva forte surpreende Campo Grande/MS após avanço rápido de nuvem carregada. Confira o vídeo!",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUGYzME1MVHR1YldQV0dtZmw3VVlfMWJGa2IxQjNlSDNtNnpUeGVhcTN6bGlwRDhJMi05Z09hb0VFT2lFbTNFRmJVRnNXbzFSb0VURnBQaWc2OHdQQ2lWNkFsd3E3RERfYzUyTHVhbEpKbDNXOTdPUWlJd0Z1Mk92QWRWYkdOOGgtamRBOWljbGpwYjlEOUhvaWJnTlpEQ2pnM1BzX2QzQVJQSnR5cFI3UHY0ZWFZN2NzMkVlVVdXd3dQRFdOR1RYS3lGaTdCenotREpWcEtPMGk",
-      "description": "Chuva forte surpreende Campo Grande/MS após avanço rápido de nuvem carregada. Confira o vídeo! &nbsp;&nbsp; Clima ao vivo",
-      "imageUrl": null,
-      "source": "Clima ao vivo",
-      "publishedAt": "2026-12-17T15:43:49.000Z",
-      "firstSeenAt": "2026-12-17T23:26:02.424Z",
-      "lastSeenAt": "2026-12-17T23:26:02.424Z"
-    },
-    {
-      "id": "event-7ecb9c1a",
-      "category": "clima",
-      "title": "Super El Niño: fenômeno pode atingir intensidade máxima no início de 2027",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkgxWGE5OTgyRlZWcmN4NmxWSzluRFlsZ09uOWxMajNTSXFXd3hkYkJDZThIazZHLU44Nk1rdUtfeF9rLUZwSHBNbC1xXzJTdnVXR1N0dlJnd3lIY1FYNXJjMUo2TlhpeTJxU0daTENDZm1OQ3lrR29hM0VjeXdaZWROV0Y1WUJ2T1BCYXpYVUlZaWNTdHpCZUtfTTV6ai0xeUtGQUhsdlhzOUZSMmFxWjNOcDlNbURRRFZWSkhpQQ",
-      "description": "Super El Niño: fenômeno pode atingir intensidade máxima no início de 2027 &nbsp;&nbsp; Portal São Bento Notícias",
-      "imageUrl": null,
-      "source": "Portal São Bento Notícias",
-      "publishedAt": "2026-12-17T15:37:46.000Z",
-      "firstSeenAt": "2026-12-17T23:26:02.424Z",
-      "lastSeenAt": "2026-12-17T23:26:02.424Z"
-    },
-    {
-      "id": "event-1c9a6407",
-      "category": "santa-catarina",
-      "title": "Temporal deixa mais de 2,1 mil pessoas desalojadas em SP",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHhMb29ESlFvQmRKNnpJY2E2SnVoY3FWRkpfLWpKQzhhVE9tbEo3MC1EdlV6R3FXSm0xaE1yTFpDejdZdnJaTXh4azF1djBpMjdvRE5HTEVqQ0pHbDNVM085aDZFVUVoVnJUT3p6R3Y0dXplSHV4RnF4TWpTam9JdVIzRkNya1lvZmpV",
-      "description": "Temporal deixa mais de 2,1 mil pessoas desalojadas em SP &nbsp;&nbsp; Jornal Correio do Brasil",
-      "imageUrl": null,
-      "source": "Jornal Correio do Brasil",
-      "publishedAt": "2026-12-17T15:36:29.000Z",
-      "firstSeenAt": "2026-12-17T19:58:33.738Z",
-      "lastSeenAt": "2026-12-17T19:58:33.738Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-17T15:34:02.199Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 15,
-      "newArticles": 13,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
-    {
-      "at": "2026-12-17T19:58:33.738Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 14,
-      "newArticles": 10,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-17T23:26:02.424Z",
       "ok": true,
@@ -596,14 +562,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-18T20:03:30.620Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 12,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
-  "checkCount": 6,
-  "lastSuccessfulAt": "2026-12-18T15:33:09.402Z",
+  "checkCount": 5,
+  "lastSuccessfulAt": "2026-12-18T20:03:30.620Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-18T15:33:09.402Z",
+      "checkedAt": "2026-12-18T20:03:30.620Z",
       "warnings": [
         {
           "id": "56750",
@@ -677,7 +659,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-18T15:33:09.402Z",
+      "checkedAt": "2026-12-18T20:03:30.620Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
