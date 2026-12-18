@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": "1.0",
-  "fetchedAt": "2026-12-18T02:35:34.992Z",
+  "fetchedAt": "2026-12-18T08:47:28.404Z",
   "priority": [
     "Brasil",
     "Santa Catarina",
@@ -22,6 +22,14 @@
       "label": "Brasil",
       "articles": [
         {
+          "title": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+          "publishedAt": "2026-12-18T01:41:00.000Z",
+          "description": "O Congresso Nacional aprovou na noite desta quinta-feira (17), em sessão conjunta, o Projeto de Lei Orçamentária Anual (PLOA) de 2027 (PLN 24/26). A proposta será encaminhada à sanção presidencial. O texto prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo no valor atualizado de R$ 1.743. Notícias relacionadas: Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi . CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário. O orçamento do próximo ano destina R$ 57,4 bilhões para emendas parlamentares. A proposta já leva em conta as medidas de ajuste fiscal, aprovadas recentemente pelo parlamento. \"Sao recursos que chegarão a estados e municipios para obras, serviços e políticas públicas indicados pelos representantes da população. Este orçamento alia resposabildade fiscal com o cumprimento integral dos mínimos constitucionais e atenção às prioridades do país\", disse o relator do Orçamento, senador Eduardo Braga (MDB-AM). Outros R$ 11,3 bilhões em emendas estão no Orçamento em ações controladas pelo Executivo. O Orçamento prevê ainda que as contas fec",
+          "source": "Agência Brasil",
+          "imageUrl": "https://imagens.ebc.com.br/0HwSJDWP9yfuky1zHDjXlq9LgBQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img20261217165636513.jpg?itok=fXaQqfU7"
+        },
+        {
           "title": "Fux manda restabelecer validade de diplomação de Deltan Dallagnol",
           "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol",
           "publishedAt": "2026-12-18T00:34:00.000Z",
@@ -38,14 +46,6 @@
           "imageUrl": "https://imagens.ebc.com.br/XW9hcqCRFoszirYgblfyrMCR4SQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/14/_d6a5464.jpg?itok=WJigZzFy"
         },
         {
-          "title": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12NEd3VnV4TkdpaGtBdFRmcTFwclB2MnJXeGtkMkx4a3lTQzRCZ0JrVzhMSXNDQkdiRjluQnhGa0xVWm1RREFZZFljR3ZrTDVETXhoTm1ueHFyek1RQVZGR2piVdIBaEFVX3lxTE9RSnlBOUc2Y21HckdUcGsxbnJHZmpCUmtDWmdnb21RSlpjZ1FRTU5FUUtVaFlnNnBqV3QyWV9BRGVERUtseTU5R0RtQnVoeGNnY1BwdkxGOE1SekFqeTJVOGFfV2lNNEpF?oc=5",
-          "publishedAt": "2026-12-17T23:40:55.000Z",
-          "description": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça &nbsp;&nbsp; BBC",
-          "source": "BBC",
-          "imageUrl": null
-        },
-        {
           "title": "Congresso derruba 18 vetos e restabelece reajustes de servidores",
           "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores",
           "publishedAt": "2026-12-17T23:31:00.000Z",
@@ -60,64 +60,14 @@
     {
       "id": "santa-catarina",
       "label": "Santa Catarina",
-      "articles": [
-        {
-          "title": "Massa de ar seco eleva temperaturas aos 35ºC, mas frente fria já tem data para retornar com temporais e coloca 295 cidades em alerta de perigo em SC",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbXl5eVJuTU1FcG8zR0xpVnJIMjhZWXVoQ1lxUnlIamd0eW5WOGtMTUYzbTN5OVdEWGllWExtdUdpOGVWZk4xdkROcE1qNkRHLWRyMmNnRnk2WTByc2Q4NmktMXZFNU1ZTnpqTGVVaXpjTTlQNDNJQzJvWExJblBDWHJkVldBbTFvWmU0LU5NZTdJbmM0dDJSYVJnN2d2ekhIeDlEZzZFQWFHTnBZdW9mNjJ6TmNzVmVrbDJ2QVdKRzE1d2RsU01VaG9sNFgzUDNyWW1ISmhDQzJTUkJPU2MyaVhwMmV0M3d1NFJoMlpHZ1UzQVBnd3BmeGZwdVJrbndoeHBfSm55S0JMMW1wTExtSURJbXc?oc=5",
-          "publishedAt": "2026-12-18T01:56:04.000Z",
-          "description": "Massa de ar seco eleva temperaturas aos 35ºC, mas frente fria já tem data para retornar com temporais e coloca 295 cidades em alerta de perigo em SC &nbsp;&nbsp; HC Notícias",
-          "source": "HC Notícias",
-          "imageUrl": null
-        },
-        {
-          "title": "TEMPORAL EM SP | Jovem conta como sobreviveu a uma enxurrada na Grande São Paulo. O estudante Luân Machado Sousa, de 20 anos, dá detalhes sobre o momento em que é arrastado pela co",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VNENKMm9YUkdNY2pmWUdXbXlaU0xuVk9jVS1wTXRNNXZPYmpRQ0dHWlloTjhRZmQteHVtelpTbkRDeW51ckhweTZmcEp1RGNfSUszNHNR?oc=5",
-          "publishedAt": "2026-12-18T01:31:11.000Z",
-          "description": "TEMPORAL EM SP | Jovem conta como sobreviveu a uma enxurrada na Grande São Paulo. O estudante Luân Machado Sousa, de 20 anos, dá detalhes sobre o momento em que é arrastado pela correnteza de um rio em Cajamar.⁣ ⁣ Saiba mais em estada &nbsp;&nbsp; Instagram",
-          "source": "Instagram",
-          "imageUrl": null
-        },
-        {
-          "title": "Barragem Oeste terá primeira reforma da história e ganhará controle automatizado",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZFFFVkVaSkxRVVZFV3ROSi1PWi1fSVdzVnBxc0R0cEQ5Vl8yODM1SlBZOUZUOHV1cWY0OEVqOUtpYW1rRTFGOTJyb1d1emctS3BEN0UxTGF1YU9WalQ0MWJobzVpaml5VlhTNG8wNndSVUl1QUdjS3lXMV9rcWdMUXR4ODBGRk1zb0tkdGRsZVl1anprZ0lhVlgyam9KS2hhQmVxd3JnSXplWS1rbC1ONA?oc=5",
-          "publishedAt": "2026-12-17T22:40:16.000Z",
-          "description": "Barragem Oeste terá primeira reforma da história e ganhará controle automatizado &nbsp;&nbsp; Defesa Civil de SC",
-          "source": "Defesa Civil de SC",
-          "imageUrl": null
-        }
-      ],
+      "articles": [],
       "checked": true,
       "error": null
     },
     {
       "id": "clima",
       "label": "Clima e El Niño",
-      "articles": [
-        {
-          "title": "El Niño até 2027: veja quando acaba e por que o calor pode durar",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXNwaFk1QWxlZlg5VXhQd0JySDVLLTY1Mmdob0dYU0ZBcE9qUWxMdmZPenY4cmNzWUtZd3YzTmpmUFdKR1Uwbm56YVlFdjFxY3JIa282TjRlcV9HZjZYb05CV2UtQk03NVNyQ1JTQzgtMThaMVBsQ29jZE41MmRqWFgxMDVzd09SWjFZVXpuZk1DSTg3NkZkcDUydndiOGFH?oc=5",
-          "publishedAt": "2026-12-17T22:48:58.000Z",
-          "description": "El Niño até 2027: veja quando acaba e por que o calor pode durar &nbsp;&nbsp; Paranaíba Mais",
-          "source": "Paranaíba Mais",
-          "imageUrl": null
-        },
-        {
-          "title": "Agenda de festivais 2027 ajuda a planejar coleções",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMjZuNEtXY1V6amt1dmNwWU5HVjIyMFRqUlZKX1NfQlhtMFBTSHcxTFREWUUzUFlmVnl2WFNST1d1d3ctNURBNTAwaVU0aF9HYXZkNVduOWp6QWVvWmRsdy1KVTU0LXFwbjBha2xzNlJUbnZNRFo5SVV3cDhsYlJ0QmhYdEVJdkJMQi1MQnlhTVQzOUxKcVFz?oc=5",
-          "publishedAt": "2026-12-17T16:32:40.000Z",
-          "description": "Agenda de festivais 2027 ajuda a planejar coleções &nbsp;&nbsp; GBLJeans",
-          "source": "GBLJeans",
-          "imageUrl": null
-        },
-        {
-          "title": "Calor leva país ao terceiro recorde de demanda de energia em três semanas",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeUNGNVJ0S1BLdzVXdjNaN0JFS3ZHTnlheHVxWHpIbnZNRWV2OVljcXdVOWt0WFpTWDNiUGhEMXJXM2JlYnh2Qk1uMlQxLVhXei0xN21TR2NpLUVmdnN5OEp6Rk1OTEJYTjl0eERCRE05YTBGSWlKLWlvY3RxZWZpWUpVa1hiNUxXUndMQjBvWlFBNVh5RGU0Z0pwNXNyeHlMSHpPUEExaVpTcW80RE4wWQ?oc=5",
-          "publishedAt": "2026-12-17T14:21:35.000Z",
-          "description": "Calor leva país ao terceiro recorde de demanda de energia em três semanas &nbsp;&nbsp; Muzambinho.com",
-          "source": "Muzambinho.com",
-          "imageUrl": null
-        }
-      ],
+      "articles": [],
       "checked": true,
       "error": null
     },
@@ -126,27 +76,27 @@
       "label": "Mundo",
       "articles": [
         {
-          "title": "El Niño, embates políticos, futebol e eclipse solar: 5 fatos para acompanhar de perto em 2027",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOeXVhLS1yanFqV1psamNwbWlHZzdJTUxtS3RjckQxVEI0aG1tVU43bEVyWlhXdFQ2ZjJyX1VuSVBJbFUtemxtMDBJdC1CdnBOVDVhTS01WTFPUEs0WWRVU1RpRnYycmltUE83VjFyTGNmbzBCNGNfblMyWjk1dFFnUl9NRml4aWRZN3lJOFJFUDBzMFJFMl9falU4c3RwZzcyZkVSX1Y1QXN4cnZRbzBqMnhjeFVCbGR3S0QwbndoVXdzY1JKdlNseHE4enBqck9oNERCRnQxUnZ6Ry1EZjlBR25qOEtWVzhvSVpmTFkwSThmOHdfUlpSV0tLclU3YTJ5YzgwNzlsZUZQV3NMWTljYzM3R2NjUQ?oc=5",
-          "publishedAt": "2026-12-17T23:20:56.000Z",
-          "description": "El Niño, embates políticos, futebol e eclipse solar: 5 fatos para acompanhar de perto em 2027 &nbsp;&nbsp; O Tempo",
-          "source": "O Tempo",
-          "imageUrl": null
+          "title": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
+          "publishedAt": "2026-12-16T01:08:00.000Z",
+          "description": "O presidente Lula disse nesta terça-feira (15) que nenhum país deve buscar supremacia sobre os outros. E que o Brasil precisa ser respeitado, da mesma forma como respeita países ricos como Estados Unidos e China. As declarações foram dadas durante entrevista coletiva em Miami (EUA), após a Cúpula do G20, o encontro que reúne as maiores economias do mundo. Notícias relacionadas: Brasil não assina documento final do G20 divulgado pela Casa Branca. Lula critica ausência de debate sobre crise climática no G20. Durante sua fala, Lula voltou a criticar a ausência de temas como mudanças climáticas entre os assuntos debatidos da Cúpula e reafirmou que não concorda com a declaração divulgada pelos Estados Unidos , especialmente no que diz respeito às justificativas para a aplicação de tarifas, como as impostas por Washington a diversos países, inclusive o Brasil. O presidente brasileiro lembrou que o G20 foi criado para resolver uma crise causada pelos países ricos na década de 1990 e que deveria se preocupar com questões da humanidade, mas lamentou que as principais decisões tomadas pelo gru",
+          "source": "Agência Brasil",
+          "imageUrl": "https://imagens.ebc.com.br/Cb0NsJA9Wt8n_bTWMXfhd0e5WuI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/16/55711188483_84e9274181_o.jpg?itok=SaV32mvP"
         },
         {
-          "title": "Fifa oficializa venda da transmissão das Copas de 2030 e 2034 para Netflix",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZGFsaFRSeWVOM2VQOWRpXzZ5TGFpXzZ5TmgyRTc4LUxaQkphczJTWXVWQXlKU0s3VGsyUEhNYm1McjdWR0RmSUtlZ3Q5SEdibFY3WXZ3ODlyREI1RE1DaEQxaVpTZllTZklzWWpTdE9IQkdhcU1LNmRzSThaWmQ3M3RIUEQ3alBzdDFGdHRkLTlKR3NubVBBSFI0TUhzclhrY21teFlpc3lJUk9zNUtHX0p5aS1QMnJtTEg0bE1zVWZXZFBwbEFDUg?oc=5",
-          "publishedAt": "2026-12-17T23:07:00.000Z",
-          "description": "Fifa oficializa venda da transmissão das Copas de 2030 e 2034 para Netflix &nbsp;&nbsp; Band",
-          "source": "Band",
-          "imageUrl": null
+          "title": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
+          "publishedAt": "2026-12-15T23:02:00.000Z",
+          "description": "O Brasil não aparece como um dos países que assinam o texto divulgado pela Casa Branca nesta terça-feira (15) após a Cúpula do G20 em Miami. Chamado de “Declaração de Doral”, o texto foi publicado no site oficial do governo dos Estados Unidos e assinado por todos os outros países que participaram do encontro, além da União Europeia e da União Africana. Após a publicação, o Itamaraty divulgou um comunicado afirmando que não reconhece o documento como a Declaração de Líderes do G20. Na nota, o ministério de Relações Exteriores do Brasil diz que a presidência do turno do G20, que no momento são os Estados Unidos, optou por suprimir das deliberações diversos temas relevantes da agenda internacional como mudança do clima, transições energéticas, fontes renováveis e desenvolvimento sustentável. Notícias relacionadas: Lula critica ausência de debate sobre crise climática no G20. Trump e Xi têm protagonismo no G20; trégua comercial está perto do fim. O Itamaraty criticou ainda o trecho da declaração que tenta legitimar as tarifas aplicadas pelos Estados Unidos contra diversos países, incluin",
+          "source": "Agência Brasil",
+          "imageUrl": "https://imagens.ebc.com.br/uTXysiLPMk8tiiKpoXwrSkOkpBU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/lulag20.jpg?itok=KOe4kwiq"
         },
         {
-          "title": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55bXNGVllhYy1SM2lhLUx3V2xuNFR3bGlmUFpZRXFCTVVMeXZrSUVQZTlhNUJpbTZRX2J0eHBsX2hyVHJFb1B0bW1MM1hUZHRHWVY4aG1RU21feE5yMV9mWVM1NNIBaEFVX3lxTFBGTDF0QnlwbEplUEJXeExKRVNueEoxX1lKbzhkbUE0aHA4NWZ0MnBrS3B6SVpHWkVvS1NEX0VIc2JWdEt1ckNQTEktTmpXMkNPSlFpV2FuN3VSTG1XSUpPQVFWVEFpcUNw?oc=5",
-          "publishedAt": "2026-12-17T22:01:14.000Z",
-          "description": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando &nbsp;&nbsp; BBC",
-          "source": "BBC",
+          "title": "Brasil, México e Canadá anunciam cooperação e aumento do comércio",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-mexico-e-canada-anunciam-cooperacao-e-aumento-do-comercio",
+          "publishedAt": "2026-12-15T19:28:00.000Z",
+          "description": "Os presidentes do Brasil, Luiz Inácio Lula da Silva, e do México, Claudia Sheinbaum, e o primeiro-ministro do Canadá, Mark Carney, anunciaram nesta terça-feira (13) um acordo de cooperação e o aumento do comércio entre os três países. Os líderes se reuniram em Miami, nos Estados Unidos, durante a Cúpula do G20, encontro que reúne os chefes de Estado das maiores economias mundiais. Após o encontro, Lula disse que os três países vão trabalhar juntos em áreas como minerais críticos, segurança alimentar, enfrentamento da mudança do clima, combate ao crime organizado transnacional e defesa da democracia . Notícias relacionadas: Trump e Xi têm protagonismo no G20; trégua comercial está perto do fim. Lula no G20: \"Apostar na desregulamentação é receita para catástrofe\". O presidente brasileiro também afirmou que os governos de Brasil, Canadá e México defendem “um ambiente comercial justo, previsível e transparente, com a Organização Mundial do Comércio (OMC) no centro”. Os chefes de Estado devem se reunir novamente em 2027 . >> Siga o canal da Agência Brasil no WhatsApp Tarifas comerciais O",
+          "source": "Agência Brasil",
           "imageUrl": null
         }
       ],
@@ -157,74 +107,49 @@
       "id": "america-latina",
       "label": "América Latina",
       "articles": [],
-      "checked": true,
-      "error": null
+      "checked": false,
+      "error": "This operation was aborted"
     },
     {
       "id": "europa",
       "label": "Europa",
       "articles": [],
-      "checked": true,
-      "error": null
+      "checked": false,
+      "error": "This operation was aborted"
     },
     {
       "id": "asia",
       "label": "Ásia",
       "articles": [],
-      "checked": true,
-      "error": null
+      "checked": false,
+      "error": "This operation was aborted"
     },
     {
       "id": "africa",
       "label": "África",
-      "articles": [
-        {
-          "title": "Afreximbank apoia importação de combustíveis em moeda local em África - Notícias ao Minuto",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYzAtdnBubHBIM3BOUGMyamtVX1ZCeC12YTR5eFg5MlJrUHVXdGZkMEg2OVIwVEVpOEdtLW41TnVVYVJNS3NpaGJjVWlCdVdjWHhvOVY1M3Y1MDlZcGJxeU1vTjlvTm11eTZ4dVYxSXN6UTVMLTJhc2d6YzRxMzFFaFg4QXhUNE9ENFBQR3FVWXZWNms3NlpiV2MzemxoQ2FHOWUtbkhzS190TUZSekZDc0dlTGlWcEdaSFhn?oc=5",
-          "publishedAt": "2026-12-16T16:14:00.000Z",
-          "description": "Afreximbank apoia importação de combustíveis em moeda local em África &nbsp;&nbsp; Notícias ao Minuto",
-          "source": "Notícias ao Minuto",
-          "imageUrl": null
-        }
-      ],
-      "checked": true,
-      "error": null
+      "articles": [],
+      "checked": false,
+      "error": "This operation was aborted"
     },
     {
       "id": "oriente-medio",
       "label": "Oriente Médio",
       "articles": [],
-      "checked": true,
-      "error": null
+      "checked": false,
+      "error": "This operation was aborted"
     },
     {
       "id": "oceania",
       "label": "Oceania",
       "articles": [],
-      "checked": true,
-      "error": null
+      "checked": false,
+      "error": "This operation was aborted"
     }
   ],
   "alerts": {
-    "checked": true,
-    "warnings": [
-      {
-        "id": "56742",
-        "title": "Tempestade",
-        "severity": "Perigo Potencial",
-        "phase": "previsto",
-        "regions": [
-          "DO",
-          "DO",
-          "DE"
-        ],
-        "startsAt": "2026-12-19T00:00:00.000Z",
-        "endsAt": "2026-12-19T00:00:00.000Z",
-        "source": "INMET",
-        "url": "https://avisos.inmet.gov.br/"
-      }
-    ],
-    "error": null
+    "checked": false,
+    "warnings": [],
+    "error": "This operation was aborted"
   },
   "enso": {
     "checked": true,
@@ -253,7 +178,7 @@
     }
   ],
   "hasNews": true,
-  "partial": false,
+  "partial": true,
   "delivery": "github-scheduled-snapshot",
   "live": false,
   "refreshedBy": "scheduled-github-action"

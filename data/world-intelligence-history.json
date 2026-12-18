@@ -4,10 +4,22 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-18T02:35:34.992Z",
-  "oldestEventAt": "2026-12-17T03:04:05.000Z",
-  "windowStartAt": "2026-12-17T02:35:34.992Z",
+  "updatedAt": "2026-12-18T08:47:28.404Z",
+  "oldestEventAt": "2026-12-17T11:16:16.000Z",
+  "windowStartAt": "2026-12-17T08:47:28.404Z",
   "events": [
+    {
+      "id": "event-dcc8edf9",
+      "category": "brasil",
+      "title": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+      "description": "O Congresso Nacional aprovou na noite desta quinta-feira (17), em sessão conjunta, o Projeto de Lei Orçamentária Anual (PLOA) de 2027 (PLN 24/26). A proposta será encaminhada à sanção presidencial. O texto prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo no valor atualizado de R$ 1.743. Notícias relacionadas: Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi . CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário. O orçamento do próximo ano destina R$ 57,4 bilhões para emendas parlamentares. A proposta já leva em conta as medidas de ajuste fiscal, aprovadas recentemente pelo parlamento. \"Sao recursos que chegarão a estados e municipios para obras, serviços e políticas públicas indicados pelos representantes da população. Este orçamento alia resposabildade fiscal com o cumprimento integral dos mínimos constitucionais e atenção às prioridades do país\", disse o relator do Orçamento, senador Eduardo Braga (MDB-AM). Outros R$ 11,3 bilhões em emendas estão no Orçamento em ações controladas pelo Executivo. O Orçamento prevê ainda que as contas fec",
+      "imageUrl": "https://imagens.ebc.com.br/0HwSJDWP9yfuky1zHDjXlq9LgBQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img20261217165636513.jpg?itok=fXaQqfU7",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T01:41:00.000Z",
+      "firstSeenAt": "2026-12-18T08:47:28.404Z",
+      "lastSeenAt": "2026-12-18T08:47:28.404Z"
+    },
     {
       "id": "event-bf32bf66",
       "category": "santa-catarina",
@@ -30,7 +42,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-18T00:34:00.000Z",
       "firstSeenAt": "2026-12-18T02:35:34.992Z",
-      "lastSeenAt": "2026-12-18T02:35:34.992Z"
+      "lastSeenAt": "2026-12-18T08:47:28.404Z"
     },
     {
       "id": "event-66a82f75",
@@ -42,7 +54,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-18T00:15:00.000Z",
       "firstSeenAt": "2026-12-18T02:35:34.992Z",
-      "lastSeenAt": "2026-12-18T02:35:34.992Z"
+      "lastSeenAt": "2026-12-18T08:47:28.404Z"
     },
     {
       "id": "event-3351eb27",
@@ -66,7 +78,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-17T23:31:00.000Z",
       "firstSeenAt": "2026-12-18T02:35:34.992Z",
-      "lastSeenAt": "2026-12-18T02:35:34.992Z"
+      "lastSeenAt": "2026-12-18T08:47:28.404Z"
     },
     {
       "id": "event-a6964af5",
@@ -499,85 +511,9 @@
       "publishedAt": "2026-12-17T11:16:16.000Z",
       "firstSeenAt": "2026-12-17T15:34:02.199Z",
       "lastSeenAt": "2026-12-17T15:34:02.199Z"
-    },
-    {
-      "id": "event-b2feca50",
-      "category": "clima",
-      "title": "92% dos recifes do Indo-Pacífico podem branquear, e o El Niño é só o fósforo",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObXhpWk1LenNHd0pJRTRweGJNZDdEcGhsQ1ZnVkVHTmgxODNCeEltS1BKRXh1bTJCWi1BRjRaZWkzVFNaNkdIR2pvTTZnSHRiMzFZSGlFZkRhM0VlS19IOWJQNS1fMkQ3VmMtdnBkOHBrb1pkV29HT2RIc3FDTk9vV3k1Y0JvazlDWTNFWm9wbDZQMmhwMDE3aUVoZ1lMeXJpUG1LRE1na295SkpSOVdEWThXWQ",
-      "description": "92% dos recifes do Indo-Pacífico podem branquear, e o El Niño é só o fósforo &nbsp;&nbsp; Neo Mondo",
-      "imageUrl": null,
-      "source": "Neo Mondo",
-      "publishedAt": "2026-12-17T08:19:50.000Z",
-      "firstSeenAt": "2026-12-17T08:53:07.771Z",
-      "lastSeenAt": "2026-12-17T08:53:07.771Z"
-    },
-    {
-      "id": "event-b60ee922",
-      "category": "mundo",
-      "title": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – quinta-feira (17/12/2026)",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbnVIQ205WUJudy0yUGNSVUNiTnh3S2U5VURuQkdqd2JWM1FZQlRJRlFRWjBHMkRRSnIteG1BT1pqTFFkMXd1bXEtV1cwaUh2emtLRHhGUGlkUHZkQlAzaTZUZ015NjR2WUFpVFFwTHh4T3NyUFA1RTdiOFEwRERyVHkyVk9yVlBoc1RJckd3RDZ2NUpBZW1nR29oSXNrTzl6ekE1dndPUVhST0pKTkJ1WHJJd2FfMkNwTUtVcUozb04tSnVC",
-      "description": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – quinta-feira (17/12/2026) &nbsp;&nbsp; LANCE!",
-      "imageUrl": null,
-      "source": "LANCE!",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "firstSeenAt": "2026-12-17T08:53:07.771Z",
-      "lastSeenAt": "2026-12-17T08:53:07.771Z"
-    },
-    {
-      "id": "event-816f4cc",
-      "category": "santa-catarina",
-      "title": "Chuva e ventos fortes provocam transtornos em municípios do Rio",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaEwyS1lhS1Q2VVNtOW1mLVVXZlEtTTdaUnN4ZDRaalhORzJIdGJORGQxaU82YjRma3NtTFBCbERDUEszWEVDVWV6THJJSUt2bEprOHJCV2loVmtUcU9lQV9ESWMtNENfWW5GaU9uaEdsQURfMUFGeFQxODdrYUtnZVFrSnUta0ZMSUNnbklrUEFtdE5IcEV4UGRQSmJMTDJmbDZR",
-      "description": "Chuva e ventos fortes provocam transtornos em municípios do Rio &nbsp;&nbsp; Grupo Portal de Notícias",
-      "imageUrl": null,
-      "source": "Grupo Portal de Notícias",
-      "publishedAt": "2026-12-17T04:00:46.000Z",
-      "firstSeenAt": "2026-12-17T08:53:07.771Z",
-      "lastSeenAt": "2026-12-17T08:53:07.771Z"
-    },
-    {
-      "id": "event-27f9160b",
-      "category": "brasil",
-      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 17-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcWF1V3RGSjdveVpnWFRydUotdTkxU3JSN1JMX2pMVkxrTml0NWRxSUF0VzZiMDRrOTdZOHBOUmV4R3pXaWtpbEtsQkQyTjRWZEE4dUNuN3UySTF6aDJCVVFYMWFEb1JuTW9sWWgzM1ZRZGhnV3NWdElQVXNUSXAxeC1BR2xEcUh1bmM1aUFTcURfZ0VPQm1aTk1TdmZIVG5pSHBVSmMwNnNiZFRKY29ZZw",
-      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 17-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-17T03:04:09.000Z",
-      "firstSeenAt": "2026-12-17T08:53:07.771Z",
-      "lastSeenAt": "2026-12-17T08:53:07.771Z"
-    },
-    {
-      "id": "event-11b77f47",
-      "category": "mundo",
-      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 17-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLThwQ3VIMTdYQ2p0UTB2SG54Uk5JSEVqYTFoZkRsZ3Yzdm9LWm0wazZJZjVBWjhLTGpkaGotSzJOWWRpOVVEOGVIUTJPV1JVMjdHTnIwQ05PeXpPejFuTWtoQjN6cWttdlhCc3paRXdRN0RiTUh3R0cySWhxNGN3eUdNamNVbWRjNmJPUl91bW9mazR6NGswQm5mU2V6dnQyQ3EtTWYwUHFSdFpkMWRMTVdBUG0yMFA3ZjNpdTFwNkJldUk",
-      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 17-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-17T03:04:05.000Z",
-      "firstSeenAt": "2026-12-17T08:53:07.771Z",
-      "lastSeenAt": "2026-12-17T08:53:07.771Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-17T02:39:05.759Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 14,
-      "newArticles": 7,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-17T08:53:07.771Z",
       "ok": true,
@@ -661,35 +597,32 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-18T08:47:28.404Z",
+      "ok": true,
+      "partial": true,
+      "observedArticles": 4,
+      "newArticles": 1,
+      "categories": [
+        "brasil",
+        "mundo"
+      ],
+      "inmetChecked": false,
+      "ensoChecked": true
     }
   ],
   "checkCount": 6,
-  "lastSuccessfulAt": "2026-12-18T02:35:34.992Z",
+  "lastSuccessfulAt": "2026-12-18T08:47:28.404Z",
   "latest": {
     "alerts": {
-      "checked": true,
-      "checkedAt": "2026-12-18T02:35:34.992Z",
-      "warnings": [
-        {
-          "id": "56742",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-19T00:00:00.000Z",
-          "endsAt": "2026-12-19T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        }
-      ]
+      "checked": false,
+      "checkedAt": "2026-12-18T08:47:28.404Z",
+      "warnings": []
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-18T02:35:34.992Z",
+      "checkedAt": "2026-12-18T08:47:28.404Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
