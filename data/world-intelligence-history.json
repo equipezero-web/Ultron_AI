@@ -4,10 +4,166 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-18T08:47:28.404Z",
-  "oldestEventAt": "2026-12-17T11:16:16.000Z",
-  "windowStartAt": "2026-12-17T08:47:28.404Z",
+  "updatedAt": "2026-12-18T15:33:09.402Z",
+  "oldestEventAt": "2026-12-17T15:36:29.000Z",
+  "windowStartAt": "2026-12-17T15:33:09.402Z",
   "events": [
+    {
+      "id": "event-9bf71f0f",
+      "category": "mundo",
+      "title": "Vote no X Prêmio melhores do ano Surto Olímpico",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRldLUzR6TFZRYmIwck8zNGwxdFRjRGNZY2lHemppVHg4Z1JNY3pYVEhuTXFBREJDZTIyMnItU0xTVWc4bnlsbndLQ0dBLTRxejhoa1pqOS1nbm1Ea0tnaWVyYVJjcXQxV3dQOXI5UUkwZ2M3QVVuanQtUDh0a29mbFJVbEhwdi1PU0xiTVQ5SlE",
+      "description": "Vote no X Prêmio melhores do ano Surto Olímpico &nbsp;&nbsp; Surto Olímpico",
+      "imageUrl": null,
+      "source": "Surto Olímpico",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "firstSeenAt": "2026-12-18T15:33:09.402Z",
+      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
+    {
+      "id": "event-af9e82c6",
+      "category": "santa-catarina",
+      "title": "Temporais podem atingir Santa Catarina entre sexta-feira e sábado",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSU9qYnN2VElhaXUzY0xJeHE2SnVUSzJNOWpLODF1c3RrZDBxNTVQWG5GZWtsbU54QmxxalBsLVN1YUNjaGpOMVM3dWNZZEdFbktUUXY2ZWtlbHZwQ0RyUDdQY3V3XzM5OVdnMXZCd0VPaG1WNFFmb1pqVnpfb1BJdEVJTUhIZjc5blZ4cGZiUTk0Q1lKT21VNkRsLUw",
+      "description": "Temporais podem atingir Santa Catarina entre sexta-feira e sábado &nbsp;&nbsp; Defesa Civil – SC",
+      "imageUrl": null,
+      "source": "Defesa Civil – SC",
+      "publishedAt": "2026-12-18T14:52:22.000Z",
+      "firstSeenAt": "2026-12-18T15:33:09.402Z",
+      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
+    {
+      "id": "event-fbfcaafa",
+      "category": "brasil",
+      "title": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+      "description": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo dados divulgados nesta sexta-feira (18) pela Receita Federal. No acumulado de janeiro a novembro, a arrecadação alcançou R$ 2,899 trilhões, alta real de 6,99% na comparação com o mesmo período do ano passado. O resultado também é recorde para os 11 primeiros meses do ano. Notícias relacionadas: Arrecadação federal atinge R$ 294 bilhões e bate recorde para outubro. Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN. Arrecadação federal cresce 5,62% em setembro e soma R$ 239,4 bilhões. As receitas administradas pela Receita Federal somaram R$ 242,634 bilhões em novembro, crescimento real de 7,97%. No acumulado do ano, chegaram a R$ 2,766 trilhões, alta de 6,88%. O desempenho mensal foi influenciado por R$ 11,605 bilhões em receitas relacionadas a fatores não recorrentes e alterações na legislação tributária. Desse total, R$ 8",
+      "imageUrl": "https://imagens.ebc.com.br/3AqdyueG0EXRdkxNyN5ASx15IfM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcam20022020-2.jpg?itok=Ez1uyv94",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T14:52:00.000Z",
+      "firstSeenAt": "2026-12-18T15:33:09.402Z",
+      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
+    {
+      "id": "event-17783c78",
+      "category": "mundo",
+      "title": "As reportagens mais lidas do PublishNews em 2026",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3WlBqSGdSY0JxaWlYMjlwZVZzTDFEeGVmTXlXUmJVbG9EVmlPYU5ORWJ6YUpfS3RqSjllbTh6Wjh1NmlHdXkyRW5lYk45R2IxU0JMb2s4NlplYi1EUnBJNm9pNFNnbURPNHpMVXBKd3lNeUxqdnc",
+      "description": "As reportagens mais lidas do PublishNews em 2026 &nbsp;&nbsp; PublishNews",
+      "imageUrl": null,
+      "source": "PublishNews",
+      "publishedAt": "2026-12-18T14:01:18.000Z",
+      "firstSeenAt": "2026-12-18T15:33:09.402Z",
+      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
+    {
+      "id": "event-7467ce66",
+      "category": "santa-catarina",
+      "title": "Verão em SC deve ter chuva próxima da média, mesmo com influência do El Niño",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXRnTFR2eU1yWmVFRU5CUmZUT0VBUjV3UmZ0dmZoMXRRcjdqTlVjbnQyNC1LVS1tWkJqMFRPTjRoZTJEWG1oT0ZodXNJaHJidmZpTVNOMy1RLXZycUo1Q20xYTUyNVpZS1RZbG1obWk3NWgyd28yOERVZl8tSHNJMm9ZVEh0UU5YOWFMUW5HNlpvR3Bnd09wY1ZBa2FhcFJadlN4NVVR",
+      "description": "Verão em SC deve ter chuva próxima da média, mesmo com influência do El Niño &nbsp;&nbsp; Santa Catarina",
+      "imageUrl": null,
+      "source": "Santa Catarina",
+      "publishedAt": "2026-12-18T14:01:00.000Z",
+      "firstSeenAt": "2026-12-18T15:33:09.402Z",
+      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
+    {
+      "id": "event-5c5d1b3b",
+      "category": "brasil",
+      "title": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil",
+      "description": "O programa Mais Médicos, criado pelo governo para aumentar a presença de profissionais de medicina em áreas mais remotas e desassistidas do país, abriu seleção para 791 vagas em 588 municípios, de 26 estados. A bolsa formação recebida pelos médicos é R$ 14,1 mil bruta . A seleção é direcionada tanto para profissionais brasileiros quanto para estrangeiros. A inscrição começou na quinta-feira e segue até 26 de dezembro, por meio da Plataforma de Gerenciamento de Programas de Provimento (PGP) . Notícias relacionadas: SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos. Mais Médicos Especialistas oferece 224 vagas imediatas em nova chamada. Projeto Mais Médicos Especialistas recebe 50 profissionais no Rio. O Ministério da Saúde informou que 20% das vagas são reservadas para negros, quilombolas e indígenas. Há ainda cota para pessoas com deficiência (PcD), que varia de acordo com os quantitativos ofertados por localidade. Este é o 46º ciclo do Programa Mais Médicos e inclui 19 Distritos Sanitários Especiais Indígenas. O Distrito Federal não será contemplado neste ciclo,",
+      "imageUrl": "https://imagens.ebc.com.br/fBVRqkht4p75tGZWP6WZc1lDvwA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/24/_d6a1629.jpg?itok=ab3FgB4T",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T13:58:00.000Z",
+      "firstSeenAt": "2026-12-18T15:33:09.402Z",
+      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
+    {
+      "id": "event-ae9d3b17",
+      "category": "brasil",
+      "title": "PF prende Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-pf-prende-empresario-ligado-ibaneis-e-vorcaro",
+      "description": "A Polícia Federal (PF) prendeu, na noite de quinta-feira (17), em Brasília, o empresário Leonardo Valverde, apontado como elo entre Daniel Vorcaro, ex-dono do Banco Master, e Ibaneis Rocha, ex-governador do Distrito Federal. Valverde se entregou à PF por volta das 22h30, após retornar de uma viagem ao exterior. O mandado de prisão preventiva havia sido expedido pelo Supremo Tribunal Federal (STF) e ainda estava pendente de cumprimento. Notícias relacionadas: Fachin faz apelo para TSE definir situação de Dallagnol. Fux manda restabelecer validade de diplomação de Deltan Dallagnol. Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol. Juntamente com Vorcaro e Ibaneis, o empresário é alvo da Operação Compliance Zero, que apura fraudes financeiras bilionárias envolvendo negócios entre o Master e o BRB, banco público controlado pelo governo do Distrito Federal. O ex-governador do DF foi alvo de um mandado de busca e apreensão na última terça-feira (15), durante a 12ª fase da Compliance Zero . Em sua residência, a PF apreendeu carros, joias, relógios, outros artigos de luxo",
+      "imageUrl": "https://imagens.ebc.com.br/noCpRT67nSdEGgzwlTvDCMP12lk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/leonardo_valverde.jpg?itok=EvGeee0J",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T13:41:00.000Z",
+      "firstSeenAt": "2026-12-18T15:33:09.402Z",
+      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
+    {
+      "id": "event-179b3dbb",
+      "category": "mundo",
+      "title": "Copa do Mundo Feminina e Mundial de Atletismo estão entre os destaques esportivos de 2027",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbDZrWGNqMmNPeUE3THVQbWN1clFRZW51d3RRVTVJWE1UZFhMa0lyVlNQVXBMaEFyc3RCQ3JmYkI4cWY0Y0lNenVBQlloaTlvcXNjc1A4YUQzdTVaNUg2SXNHZHRvNUhyUFJCSVJ0Mm9sRm1fbHNmeXVVbGJ1ZFhqamd1d3ZWS3dIZERfRG5yMFlKMEZmOWU1TjA2ekhGeXZXcTZCRDAtQdIBrAFBVV95cUxOVGxHU1BTVjAwRlZZWUZtREVZUmNydEQ5LW1sWE9PZE53YmtUN3ZnTFdsTGc4akE5V29uX3ZIOGFvZDgwUzZUTnJYNlkwSmIxTXhfcEt0dmVqcDFCc0NWcWF4eXF3WXFFUG5pMzRod2V0d3BuZV90ZGRpZ0c5ZmdBTjhPek9ZdU5qSHcyWVNRcGx3NEltRHE4cVdMbmFCZEdLdUQ3RkNkYjNhdFVp",
+      "description": "Copa do Mundo Feminina e Mundial de Atletismo estão entre os destaques esportivos de 2027 &nbsp;&nbsp; Gazeta Esportiva",
+      "imageUrl": null,
+      "source": "Gazeta Esportiva",
+      "publishedAt": "2026-12-18T13:37:00.000Z",
+      "firstSeenAt": "2026-12-18T15:33:09.402Z",
+      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
+    {
+      "id": "event-585c0756",
+      "category": "brasil",
+      "title": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
+      "description": "As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões observados no mesmo mês do ano passado. Os dados foram divulgados nesta sexta-feira (18) pelo Banco Central (BC). As exportações de bens cresceram 24,3% na comparação anual, alcançando US$ 35,2 bilhões. As importações avançaram 21,7%, para US$ 28,3 bilhões. Com isso, o superávit comercial chegou a US$ 6,9 bilhões, ante US$ 5 bilhões em novembro de 2025. Notícias relacionadas: Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida. Empresas têm até esta sexta para pagar segunda parcela do 13º. Apesar da melhora comercial, o déficit em transações correntes aumentou, pressionado principalmente pela renda primária, que inclui lucros, dividendos e juros. O déficit nessa conta cresceu US$ 2,4 bilhões, enquanto o saldo negativo em serviços aumentou US$ 300 milhões. Nos 12 meses encerrados em novembro, o déficit em transações correntes somou US$ 61,8 bilhões, equivalentes a 2,37% do Produto Interno Bruto (PIB). Em novembro de 2025, o resultado acumulado era nega",
+      "imageUrl": "https://imagens.ebc.com.br/GF-n7EFk-mkpWaoA9OjBMjPKh9I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/dolar_16.jpg?itok=ZIFgY_m3",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T13:27:00.000Z",
+      "firstSeenAt": "2026-12-18T15:33:09.402Z",
+      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
+    {
+      "id": "event-adbfd614",
+      "category": "clima",
+      "title": "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSERLY0w4N0tqR1pJSGp4ME5sVWZtT1BXeTVzbEFkNTh4a29wRXhwdUM1N2huLTBzMml4aTgxZF9oVXFrdzdnbWw4Z0dZSnlvN0picVhYa1ZDUk9mdVhMaFpQUlJISEh2QnJ2VlEwWnlydHY1MWh0QTFtWmx6bmtFd0tpV0o0cDNVZHRwWEp1WDlXeUlVVGNHRjZ6SXJvVGc4QUFNRDI5bnVKTk5aaDFKeFR6eTc0eml3Q2pycVc0R3VJQi1VU2JIUUMxTkQ",
+      "description": "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste &nbsp;&nbsp; INMET",
+      "imageUrl": null,
+      "source": "INMET",
+      "publishedAt": "2026-12-18T13:20:00.000Z",
+      "firstSeenAt": "2026-12-18T15:33:09.402Z",
+      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
+    {
+      "id": "event-be41c9",
+      "category": "santa-catarina",
+      "title": "Temporais e chuva intensa entre a noite desta sexta (18) e a madrugada de sábado (19)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXhIdVk3OFZkV1d4b3ZzV285bWw1eHc4Nkc1LWpxUkh4NktzWW1EWWdweXlwdGNfUDZNdzdPV1BwMFJ5bmswcWVMbzRDM0c5M0hRRFpMSjVTUThVMmx2WGNFa1RpUGFTaThpaURldUd5cmQzQjcyNXJyNGpmT0cxMGRVTDFhc01IQlRaV0pOR00xZElhVE1rakNza1Q4QnpNbEl3ODFXb3VfTGEzUW9HazhR",
+      "description": "Temporais e chuva intensa entre a noite desta sexta (18) e a madrugada de sábado (19) &nbsp;&nbsp; Defesa Civil – SC",
+      "imageUrl": null,
+      "source": "Defesa Civil – SC",
+      "publishedAt": "2026-12-18T13:02:15.000Z",
+      "firstSeenAt": "2026-12-18T15:33:09.402Z",
+      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
+    {
+      "id": "event-9001cf93",
+      "category": "clima",
+      "title": "El Niño intensifica seca no Nordeste e ameaça abastecimento de água em 2027",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOVU0RUJ5Zkg2dURsTUVVbWxka3Z4Y0VJZ19fUWltUGg5dlppSG1KYUdnc2cwdWJ6c0N5NlFuNWRXS3Z4WTVaMGxTRVVYVWx6d1JERjJNVVFHSnBqU3poLU04RXU3Vzhya1ltT01KWlVDWXRDck9odUZXd1U0NkxWZG1JNGlRQ09JenlDSUNJejB3ejVlRUNnam1BbXJRYXRlQVlwZG01akRrUXdPNzZEVGJLWDczaGc",
+      "description": "El Niño intensifica seca no Nordeste e ameaça abastecimento de água em 2027 &nbsp;&nbsp; Natal em Foco",
+      "imageUrl": null,
+      "source": "Natal em Foco",
+      "publishedAt": "2026-12-18T12:56:45.000Z",
+      "firstSeenAt": "2026-12-18T15:33:09.402Z",
+      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
+    {
+      "id": "event-ac297d6e",
+      "category": "clima",
+      "title": "Depois de El Niño muito forte, La Niña ganha previsão para 2027 e acende alerta para produtores",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVU41UmMwNnNWUXFlSEExQ3F1YTl1TnVGcS1Dd25xekNzVFVxaURmbWU4SW00TXBUSnMzNXdoaldkcVd4Uk5BeS1CZjY5SGFQSTZ4NmFyOVVQc3VxTTBzaUR0cDk5M1VRc3pZTHFzSTUybWxEa0M0LWxHNmJtQlpSekxrclhvZlNkTlR4WUxGOEpxVzNMdWM1MVkwbF8yVm9tRDZfY19RTEgxcVNZOW93S2hTTzA2dnRPckJJWHVTdEc2X1RYT1o4",
+      "description": "Depois de El Niño muito forte, La Niña ganha previsão para 2027 e acende alerta para produtores &nbsp;&nbsp; NSC Total",
+      "imageUrl": null,
+      "source": "NSC Total",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "firstSeenAt": "2026-12-18T15:33:09.402Z",
+      "lastSeenAt": "2026-12-18T15:33:09.402Z"
+    },
     {
       "id": "event-dcc8edf9",
       "category": "brasil",
@@ -343,194 +499,9 @@
       "publishedAt": "2026-12-17T15:36:29.000Z",
       "firstSeenAt": "2026-12-17T19:58:33.738Z",
       "lastSeenAt": "2026-12-17T19:58:33.738Z"
-    },
-    {
-      "id": "event-f5f0ef85",
-      "category": "santa-catarina",
-      "title": "Temporal provoca morte, alagamentos e deslizamentos em cidades do RJ",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW9Zekp3Y2JORzltLW9GcFVqaWJvTzU1VTY5bTNyMVdyOEdVTDVkd3NGM0QtRC1ZeU1LZFd5VUJodG1WUUhxdHFaaFp2U1lQendzYkstY05nVWtPNnM2Z3pRNkU1QS1yLXFLM3NTcUtuUXh6UXdTbEVUbnZrMG1lYW5qYUhuWDlWbU85RnRHejNPR1V5VUQ1MXRaV28yY09QX2c",
-      "description": "Temporal provoca morte, alagamentos e deslizamentos em cidades do RJ &nbsp;&nbsp; ErreJota Notícias",
-      "imageUrl": null,
-      "source": "ErreJota Notícias",
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "firstSeenAt": "2026-12-17T19:58:33.738Z",
-      "lastSeenAt": "2026-12-17T19:58:33.738Z"
-    },
-    {
-      "id": "event-f78c4ca4",
-      "category": "brasil",
-      "title": "Polícia de São Paulo faz operações contra lavagem de dinheiro",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policia-de-sao-paulo-faz-operacoes-contra-lavagem-de-dinheiro",
-      "description": "A Polícia Civil paulista está fazendo, nesta quinta-feira (17), duas operações contra lavagem de dinheiro. Uma das ações tem como alvo um grupo acusado de desviar R$ 8 milhões de uma instituição financeira e lavar os recursos em criptoativos. A operação Ciber Noel cumpre quatro mandados de prisão preventiva e 13 de busca e apreensão, nos estados de São Paulo, Goiás e Ceará. Os alvos são acusados de usar credenciais, de forma ilícita, para acessar a infraestrutura de uma financeira responsável pela administração de fundos de investimento. Notícias relacionadas: Polícia Civil de São Paulo faz operação contra Grupo Fictor. Em três horas, o grupo teria realizado 19 transferências indevidas de oito fundos, em um total de R$ 8 milhões, no dia 19 de agosto deste ano. Os recursos furtados foram então direcionados a cinco empresas e a uma pessoa física, através de uma simulação para dar aparência de legalidade às transações. O dinheiro foi distribuído entre diferentes contas e convertidos em criptoativos. A investigação conseguiu garantir o congelamento de R$ 2,4 milhões. >> Siga o canal da A",
-      "imageUrl": "https://imagens.ebc.com.br/LoHxBcfPhqxm8A6ZAfgpl1vyZZc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/design-sem-nome-2026-12-17t095030.735.jpg_copy.jpg?itok=UddMcMrB",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T14:44:00.000Z",
-      "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
-    },
-    {
-      "id": "event-592df477",
-      "category": "brasil",
-      "title": "TSE aprova registro de federação partidária formada por PSB e PDT",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt",
-      "description": "O plenário do Tribunal Superior Eleitoral (TSE) autorizou nesta quinta-feira (17), por unanimidade, o registro da sexta federação partidária do país, dessa vez unindo PSB e PDT, que passam agora, em grande medida, a atuar como se fossem um único partido. Os dois partidos anunciaram a nova federação em novembro , após aprovação do estatuto, que estabelece as regras de funcionamento da federação, o programa político e a composição da direção. Notícias relacionadas: Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa. Câmara aprova PL que proíbe recusa de abertura de conta a políticos. PL dos Mercados Digitais é aprovado no Senado e segue para sanção. Em seguida, foi feito o pedido de registro junto ao TSE, que o aprovou nesta quinta. Todos os ministros seguiram o parecer do relator, Ricardo Villas Bôas Cueva, que atestou a regularidade da documentação apresentada. Os parlamentares de ambos os partidos passam agora a compor uma única bancada, com 21 deputados e 5 senadores. A composição tem reflexo na formação de comissões e na atuação de lideranças, além somar tempo de r",
-      "imageUrl": "https://imagens.ebc.com.br/r3YgluyLijfaV0pS_suj6Ok2IYc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/predio-tse_mcamgo_abr_22062023-4.jpg?itok=oLtXuATp",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T14:27:00.000Z",
-      "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
-    },
-    {
-      "id": "event-3c238dea",
-      "category": "clima",
-      "title": "Calor leva país ao terceiro recorde de demanda de energia em três semanas",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeUNGNVJ0S1BLdzVXdjNaN0JFS3ZHTnlheHVxWHpIbnZNRWV2OVljcXdVOWt0WFpTWDNiUGhEMXJXM2JlYnh2Qk1uMlQxLVhXei0xN21TR2NpLUVmdnN5OEp6Rk1OTEJYTjl0eERCRE05YTBGSWlKLWlvY3RxZWZpWUpVa1hiNUxXUndMQjBvWlFBNVh5RGU0Z0pwNXNyeHlMSHpPUEExaVpTcW80RE4wWQ",
-      "description": "Calor leva país ao terceiro recorde de demanda de energia em três semanas &nbsp;&nbsp; Muzambinho.com",
-      "imageUrl": null,
-      "source": "Muzambinho.com",
-      "publishedAt": "2026-12-17T14:21:35.000Z",
-      "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-18T02:35:34.992Z"
-    },
-    {
-      "id": "event-a64fa745",
-      "category": "brasil",
-      "title": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa",
-      "description": "O presidente Luiz Inácio Lula da Silva convidou o atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), Márcio Fernando Elias Rosa, para assumir o comando do Ministério da Defesa a partir de janeiro de 2027. O anúncio oficial foi feito pelo Palácio do Planalto nesta quinta-feira (17), por meio de nota à imprensa. Com a nomeação, Rosa deixará a área econômica para liderar a pasta responsável por coordenar as políticas de defesa nacional e a interlocução política entre o governo federal e as Forças Armadas (Aeronáutica, Exército e Marinha), sucedendo o atual ministro José Múcio Monteiro . Notícias relacionadas: Alckmin vai comandar o Ministério da Segurança Pública . Trabuco aceita convite de Lula para comandar a Fazenda, diz Planalto. Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN. Paulista de Ibiúna, Márcio Fernando Elias Rosa é advogado e doutor em Direito do Estado. Já atuou como professor universitário e como promotor de Justiça de Direitos Difusos e Coletivos e de justiça e Cidadania do Ministério Público de São Paulo (MPSP), instituição na qual",
-      "imageUrl": "https://imagens.ebc.com.br/P4fkb92W2p6-Ey8TrYvGbtHbaQ8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/02/toms2629.jpg?itok=I75v-H40",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T14:15:00.000Z",
-      "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
-    },
-    {
-      "id": "event-956758b5",
-      "category": "brasil",
-      "title": "PGR tem 15 dias para dar parecer sobre julgamento de ministros do STF",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-tem-15-dias-para-dar-parecer-sobre-julgamento-de-ministros-do-stf",
-      "description": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, determinou nesta quinta-feira (17) que a Procuradoria-Geral da República (PGR) manifeste, no prazo regimental de 15 dias, sua opinião sobre o julgamento de dois pedidos de investigação contra ministros do próprio STF - Alexandre de Moraes e André Mendonça. O procurador-geral da República, Paulo Gonet, deverá dar um parecer também sobre o rito a ser seguido para se processar ministros do STF. A resposta, contudo, deve ficar só para fevereiro, devido ao recesso judiciário, que começa em 20 de dezembro e segue até 31 de janeiro, interrompendo a contagem de prazos. Notícias relacionadas: Fachin devolve a André Mendonça relatoria do Caso Master no STF. Caso Master: Fachin encaminha à PGR citações a quatro ministros do STF. “Entendo que a pendência de apreciação da questão de ordem se coloca como oportunidade propícia a essa manifestação, inclusive à vista de sua potencial repercussão nos demais procedimentos que tramitam nesta presidência e do tempo decorrido desde o início do julgamento”, escreveu Fachin. Os temas são objeto d",
-      "imageUrl": "https://imagens.ebc.com.br/EvAF8s7JLu3dAOSTG8vSm2eG1K0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mca_abr_numero_de_serie_de_4_digitos_090620_5.jpg?itok=7lrtpBjg",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-17T14:13:00.000Z",
-      "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
-    },
-    {
-      "id": "event-e67eb99e",
-      "category": "mundo",
-      "title": "STTP apresenta balanço de ações de 2026 com avanços na mobilidade, sinalização, fiscalização e educação para o trânsito em Campina Grande",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcXNXeVhJeEdmQlBZN1NhaWpkSzB1UWN2RG1Od0hmSGdKVjlWNk9RTWp3N3RBandIaUxTUmRVS1c4TlFvYXlHZGlBRnV0bGxkcW44WHFCdnVyT1hpYU5faUxjRV9lbV9XWGw3ekpzWjUyVTNCdndDT2h1MGFSUmRZR1F0SGRwUk02T2RSZ2NxYVZEUFVaRG5HTWhud2VteVc1dlR1TV82UmY1d3JCNFNUaWJ6akw3aGEwc3FZeDRZYU53T2hUdmdYcEFQX1pYekpia0FkcHJ6UmRfSzItV0c2ckxJclJGSThoZmlxelJNa1p1MVROTFFLVGdYdFE",
-      "description": "STTP apresenta balanço de ações de 2026 com avanços na mobilidade, sinalização, fiscalização e educação para o trânsito em Campina Grande &nbsp;&nbsp; Prefeitura de Campina Grande",
-      "imageUrl": null,
-      "source": "Prefeitura de Campina Grande",
-      "publishedAt": "2026-12-17T14:00:47.000Z",
-      "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
-    },
-    {
-      "id": "event-77483ff9",
-      "category": "santa-catarina",
-      "title": "Sol, calor e mudança do tempo no fim de semana",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeHU2dk9vWlBNaEZDV0pTVEhiNDJKMnJ5dWdEbHZ2c0wyTUt2YzhKR1JqRXhpS3Z2RmdsdThhcTlhM1dXbkZVSEx0b2tIY0tpZlRwSl9wd2RLSFZxek5nVE1VVHB1eG1ha2IyRHBmRVFWQ2RybklyNDJKWm1jN19PNjFLcnNFb0pi",
-      "description": "Sol, calor e mudança do tempo no fim de semana &nbsp;&nbsp; Agora Laguna",
-      "imageUrl": null,
-      "source": "Agora Laguna",
-      "publishedAt": "2026-12-17T12:48:24.000Z",
-      "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
-    },
-    {
-      "id": "event-c8e1f3d0",
-      "category": "mundo",
-      "title": "Do maior Réveillon do mundo à posse presidencial, pequenos negócios se preparam para ampliar faturamento",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdUkzRW8tT1ZTSE9oWWhEek1JS1RyNGFGTnRXVUo4QzlkLUh3M1J5cDVsYnFySmxaQ0NxeDI5aHpJdHZQamhVRmNmRjdWbERwcVp2TnVfUU5TTzFLRzBjMGJUWWIxZXoxT3RzRXVDSDFpRGp2NzZDMVNNQ1V4MlZER25xUHBzWUI2SVlsQzlLeFhYc1RvblppOGZlaUhBSzlsMlFwdjEwYmFaM3hrTkZuMXA5S05tOGJ5WXozRGFyZjVOUjNWY3hHZGZWbTBTNjdLcHN2TFVMcW9EeGdtZEpWR0gwUEFnTVhQZ3Bn",
-      "description": "Do maior Réveillon do mundo à posse presidencial, pequenos negócios se preparam para ampliar faturamento &nbsp;&nbsp; Agência Sebrae de Notícias",
-      "imageUrl": null,
-      "source": "Agência Sebrae de Notícias",
-      "publishedAt": "2026-12-17T12:45:00.000Z",
-      "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
-    },
-    {
-      "id": "event-61e922aa",
-      "category": "mundo",
-      "title": "# 220 Igreja em Notícias — 18/12/2026",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUVdlcmNOU0I4Yk9iNVRBM0pnc2ZVREZDZVBLSUNDYVU2NVpPbnRDTTRJbGNmTjVtMmxKUGQyX25Oc0ZyXzc5eTJaSkRFQ2g4alRZYTIxWVJiTlphbVJ1ZjN4WVZCQjJCaGtWN2lfb05MVmVEWGZOd3hlWlVpdU5FbHJB",
-      "description": "# 220 Igreja em Notícias — 18/12/2026 &nbsp;&nbsp; Arquidiocese de Mariana",
-      "imageUrl": null,
-      "source": "Arquidiocese de Mariana",
-      "publishedAt": "2026-12-17T12:41:09.000Z",
-      "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
-    },
-    {
-      "id": "event-6e527dcc",
-      "category": "clima",
-      "title": "Quando acaba o El Niño? Fenômeno deve perder força ao longo de 2027",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaTcwdkQwTUkzWDE0bzRScDk3NDRocGZPR0lCbkltTjFFcXJ4cFR3TXk2SjdwdXgxcndYYVpMQkhZLTlRTXpJR2RJcEhZSXdFczlrYllnZXd3ZEs4Z0I5cWhUVkdFSExfVzR3cG10UXZqellWYXFHcTlFSnlnZlJJRkNlNHl0R3R0LS1UWTZWRGtESm5hT0pFdG9aX3hMN2tZWTZfT3VIUFA5Zw",
-      "description": "Quando acaba o El Niño? Fenômeno deve perder força ao longo de 2027 &nbsp;&nbsp; Rádio Clube de Canoinhas",
-      "imageUrl": null,
-      "source": "Rádio Clube de Canoinhas",
-      "publishedAt": "2026-12-17T12:19:01.000Z",
-      "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T19:58:33.738Z"
-    },
-    {
-      "id": "event-21f11026",
-      "category": "santa-catarina",
-      "title": "Massa de ar seco eleva temperaturas aos 35ºC, mas frente fria já tem data para retornar com temporais e coloca 295 cidades em alerta de perigo em SC",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbTFFaUpjbWJjTFh1SFRrOU5WaklwSC1FU0xVMUgwQ2trUHNuWUZxeHdQMHB3ZzY0Mzc1M3BGN1FnMVhsdXpBTTM3TkkybkN5NnVDdHpuUnVTS1hPYTl6bkU5RVU1akZNcDZkZ3VUYUhpS3hraGRBQWo4WmxXQ1R1NVItN2NmVk44YWJVdEx0cjFvdFd2WHJNNmUwR1ZkT21xLWVDZkxwZmpNZkdmMXBhXzM3X2JIYTlESVEwQlJNaUJhVl9vOHVvNmF5Znp2ZVdCeG03OTJ6N0Jka0ppUFAzeDRrR2p0cllET0NLOWVzQW52YWtyR0xuV2tMTkVYNUUyWTlsVGc2VQ",
-      "description": "Massa de ar seco eleva temperaturas aos 35ºC, mas frente fria já tem data para retornar com temporais e coloca 295 cidades em alerta de perigo em SC &nbsp;&nbsp; ND Mais",
-      "imageUrl": null,
-      "source": "ND Mais",
-      "publishedAt": "2026-12-17T12:14:48.000Z",
-      "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
-    },
-    {
-      "id": "event-25b8bfd2",
-      "category": "santa-catarina",
-      "title": "Temporais no Sul geram quase 8 mil acionamentos de seguro e R$ 52,7 milhões em indenizações",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGRNckVTWGFNYVhncXRDUmZ6ejA2Z1UtVTdpOVlQcThTMkRhZV9PNVg5al9QckxPQm1rZlpvcHlhZWxXdzVIOGxJQWtfRkJrZlJQbm5QenJ6WlAtbXFxSG5yQmpETHJSLXFQQVBpZVF2cWNNeUZ1VndlLVFad1BaZTNtUk5jZU15cHRVRFktcmpnZUY3VHNHV3RyYmtmS05OLVFrVTJYazRDUVEtdEdTZUplYjRxQnA3cWc",
-      "description": "Temporais no Sul geram quase 8 mil acionamentos de seguro e R$ 52,7 milhões em indenizações &nbsp;&nbsp; CQCS",
-      "imageUrl": null,
-      "source": "CQCS",
-      "publishedAt": "2026-12-17T11:26:31.000Z",
-      "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T19:58:33.738Z"
-    },
-    {
-      "id": "event-5674b619",
-      "category": "clima",
-      "title": "2026, o ano em que o El Niño antecipou o clima da próxima década",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY3ZyUVFZT2FwLTRNXzBqOEo4OTVTWjdqeXF5Um0zWGJub3VrYnZtNFpCWVRHWG05QUpjUUNTT2RsTnlNN2Z5WllZNDRVVHdNVktJVWRYUjJYX1Z1TkhLU1NDX1dLbWx1NmlYQmFtNTE5TGdYZ3psODkyTWNRNVI5WjlSMnpmRzZPckRrc0NQc1Bid01NaTdaRnlaNHRWREdGX3lIYjhGX1BvSHM",
-      "description": "2026, o ano em que o El Niño antecipou o clima da próxima década &nbsp;&nbsp; Cana Online",
-      "imageUrl": null,
-      "source": "Cana Online",
-      "publishedAt": "2026-12-17T11:16:16.000Z",
-      "firstSeenAt": "2026-12-17T15:34:02.199Z",
-      "lastSeenAt": "2026-12-17T15:34:02.199Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-17T08:53:07.771Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 15,
-      "newArticles": 8,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-17T15:34:02.199Z",
       "ok": true,
@@ -610,19 +581,103 @@
       ],
       "inmetChecked": false,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-18T15:33:09.402Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 13,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 6,
-  "lastSuccessfulAt": "2026-12-18T08:47:28.404Z",
+  "lastSuccessfulAt": "2026-12-18T15:33:09.402Z",
   "latest": {
     "alerts": {
-      "checked": false,
-      "checkedAt": "2026-12-18T08:47:28.404Z",
-      "warnings": []
+      "checked": true,
+      "checkedAt": "2026-12-18T15:33:09.402Z",
+      "warnings": [
+        {
+          "id": "56750",
+          "title": "Onda de Calor",
+          "severity": "Grande Perigo",
+          "phase": "vigente",
+          "regions": [],
+          "startsAt": "2026-12-09T00:00:00.000Z",
+          "endsAt": "2026-12-19T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56764",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO"
+          ],
+          "startsAt": "2026-12-19T00:00:00.000Z",
+          "endsAt": "2026-12-19T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56760",
+          "title": "Baixa Umidade",
+          "severity": "Perigo Potencial",
+          "phase": "vigente",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-18T00:00:00.000Z",
+          "endsAt": "2026-12-19T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56762",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-19T00:00:00.000Z",
+          "endsAt": "2026-12-19T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56765",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-20T00:00:00.000Z",
+          "endsAt": "2026-12-20T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        }
+      ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-18T08:47:28.404Z",
+      "checkedAt": "2026-12-18T15:33:09.402Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
