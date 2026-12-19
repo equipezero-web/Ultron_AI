@@ -4,10 +4,82 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-19T08:36:51.183Z",
-  "oldestEventAt": "2026-12-18T11:00:00.000Z",
-  "windowStartAt": "2026-12-18T08:36:51.183Z",
+  "updatedAt": "2026-12-19T14:39:12.912Z",
+  "oldestEventAt": "2026-12-18T14:49:00.000Z",
+  "windowStartAt": "2026-12-18T14:39:12.912Z",
   "events": [
+    {
+      "id": "event-cfbe482e",
+      "category": "brasil",
+      "title": "Finep lança edital de R$ 50 milhões para cooperativas de reciclagem",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-lanca-edital-de-r-50-milhoes-para-cooperativas-de-reciclagem",
+      "description": "O Ministério da Ciência, Tecnologia e Inovação (MCTI) lançou uma seleção pública de Soluções Tecnológicas para Cooperativas de Reciclagem. O edital foi divulgado nesta sexta-feira (18) pela Financiadora de Estudos e Projetos (Finep), instituição vinculada ao MCTI, durante a ExpoCatadores 2026, encontro nacional de catadores e catadoras, em São Paulo. Ao todo, são oferecidos R$ 50 milhões em recursos não reembolsáveis (subvenção econômica) para projetos desenvolvidos em parceria entre empresas e cooperativas de catadores de materiais recicláveis. Notícias relacionadas: Receita Federal apreende R$ 6 milhões em mochilas falsificadas no Rio. Nova plataforma vai facilitar o reaproveitamento de bens públicos. Procon-RJ encontra irregularidades na venda de bacalhau . Cada projeto selecionado poderá receber de R$ 1 milhão a R$ 5 milhões, com prazo de execução de até 36 meses. Pelo menos 30% dos recursos serão destinados a projetos executados nas regiões Norte, Nordeste e Centro-Oeste. Segundo a Finep, o objetivo é que empresas e cooperativas testem e apliquem, em conjunto, tecnologias no dia",
+      "imageUrl": "https://imagens.ebc.com.br/xSKyzlHw0OZw69qzSS--TvV3JBA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_mg_7795_1.jpg?itok=cScqz2GY",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-19T13:43:00.000Z",
+      "firstSeenAt": "2026-12-19T14:39:12.912Z",
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
+    },
+    {
+      "id": "event-ceebdc5a",
+      "category": "brasil",
+      "title": "Receita Federal apreende R$ 6 milhões em mochilas falsificadas no Rio",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/receita-federal-apreende-r-6-milhoes-em-mochilas-falsificadas-no-rio",
+      "description": "A Receita Federal apreendeu, nesta semana, três contêineres vindos da China, com cerca de 63,4 toneladas de mochilas infantis suspeitas de falsificação. As cargas foram interceptadas nos portos do Rio de Janeiro e de Itaguaí, na Região Metropolitana, e estão avaliadas em aproximadamente R$ 6 milhões. Durante a inspeção, os fiscais identificaram um artifício utilizado para tentar burlar o controle aduaneiro: as estampas e os elementos visuais de marcas conhecidas estavam parcialmente cobertos por adesivos com desenhos genéricos. Segundo o órgão, a técnica indica uma tentativa deliberada de ocultar a identidade comercial dos produtos e dificultar a identificação da pirataria. Notícias relacionadas: Nova plataforma vai facilitar o reaproveitamento de bens públicos. Procon-RJ encontra irregularidades na venda de bacalhau . Pai e dois filhos morrem em desabamento de casa em São Paulo. Acionados pela Receita Federal, representantes das marcas afetadas confirmaram os indícios de violação de propriedade intelectual. Eles devem apresentar, nos próximos dias, laudos técnicos que comprovem a fa",
+      "imageUrl": "https://imagens.ebc.com.br/JWS4RErlSjG3BDe3SgpmyARyJE4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/03/24012014-porto_do_rio_7_1.jpg?itok=YMxQrD6T",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-19T13:30:00.000Z",
+      "firstSeenAt": "2026-12-19T14:39:12.912Z",
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
+    },
+    {
+      "id": "event-134352d6",
+      "category": "brasil",
+      "title": "Rio alerta para mudança na circulação do vírus da Influenza A",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
+      "description": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no estado do Rio de Janeiro. Segundo dados da vigilância de Síndrome Respiratória Aguda Grave (SRAG) atualizados em 15 de dezembro de 2026, o subtipo H1N1 passou a ser o mais identificado entre os vírus influenza A nas amostras analisadas pelo Laboratório Central de Saúde Pública Noel Nutels (Lacen-RJ). Notícias relacionadas: Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox . Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz. Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil. Até a última atualização, o Rio de Janeiro registrou 18.318 internações e 903 mortes por SRAG em 2026, considerando números que englobam todos os agentes infecciosos associados à síndrome. Para a superintendente de Informação Estratégica em Vigilância e Saúde da SES-RJ, Luciane Velasque, o avanço do vírus é agravado pela baixa adesão à imunização. “O cenário preocupa também em razão da baixa c",
+      "imageUrl": "https://imagens.ebc.com.br/R64rNvopoI7AzyW7oj3JZx-BH9s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/04/22/34999012704_80701abaf3_o.jpg?itok=bfXBkLwQ",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-19T12:48:00.000Z",
+      "firstSeenAt": "2026-12-19T14:39:12.912Z",
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
+    },
+    {
+      "id": "event-f704f21f",
+      "category": "brasil",
+      "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlZlODB3ZHNzUXZqdVBlcFpqcG5IUTNJdnFGRlcxTm9aRllEWU9RZ1JTTWRGMFFCZG1GSmMtNUlXRVQ4Mjg2UDhJT3VtM3dXZ1BKb0ZFbGs1Y0JoY3lqZGJZMURPbVN6OGpqSm9JdFJTZS1ERk94UHpycFlEdlgyRHNPM1h6ZncxejlVUjZFWkMzVlRMX2hqY2F5dnZvOHJaLVVnMDJsajZRSW9MWlYyMHlVcw",
+      "description": "Receita recupera R$ 30 bilhões em negociações tributárias &nbsp;&nbsp; Agência Brasil",
+      "imageUrl": null,
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-19T12:24:00.000Z",
+      "firstSeenAt": "2026-12-19T14:39:12.912Z",
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
+    },
+    {
+      "id": "event-a84c6f90",
+      "category": "santa-catarina",
+      "title": "El Niño, calor e temporais: veja o que esperar do verão",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTDZOMkNxblpmN053MEFkMFVvMUJGbW5zdHJMLTg1YWFnN090R1kzYmxjU01yeEVLbE5LNEFRZWVpanNGRER6aUUzX21HS1NNNHhrTjVPZG15MEptbWRXcW9VMWFObGxfMU5kX3gxdmJNdFRDLXFoeXZyUUhYT1hBcDdnOFktemF5UlNLTElsNzB6T01FaDJzYUhYd0J3aFkz",
+      "description": "El Niño, calor e temporais: veja o que esperar do verão &nbsp;&nbsp; Riomafra Mix",
+      "imageUrl": null,
+      "source": "Riomafra Mix",
+      "publishedAt": "2026-12-19T12:02:27.000Z",
+      "firstSeenAt": "2026-12-19T14:39:12.912Z",
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
+    },
+    {
+      "id": "event-6fb7b130",
+      "category": "mundo",
+      "title": "'Natal do povo': novos protestos contra alto custo de vida preocupam autoridades e donos de lojas na França",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOcnN0dXZBSUVacjBiRzMzVmI2czRuZlpYLWpOOTZuS3QtOVdTemVIT1FUSmJQT0duUVU4UENqaGJ6OVlQLVNzVVJycE1wY1NveFBybU9ELWRDcmw1d0JOUEc2ZFA1Q3dIbnlpaE84Njh2UU04TnNrS1d3S0FfVERpMllDR3FsMTQtdVFkYTBxUGtfLWJvRk94cTA4SzVJMFJhdlFHWFB3NW0wUEVMRS02c3Q2bHk2NGMwdGhsNmlycjZvRGJMdDNMUkYtOUNkN2RKSUtFc3lCS255TXlZdzFTZnVTZnVNU0t2Q05QaEZuVFRjMW1GbVh1VFM4a29BakNLUXpkSXUwOHRNRWRVRjh4dFVLTW9tXzVERWpUVmVFVE04UmM",
+      "description": "'Natal do povo': novos protestos contra alto custo de vida preocupam autoridades e donos de lojas na França &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-12-19T11:36:00.000Z",
+      "firstSeenAt": "2026-12-19T14:39:12.912Z",
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
+    },
     {
       "id": "event-74d3cfe0",
       "category": "mundo",
@@ -30,7 +102,7 @@
       "source": "ND Mais",
       "publishedAt": "2026-12-19T03:07:37.000Z",
       "firstSeenAt": "2026-12-19T08:36:51.183Z",
-      "lastSeenAt": "2026-12-19T08:36:51.183Z"
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
     },
     {
       "id": "event-3d4afffb",
@@ -42,7 +114,7 @@
       "source": "Band",
       "publishedAt": "2026-12-19T03:06:04.000Z",
       "firstSeenAt": "2026-12-19T08:36:51.183Z",
-      "lastSeenAt": "2026-12-19T08:36:51.183Z"
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
     },
     {
       "id": "event-3b8207df",
@@ -55,6 +127,18 @@
       "publishedAt": "2026-12-19T01:59:00.000Z",
       "firstSeenAt": "2026-12-19T08:36:51.183Z",
       "lastSeenAt": "2026-12-19T08:36:51.183Z"
+    },
+    {
+      "id": "event-eef6fdf1",
+      "category": "mundo",
+      "title": "A RedeTV! anunciou nesta sexta-feira (18) o encerramento da parceria com o jornalista e apresentador Nelson Rubens, após 25 anos de trabalho na emissora. Segundo a nota oficial, o",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KdzRtVVdZTllTYWZwMGQ0bDV6YnJLXy1pb3BoM1R6WWpSZEx2WUJvV2EtYW1Mc3diYWhMMW1jSGU4T3ZmMVdkSktsSkJJOU45bFE",
+      "description": "A RedeTV! anunciou nesta sexta-feira (18) o encerramento da parceria com o jornalista e apresentador Nelson Rubens, após 25 anos de trabalho na emissora. Segundo a nota oficial, o desligamento ocorreu em comum acordo. No ar à frente do TV Fama de &nbsp;&nbsp; Instagram",
+      "imageUrl": null,
+      "source": "Instagram",
+      "publishedAt": "2026-12-19T00:40:35.000Z",
+      "firstSeenAt": "2026-12-19T14:39:12.912Z",
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
     },
     {
       "id": "event-6fbc4e3f",
@@ -174,7 +258,7 @@
       "source": "Site da Serra",
       "publishedAt": "2026-12-18T21:18:00.000Z",
       "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-19T08:36:51.183Z"
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
     },
     {
       "id": "event-2e2c1d38",
@@ -198,7 +282,7 @@
       "source": "Litoral na Rede",
       "publishedAt": "2026-12-18T20:49:00.000Z",
       "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-19T08:36:51.183Z"
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
     },
     {
       "id": "event-80da5081",
@@ -261,6 +345,18 @@
       "lastSeenAt": "2026-12-18T20:03:30.620Z"
     },
     {
+      "id": "event-6664c57b",
+      "category": "clima",
+      "title": "Verão deve ter calor acima da média em quase todo o país",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVml2Yl9ZeXE1WjU2Q0h0LUdnVUxhMU9wakc4RTEzMlRNNjlieElsNFlfV3hZVi1ZR1ZBa0dDY3ZfRkkyWWtMckc3NFdFOFB3UXNISUd5dFZRVUdUek5zeklxeTR3UmFwNWotRmdkNzZLNkM2bUItb0prc2tuTS1TZjNJYWdKOGcyd0RpR1hJVWI2V0ZVNnY2Qjc0dUo",
+      "description": "Verão deve ter calor acima da média em quase todo o país &nbsp;&nbsp; Revista Cultivar",
+      "imageUrl": null,
+      "source": "Revista Cultivar",
+      "publishedAt": "2026-12-18T18:48:25.000Z",
+      "firstSeenAt": "2026-12-19T14:39:12.912Z",
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
+    },
+    {
       "id": "event-d1feabbb",
       "category": "brasil",
       "title": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
@@ -283,6 +379,18 @@
       "publishedAt": "2026-12-18T18:40:00.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
       "lastSeenAt": "2026-12-18T20:03:30.620Z"
+    },
+    {
+      "id": "event-d0d959b",
+      "category": "santa-catarina",
+      "title": "Calor dá lugar a temporais e risco de estragos no Oeste de SC",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa3VhZzBTLVU1aUJ6dkZKcU9oQTVsdWRMdFUwTktlMnJMYXBBZmtTSDdJeGNCZFZrUHBRWENPSGVvQVRBbURBcjFYcjdyT2R2c0VTcU5EMDRiRlEzeTBxVDQ1RnhOSVpxbFgzWVZxbGdlalZiZjFQdXhBaUZja2FrQlU2TmZkaXptQjBFb3JTeG5nay00eVBpeG1uMA",
+      "description": "Calor dá lugar a temporais e risco de estragos no Oeste de SC &nbsp;&nbsp; Canal Ideal",
+      "imageUrl": null,
+      "source": "Canal Ideal",
+      "publishedAt": "2026-12-18T18:26:00.000Z",
+      "firstSeenAt": "2026-12-19T14:39:12.912Z",
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
     },
     {
       "id": "event-2f965b3e",
@@ -330,7 +438,7 @@
       "source": "Notícias ao Minuto",
       "publishedAt": "2026-12-18T17:14:00.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-19T08:36:51.183Z"
+      "lastSeenAt": "2026-12-19T14:39:12.912Z"
     },
     {
       "id": "event-9ff67fbb",
@@ -415,142 +523,9 @@
       "publishedAt": "2026-12-18T14:49:00.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
       "lastSeenAt": "2026-12-18T20:03:30.620Z"
-    },
-    {
-      "id": "event-17783c78",
-      "category": "mundo",
-      "title": "As reportagens mais lidas do PublishNews em 2026",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3WlBqSGdSY0JxaWlYMjlwZVZzTDFEeGVmTXlXUmJVbG9EVmlPYU5ORWJ6YUpfS3RqSjllbTh6Wjh1NmlHdXkyRW5lYk45R2IxU0JMb2s4NlplYi1EUnBJNm9pNFNnbURPNHpMVXBKd3lNeUxqdnc",
-      "description": "As reportagens mais lidas do PublishNews em 2026 &nbsp;&nbsp; PublishNews",
-      "imageUrl": null,
-      "source": "PublishNews",
-      "publishedAt": "2026-12-18T14:01:18.000Z",
-      "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T15:33:09.402Z"
-    },
-    {
-      "id": "event-7467ce66",
-      "category": "santa-catarina",
-      "title": "Verão em SC deve ter chuva próxima da média, mesmo com influência do El Niño",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXRnTFR2eU1yWmVFRU5CUmZUT0VBUjV3UmZ0dmZoMXRRcjdqTlVjbnQyNC1LVS1tWkJqMFRPTjRoZTJEWG1oT0ZodXNJaHJidmZpTVNOMy1RLXZycUo1Q20xYTUyNVpZS1RZbG1obWk3NWgyd28yOERVZl8tSHNJMm9ZVEh0UU5YOWFMUW5HNlpvR3Bnd09wY1ZBa2FhcFJadlN4NVVR",
-      "description": "Verão em SC deve ter chuva próxima da média, mesmo com influência do El Niño &nbsp;&nbsp; Santa Catarina",
-      "imageUrl": null,
-      "source": "Santa Catarina",
-      "publishedAt": "2026-12-18T14:01:00.000Z",
-      "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T15:33:09.402Z"
-    },
-    {
-      "id": "event-5c5d1b3b",
-      "category": "brasil",
-      "title": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil",
-      "description": "O programa Mais Médicos, criado pelo governo para aumentar a presença de profissionais de medicina em áreas mais remotas e desassistidas do país, abriu seleção para 791 vagas em 588 municípios, de 26 estados. A bolsa formação recebida pelos médicos é R$ 14,1 mil bruta . A seleção é direcionada tanto para profissionais brasileiros quanto para estrangeiros. A inscrição começou na quinta-feira e segue até 26 de dezembro, por meio da Plataforma de Gerenciamento de Programas de Provimento (PGP) . Notícias relacionadas: SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos. Mais Médicos Especialistas oferece 224 vagas imediatas em nova chamada. Projeto Mais Médicos Especialistas recebe 50 profissionais no Rio. O Ministério da Saúde informou que 20% das vagas são reservadas para negros, quilombolas e indígenas. Há ainda cota para pessoas com deficiência (PcD), que varia de acordo com os quantitativos ofertados por localidade. Este é o 46º ciclo do Programa Mais Médicos e inclui 19 Distritos Sanitários Especiais Indígenas. O Distrito Federal não será contemplado neste ciclo,",
-      "imageUrl": "https://imagens.ebc.com.br/fBVRqkht4p75tGZWP6WZc1lDvwA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/24/_d6a1629.jpg?itok=ab3FgB4T",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T13:58:00.000Z",
-      "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T15:33:09.402Z"
-    },
-    {
-      "id": "event-ae9d3b17",
-      "category": "brasil",
-      "title": "PF prende Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-pf-prende-empresario-ligado-ibaneis-e-vorcaro",
-      "description": "A Polícia Federal (PF) prendeu, na noite de quinta-feira (17), em Brasília, o empresário Leonardo Valverde, apontado como elo entre Daniel Vorcaro, ex-dono do Banco Master, e Ibaneis Rocha, ex-governador do Distrito Federal. Valverde se entregou à PF por volta das 22h30, após retornar de uma viagem ao exterior. O mandado de prisão preventiva havia sido expedido pelo Supremo Tribunal Federal (STF) e ainda estava pendente de cumprimento. Notícias relacionadas: Fachin faz apelo para TSE definir situação de Dallagnol. Fux manda restabelecer validade de diplomação de Deltan Dallagnol. Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol. Juntamente com Vorcaro e Ibaneis, o empresário é alvo da Operação Compliance Zero, que apura fraudes financeiras bilionárias envolvendo negócios entre o Master e o BRB, banco público controlado pelo governo do Distrito Federal. O ex-governador do DF foi alvo de um mandado de busca e apreensão na última terça-feira (15), durante a 12ª fase da Compliance Zero . Em sua residência, a PF apreendeu carros, joias, relógios, outros artigos de luxo",
-      "imageUrl": "https://imagens.ebc.com.br/noCpRT67nSdEGgzwlTvDCMP12lk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/leonardo_valverde.jpg?itok=EvGeee0J",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T13:41:00.000Z",
-      "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T15:33:09.402Z"
-    },
-    {
-      "id": "event-179b3dbb",
-      "category": "mundo",
-      "title": "Copa do Mundo Feminina e Mundial de Atletismo estão entre os destaques esportivos de 2027",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbDZrWGNqMmNPeUE3THVQbWN1clFRZW51d3RRVTVJWE1UZFhMa0lyVlNQVXBMaEFyc3RCQ3JmYkI4cWY0Y0lNenVBQlloaTlvcXNjc1A4YUQzdTVaNUg2SXNHZHRvNUhyUFJCSVJ0Mm9sRm1fbHNmeXVVbGJ1ZFhqamd1d3ZWS3dIZERfRG5yMFlKMEZmOWU1TjA2ekhGeXZXcTZCRDAtQdIBrAFBVV95cUxOVGxHU1BTVjAwRlZZWUZtREVZUmNydEQ5LW1sWE9PZE53YmtUN3ZnTFdsTGc4akE5V29uX3ZIOGFvZDgwUzZUTnJYNlkwSmIxTXhfcEt0dmVqcDFCc0NWcWF4eXF3WXFFUG5pMzRod2V0d3BuZV90ZGRpZ0c5ZmdBTjhPek9ZdU5qSHcyWVNRcGx3NEltRHE4cVdMbmFCZEdLdUQ3RkNkYjNhdFVp",
-      "description": "Copa do Mundo Feminina e Mundial de Atletismo estão entre os destaques esportivos de 2027 &nbsp;&nbsp; Gazeta Esportiva",
-      "imageUrl": null,
-      "source": "Gazeta Esportiva",
-      "publishedAt": "2026-12-18T13:37:00.000Z",
-      "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T15:33:09.402Z"
-    },
-    {
-      "id": "event-585c0756",
-      "category": "brasil",
-      "title": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
-      "description": "As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões observados no mesmo mês do ano passado. Os dados foram divulgados nesta sexta-feira (18) pelo Banco Central (BC). As exportações de bens cresceram 24,3% na comparação anual, alcançando US$ 35,2 bilhões. As importações avançaram 21,7%, para US$ 28,3 bilhões. Com isso, o superávit comercial chegou a US$ 6,9 bilhões, ante US$ 5 bilhões em novembro de 2025. Notícias relacionadas: Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida. Empresas têm até esta sexta para pagar segunda parcela do 13º. Apesar da melhora comercial, o déficit em transações correntes aumentou, pressionado principalmente pela renda primária, que inclui lucros, dividendos e juros. O déficit nessa conta cresceu US$ 2,4 bilhões, enquanto o saldo negativo em serviços aumentou US$ 300 milhões. Nos 12 meses encerrados em novembro, o déficit em transações correntes somou US$ 61,8 bilhões, equivalentes a 2,37% do Produto Interno Bruto (PIB). Em novembro de 2025, o resultado acumulado era nega",
-      "imageUrl": "https://imagens.ebc.com.br/GF-n7EFk-mkpWaoA9OjBMjPKh9I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/dolar_16.jpg?itok=ZIFgY_m3",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T13:27:00.000Z",
-      "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T15:33:09.402Z"
-    },
-    {
-      "id": "event-adbfd614",
-      "category": "clima",
-      "title": "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSERLY0w4N0tqR1pJSGp4ME5sVWZtT1BXeTVzbEFkNTh4a29wRXhwdUM1N2huLTBzMml4aTgxZF9oVXFrdzdnbWw4Z0dZSnlvN0picVhYa1ZDUk9mdVhMaFpQUlJISEh2QnJ2VlEwWnlydHY1MWh0QTFtWmx6bmtFd0tpV0o0cDNVZHRwWEp1WDlXeUlVVGNHRjZ6SXJvVGc4QUFNRDI5bnVKTk5aaDFKeFR6eTc0eml3Q2pycVc0R3VJQi1VU2JIUUMxTkQ",
-      "description": "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste &nbsp;&nbsp; INMET",
-      "imageUrl": null,
-      "source": "INMET",
-      "publishedAt": "2026-12-18T13:20:00.000Z",
-      "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
-    },
-    {
-      "id": "event-be41c9",
-      "category": "santa-catarina",
-      "title": "Temporais e chuva intensa entre a noite desta sexta (18) e a madrugada de sábado (19)",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXhIdVk3OFZkV1d4b3ZzV285bWw1eHc4Nkc1LWpxUkh4NktzWW1EWWdweXlwdGNfUDZNdzdPV1BwMFJ5bmswcWVMbzRDM0c5M0hRRFpMSjVTUThVMmx2WGNFa1RpUGFTaThpaURldUd5cmQzQjcyNXJyNGpmT0cxMGRVTDFhc01IQlRaV0pOR00xZElhVE1rakNza1Q4QnpNbEl3ODFXb3VfTGEzUW9HazhR",
-      "description": "Temporais e chuva intensa entre a noite desta sexta (18) e a madrugada de sábado (19) &nbsp;&nbsp; Defesa Civil – SC",
-      "imageUrl": null,
-      "source": "Defesa Civil – SC",
-      "publishedAt": "2026-12-18T13:02:15.000Z",
-      "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T15:33:09.402Z"
-    },
-    {
-      "id": "event-9001cf93",
-      "category": "clima",
-      "title": "El Niño intensifica seca no Nordeste e ameaça abastecimento de água em 2027",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOVU0RUJ5Zkg2dURsTUVVbWxka3Z4Y0VJZ19fUWltUGg5dlppSG1KYUdnc2cwdWJ6c0N5NlFuNWRXS3Z4WTVaMGxTRVVYVWx6d1JERjJNVVFHSnBqU3poLU04RXU3Vzhya1ltT01KWlVDWXRDck9odUZXd1U0NkxWZG1JNGlRQ09JenlDSUNJejB3ejVlRUNnam1BbXJRYXRlQVlwZG01akRrUXdPNzZEVGJLWDczaGc",
-      "description": "El Niño intensifica seca no Nordeste e ameaça abastecimento de água em 2027 &nbsp;&nbsp; Natal em Foco",
-      "imageUrl": null,
-      "source": "Natal em Foco",
-      "publishedAt": "2026-12-18T12:56:45.000Z",
-      "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
-    },
-    {
-      "id": "event-ac297d6e",
-      "category": "clima",
-      "title": "Depois de El Niño muito forte, La Niña ganha previsão para 2027 e acende alerta para produtores",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVU41UmMwNnNWUXFlSEExQ3F1YTl1TnVGcS1Dd25xekNzVFVxaURmbWU4SW00TXBUSnMzNXdoaldkcVd4Uk5BeS1CZjY5SGFQSTZ4NmFyOVVQc3VxTTBzaUR0cDk5M1VRc3pZTHFzSTUybWxEa0M0LWxHNmJtQlpSekxrclhvZlNkTlR4WUxGOEpxVzNMdWM1MVkwbF8yVm9tRDZfY19RTEgxcVNZOW93S2hTTzA2dnRPckJJWHVTdEc2X1RYT1o4",
-      "description": "Depois de El Niño muito forte, La Niña ganha previsão para 2027 e acende alerta para produtores &nbsp;&nbsp; NSC Total",
-      "imageUrl": null,
-      "source": "NSC Total",
-      "publishedAt": "2026-12-18T11:00:00.000Z",
-      "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T15:33:09.402Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-18T08:47:28.404Z",
-      "ok": true,
-      "partial": true,
-      "observedArticles": 4,
-      "newArticles": 1,
-      "categories": [
-        "brasil",
-        "mundo"
-      ],
-      "inmetChecked": false,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-18T15:33:09.402Z",
       "ok": true,
@@ -628,17 +603,46 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-19T14:39:12.912Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 9,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 6,
-  "lastSuccessfulAt": "2026-12-19T08:36:51.183Z",
+  "lastSuccessfulAt": "2026-12-19T14:39:12.912Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-19T08:36:51.183Z",
+      "checkedAt": "2026-12-19T14:39:12.912Z",
       "warnings": [
         {
-          "id": "56765",
+          "id": "56776",
+          "title": "Baixa Umidade",
+          "severity": "Perigo Potencial",
+          "phase": "vigente",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-18T00:00:00.000Z",
+          "endsAt": "2026-12-21T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56773",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
@@ -651,12 +655,26 @@
           "endsAt": "2026-12-20T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56774",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-21T00:00:00.000Z",
+          "endsAt": "2026-12-21T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-19T08:36:51.183Z",
+      "checkedAt": "2026-12-19T14:39:12.912Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
