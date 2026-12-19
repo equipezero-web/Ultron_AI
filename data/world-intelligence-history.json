@@ -4,10 +4,58 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-18T23:41:15.460Z",
-  "oldestEventAt": "2026-12-18T00:15:00.000Z",
-  "windowStartAt": "2026-12-17T23:41:15.460Z",
+  "updatedAt": "2026-12-19T02:41:07.421Z",
+  "oldestEventAt": "2026-12-18T11:00:00.000Z",
+  "windowStartAt": "2026-12-18T02:41:07.421Z",
   "events": [
+    {
+      "id": "event-6fbc4e3f",
+      "category": "brasil",
+      "title": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+      "description": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco aplicações, segundo a pasta. As doses entregues fazem parte de um novo lote de 25 mil doses da vacina contra a mpox, quantitativo total que o fabricante do imunizante havia disponibilizado ao Brasil. As primeiras remessas estão sendo destinadas a 18 estados que concentram o maior número de casos da doença ou necessitam reforçar seus estoques locais. Notícias relacionadas: Mpox: entenda sintomas, transmissão, vacinação e tratamento. São Paulo confirma segunda morte por mpox em 2026. >> Siga o canal da Agência Brasil no WhatsApp “A mpox é uma doença diferente e exige uma estratégia diferente, pois não há recomendação da Organização Mundial da Saúde para a vacinação em massa. Então, a estratégia precisa ser muito bem integrada e bem comunicada. Estamos em contato direto com as autoridades de saúde dos estados para fazer esse enfrentamento”, explicou o s",
+      "imageUrl": "https://imagens.ebc.com.br/hOYee9FrLEduEi4vlf78JsfI-84=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/entrega_de_vacinas_mpox.jpeg?itok=MadIlqG-",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T23:42:00.000Z",
+      "firstSeenAt": "2026-12-19T02:41:07.421Z",
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
+    },
+    {
+      "id": "event-2cdff38c",
+      "category": "brasil",
+      "title": "Governo lança projeto para ampliar cidadania digital em favelas",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
+      "description": "Moradores de favelas de Fortaleza (CE) vão participar da criação e do aprimoramento de serviços públicos digitais do governo federal. O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) firmou parceria com a Universidade Federal do Ceará (UFC) e a Central Única das Favelas (Cufa) para desenvolver o projeto-piloto Favelab Gov, que terá investimento de R$ 1 milhão e duração de 12 meses. Notícias relacionadas: Nova plataforma vai facilitar o reaproveitamento de bens públicos. A iniciativa será realizada na comunidade do Poço da Draga e, de forma complementar, no bairro do Barroso. A proposta é incorporar experiências, conhecimentos e soluções desenvolvidas nos territórios periféricos à transformação digital do Estado. O projeto prevê a criação de um laboratório de cidadania digital, com atividades de pesquisa, formação e desenvolvimento colaborativo de soluções. A estrutura utilizará o Favelab, hub criativo localizado no Poço da Draga, e reunirá a atuação da Cufa na mobilização comunitária, da UFC em pesquisa e inovação e do MGI na transformação digital do governo. Para o pr",
+      "imageUrl": "https://imagens.ebc.com.br/yzKsFxArdvQSZeW70KljGzlCzCc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/favelab.jpeg?itok=Mh_mNwKw",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T23:23:00.000Z",
+      "firstSeenAt": "2026-12-19T02:41:07.421Z",
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
+    },
+    {
+      "id": "event-43114f86",
+      "category": "brasil",
+      "title": "AGU processa Meta e TikTok por lucros com anúncios de bets",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets",
+      "description": "A Advocacia-Geral da União (AGU) moveu, nesta sexta-feira (18), uma ação civil pública contra as empresas multinacionais Meta e TikTok por causa da veiculação de anúncios pagos para impulsionar sites de bets após a proibição da atividade. A ação argumenta que as empresas não poderiam lucrar com a propaganda de um setor banido por lei, o que configuraria enriquecimento sem causa “à custa da coletividade”. Anúncios Notícias relacionadas: Governo pode devolver outorgas para facilitar fim das bets. Serviços caem 0,3% em outubro, afetados pelo fim de propaganda de bets. A AGU pede pagamento de, ao menos, R$ 3,14 milhões em relação aos lucros obtidos com os anúncios identificados (R$ 1,77 milhão da Meta e R$ 1,37 milhão do TikTok). Outras indenizações por danos morais coletivos podem ser fixadas pela Justiça. Os valores, segundo o governo, devem ser destinados ao Fundo de Defesa de Direitos Difusos (FDD), voltado a projetos em benefício da sociedade. Ferramentas O órgão pediu também à Justiça Federal do Distrito Federal, de forma urgente, que obrigue as empresas a adotar ferramentas automa",
+      "imageUrl": "https://imagens.ebc.com.br/qv20EFBftqD5zkmjwEOePzMrz-E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/22/pzzb9874.jpg?itok=77PCWWGK",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T23:14:00.000Z",
+      "firstSeenAt": "2026-12-19T02:41:07.421Z",
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
+    },
+    {
+      "id": "event-ffe417d7",
+      "category": "brasil",
+      "title": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWsxLWtOMHRQeEF5Xy0wZjlnUGFZWmpqOHhoQm5vbTVZelJYWGVvcGVQUlBNS3lkcVFWNzVaTWw1UWtGc2xCaWJyd3NTaWF2NHlHbFk2aXdKRFl2UTZ2UzUxMjhWeVpuY2k4WGFhX0NjYVk5SHhRaE5xMWJ5VWRNTmlDOXhldzVVNFhaUjVDbkxLVUpRU3pXWWdjRVRTckhuRG16Qw",
+      "description": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz &nbsp;&nbsp; CartaCapital",
+      "imageUrl": null,
+      "source": "CartaCapital",
+      "publishedAt": "2026-12-18T22:57:00.000Z",
+      "firstSeenAt": "2026-12-19T02:41:07.421Z",
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
+    },
     {
       "id": "event-19946526",
       "category": "brasil",
@@ -66,7 +114,7 @@
       "source": "Site da Serra",
       "publishedAt": "2026-12-18T21:18:00.000Z",
       "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
     },
     {
       "id": "event-2e2c1d38",
@@ -78,7 +126,7 @@
       "source": "SBT News",
       "publishedAt": "2026-12-18T21:09:01.000Z",
       "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
     },
     {
       "id": "event-9cbd41cb",
@@ -90,7 +138,7 @@
       "source": "Litoral na Rede",
       "publishedAt": "2026-12-18T20:49:00.000Z",
       "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
     },
     {
       "id": "event-80da5081",
@@ -102,7 +150,7 @@
       "source": "Folha de S.Paulo",
       "publishedAt": "2026-12-18T20:26:00.000Z",
       "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
     },
     {
       "id": "event-74a4e7db",
@@ -114,7 +162,7 @@
       "source": "BBC",
       "publishedAt": "2026-12-18T19:22:34.000Z",
       "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
     },
     {
       "id": "event-8aa82f8b",
@@ -198,7 +246,7 @@
       "source": "TV Brusque",
       "publishedAt": "2026-12-18T18:04:45.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
     },
     {
       "id": "event-daf8a834",
@@ -210,7 +258,7 @@
       "source": "Santa Catarina em Pauta",
       "publishedAt": "2026-12-18T17:33:00.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
     },
     {
       "id": "event-91ebf233",
@@ -222,7 +270,19 @@
       "source": "Notícias ao Minuto",
       "publishedAt": "2026-12-18T17:14:00.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
+    },
+    {
+      "id": "event-9ff67fbb",
+      "category": "santa-catarina",
+      "title": "Calor, abafamento e temporais: saiba como será o verão em Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM21GaEFmbEVDNkJNNjN0SDVRc09VbW9PRndyLVdmQ0lXaG1wZUF6eG9EekpSaDFCNkhZalhJUG05QVBaWmF1QmhlZkoxcm5hUW44MmdyN2VaVHNIY3oxM3FvczBXUnNfUnJkRTZKSkFNZlpYWGVUYUQ2MllHTFBUY2FnUlBuNk1oalE",
+      "description": "Calor, abafamento e temporais: saiba como será o verão em Santa Catarina &nbsp;&nbsp; Testo Notícias",
+      "imageUrl": null,
+      "source": "Testo Notícias",
+      "publishedAt": "2026-12-18T16:50:26.000Z",
+      "firstSeenAt": "2026-12-19T02:41:07.421Z",
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
     },
     {
       "id": "event-2a4e0dd3",
@@ -234,7 +294,7 @@
       "source": "Fan F1",
       "publishedAt": "2026-12-18T16:18:00.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T23:41:15.460Z"
+      "lastSeenAt": "2026-12-19T02:41:07.421Z"
     },
     {
       "id": "event-a34583b2",
@@ -415,73 +475,9 @@
       "publishedAt": "2026-12-18T11:00:00.000Z",
       "firstSeenAt": "2026-12-18T15:33:09.402Z",
       "lastSeenAt": "2026-12-18T15:33:09.402Z"
-    },
-    {
-      "id": "event-dcc8edf9",
-      "category": "brasil",
-      "title": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
-      "description": "O Congresso Nacional aprovou na noite desta quinta-feira (17), em sessão conjunta, o Projeto de Lei Orçamentária Anual (PLOA) de 2027 (PLN 24/26). A proposta será encaminhada à sanção presidencial. O texto prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo no valor atualizado de R$ 1.743. Notícias relacionadas: Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi . CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário. O orçamento do próximo ano destina R$ 57,4 bilhões para emendas parlamentares. A proposta já leva em conta as medidas de ajuste fiscal, aprovadas recentemente pelo parlamento. \"Sao recursos que chegarão a estados e municipios para obras, serviços e políticas públicas indicados pelos representantes da população. Este orçamento alia resposabildade fiscal com o cumprimento integral dos mínimos constitucionais e atenção às prioridades do país\", disse o relator do Orçamento, senador Eduardo Braga (MDB-AM). Outros R$ 11,3 bilhões em emendas estão no Orçamento em ações controladas pelo Executivo. O Orçamento prevê ainda que as contas fec",
-      "imageUrl": "https://imagens.ebc.com.br/0HwSJDWP9yfuky1zHDjXlq9LgBQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img20261217165636513.jpg?itok=fXaQqfU7",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T01:41:00.000Z",
-      "firstSeenAt": "2026-12-18T08:47:28.404Z",
-      "lastSeenAt": "2026-12-18T08:47:28.404Z"
-    },
-    {
-      "id": "event-bf32bf66",
-      "category": "santa-catarina",
-      "title": "TEMPORAL EM SP | Jovem conta como sobreviveu a uma enxurrada na Grande São Paulo. O estudante Luân Machado Sousa, de 20 anos, dá detalhes sobre o momento em que é arrastado pela co",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VNENKMm9YUkdNY2pmWUdXbXlaU0xuVk9jVS1wTXRNNXZPYmpRQ0dHWlloTjhRZmQteHVtelpTbkRDeW51ckhweTZmcEp1RGNfSUszNHNR",
-      "description": "TEMPORAL EM SP | Jovem conta como sobreviveu a uma enxurrada na Grande São Paulo. O estudante Luân Machado Sousa, de 20 anos, dá detalhes sobre o momento em que é arrastado pela correnteza de um rio em Cajamar.⁣ ⁣ Saiba mais em estada &nbsp;&nbsp; Instagram",
-      "imageUrl": null,
-      "source": "Instagram",
-      "publishedAt": "2026-12-18T01:31:11.000Z",
-      "firstSeenAt": "2026-12-18T02:35:34.992Z",
-      "lastSeenAt": "2026-12-18T02:35:34.992Z"
-    },
-    {
-      "id": "event-1fc61f88",
-      "category": "brasil",
-      "title": "Fux manda restabelecer validade de diplomação de Deltan Dallagnol",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol",
-      "description": "O ministro do Supremo Tribunal Federal (STF) Luiz Fux determinou que o Tribunal Regional Eleitoral (TRE) do Paraná restabeleça a validade da diplomação do senador eleito do Paraná Deltan Dallagnol. Na decisão, Fux afirma que a decisão do também ministro Flávio Dino suspendendo a diplomação não tem validade porque contraria uma medida cautelar anterior e viola o princípio de juíz natural. Notícias relacionadas: TSE suspende diplomação de Deltan Dallagnol . Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol. Diante disso, Luiz Fux determina que o TRE-PR revalide a diplomação de Dallagnol até que o julgamento do caso no Tribunal Superior Eleitoral (TSE) termine. Guerra de liminares Na quarta-feira (16), o ministro Flávio Dino suspendeu a diplomação de Dallagnol e dos dois suplentes dele, Wilson Picler (PL) e Markenson Marques dos Santos (Novo), até que o caso do senador eleito fosse julgado pelo Tribunal Superior Eleitoral. No mesmo dia, horas depois, o ministro Luiz Fux derrubou a liminar de Flávio Dino e determinou a diplomação de Deltan Dallagnol. A decisão de Flávi",
-      "imageUrl": "https://imagens.ebc.com.br/bVgKn-4ir7uH1f1pjpcSacSW-Ss=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/sem_titulo-13_5.jpg?itok=S28lmemq",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T00:34:00.000Z",
-      "firstSeenAt": "2026-12-18T02:35:34.992Z",
-      "lastSeenAt": "2026-12-18T08:47:28.404Z"
-    },
-    {
-      "id": "event-66a82f75",
-      "category": "brasil",
-      "title": "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
-      "description": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemiológica 47 de 2026, o país registrou 113 mortes de bebês pelo vírus no Sistema Único de Saúde (SUS). Em 2025, no mesmo período, o número de óbitos chegou a 184. Os casos graves da doença também caíram de 21.068 em 2025 para 11.766 em 2026. Uma redução de 44,2%. Notícias relacionadas: Campanha alerta sobre imunização contra vírus que causa bronquiolite. Brasil vacina mais de 1 milhão de gestantes contra VSR em bebês. A redução, segundo o ministério, está relacionada à vacinação . O SUS começou a imunizar mulheres grávidas para o VSR em dezembro de 2025. Desde então, mais de 2,1 milhão de doses foram aplicadas em gestantes de todo o país com o objetivo de proteger os bebês nos seis primeiros meses de vida. Entre as crianças de até 4 anos também houve redução de 29,6% no número de mortes e 19,3% na quantidade de casos graves da doença entre 2025 e 2026. O vírus sincicial respiratório (VSR) é uma das principais ca",
-      "imageUrl": "https://imagens.ebc.com.br/XW9hcqCRFoszirYgblfyrMCR4SQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/14/_d6a5464.jpg?itok=WJigZzFy",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T00:15:00.000Z",
-      "firstSeenAt": "2026-12-18T02:35:34.992Z",
-      "lastSeenAt": "2026-12-18T08:47:28.404Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-18T02:35:34.992Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 10,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-18T08:47:28.404Z",
       "ok": true,
@@ -540,68 +536,31 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-19T02:41:07.421Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 5,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-18T23:41:15.460Z",
+  "lastSuccessfulAt": "2026-12-19T02:41:07.421Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-18T23:41:15.460Z",
+      "checkedAt": "2026-12-19T02:41:07.421Z",
       "warnings": [
-        {
-          "id": "56750",
-          "title": "Onda de Calor",
-          "severity": "Grande Perigo",
-          "phase": "vigente",
-          "regions": [],
-          "startsAt": "2026-12-09T00:00:00.000Z",
-          "endsAt": "2026-12-19T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56764",
-          "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO"
-          ],
-          "startsAt": "2026-12-19T00:00:00.000Z",
-          "endsAt": "2026-12-19T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56760",
-          "title": "Baixa Umidade",
-          "severity": "Perigo Potencial",
-          "phase": "vigente",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-18T00:00:00.000Z",
-          "endsAt": "2026-12-19T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56762",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-19T00:00:00.000Z",
-          "endsAt": "2026-12-19T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
         {
           "id": "56765",
           "title": "Tempestade",
@@ -621,7 +580,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-18T23:41:15.460Z",
+      "checkedAt": "2026-12-19T02:41:07.421Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
