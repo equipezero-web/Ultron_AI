@@ -4,10 +4,130 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-19T14:39:12.912Z",
-  "oldestEventAt": "2026-12-18T14:49:00.000Z",
-  "windowStartAt": "2026-12-18T14:39:12.912Z",
+  "updatedAt": "2026-12-19T18:50:12.253Z",
+  "oldestEventAt": "2026-12-18T18:59:53.000Z",
+  "windowStartAt": "2026-12-18T18:50:12.253Z",
   "events": [
+    {
+      "id": "event-b066534a",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na tarde de hoje (19)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdGZrYV8zMm8xcGgyLUZfRVpsMlJQYkt6QnZHMmQ1LTRHREp6UnIzbC1Vc2t5Mm80aEFkcGxUM29EZUtGQm5pYjBxQ3lPbzd6eVpTa01kLXhWREdlY01aR3dtWl9jVlBfZ1ZuTUN6WkU2SFdhLVFpejNHeDFDaW1fQmhWeUptNHZEZjlXYUVUWHR5M29SMV9vY1p6LXFPQTJKTnhuSFItdTNFUFpl",
+      "description": "Principais notícias do mundo na tarde de hoje (19) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-19T18:40:04.000Z",
+      "firstSeenAt": "2026-12-19T18:50:12.253Z",
+      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+    },
+    {
+      "id": "event-d6621e83",
+      "category": "santa-catarina",
+      "title": "Santa Catarina terá fim de semana com risco de temporais e temperaturas de até 36°C",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON0xvS2RrblZ6TG1NQTg3NDBURGpGS2VUbE0xSDdDSTV1c3BlRVFhNklJOGRCcUFOMmpVMTNxcldBSVhtbUpiZE1UUnZJWU1DSk8tZktBZDA2X2d5WklITEl4Y3hIQ2FLNHJwNmRRbHpMREpiTkpwQkM1RS0ycENHV05EWGJsZVdBRVlZZHE4Z1pVQmdKTWlURTBYT2kwc0F1Wk9Ncm4xVHlSbEZyTElnaV9ON2VjQ3pkNWQwRlNfS3hKT01FRndRTg",
+      "description": "Santa Catarina terá fim de semana com risco de temporais e temperaturas de até 36°C &nbsp;&nbsp; Oeste Mais",
+      "imageUrl": null,
+      "source": "Oeste Mais",
+      "publishedAt": "2026-12-19T18:36:24.000Z",
+      "firstSeenAt": "2026-12-19T18:50:12.253Z",
+      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+    },
+    {
+      "id": "event-34f96406",
+      "category": "brasil",
+      "title": "STF condena ex-assessor de Moraes a 11 anos de prisão",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
+      "description": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas. O ex-assessor foi condenado por quatro crimes: violação de sigilo funcional, coação no curso do processo, obstrução de investigações sobre organização criminosa e tentativa de abolição do Estado Democrático de Direito. Notícias relacionadas: Moraes revoga prisão de ex-chefe da Polícia Civil do Rio. Dosimetria já reduziu penas de 107 condenados por atos golpistas. STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos. Tagliaferro foi chefe da Assessoria Especial de Enfrentamento à Desinformação do TSE durante as eleições de 2022, quando o ministro Alexandre de Moraes, integrante da Primeira Turma, presidiu a Corte Eleitoral. No ano passado, o ex-servidor foi denunciado pela Procuradoria-Geral da República (PGR) por ter vazado para a imprensa, entre 2023 e 2024, informações sigilosas às quais tinha acesso em razão do cargo. Entre os dad",
+      "imageUrl": "https://imagens.ebc.com.br/WZyA0MQT3lwX3L3Vz5dLRzEJFvQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/11/julgamento-trama-golpista-mc_abr_11092025-17.jpg?itok=DCtwcsVw",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-19T17:51:00.000Z",
+      "firstSeenAt": "2026-12-19T18:50:12.253Z",
+      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+    },
+    {
+      "id": "event-6676470c",
+      "category": "mundo",
+      "title": "Costa Rica extradita empresário aos EUA por supostos crimes de tráfico de drogas",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNS09CMFNGaTFYbno5aElmSTllVXllcmdLcS1hUXRnOEljb3RTYWtEQUtJS3RCQkdCd05jeTBnRFAxSkdLZ0RrS3JnMzZwSDdQWGpIY0FrUXdzVGM1cnVDOUhTZE56b1FtZ2hoX1BGWDlrcWNzakp4SmVIbkRFNnIyc1ZSd1ljM1hheXQyN1AwXzNKd0YwekM0SVZDWFR0T0ZjR1FiQjNMQXFRejIyVkVGV1NWZGYyVkZGeHhXWkcwSUdMRVlzY1loTUZPR2k2dE9LbW8zNlNKQ3ozbUpNWFI1d21IQmhBaFZEYTJoUTFZeHZPRGVrNlJwNS13",
+      "description": "Costa Rica extradita empresário aos EUA por supostos crimes de tráfico de drogas &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-12-19T17:39:00.000Z",
+      "firstSeenAt": "2026-12-19T18:50:12.253Z",
+      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+    },
+    {
+      "id": "event-8c5f2f18",
+      "category": "brasil",
+      "title": "Brasil adere à Carta Internacional de Dados Abertos",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos",
+      "description": "O Brasil aderiu à Carta Internacional de Dados Abertos, iniciativa voltada à ampliação do acesso a registros governamentais e ao fortalecimento das ações de transparência pública. Com a adesão, o país passa a ser o 30º integrante formal de uma comunidade de nações e especialistas que trabalham para melhorar a disponibilidade, o acesso, a qualidade e o reúso de dados, abrindo espaço para projetos de colaboração internacional entre governos e sociedade civil. Segundo a Secretaria de Comunicação da Presidência da República, a decisão reforça o compromisso do governo federal de avançar na Política de Dados Abertos (Decreto nº 8.777/2016), conjunto de princípios, diretrizes, instrumentos e iniciativas voltados à disponibilização de dados públicos em formato aberto. Notícias relacionadas: Finep lança edital de R$ 50 milhões para cooperativas de reciclagem. Inmet emite alerta laranja para tempestades em quatro estados. Nova plataforma vai facilitar o reaproveitamento de bens públicos. A adesão também fortalece os mecanismos de transparência estabelecidos pelo Decreto nº 11.529/2023, pela Le",
+      "imageUrl": "https://imagens.ebc.com.br/MeatcHPJJet2okJbfBtk3TpbtKY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2022-05-06t162338z_1_lynxnpei450rz_rtroptp_4_data-global-bis.jpg?itok=143d0QZ4",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-19T17:31:00.000Z",
+      "firstSeenAt": "2026-12-19T18:50:12.253Z",
+      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+    },
+    {
+      "id": "event-8fe4592a",
+      "category": "brasil",
+      "title": "Brasil encerra Mundial de Squash masculino com a melhor campanha da história",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaFRPcUhmdl84V195SVpNWnE1QzVyaVhJZGhUdFI2M3RTUlhEVzAtakRyUDlNMWRGVW1EdzdOdS1Yb2NXbE1QeVBjNTVzMU1saW9obDNjYzlfMk1rS0x6eGJFc3lqc25FWHlxdlZFcHQyR0FSUG1rcmpGTVdhNUdkUVJoTE1DUVI3VUlFS0NHdmlyZzBEaFdzM1gxQks3cEJfVFpfSk96U3RUSjJ5MmhjcTlRdzZUREc5ZEdmc1dVcGJ4R2dVVS00UFFGNzhYVWxYM1hFZFdDZFlYQ2t0UERSREstNlBBejRpZjZ0aWIzRkVZX1V5OGRj",
+      "description": "Brasil encerra Mundial de Squash masculino com a melhor campanha da história &nbsp;&nbsp; GZH",
+      "imageUrl": null,
+      "source": "GZH",
+      "publishedAt": "2026-12-19T17:16:37.000Z",
+      "firstSeenAt": "2026-12-19T18:50:12.253Z",
+      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+    },
+    {
+      "id": "event-f42cf69a",
+      "category": "brasil",
+      "title": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
+      "description": "O delegado Marcos Vinicius Amim, ex-secretário de Polícia Civil do Rio de Janeiro, teve a prisão revogada por decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF). Ele deixou a Cadeia Pública Constantino Cokotós, em Niterói, na Região Metropolitana do Rio, neste sábado (19) pela manhã. O alvará de soltura foi expedido na sexta-feira (18), convertendo a prisão preventiva em liberdade provisória com medidas cautelares, como o uso de tornozeleira eletrônica. Notícias relacionadas: STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos. Dosimetria já reduziu penas de 107 condenados por atos golpistas. STF mantém início da reforma tributária em janeiro de 2027. Amim estava com a prisão preventiva decretada desde 15 de outubro de 2026, na 8ª fase da Operação Unha e Carne , deflagrada pela Polícia Federal contra o envolvimento de agentes públicos e políticos com uma organização criminosa que usava uma rede de postos de combustíveis na Região Metropolitana do Rio para lavar dinheiro. As investigações apontam que o grupo é suspeito de movimentar mais de R$ 7",
+      "imageUrl": "https://imagens.ebc.com.br/EvAF8s7JLu3dAOSTG8vSm2eG1K0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mca_abr_numero_de_serie_de_4_digitos_090620_5.jpg?itok=7lrtpBjg",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-19T17:08:00.000Z",
+      "firstSeenAt": "2026-12-19T18:50:12.253Z",
+      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+    },
+    {
+      "id": "event-f2296e64",
+      "category": "mundo",
+      "title": "O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Lek5DZ2FpaHBvSVltdjBmNEl3anliS1lLc3h2S3FyLWRtVDVrWS1QZzVTQklOSVpnd2I3aC1UZlpyemVlY09CVE5iVTJBaWtyOUdfcFpXejlqVURpNFg0X3p6OA",
+      "description": "O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos? &nbsp;&nbsp; BBC",
+      "imageUrl": null,
+      "source": "BBC",
+      "publishedAt": "2026-12-19T16:55:32.000Z",
+      "firstSeenAt": "2026-12-19T18:50:12.253Z",
+      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+    },
+    {
+      "id": "event-d84ac92a",
+      "category": "santa-catarina",
+      "title": "Chuva pontualmente intensa e temporais isolados nas tardes de sábado (19) e o domingo (20)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUUJva0duRzU0SUNsdVNmSFlfUlg5WkVnX1dOd0dxdnpJYU1RN3Z1cEsyYVRubmlmQjhWYU40VXUxQ3Q5TVdSUW8wM2owYks3SDBFMVBmQ19FeG1RRUo1b3RXN1dPdmpPTkNSUExTNThTT0FpOW1heUdHMGtnTjE3Y2lUdnI4Z25FQ1hCTnhlQUtMYW9sZDEzSVBiVlhQdEc2akJoSmQyRkxaUndaZ0hMaDJkWFdHMVN4",
+      "description": "Chuva pontualmente intensa e temporais isolados nas tardes de sábado (19) e o domingo (20) &nbsp;&nbsp; Defesa Civil – SC",
+      "imageUrl": null,
+      "source": "Defesa Civil – SC",
+      "publishedAt": "2026-12-19T14:23:59.000Z",
+      "firstSeenAt": "2026-12-19T18:50:12.253Z",
+      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+    },
+    {
+      "id": "event-c4b2d135",
+      "category": "santa-catarina",
+      "title": "Final de semana de temporais isolados em Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNa2xSN2lDTV9MTlJnNFVPOGl0MlZxeVkwd3BEcHppZE9uSlJCU3RHdENSVFF0QVdra2xqdkdXcnBpazQtbWJEN3JiUjV0ZFJERmd3LXhuYmxsSzlXSm9naXVGajQ1djdsZFRjUWM0ZFoydV9wUGNBSjlXRW1hakNidGlvTjJnTmdIb1VGeFhwVDVJSVk",
+      "description": "Final de semana de temporais isolados em Santa Catarina &nbsp;&nbsp; Notícia Já",
+      "imageUrl": null,
+      "source": "Notícia Já",
+      "publishedAt": "2026-12-19T14:07:00.000Z",
+      "firstSeenAt": "2026-12-19T18:50:12.253Z",
+      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+    },
     {
       "id": "event-cfbe482e",
       "category": "brasil",
@@ -258,7 +378,7 @@
       "source": "Site da Serra",
       "publishedAt": "2026-12-18T21:18:00.000Z",
       "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-19T14:39:12.912Z"
+      "lastSeenAt": "2026-12-19T18:50:12.253Z"
     },
     {
       "id": "event-2e2c1d38",
@@ -282,7 +402,7 @@
       "source": "Litoral na Rede",
       "publishedAt": "2026-12-18T20:49:00.000Z",
       "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-19T14:39:12.912Z"
+      "lastSeenAt": "2026-12-19T18:50:12.253Z"
     },
     {
       "id": "event-80da5081",
@@ -343,204 +463,9 @@
       "publishedAt": "2026-12-18T18:59:53.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
       "lastSeenAt": "2026-12-18T20:03:30.620Z"
-    },
-    {
-      "id": "event-6664c57b",
-      "category": "clima",
-      "title": "Verão deve ter calor acima da média em quase todo o país",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVml2Yl9ZeXE1WjU2Q0h0LUdnVUxhMU9wakc4RTEzMlRNNjlieElsNFlfV3hZVi1ZR1ZBa0dDY3ZfRkkyWWtMckc3NFdFOFB3UXNISUd5dFZRVUdUek5zeklxeTR3UmFwNWotRmdkNzZLNkM2bUItb0prc2tuTS1TZjNJYWdKOGcyd0RpR1hJVWI2V0ZVNnY2Qjc0dUo",
-      "description": "Verão deve ter calor acima da média em quase todo o país &nbsp;&nbsp; Revista Cultivar",
-      "imageUrl": null,
-      "source": "Revista Cultivar",
-      "publishedAt": "2026-12-18T18:48:25.000Z",
-      "firstSeenAt": "2026-12-19T14:39:12.912Z",
-      "lastSeenAt": "2026-12-19T14:39:12.912Z"
-    },
-    {
-      "id": "event-d1feabbb",
-      "category": "brasil",
-      "title": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo",
-      "description": "A categoria dos catadores de materiais recicláveis se reuniu para a tradicional comemoração de Natal nesta sexta-feira (18) em São Paulo. Compareceram o presidente Luiz Inácio Lula da Silva, além de ministros e parlamentares. Promovido pela Associação Nacional dos Catadores e Catadoras de Materiais Recicláveis (Ancat), o Movimento Nacional dos Catadores de Materiais Recicláveis (MNCR) e a Unicatadores, o evento encerra a 13ª Expocatadores , iniciada no último dia 16. O evento apresentou debates sobre reciclagem popular, distribuição de renda para quem coleta, separa e vende materiais. Neste ano foram comemorados também os 25 anos do MNCR. Notícias relacionadas: Salário mínimo deve chegar a R$ 1.743 em 2027. Governo entrega 2.254 moradias em dez cidades de oito estados. Contas externas têm déficit de US$ 4,4 bilhões em novembro. O presidente participa do Natal com os catadores e catadoras desde 2003. No palco, ele destacou a importância de políticas públicas que façam a diferença para garantir cidadania e melhoria real de vida para os trabalhadores do setor. >> Siga o canal da Agência",
-      "imageUrl": "https://imagens.ebc.com.br/aXWGtjjQidS26lO0zRt2KwhvPEE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/_int6468-7.jpg?itok=sucB_bKn",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T18:43:00.000Z",
-      "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
-    },
-    {
-      "id": "event-a5c8c008",
-      "category": "brasil",
-      "title": "Receita Federal terá concurso com 146 vagas e salário de R$ 22 mil",
-      "url": "https://agenciabrasil.ebc.com.br/concursos/noticia/2026-12/receita-tera-concurso-com-146-vagas-e-salario-de-ate-r-22-mil",
-      "description": "A Receita Federal abriu concurso para os cargos de auditor-fiscal e analista tributário. Serão 30 vagas para Auditor, com remuneração básica de R$ 22.921,71 e 116 vagas para o cargo de analista, cuja remuneração inicial básica é de R$ 12.735,99. Nos dois casos, os candidatos devem ter diploma de graduação em curso superior reconhecido pelo Ministério da Educação (MEC). As inscrições começam na próxima segunda-feira (21), às 16h e vão até as 16h do dia 4 de fevereiro de 2027. As taxas de inscrição custam R$ 230,00 para o cargo de auditor-fiscal e R$ 130,00 para o cargo de analista-tributário. Notícias relacionadas: Enamed 2026: Inep divulga gabarito preliminar da reaplicação da prova. CNU 2: servidor pode indicar órgão de preferência a partir de quinta. CNU 1: prazo da lista de espera se encerra nesta sexta-feira. A banca responsável pela prova será a Fundação Getúlio Vargas (FGV). Acesse o edital completo . >> Siga o canal da Agência Brasil no WhatsApp Entre as vagas, 30% são destinadas a pessoas com deficiência, negras, indígenas e quilombolas, da seguinte forma: 5% para pessoas com",
-      "imageUrl": "https://imagens.ebc.com.br/i8-U63GK0zQ025QbVX117GYIsg4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/vestibular.jpg?itok=X3CwEJwf",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T18:40:00.000Z",
-      "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
-    },
-    {
-      "id": "event-d0d959b",
-      "category": "santa-catarina",
-      "title": "Calor dá lugar a temporais e risco de estragos no Oeste de SC",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa3VhZzBTLVU1aUJ6dkZKcU9oQTVsdWRMdFUwTktlMnJMYXBBZmtTSDdJeGNCZFZrUHBRWENPSGVvQVRBbURBcjFYcjdyT2R2c0VTcU5EMDRiRlEzeTBxVDQ1RnhOSVpxbFgzWVZxbGdlalZiZjFQdXhBaUZja2FrQlU2TmZkaXptQjBFb3JTeG5nay00eVBpeG1uMA",
-      "description": "Calor dá lugar a temporais e risco de estragos no Oeste de SC &nbsp;&nbsp; Canal Ideal",
-      "imageUrl": null,
-      "source": "Canal Ideal",
-      "publishedAt": "2026-12-18T18:26:00.000Z",
-      "firstSeenAt": "2026-12-19T14:39:12.912Z",
-      "lastSeenAt": "2026-12-19T14:39:12.912Z"
-    },
-    {
-      "id": "event-2f965b3e",
-      "category": "mundo",
-      "title": "Principais notícias do mundo na tarde de hoje (18)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM25iaEtoVUE5dmRUb1Y1cFN6MjF6NWR4bEZuYVhPVkVzNUZvLThTMVViNzZMazQ4NHZOUjRJT0JuUmgzWS1Fa1owX2FZN1Q2UlhuMTFCaUhtbVo0WUdSeloxN3VSeWtkS09IcjByQVpYWUNma0pCMFF5NWZGYkZRMUUwM3Q4UmRQMlRKbTFqRVdEMW1ZRmNXXzVLZzNKVm1qMHUxT18wQ2ozSDNl",
-      "description": "Principais notícias do mundo na tarde de hoje (18) &nbsp;&nbsp; Tribuna do Sertão",
-      "imageUrl": null,
-      "source": "Tribuna do Sertão",
-      "publishedAt": "2026-12-18T18:20:24.000Z",
-      "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
-    },
-    {
-      "id": "event-7e60be0",
-      "category": "santa-catarina",
-      "title": "Verão começa em Santa Catarina com previsão de chuva dentro da média, apesar de El Niño forte",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNlZIcXVXUThXcHJtaTBPai01LW9keTN6dVVnVnVNZHNDV3FMbmJoeERMUmFrSE5SRFFfdW1HWGhwaG9jSVJ6UFdXTjB4NGpmSmR6bU4xZ2JmUlNrTXcyNDFSLW9meDBfMTNmbm1Wd1BZZEJzQW53NHgxVXdRTlF2UUg4REZ0eEtiOWFubldPQ1o2MzN1WWZUQkJXdU9fa0w4OGY1U29Wd241OEstR0lWVHlOME9VMEpva0NqVTdBYzA2Q2tpY3hRenhGMGZFQ1hoUVE",
-      "description": "Verão começa em Santa Catarina com previsão de chuva dentro da média, apesar de El Niño forte &nbsp;&nbsp; TV Brusque",
-      "imageUrl": null,
-      "source": "TV Brusque",
-      "publishedAt": "2026-12-18T18:04:45.000Z",
-      "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-19T08:36:51.183Z"
-    },
-    {
-      "id": "event-daf8a834",
-      "category": "santa-catarina",
-      "title": "Verão começa em Santa Catarina com previsão de chuva próxima da média e risco de alagamentos",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcWkxZEh2ZTlvTnl4WGJia1U5MkpsOGxlWmM2TWFIYmNPWEo5YXpYUTk3Z1VTU2Jvb1hFeV9HWllvWVJTbV94T0xRNU9aUDlqN3dfWktfX3VHY2Q0N2tGLUhTWUxCNFdybjBTcGxSdWIwb3FZQ2ZjNERZZGhoMVZBVlhFeGc5YW5DQ0x3WXJyWV9JMW1SaTlOUmgzVXgweEpKeDFoWE96LU1LN0dfNlNuTzVqSk1OeTA0VFduSnR4a080SVFtM0JnMVEweUJ4RF9LZng5VURYZVVpSl9r",
-      "description": "Verão começa em Santa Catarina com previsão de chuva próxima da média e risco de alagamentos &nbsp;&nbsp; Santa Catarina em Pauta",
-      "imageUrl": null,
-      "source": "Santa Catarina em Pauta",
-      "publishedAt": "2026-12-18T17:33:00.000Z",
-      "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-19T08:36:51.183Z"
-    },
-    {
-      "id": "event-91ebf233",
-      "category": "africa",
-      "title": "Mota-Engil e Banco Mundial assinam acordo para investimentos em África - Notícias ao Minuto",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcFdKUGdqdUJaNW12bnhna0M5R1NtbG9hY3FxSTRhNGlmcm9uSUdmRUE1NTNWbzgwRFpxTkFlZmpDdE9sSUhReWYtYXM1QVlybV9VelZZVUFJUmNLdWtnN0JPeFgwM1NpRDBHUzh0Z3d3YTExTTR2b1dIdWRidmVBU1RHQ0E0SU1kUlhmLXdTUjQweHlmUHRHd2lScks0cE12TnljRVJ2SzNwZ3hTQ0Y1eWsyTTV5Z2hFeHV2VWpzb0JWeTJhTUE",
-      "description": "Mota-Engil e Banco Mundial assinam acordo para investimentos em África &nbsp;&nbsp; Notícias ao Minuto",
-      "imageUrl": null,
-      "source": "Notícias ao Minuto",
-      "publishedAt": "2026-12-18T17:14:00.000Z",
-      "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-19T14:39:12.912Z"
-    },
-    {
-      "id": "event-9ff67fbb",
-      "category": "santa-catarina",
-      "title": "Calor, abafamento e temporais: saiba como será o verão em Santa Catarina",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM21GaEFmbEVDNkJNNjN0SDVRc09VbW9PRndyLVdmQ0lXaG1wZUF6eG9EekpSaDFCNkhZalhJUG05QVBaWmF1QmhlZkoxcm5hUW44MmdyN2VaVHNIY3oxM3FvczBXUnNfUnJkRTZKSkFNZlpYWGVUYUQ2MllHTFBUY2FnUlBuNk1oalE",
-      "description": "Calor, abafamento e temporais: saiba como será o verão em Santa Catarina &nbsp;&nbsp; Testo Notícias",
-      "imageUrl": null,
-      "source": "Testo Notícias",
-      "publishedAt": "2026-12-18T16:50:26.000Z",
-      "firstSeenAt": "2026-12-19T02:41:07.421Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
-    },
-    {
-      "id": "event-2a4e0dd3",
-      "category": "clima",
-      "title": "Verão em Sergipe terá calor acima da média e previsão de chuvas abaixo do esperado",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMnlWaHdRbHM4LUdHdl9NcnNBQ1gwc0NXZy1FSXhJaFN4M2dUeW0xa3laMmUyZjZRUnpfdnNiSE5vaDB1Nmdqd0tUTDVDZndvOVR1N2RNTllQclJLb0FtVzhMbVZkN2hZeHpURllLYndzRXVON3M5NHRkb1hKRnJaZExMNUZxaFRUcTM5NWR3bFdpZGVrTlhTcTNYVnVEelJSZjRDQ1F1TjJpRFg0anVhZ05nSGpDZw",
-      "description": "Verão em Sergipe terá calor acima da média e previsão de chuvas abaixo do esperado &nbsp;&nbsp; Fan F1",
-      "imageUrl": null,
-      "source": "Fan F1",
-      "publishedAt": "2026-12-18T16:18:00.000Z",
-      "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-19T08:36:51.183Z"
-    },
-    {
-      "id": "event-a34583b2",
-      "category": "mundo",
-      "title": "Orçamento tem recorde de R$ 68,7 bi para parlamentares; Dino x Fux: guerra no STF; SP ainda alagada",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdEQ0YXVZcHNzYXRqUEpncFhxR3paU0dXTGVCM2RKRy1aQ1h4ejV6NmdNS3ZJdVV5QjVyTUNWdWNuamllOGE2UU9uZ0ZVRV9KczVfSW54RTZzalQwVllSWjJET3NBbWJqUTlodVYzbmExalpKcGQ1bzBfUmc0MGJ1Rjl5c3R3TTZmNFF4eUpSSGZHZ1NaTks3OU5PbW9PeE5NTlZ6MXlzRHg3QmJRSlRZeEF6UVVZeXc0WUFSSEREUjNMVU13YVVkME8wa9IB0AFBVV95cUxNbWdDUTN2MDMwZld0cEtqQ1FGbWROTDlRWXNuRmZtSE5DZjZzNFhOclFqRmZQeTdCSm5FRzlCR0gzTXB3RUFMNGRWamFLNTZBX05weW9kNE5RNzIwSW95VzR3dDc0VXBMdmZfeHdTbDdvb3lsa1BOMW9DR3VYdlQ1UmRaR0p0QnYwNDROWURoZUhvaV9qcHdZdXBDVmluaUNwcXFCck5tLU9LeE9zekdJVUtrUFhuREs3c2FucEtGeFBfT3QtWXhEZGUyODVnMF9w",
-      "description": "Orçamento tem recorde de R$ 68,7 bi para parlamentares; Dino x Fux: guerra no STF; SP ainda alagada &nbsp;&nbsp; Estadão",
-      "imageUrl": null,
-      "source": "Estadão",
-      "publishedAt": "2026-12-18T15:35:13.000Z",
-      "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
-    },
-    {
-      "id": "event-9bf71f0f",
-      "category": "mundo",
-      "title": "Vote no X Prêmio melhores do ano Surto Olímpico",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRldLUzR6TFZRYmIwck8zNGwxdFRjRGNZY2lHemppVHg4Z1JNY3pYVEhuTXFBREJDZTIyMnItU0xTVWc4bnlsbndLQ0dBLTRxejhoa1pqOS1nbm1Ea0tnaWVyYVJjcXQxV3dQOXI5UUkwZ2M3QVVuanQtUDh0a29mbFJVbEhwdi1PU0xiTVQ5SlE",
-      "description": "Vote no X Prêmio melhores do ano Surto Olímpico &nbsp;&nbsp; Surto Olímpico",
-      "imageUrl": null,
-      "source": "Surto Olímpico",
-      "publishedAt": "2026-12-18T15:00:00.000Z",
-      "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T15:33:09.402Z"
-    },
-    {
-      "id": "event-af9e82c6",
-      "category": "santa-catarina",
-      "title": "Temporais podem atingir Santa Catarina entre sexta-feira e sábado",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSU9qYnN2VElhaXUzY0xJeHE2SnVUSzJNOWpLODF1c3RrZDBxNTVQWG5GZWtsbU54QmxxalBsLVN1YUNjaGpOMVM3dWNZZEdFbktUUXY2ZWtlbHZwQ0RyUDdQY3V3XzM5OVdnMXZCd0VPaG1WNFFmb1pqVnpfb1BJdEVJTUhIZjc5blZ4cGZiUTk0Q1lKT21VNkRsLUw",
-      "description": "Temporais podem atingir Santa Catarina entre sexta-feira e sábado &nbsp;&nbsp; Defesa Civil – SC",
-      "imageUrl": null,
-      "source": "Defesa Civil – SC",
-      "publishedAt": "2026-12-18T14:52:22.000Z",
-      "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T15:33:09.402Z"
-    },
-    {
-      "id": "event-fbfcaafa",
-      "category": "brasil",
-      "title": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-      "description": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo dados divulgados nesta sexta-feira (18) pela Receita Federal. No acumulado de janeiro a novembro, a arrecadação alcançou R$ 2,899 trilhões, alta real de 6,99% na comparação com o mesmo período do ano passado. O resultado também é recorde para os 11 primeiros meses do ano. Notícias relacionadas: Arrecadação federal atinge R$ 294 bilhões e bate recorde para outubro. Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN. Arrecadação federal cresce 5,62% em setembro e soma R$ 239,4 bilhões. As receitas administradas pela Receita Federal somaram R$ 242,634 bilhões em novembro, crescimento real de 7,97%. No acumulado do ano, chegaram a R$ 2,766 trilhões, alta de 6,88%. O desempenho mensal foi influenciado por R$ 11,605 bilhões em receitas relacionadas a fatores não recorrentes e alterações na legislação tributária. Desse total, R$ 8",
-      "imageUrl": "https://imagens.ebc.com.br/3AqdyueG0EXRdkxNyN5ASx15IfM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcam20022020-2.jpg?itok=Ez1uyv94",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T14:52:00.000Z",
-      "firstSeenAt": "2026-12-18T15:33:09.402Z",
-      "lastSeenAt": "2026-12-18T15:33:09.402Z"
-    },
-    {
-      "id": "event-5b1271e",
-      "category": "mundo",
-      "title": "Aliados de Trump se voltam uns contra os outros enquanto presidente perde controle sobre Washington",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM1VoVE1QU0c1NHVWSmhqdU80eVB5dDFrd1BiSTNub21wY2NRUzFWVkZvQXJrbDZ4QmRLYWFLN1A2dmZZVWJpc2ZWbTVXbkhJNGIwdWZWa1JHSmNDUVJNSUlSREJndDA1Um16b1QtRlRKX0M2RTBrVE5aUkpIckZ1Zkd4Y0l4c21BNmhSeW9CNEpvNksweHVVdGRFalhUSE11anB3NlUwd2ZTbnhxUTgwcXp4NkhaNTNPYlptWWE3SmFnX1RLWnBSRlB2LVRtRFpSM29QdFhqZGlVWldBT2EyaTNKbw",
-      "description": "Aliados de Trump se voltam uns contra os outros enquanto presidente perde controle sobre Washington &nbsp;&nbsp; Folha de S.Paulo",
-      "imageUrl": null,
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-18T14:49:00.000Z",
-      "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-18T15:33:09.402Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 13,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-18T20:03:30.620Z",
       "ok": true,
@@ -619,14 +544,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-19T18:50:12.253Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 12,
+      "newArticles": 10,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 6,
-  "lastSuccessfulAt": "2026-12-19T14:39:12.912Z",
+  "lastSuccessfulAt": "2026-12-19T18:50:12.253Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-19T14:39:12.912Z",
+      "checkedAt": "2026-12-19T18:50:12.253Z",
       "warnings": [
         {
           "id": "56776",
@@ -674,7 +615,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-19T14:39:12.912Z",
+      "checkedAt": "2026-12-19T18:50:12.253Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
