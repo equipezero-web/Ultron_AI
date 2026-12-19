@@ -4,10 +4,58 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-19T02:41:07.421Z",
+  "updatedAt": "2026-12-19T08:36:51.183Z",
   "oldestEventAt": "2026-12-18T11:00:00.000Z",
-  "windowStartAt": "2026-12-18T02:41:07.421Z",
+  "windowStartAt": "2026-12-18T08:36:51.183Z",
   "events": [
+    {
+      "id": "event-74d3cfe0",
+      "category": "mundo",
+      "title": "O que é o misterioso mundo no final de Vingadores: Doutor Destino?",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc0kzUUxlZFFNdlBleDhRY3p0Uk85TkdtMk04ZVVyd2I4UlNDNVV4NGV3ZVJyeURsaFFLd0U0X0JOQnNMNEsxU1pPWWhPRGE2ZHFwdFRBME43OXo2UnR1ZEhySGFXQjhmWE9mX2pvMkZ2Zk5vdzVndXZmTHVpYUVDNDVaYTdBRXVSSGxsRVMtUUh0SjIwa3RLbnJqX1BLTnY2elE",
+      "description": "O que é o misterioso mundo no final de Vingadores: Doutor Destino? &nbsp;&nbsp; UOL",
+      "imageUrl": null,
+      "source": "UOL",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "firstSeenAt": "2026-12-19T08:36:51.183Z",
+      "lastSeenAt": "2026-12-19T08:36:51.183Z"
+    },
+    {
+      "id": "event-3cf56408",
+      "category": "santa-catarina",
+      "title": "Oeste de SC recebe alertas para temporais com granizo, ventos intensos e enxurradas na madrugada",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWVVNcDljbVZUMzNCZWpVTUFLdXRUWUdTUlI1cTBqWTg5X2dPU3pGUjFPOFJPTlBXY0ZBRGJ4WFpuX0VqX1diX1E1b0hKTnlZZ0t1eDBDdlp2VF9tLWc0VWkwQ24wUjZ3Nk15ZzBzMmd5VFJfSkw5cXZfZWpubndzVzVmLUhLSTAtTjlJQ3hrbTBueU1ZVW5PcnRuWG9XcUZfX1ZrOWVnX0NmUGFEMTVucjlOeTIta3FBZEQ1NC1wZ3AwZw",
+      "description": "Oeste de SC recebe alertas para temporais com granizo, ventos intensos e enxurradas na madrugada &nbsp;&nbsp; ND Mais",
+      "imageUrl": null,
+      "source": "ND Mais",
+      "publishedAt": "2026-12-19T03:07:37.000Z",
+      "firstSeenAt": "2026-12-19T08:36:51.183Z",
+      "lastSeenAt": "2026-12-19T08:36:51.183Z"
+    },
+    {
+      "id": "event-3d4afffb",
+      "category": "brasil",
+      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 19-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbFpvTzMtdi1WUlNiWU9RLTc3b0xWRHRQVTc2UTViZXVTVUlsdE5YM2w0RHNzOGQ0a3pIV1IzVElERjhKMmlUbVBLU0hralFhaDJ6UUsyaUdxNWtieUlrMFpOc1I5dkxSX1I4eFl3dGFrQXZiaGJVSE5hMnU2ZWNDTFRYRjdLS3VJRTRGWUU0emlqdDNteVVTMEsxcTF2Z1JsX0VGbk54YmE2VldqRUl3NlV6Qi0yUzBKSjFrNHJ0bmk1UTA",
+      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 19-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-19T03:06:04.000Z",
+      "firstSeenAt": "2026-12-19T08:36:51.183Z",
+      "lastSeenAt": "2026-12-19T08:36:51.183Z"
+    },
+    {
+      "id": "event-3b8207df",
+      "category": "brasil",
+      "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+      "description": "O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos próprios parlamentares. Desse total, R$ 57,4 bilhões são de emendas individuais e R$ 11,3 bilhões de recursos que poderão ser negociados pelos parlamentares. Notícias relacionadas: Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões. \"Eu fiquei sabendo agora que o Congresso aprovou R$ 68 bilhões de emendas. Como é possível governar esse país? É o Congresso ter mais dinheiro do que o governo. Essa é uma coisa que nós vamos ter que enfrentar”, disse Lula ao discursar na sede do Sindicato dos Metalúrgicos de São Bernardo do Campo, em evento de filiação de novos membros do Partido dos Trabalhadores (PT). “Eu tenho certeza que vocês, junto com o general [deputado federal André] Janones, vão fazer essa briga [contra o orçamento aprovado], que tem que ser feita. Eu, quando voltar [à Brasília], vou conversar com a liderança do PT para saber o que aconteceu. Porque a gente tinha v",
+      "imageUrl": "https://imagens.ebc.com.br/Mz1zXQhweuWnpW5norvFcTTVIps=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/_int6131-2.jpg?itok=UpUgwcTl",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-19T01:59:00.000Z",
+      "firstSeenAt": "2026-12-19T08:36:51.183Z",
+      "lastSeenAt": "2026-12-19T08:36:51.183Z"
+    },
     {
       "id": "event-6fbc4e3f",
       "category": "brasil",
@@ -18,7 +66,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-18T23:42:00.000Z",
       "firstSeenAt": "2026-12-19T02:41:07.421Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
+      "lastSeenAt": "2026-12-19T08:36:51.183Z"
     },
     {
       "id": "event-2cdff38c",
@@ -30,7 +78,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-18T23:23:00.000Z",
       "firstSeenAt": "2026-12-19T02:41:07.421Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
+      "lastSeenAt": "2026-12-19T08:36:51.183Z"
     },
     {
       "id": "event-43114f86",
@@ -105,6 +153,18 @@
       "lastSeenAt": "2026-12-18T23:41:15.460Z"
     },
     {
+      "id": "event-34e9b094",
+      "category": "mundo",
+      "title": "Técnico novo na área! Jair Ventura é oficialmente apresentado no Internacional - EBC",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTg0TzFuRzBaV2Y2b2RKYWFUcHNqLTU3cFpxaHpyWjBDdjhvWGtPRTlaNVNVT3dKekFsSmc0ZXVCRWJJdEtsd1lDdlZyRGllUzA3WkVUYjVnUFJFSDZrRlFnLWNYSmtXcXZJY0xzdW5hZ2g5bVROMnZRUktKVU5rbVJ5ZFVxVVNLakppcnZ3dUtuVVpseXd6dVg0WnZmUFV6TUZlTFA5bEd1LXRTZzBxUWZHSDB4SXRvMGVCLTBXdWktWTRsVjRYem4wU2dFUlQ0b2hB",
+      "description": "Técnico novo na área! Jair Ventura é oficialmente apresentado no Internacional &nbsp;&nbsp; EBC - Empresa Brasil de Comunicação",
+      "imageUrl": null,
+      "source": "EBC - Empresa Brasil de Comunicação",
+      "publishedAt": "2026-12-18T21:41:41.000Z",
+      "firstSeenAt": "2026-12-19T08:36:51.183Z",
+      "lastSeenAt": "2026-12-19T08:36:51.183Z"
+    },
+    {
       "id": "event-b53b7479",
       "category": "clima",
       "title": "Super El Niño: fenômeno pode atingir intensidade máxima no início de 2027",
@@ -114,7 +174,7 @@
       "source": "Site da Serra",
       "publishedAt": "2026-12-18T21:18:00.000Z",
       "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
+      "lastSeenAt": "2026-12-19T08:36:51.183Z"
     },
     {
       "id": "event-2e2c1d38",
@@ -138,7 +198,7 @@
       "source": "Litoral na Rede",
       "publishedAt": "2026-12-18T20:49:00.000Z",
       "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
+      "lastSeenAt": "2026-12-19T08:36:51.183Z"
     },
     {
       "id": "event-80da5081",
@@ -246,7 +306,7 @@
       "source": "TV Brusque",
       "publishedAt": "2026-12-18T18:04:45.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
+      "lastSeenAt": "2026-12-19T08:36:51.183Z"
     },
     {
       "id": "event-daf8a834",
@@ -258,7 +318,7 @@
       "source": "Santa Catarina em Pauta",
       "publishedAt": "2026-12-18T17:33:00.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
+      "lastSeenAt": "2026-12-19T08:36:51.183Z"
     },
     {
       "id": "event-91ebf233",
@@ -270,7 +330,7 @@
       "source": "Notícias ao Minuto",
       "publishedAt": "2026-12-18T17:14:00.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
+      "lastSeenAt": "2026-12-19T08:36:51.183Z"
     },
     {
       "id": "event-9ff67fbb",
@@ -294,7 +354,7 @@
       "source": "Fan F1",
       "publishedAt": "2026-12-18T16:18:00.000Z",
       "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
+      "lastSeenAt": "2026-12-19T08:36:51.183Z"
     },
     {
       "id": "event-a34583b2",
@@ -552,14 +612,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-19T08:36:51.183Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 5,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
-  "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-19T02:41:07.421Z",
+  "checkCount": 6,
+  "lastSuccessfulAt": "2026-12-19T08:36:51.183Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-19T02:41:07.421Z",
+      "checkedAt": "2026-12-19T08:36:51.183Z",
       "warnings": [
         {
           "id": "56765",
@@ -580,7 +656,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-19T02:41:07.421Z",
+      "checkedAt": "2026-12-19T08:36:51.183Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
