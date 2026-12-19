@@ -4,10 +4,82 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-19T18:50:12.253Z",
-  "oldestEventAt": "2026-12-18T18:59:53.000Z",
-  "windowStartAt": "2026-12-18T18:50:12.253Z",
+  "updatedAt": "2026-12-19T21:49:36.320Z",
+  "oldestEventAt": "2026-12-18T22:04:00.000Z",
+  "windowStartAt": "2026-12-18T21:49:36.320Z",
   "events": [
+    {
+      "id": "event-f7ebd66",
+      "category": "clima",
+      "title": "Verão deve ter calor acima da média",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4Nkx3M2JRRU1SWWYwOVpDOHVWaklfYUVRWkItWkxYVVRjc2NZV1BMLTFRSTE5M3NENlh4UkJVOHFrYVRlWGNDNVhORzV0bkoxSDhFWkx2VDI2RUtkcXNWb1AweklldjNUQ1AzVGVnMkRwb0FnWUI2UTNIbXPSAYIBQVVfeXFMTWljSlRqaldEdW5IeE9JX0tSMTd6RWFIUG1KTmQtUXNIM0JaRHZaNGtZV2lZVzZwU01rbDVJcmRaV0d0MVdqdlF1NkhJb3BRRmJOaEhJWTFYU19wN2toNkVDYWhGbV9Bb2RaZkNJLXV0czVwT1pZb2VTMHhlbXhUdkxNQQ",
+      "description": "Verão deve ter calor acima da média &nbsp;&nbsp; Sou Agro",
+      "imageUrl": null,
+      "source": "Sou Agro",
+      "publishedAt": "2026-12-19T21:34:27.000Z",
+      "firstSeenAt": "2026-12-19T21:49:36.320Z",
+      "lastSeenAt": "2026-12-19T21:49:36.320Z"
+    },
+    {
+      "id": "event-b9215de",
+      "category": "brasil",
+      "title": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
+      "description": "Um avião monomotor caiu no mar no início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul do Rio de Janeiro. A aeronave voava na região com anúncios publicitários direcionados aos banhistas e frequentadores das praias. O Corpo de Bombeiros informou que foi acionado pouco depois das 12h para atender à ocorrência, que foi nas proximidades da Praia do Diabo, no Arpoador. Notícias relacionadas: Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana. Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano. Acesso às praias do Rio terá controle e revista a partir de domingo. Equipes do 3º GMAR e do 17º GBM, ambos de Copacabana, atuaram com recursos terrestres e marítimos. O piloto, de 28 anos, estava sozinho na aeronave, pulou no mar e saiu nadando até as proximidades do Forte de Copacabana. Em seguida, recebeu atendimento dos bombeiros e foi liberado no local, sem ferimentos. O avião foi resgatado do mar e trazido pelos bombeiros para a areia da Praia de Copacabana.",
+      "imageUrl": "https://imagens.ebc.com.br/FtKpT0Q2JoOSEvu560d38axys_g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/19/aviao_monomotor_de_propaganda_cai_no_mar_de_copacabana_e_piloto_se_salva_nadando.jpg?itok=oA1bQLKM",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-19T21:06:00.000Z",
+      "firstSeenAt": "2026-12-19T21:49:36.320Z",
+      "lastSeenAt": "2026-12-19T21:49:36.320Z"
+    },
+    {
+      "id": "event-9afa33e3",
+      "category": "brasil",
+      "title": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+      "description": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, criou nesta sexta-feira (18) a Câmara de Conformidade de Precatórios, novo órgão que resolverá controvérsias a respeito desses pagamentos. Em alguns casos, o novo colegiado terá o poder para suspender a inclusão no orçamento ou o desembolso de um precatório, que sairá da fila cronológica de quitação . Notícias relacionadas: CNJ e BC assinam acordo para disciplinar pagamento de precatórios. Dino defende investigação sobre precatórios pagos irregularmente . Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi . Isso pode ser feito se o relator do caso decidir abrir um incidente de conformidade, novo procedimento criado para apurar indícios de irregularidades em precatórios. A abertura do processo provoca a imediata suspensão do crédito, de acordo com a resolução assinada por Fachin . Precatórios são dívidas de órgãos públicos reconhecidas em processos já concluídos pela Justiça. Os credores são pessoas físicas e jurídicas que cobraram esses débitos nos tribunais",
+      "imageUrl": "https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-19T20:54:00.000Z",
+      "firstSeenAt": "2026-12-19T21:49:36.320Z",
+      "lastSeenAt": "2026-12-19T21:49:36.320Z"
+    },
+    {
+      "id": "event-aa71783d",
+      "category": "brasil",
+      "title": "Governo aceita aumentar período de testes da reforma tributária",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+      "description": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da reforma tributária, marcado para 1º de janeiro de 2027. A decisão foi tomada em conjunto com a Advocacia-Geral da União e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS), representante dos estados. Notícias relacionadas: STF mantém início da reforma tributária em janeiro de 2027. Reforma tributária: Senado aprova CBS de 10,5% para 2027. Erros de boa-fé na reforma tributária não terão multa, diz Receita. Caso o acordo seja acolhido pelo STF, o período de testes da reforma será prorrogado em dois meses, até 1º de março de 2027. A transição para o novo modelo tributário ocorrerá de forma progressiva até 2033. Substituição de tributos A data deve marcar o início pleno da cobrança da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo , o chamado imposto do pecado, que será aplicado n",
+      "imageUrl": "https://imagens.ebc.com.br/Ca9X2xV2_Vws-2ASRWzhLXmLvQE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/12/_d6a9016.jpg?itok=Pgmo3HEP",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-19T20:26:00.000Z",
+      "firstSeenAt": "2026-12-19T21:49:36.320Z",
+      "lastSeenAt": "2026-12-19T21:49:36.320Z"
+    },
+    {
+      "id": "event-8d34bac3",
+      "category": "brasil",
+      "title": "Defesa Civil do Rio alerta para possível chuva forte na capital",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
+      "description": "A Defesa Civil da cidade do Rio de Janeiro enviou na tarde deste sábado (19) um alerta severo, via SMS, aos cidadãos, sobre a previsão de chuva moderada a forte com raios na capital fluminense. A recomendação também pede que a população evite áreas alagadas. Alerta da Defesa Civil em celulares do Rio de Janeiro neste sábado (19). Foto: Print Defesa Cívil - RJ Notícias relacionadas: São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas. Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas. Inmet emite alerta laranja para tempestades em quatro estados. Em um sábado abafado, o município do Rio de Janeiro teve o Nível 3 de Calor acionado às 13h, pelo Centro de Operações e Resiliência da prefeitura do Rio (COR-Rio).O patamar indica temperatura entre 36 graus Celsius (º C) e 40º C, com previsão de permanência ou aumento por, pelo menos, três dias seguidos. O tempo neste sábado será influenciado por áreas de instabilidades em diferentes níveis da atmosfera, em conjunto com o calor e umidade. Rajadas de vento moderado a forte podem ocorrer, com a possibilidade de serem",
+      "imageUrl": "https://imagens.ebc.com.br/0Z-ITwUmIwHjeG9oy1OSEdmx0BQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/22/temporalrj_1.jpg?itok=1VPH7zQa",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-19T20:05:00.000Z",
+      "firstSeenAt": "2026-12-19T21:49:36.320Z",
+      "lastSeenAt": "2026-12-19T21:49:36.320Z"
+    },
+    {
+      "id": "event-835e156b",
+      "category": "mundo",
+      "title": "Protestos perdem força na França, mas seguem marcados por violência e centenas de detenções",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQN0wyNnoxd0tjUmdvR3N3UFE5WU1JZmJwS1FOc2lmaVRUQ3pEdHhBaTlSY3FNNWlFZ0Rfd1BXVkxCNU1VeVFIV0tiNzRtQUlTamxIdDZleGd1MHo0djNNbHJjX015WmtuQ1FsTTNvLUY4eE5MeEVlWkNPX3h1d01nMkt5YkFXeUJZX01HTnJZejRDYVBYRHhiWkc1UG5rODVrSkI2cml2QzFCVHd2QmFZN1I4TnF3a2hfOHNEZnJKOFlYLWxvbVEzdFcxa2NkdGJHLW5oTTZWYWltRkd0aWRPaE5WOGN5aXNBbEtCX1dMSW91TWstMUs4dUx1SGpUbnlabjRRZVlvWDE2OW1fNFNsTA",
+      "description": "Protestos perdem força na França, mas seguem marcados por violência e centenas de detenções &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-12-19T18:55:00.000Z",
+      "firstSeenAt": "2026-12-19T21:49:36.320Z",
+      "lastSeenAt": "2026-12-19T21:49:36.320Z"
+    },
     {
       "id": "event-b066534a",
       "category": "mundo",
@@ -18,7 +90,7 @@
       "source": "Tribuna do Sertão",
       "publishedAt": "2026-12-19T18:40:04.000Z",
       "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+      "lastSeenAt": "2026-12-19T21:49:36.320Z"
     },
     {
       "id": "event-d6621e83",
@@ -30,7 +102,19 @@
       "source": "Oeste Mais",
       "publishedAt": "2026-12-19T18:36:24.000Z",
       "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+      "lastSeenAt": "2026-12-19T21:49:36.320Z"
+    },
+    {
+      "id": "event-7c5a1fac",
+      "category": "mundo",
+      "title": "Dobradinha da Suécia na etapa de 3 Zinnen Dolomites da Copa do Mundo de Esqui Estilo Livre Cross",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQUVDT0taTVY3XzVuOW1kTnVGYURIUkdORjN1ajhEVnphRW5EUVdua2tfUS01a3BFZkM2OUVXaUtCcG8wOHpzRS1oTUJ4MEpJWnFYU2hpZzZobEdrWWhNRjQ2TV8xN05oaTE2YXdabVRiUUpYOGxBdFRaekNLWXdVR3BWT0tyRU10QTdpOG03VTJ0WEpSM2ZLdHJoV3NUWmE0R2dpOWJkS2hrMXh1TG8wS2g4a2R5eTU5ZDRzbjJHVkRmLU90bnRVTFV0LUttaGdfT3c",
+      "description": "Dobradinha da Suécia na etapa de 3 Zinnen Dolomites da Copa do Mundo de Esqui Estilo Livre Cross &nbsp;&nbsp; Surto Olímpico",
+      "imageUrl": null,
+      "source": "Surto Olímpico",
+      "publishedAt": "2026-12-19T18:00:00.000Z",
+      "firstSeenAt": "2026-12-19T21:49:36.320Z",
+      "lastSeenAt": "2026-12-19T21:49:36.320Z"
     },
     {
       "id": "event-34f96406",
@@ -114,7 +198,7 @@
       "source": "Defesa Civil – SC",
       "publishedAt": "2026-12-19T14:23:59.000Z",
       "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+      "lastSeenAt": "2026-12-19T21:49:36.320Z"
     },
     {
       "id": "event-c4b2d135",
@@ -126,7 +210,7 @@
       "source": "Notícia Já",
       "publishedAt": "2026-12-19T14:07:00.000Z",
       "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+      "lastSeenAt": "2026-12-19T21:49:36.320Z"
     },
     {
       "id": "event-cfbe482e",
@@ -355,133 +439,9 @@
       "publishedAt": "2026-12-18T22:04:00.000Z",
       "firstSeenAt": "2026-12-18T23:41:15.460Z",
       "lastSeenAt": "2026-12-18T23:41:15.460Z"
-    },
-    {
-      "id": "event-34e9b094",
-      "category": "mundo",
-      "title": "Técnico novo na área! Jair Ventura é oficialmente apresentado no Internacional - EBC",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTg0TzFuRzBaV2Y2b2RKYWFUcHNqLTU3cFpxaHpyWjBDdjhvWGtPRTlaNVNVT3dKekFsSmc0ZXVCRWJJdEtsd1lDdlZyRGllUzA3WkVUYjVnUFJFSDZrRlFnLWNYSmtXcXZJY0xzdW5hZ2g5bVROMnZRUktKVU5rbVJ5ZFVxVVNLakppcnZ3dUtuVVpseXd6dVg0WnZmUFV6TUZlTFA5bEd1LXRTZzBxUWZHSDB4SXRvMGVCLTBXdWktWTRsVjRYem4wU2dFUlQ0b2hB",
-      "description": "Técnico novo na área! Jair Ventura é oficialmente apresentado no Internacional &nbsp;&nbsp; EBC - Empresa Brasil de Comunicação",
-      "imageUrl": null,
-      "source": "EBC - Empresa Brasil de Comunicação",
-      "publishedAt": "2026-12-18T21:41:41.000Z",
-      "firstSeenAt": "2026-12-19T08:36:51.183Z",
-      "lastSeenAt": "2026-12-19T08:36:51.183Z"
-    },
-    {
-      "id": "event-b53b7479",
-      "category": "clima",
-      "title": "Super El Niño: fenômeno pode atingir intensidade máxima no início de 2027",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3pBaS0tZktvU0xQbzNVOWpDd2tmVFVJNHVZUG9JWkxkUFJ4U0VLYnoydTFCaTE1dHVJVTJ2a3RoSVZKUWxORG1LR0dsN3VkV0VLRTZ2NGxzVlRuWXdYYVkyMEpBX2ZiTWI4YV83eW8yemlWUnhOQ0RyOEpsREhVWUJocGNqOHBtenVCRXh3REtiRWR5bTFGRFZ2V24zRTlSNC1WbnZ6OXlqa0xPa2xKbA",
-      "description": "Super El Niño: fenômeno pode atingir intensidade máxima no início de 2027 &nbsp;&nbsp; Site da Serra",
-      "imageUrl": null,
-      "source": "Site da Serra",
-      "publishedAt": "2026-12-18T21:18:00.000Z",
-      "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-19T18:50:12.253Z"
-    },
-    {
-      "id": "event-2e2c1d38",
-      "category": "mundo",
-      "title": "Zelensky propõe nova rodada de negociações após festas de fim de ano",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcFNTZ3ltcG13aGJYZ2k0U0oyVVR2eGRZUVBGTmxNRDFYOEpSaGliZ3NRUFJWNGtRNGwzNlJHbmdkek5qSk1DZXpOQXV2eEtVcG1rZzV1UnY5cWc0YkFINXIxSVJPbGp6elFOOUEzUmxwMXM1ZVZYRExCdlViaVI1WFAzNVM5Z0NBdEFXbDBnZlE4aHdkOV9uaUxVX3BQQ1Uyc2JqX3EzNDF3V3dERVE",
-      "description": "Zelensky propõe nova rodada de negociações após festas de fim de ano &nbsp;&nbsp; SBT News",
-      "imageUrl": null,
-      "source": "SBT News",
-      "publishedAt": "2026-12-18T21:09:01.000Z",
-      "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
-    },
-    {
-      "id": "event-9cbd41cb",
-      "category": "clima",
-      "title": "Calor, chuva ou tempo seco? Veja como será o verão de Norte a Sul do país",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQclVkX2hKTU4yc0lzWlFuUWJhdkhOb3k3RjF6SDhvSTRQS1FqTDhtQVVPM3MwVTN6RGU2QlNqVTFnY2ZHWG5kb1hQNElWQTN5Yl95MDdtRkRUUnp6QXJRMVZTcGFsOVo1UWM5b2N2M25VWmRUWVdGVTdYd3JDVElhSXU3YTVIMDUtb1Zjb3REek0tZWlSb3A2LUl3cWlGRld3UHZ3",
-      "description": "Calor, chuva ou tempo seco? Veja como será o verão de Norte a Sul do país &nbsp;&nbsp; Litoral na Rede",
-      "imageUrl": null,
-      "source": "Litoral na Rede",
-      "publishedAt": "2026-12-18T20:49:00.000Z",
-      "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-19T18:50:12.253Z"
-    },
-    {
-      "id": "event-80da5081",
-      "category": "mundo",
-      "title": "Lula decide substituir Mauro Vieira e escolhe diplomata assessor da Presidência para Itamaraty",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUF8yUTZkdE5zWlpRWks3M1pSU3lDWmFsenBtbERMTzFYSlBfcS0xbTBZMkk3bFhMMEtJb1ZBOFFxY2FhQlhwY3E2d2VFLWJVM0tUOHVvTE9MTDUyVU5ZZkxoSzU2dWVkckNHeUpOdjdBQ1JvQWtEQlRmRDFjbnVvNEswNmtRNE5uT293R1lvUjhhYzRSR2VISnluVkFTaDd0LWZwZGZFdktXNUV6dE9GOFRDb1lRQm1PQ3daVDd1RWtTWmpZOVpTc2xIemRKWTZpb2ROa0hpQ2lBcmEt",
-      "description": "Lula decide substituir Mauro Vieira e escolhe diplomata assessor da Presidência para Itamaraty &nbsp;&nbsp; Folha de S.Paulo",
-      "imageUrl": null,
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-18T20:26:00.000Z",
-      "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
-    },
-    {
-      "id": "event-74a4e7db",
-      "category": "mundo",
-      "title": "Inés Santos: a mulher que transformou a própria casa em refúgio contra a violência em uma das regiões mais perigosas do Equador",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vMGV5bUw0anBJYlJYT0Zxdm1UaTE5bkh6bFBnVzEzQXdETXlsX090Yk0xZUhDejRhY3Z3M0FJaXNicW1hRjBIREU4U0ZtSDdIcFB4MGZDOXU2b0xyeWY2R1lja9IBaEFVX3lxTE1fU1pOeFp6WDdWRXkxYnJYSVlFQW8xTENBRFJzR0lSWjJJdjhjU2pCSGlMdkRGOU1RZUhqS3FRTDdJNjdHOGs0MzhpTVpteDQzQ3NXSHgxMmpBVjlhN1ZkbDNvdTZhVnkx",
-      "description": "Inés Santos: a mulher que transformou a própria casa em refúgio contra a violência em uma das regiões mais perigosas do Equador &nbsp;&nbsp; BBC",
-      "imageUrl": null,
-      "source": "BBC",
-      "publishedAt": "2026-12-18T19:22:34.000Z",
-      "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
-    },
-    {
-      "id": "event-8aa82f8b",
-      "category": "brasil",
-      "title": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
-      "description": "Atualmente acima de R$ 9,5 trilhões e em nível recorde, a Dívida Pública Federal (DPF) deverá somar entre R$ 10,9 trilhões e R$ 11,5 trilhões ao fim do ano de 2027. Os números foram divulgados nesta sexta-feira (18) pelo Tesouro Nacional, que apresentou o Plano Anual de Financiamento (PAF) da dívida pública para 2027 . Notícias relacionadas: Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic. Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida. Tesouro anuncia primeira oferta de títulos da dívida no mercado chinês. O documento apresenta metas para a dívida pública no próximo ano. Tradicionalmente divulgado no fim de janeiro do ano de referência, o PAF passou a ser divulgado em dezembro do ano anterior. >> Siga o canal da Agência Brasil no WhatsApp O novo PAF pretende manter estável a composição da dívida pública, com leve redução do peso dos papéis corrigidos pela Taxa Selic (juros básicos da economia) . A opção difere de 2025 e 2026, quando o governo aumentou a participação dos papeis atrelados à Selic e diminuiu a fatia de títulos prefixados (co",
-      "imageUrl": "https://imagens.ebc.com.br/kxSjxUyU-01X_1jVsu-y6ME5JTI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf0993_1.jpg?itok=gmgF85eh",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T19:05:00.000Z",
-      "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
-    },
-    {
-      "id": "event-b21637e7",
-      "category": "brasil",
-      "title": "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf",
-      "description": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou nesta sexta-feira (18) o arquivamento do inquérito em que o ex-presidente Jair Bolsonaro era investigado por suposta interferência na Polícia Federal (PF). Moraes seguiu parecer da Procuradoria-Geral da República (PGR), que disse não haver provas suficientes para embasar uma denúncia contra o ex-presidente. Notícias relacionadas: Moraes autoriza investigação sobre interferência de Bolsonaro na PF. O caso está relacionado ao episódio de 2020 que resultou na saída do então ministro da Justiça Sergio Moro do governo de Jair Bolsonaro, a quem acusou de tentar interferir na PF por meio da troca de diretores e da manipulação de investigações sobre seus familiares. >> Siga o canal da Agência Brasil no WhatsApp Entenda Após as acusações de Moro, a PF abriu um inquérito, mas em 2022 disse não ter encontrado “nenhuma prova consistente” de conduta criminosa por parte de Bolsonaro. Na ocasião, os investigadores também descartaram indiciar o ex-ministro da Justiça por denunciação caluniosa. O processo, no entanto, foi r",
-      "imageUrl": "https://imagens.ebc.com.br/Cd-UbzNvzZPkxn4G8bMVjmqN90A=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/inauguracao-sede-pf_mcamgo_abr_250320221818-23.jpg?itok=F0QMOI6Y",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T19:03:00.000Z",
-      "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
-    },
-    {
-      "id": "event-d37d9c5a",
-      "category": "santa-catarina",
-      "title": "Verão começa na segunda-feira com previsão de calor e temporais em Santa Catarina",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSEdqQlREVzFwTGEtLUdFdjhIejJ0dFRyRGxIVDgzZ29iWUxrMDdGUVB6ZUhoeUlNNWJBOGpFYUl6ZHAxbnd6V19SVzBYSFdSLU5vQ21VS2VfbENaR1hWVDhtdzdsSHJYb0RkZ2FwMVdBNDlqSnRzQnhJTmdHY1dLV20zanVjVG5SVmVkUGM1ZEZfRnFPR1ZYM0d5bDVKVTZyVmFXREtGRjZFdm9GU2xzQzlYTkQzU0dkTjhn",
-      "description": "Verão começa na segunda-feira com previsão de calor e temporais em Santa Catarina &nbsp;&nbsp; Hora Hiper",
-      "imageUrl": null,
-      "source": "Hora Hiper",
-      "publishedAt": "2026-12-18T18:59:53.000Z",
-      "firstSeenAt": "2026-12-18T20:03:30.620Z",
-      "lastSeenAt": "2026-12-18T20:03:30.620Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-18T20:03:30.620Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 14,
-      "newArticles": 12,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-18T23:41:15.460Z",
       "ok": true,
@@ -560,14 +520,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-19T21:49:36.320Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 11,
+      "newArticles": 7,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 6,
-  "lastSuccessfulAt": "2026-12-19T18:50:12.253Z",
+  "lastSuccessfulAt": "2026-12-19T21:49:36.320Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-19T18:50:12.253Z",
+      "checkedAt": "2026-12-19T21:49:36.320Z",
       "warnings": [
         {
           "id": "56776",
@@ -615,7 +591,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-19T18:50:12.253Z",
+      "checkedAt": "2026-12-19T21:49:36.320Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
