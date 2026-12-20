@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": "1.0",
-  "fetchedAt": "2026-12-20T00:22:00.127Z",
+  "fetchedAt": "2026-12-20T05:27:50.630Z",
   "priority": [
     "Brasil",
     "Santa Catarina",
@@ -21,6 +21,14 @@
       "id": "brasil",
       "label": "Brasil",
       "articles": [
+        {
+          "title": "Rio Nature & Climate Week 2027 abre editais para pavilhões e eventos na Praça Mauá no Rio",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZDVtOFlzRUVpYXRhR2VBVUN2Z1BfcjV5dU1LcHkwZEJrZTRlRl9Xc2RTS1ZOaXJ0SDVpR1RZTkY0TUpWeV9MVDlFcmtCX3pjOHAyOHNaTTdIdHBYTThZek9sZ29mbjJOR2YzZW43TDlnOFhtUDdXQ21OZ3oyMVhuQjNneDJpbGc2UkJxSk1ZS3pSVHQ3aVFLMGdPMXhWckVHaGFTMWZNd0NQQmlkd1BNdzRPLWFULXEwQ3c?oc=5",
+          "publishedAt": "2026-12-20T01:25:05.000Z",
+          "description": "Rio Nature & Climate Week 2027 abre editais para pavilhões e eventos na Praça Mauá no Rio &nbsp;&nbsp; Brasil Inovador",
+          "source": "Brasil Inovador",
+          "imageUrl": null
+        },
         {
           "title": "Brasil encerra Mundial de Squash masculino com a melhor campanha da história",
           "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaFRPcUhmdl84V195SVpNWnE1QzVyaVhJZGhUdFI2M3RTUlhEVzAtakRyUDlNMWRGVW1EdzdOdS1Yb2NXbE1QeVBjNTVzMU1saW9obDNjYzlfMk1rS0x6eGJFc3lqc25FWHlxdlZFcHQyR0FSUG1rcmpGTVdhNUdkUVJoTE1DUVI3VUlFS0NHdmlyZzBEaFdzM1gxQks3cEJfVFpfSk96U3RUSjJ5MmhjcTlRdzZUREc5ZEdmc1dVcGJ4R2dVVS00UFFGNzhYVWxYM1hFZFdDZFlYQ2t0UERSREstNlBBejRpZjZ0aWIzRkVZX1V5OGRj?oc=5",
@@ -44,14 +52,6 @@
           "description": "Um avião monomotor caiu no mar no início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul do Rio de Janeiro. A aeronave voava na região com anúncios publicitários direcionados aos banhistas e frequentadores das praias. O Corpo de Bombeiros informou que foi acionado pouco depois das 12h para atender à ocorrência, que foi nas proximidades da Praia do Diabo, no Arpoador. Notícias relacionadas: Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana. Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano. Acesso às praias do Rio terá controle e revista a partir de domingo. Equipes do 3º GMAR e do 17º GBM, ambos de Copacabana, atuaram com recursos terrestres e marítimos. O piloto, de 28 anos, estava sozinho na aeronave, pulou no mar e saiu nadando até as proximidades do Forte de Copacabana. Em seguida, recebeu atendimento dos bombeiros e foi liberado no local, sem ferimentos. O avião foi resgatado do mar e trazido pelos bombeiros para a areia da Praia de Copacabana.",
           "source": "Agência Brasil",
           "imageUrl": "https://imagens.ebc.com.br/FtKpT0Q2JoOSEvu560d38axys_g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/19/aviao_monomotor_de_propaganda_cai_no_mar_de_copacabana_e_piloto_se_salva_nadando.jpg?itok=oA1bQLKM"
-        },
-        {
-          "title": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
-          "publishedAt": "2026-12-19T20:54:00.000Z",
-          "description": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, criou nesta sexta-feira (18) a Câmara de Conformidade de Precatórios, novo órgão que resolverá controvérsias a respeito desses pagamentos. Em alguns casos, o novo colegiado terá o poder para suspender a inclusão no orçamento ou o desembolso de um precatório, que sairá da fila cronológica de quitação . Notícias relacionadas: CNJ e BC assinam acordo para disciplinar pagamento de precatórios. Dino defende investigação sobre precatórios pagos irregularmente . Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi . Isso pode ser feito se o relator do caso decidir abrir um incidente de conformidade, novo procedimento criado para apurar indícios de irregularidades em precatórios. A abertura do processo provoca a imediata suspensão do crédito, de acordo com a resolução assinada por Fachin . Precatórios são dívidas de órgãos públicos reconhecidas em processos já concluídos pela Justiça. Os credores são pessoas físicas e jurídicas que cobraram esses débitos nos tribunais",
-          "source": "Agência Brasil",
-          "imageUrl": "https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg"
         }
       ],
       "checked": true,
@@ -62,27 +62,27 @@
       "label": "Santa Catarina",
       "articles": [
         {
-          "title": "Calor acima dos 30°C e risco de temporais marcam o domingo em Santa Ca...",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGU0czZjRm5uNXExajVrc2tjNTA5VHJOMVg3cU9ad0E3cmJQek9KSkNDNDlKZFhubWJOQWNMemp1cFptQldiOTAxUWdpRldhSlhSQ2dXQ2xsMlhuSXRESVlSQ1MzbjJaUzNqVlpZYXFhbVF1b3VXS3N2dkQ1Z0tGSDV2a0dZMnppdnlWNFpHS1BaeTNJSGJ1NkdVM0xqT3p3blZSWTVTOXFJN2NqSHFGWlRkOXlnSFcwU2NMaQ?oc=5",
-          "publishedAt": "2026-12-19T22:29:15.000Z",
-          "description": "Calor acima dos 30°C e risco de temporais marcam o domingo em Santa Ca... &nbsp;&nbsp; Portal Tri Notícias",
-          "source": "Portal Tri Notícias",
+          "title": "Granizo e tempestade causam estragos, queda de muro e alagamentos em cidades de SC",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNalBNVnJjNU1kR2hCUVNrTnFyUzZBRGo4REdTTjVTSC0yd2lLYnZCMmpxdmZRUDJPWEQ5M1ZGY0JXaHhlOGI2Sk13b3BMSEtJZTJ2b3BqMEFaVUxyZkx1bGQtRE9iOVkzQzM0WG95ZkRoSnAyN3BodHlYZ1NlTy1hdUVrOUJrRFVZVFhCVWdNNThNLTIyWXpTXzBfQk1rSXBoSkc3WVduTmwyVl9qOXJMTU9zSW15SXpHa2k4RUYyZXItdw?oc=5",
+          "publishedAt": "2026-12-20T01:44:30.000Z",
+          "description": "Granizo e tempestade causam estragos, queda de muro e alagamentos em cidades de SC &nbsp;&nbsp; Única News",
+          "source": "Única News",
           "imageUrl": null
         },
         {
-          "title": "Temporais isolados com alagamentos, raios e rajadas de vento nas próximas 3 horas",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV24zdFl4LVN5LXN1NkNsYm1ibEVSbFpHcEdMWkNtVXY2Wnc4Yng2SGtTbWNGYnQ4STVRTEo4V1Z0czdKTTUxSDBsRzZJWmtOenNpSWk2dXZmUUdvMmp5ZXIxNnN2cXJiMEZ2YkkzdUtVbDlSeFVjVmhqWS1KeEMwUVREaFdFNmNWMEVRRnNBWGc0LTFIRlRiSXhHNk9FOWNrUDFVOUI1UUZ1dWJaRW90bA?oc=5",
-          "publishedAt": "2026-12-19T20:31:05.000Z",
-          "description": "Temporais isolados com alagamentos, raios e rajadas de vento nas próximas 3 horas &nbsp;&nbsp; Defesa Civil – SC",
+          "title": "Verão em Santa Catarina terá calor, temporais e chuva perto da média, mesmo com El Niño muito forte",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFY5UExNb3I2bG5RNmlSUzRKcVhKOU42YXBpU05DSHJGd2FEMkhMRFdWcGIxRnFHZGZTV21GZ2d1OThfcGl1d0ZmaVhRbF9YdXVocGduQk14RE1Vakk0WmxtbnBzSW00NGQ2NlpHa0I4YkNpTFB2MlFmZVhxek85QnEtQzVYWVp3OVNJSGdRX1ZGZldybm05aDRoUmtSVDBIQ0lxbXdSYkdRdy1JUlRaUnlSbFVMcXJjYlc4VTBnNkp6RFJ1?oc=5",
+          "publishedAt": "2026-12-20T01:33:41.000Z",
+          "description": "Verão em Santa Catarina terá calor, temporais e chuva perto da média, mesmo com El Niño muito forte &nbsp;&nbsp; Agora Floripa",
+          "source": "Agora Floripa",
+          "imageUrl": null
+        },
+        {
+          "title": "Monitoramento Meteorológico DC/SC 19/12 19:30",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTk41NWNLQ2wxUnA1UHdIWldNbWdjeG5QVGtuUGE4UjRLeWh6TFY0b3dZR0UwLWNqNjhUSjMwRlc1aV9pWFcxQjhiQVdRRGxScUxaTDBGYzB6YXhKWjktdjV2c093TndyVWgwRTJ5Rzl3OWQ2bUN4VjVManZacEZ5eQ?oc=5",
+          "publishedAt": "2026-12-19T22:36:47.000Z",
+          "description": "Monitoramento Meteorológico DC/SC 19/12 19:30 &nbsp;&nbsp; Defesa Civil – SC",
           "source": "Defesa Civil – SC",
-          "imageUrl": null
-        },
-        {
-          "title": "Santa Catarina terá fim de semana com risco de temporais e temperaturas de até 36°C",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON0xvS2RrblZ6TG1NQTg3NDBURGpGS2VUbE0xSDdDSTV1c3BlRVFhNklJOGRCcUFOMmpVMTNxcldBSVhtbUpiZE1UUnZJWU1DSk8tZktBZDA2X2d5WklITEl4Y3hIQ2FLNHJwNmRRbHpMREpiTkpwQkM1RS0ycENHV05EWGJsZVdBRVlZZHE4Z1pVQmdKTWlURTBYT2kwc0F1Wk9Ncm4xVHlSbEZyTElnaV9ON2VjQ3pkNWQwRlNfS3hKT01FRndRTg?oc=5",
-          "publishedAt": "2026-12-19T18:36:24.000Z",
-          "description": "Santa Catarina terá fim de semana com risco de temporais e temperaturas de até 36°C &nbsp;&nbsp; Oeste Mais",
-          "source": "Oeste Mais",
           "imageUrl": null
         }
       ],
@@ -126,27 +126,27 @@
       "label": "Mundo",
       "articles": [
         {
+          "title": "Retrospectiva 2026: veja os principais acontecimentos do esporte em janeiro",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVZDXzV5NXBHVk9SaHJ1WGY0X1l1aFJzb2NkMklYWkVsRWkzYkpGZV9MbE13WU5Lb09YYmJSUzdobzhRYl9jREM0T1ZRN0E5ODNZQ1haUjMyZGh2bk1NRGxmNEtYMXl4R1BiakpXNnFfWVpuY0RTVUhWY0lwRmw1Y2lobEJWVmwyNDl2cDlCc3ljU2N2cG80TUdGZWhTSEgtLTNjUXhXZmtWV055MmZj?oc=5",
+          "publishedAt": "2026-12-20T05:00:00.000Z",
+          "description": "Retrospectiva 2026: veja os principais acontecimentos do esporte em janeiro &nbsp;&nbsp; Metrópoles",
+          "source": "Metrópoles",
+          "imageUrl": null
+        },
+        {
+          "title": "Com proibição da Rússia, World Aquatics cancela fase final da Divisão I da Copa do Mundo feminina de Polo Aquático",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdDkwM1hlNUhFWm8taW5adEgySS01c2V1VUFJX2E2ZlQ0YWZ1emx0N0tsODhZRU9UWDhoSEQySjk4Ni1FMldLZ0x4SFp5LXBYVDB6cV9oMWRaUW5XUHRjNTVQZnhXaXVTS3YxVndyeUh1N09qMG9pOHg0VHBXem92TFR2WWNYcW1nUHhFX3U3c3ZZVGhyWmJNYko2V2RUVGFBSngzWld3MmoyWURudVZSVGxBVUd4aFZaRHhkcnBoSXdqTHRxcjFYekRUQmxuUnh3UklEV3hydF9qOWlycjRna1hJdw?oc=5",
+          "publishedAt": "2026-12-19T23:00:00.000Z",
+          "description": "Com proibição da Rússia, World Aquatics cancela fase final da Divisão I da Copa do Mundo feminina de Polo Aquático &nbsp;&nbsp; Surto Olímpico",
+          "source": "Surto Olímpico",
+          "imageUrl": null
+        },
+        {
           "title": "Principais notícias do mundo na noite de hoje (19)",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaVpTempUbDJ0MlBEazJkQXY1RWhpZ3hMOWJoWC1ESHNxV2Y5MEpXU2JlbEhra0lrTjdxX21VbTdwbGFSVjg0QmZrWTBaa21XVkhGNmZseE1SbjBacXB0YXhvNVVxV29zcjl6cUpRX2FzalF5Mk5pM1UyQU1faXdZY0ZQODBGTUx1bF9xMWVSc0hCT1lqVHZVeHRzdkxKWWlObXAwcEs5QnN5cGs1?oc=5",
-          "publishedAt": "2026-12-19T22:20:15.000Z",
+          "publishedAt": "2026-12-19T22:20:00.000Z",
           "description": "Principais notícias do mundo na noite de hoje (19) &nbsp;&nbsp; Tribuna do Sertão",
           "source": "Tribuna do Sertão",
-          "imageUrl": null
-        },
-        {
-          "title": "Agência de notícias seleciona fotos mais marcantes de cada mês de 2026",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUzQ4Y2tGdmtGLXRIRzAxU3B5VzlMcElCbTZfSElXNlYyMFRMNTlsWkVHYVNrUzBScVRUay1SM05YM2JCandUbEV0NlptYWNHTVIxeFAwV1hXMjJkU2ZWN0JqRWhmaFJOZE1QWldDV3JuMG5qYnBFRDluUVNkZFQ2dXpEVXNRbHZoLWdjeEtnMmpOcWNpaG9aMHc1bEpzLVNlS095SVQzaWZubmhJYS1nZ0FvRHB0UDVDSFVMYVZNNzJ1TnozMUFVTmhlUjlkU0JHY0VTSmFoX0RnN1hIOXJMN3pPQi1VdjFCckR6VQ?oc=5",
-          "publishedAt": "2026-12-19T22:01:00.000Z",
-          "description": "Agência de notícias seleciona fotos mais marcantes de cada mês de 2026 &nbsp;&nbsp; Terra",
-          "source": "Terra",
-          "imageUrl": null
-        },
-        {
-          "title": "Quanto Gabriel Medina ganhou em premiações em 2026?",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMXJOUHgxRm84bjZyellGc05xc1hBei04cngzaHZxRm5uRkM1aW0xcVBmMGNKMllhWmF4aW9aNlRTZWZneHRDSlp3UUlaZ0xnSDQxa21lODZVbHFUUFU2UDZkMkQwc0t3YXhTM0o4S0Rac3hyWGcyRWhkbTBDU01BUWFCcHA3MHZKQU5yallEMjljbHNEcWc0R002YUtFSGF1dW5xdW1ycE94SkIxT3FYeWtFUWZvVDF6cV9OMlQ0OA?oc=5",
-          "publishedAt": "2026-12-19T22:00:00.000Z",
-          "description": "Quanto Gabriel Medina ganhou em premiações em 2026? &nbsp;&nbsp; Times Brasil | CNBC",
-          "source": "Times Brasil | CNBC",
           "imageUrl": null
         }
       ],
@@ -177,16 +177,7 @@
     {
       "id": "africa",
       "label": "África",
-      "articles": [
-        {
-          "title": "Mota-Engil e Banco Mundial assinam acordo para investimentos em África - Notícias ao Minuto",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcFdKUGdqdUJaNW12bnhna0M5R1NtbG9hY3FxSTRhNGlmcm9uSUdmRUE1NTNWbzgwRFpxTkFlZmpDdE9sSUhReWYtYXM1QVlybV9VelZZVUFJUmNLdWtnN0JPeFgwM1NpRDBHUzh0Z3d3YTExTTR2b1dIdWRidmVBU1RHQ0E0SU1kUlhmLXdTUjQweHlmUHRHd2lScks0cE12TnljRVJ2SzNwZ3hTQ0Y1eWsyTTV5Z2hFeHV2VWpzb0JWeTJhTUE?oc=5",
-          "publishedAt": "2026-12-18T17:14:00.000Z",
-          "description": "Mota-Engil e Banco Mundial assinam acordo para investimentos em África &nbsp;&nbsp; Notícias ao Minuto",
-          "source": "Notícias ao Minuto",
-          "imageUrl": null
-        }
-      ],
+      "articles": [],
       "checked": true,
       "error": null
     },
@@ -206,9 +197,37 @@
     }
   ],
   "alerts": {
-    "checked": false,
-    "warnings": [],
-    "error": "This operation was aborted"
+    "checked": true,
+    "warnings": [
+      {
+        "id": "56776",
+        "title": "Baixa Umidade",
+        "severity": "Perigo Potencial",
+        "phase": "vigente",
+        "regions": [
+          "DO"
+        ],
+        "startsAt": "2026-12-18T00:00:00.000Z",
+        "endsAt": "2026-12-21T00:00:00.000Z",
+        "source": "INMET",
+        "url": "https://avisos.inmet.gov.br/"
+      },
+      {
+        "id": "56774",
+        "title": "Tempestade",
+        "severity": "Perigo Potencial",
+        "phase": "previsto",
+        "regions": [
+          "DO",
+          "DE"
+        ],
+        "startsAt": "2026-12-21T00:00:00.000Z",
+        "endsAt": "2026-12-21T00:00:00.000Z",
+        "source": "INMET",
+        "url": "https://avisos.inmet.gov.br/"
+      }
+    ],
+    "error": null
   },
   "enso": {
     "checked": true,
@@ -237,7 +256,7 @@
     }
   ],
   "hasNews": true,
-  "partial": true,
+  "partial": false,
   "delivery": "github-scheduled-snapshot",
   "live": false,
   "refreshedBy": "scheduled-github-action"

@@ -4,10 +4,58 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-20T00:22:00.127Z",
-  "oldestEventAt": "2026-12-19T00:40:35.000Z",
-  "windowStartAt": "2026-12-19T00:22:00.127Z",
+  "updatedAt": "2026-12-20T05:27:50.630Z",
+  "oldestEventAt": "2026-12-19T08:00:00.000Z",
+  "windowStartAt": "2026-12-19T05:27:50.630Z",
   "events": [
+    {
+      "id": "event-aa9287e2",
+      "category": "mundo",
+      "title": "Retrospectiva 2026: veja os principais acontecimentos do esporte em janeiro",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVZDXzV5NXBHVk9SaHJ1WGY0X1l1aFJzb2NkMklYWkVsRWkzYkpGZV9MbE13WU5Lb09YYmJSUzdobzhRYl9jREM0T1ZRN0E5ODNZQ1haUjMyZGh2bk1NRGxmNEtYMXl4R1BiakpXNnFfWVpuY0RTVUhWY0lwRmw1Y2lobEJWVmwyNDl2cDlCc3ljU2N2cG80TUdGZWhTSEgtLTNjUXhXZmtWV055MmZj",
+      "description": "Retrospectiva 2026: veja os principais acontecimentos do esporte em janeiro &nbsp;&nbsp; Metrópoles",
+      "imageUrl": null,
+      "source": "Metrópoles",
+      "publishedAt": "2026-12-20T05:00:00.000Z",
+      "firstSeenAt": "2026-12-20T05:27:50.630Z",
+      "lastSeenAt": "2026-12-20T05:27:50.630Z"
+    },
+    {
+      "id": "event-458c92b5",
+      "category": "santa-catarina",
+      "title": "Granizo e tempestade causam estragos, queda de muro e alagamentos em cidades de SC",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNalBNVnJjNU1kR2hCUVNrTnFyUzZBRGo4REdTTjVTSC0yd2lLYnZCMmpxdmZRUDJPWEQ5M1ZGY0JXaHhlOGI2Sk13b3BMSEtJZTJ2b3BqMEFaVUxyZkx1bGQtRE9iOVkzQzM0WG95ZkRoSnAyN3BodHlYZ1NlTy1hdUVrOUJrRFVZVFhCVWdNNThNLTIyWXpTXzBfQk1rSXBoSkc3WVduTmwyVl9qOXJMTU9zSW15SXpHa2k4RUYyZXItdw",
+      "description": "Granizo e tempestade causam estragos, queda de muro e alagamentos em cidades de SC &nbsp;&nbsp; Única News",
+      "imageUrl": null,
+      "source": "Única News",
+      "publishedAt": "2026-12-20T01:44:30.000Z",
+      "firstSeenAt": "2026-12-20T05:27:50.630Z",
+      "lastSeenAt": "2026-12-20T05:27:50.630Z"
+    },
+    {
+      "id": "event-fbd7a00d",
+      "category": "santa-catarina",
+      "title": "Verão em Santa Catarina terá calor, temporais e chuva perto da média, mesmo com El Niño muito forte",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFY5UExNb3I2bG5RNmlSUzRKcVhKOU42YXBpU05DSHJGd2FEMkhMRFdWcGIxRnFHZGZTV21GZ2d1OThfcGl1d0ZmaVhRbF9YdXVocGduQk14RE1Vakk0WmxtbnBzSW00NGQ2NlpHa0I4YkNpTFB2MlFmZVhxek85QnEtQzVYWVp3OVNJSGdRX1ZGZldybm05aDRoUmtSVDBIQ0lxbXdSYkdRdy1JUlRaUnlSbFVMcXJjYlc4VTBnNkp6RFJ1",
+      "description": "Verão em Santa Catarina terá calor, temporais e chuva perto da média, mesmo com El Niño muito forte &nbsp;&nbsp; Agora Floripa",
+      "imageUrl": null,
+      "source": "Agora Floripa",
+      "publishedAt": "2026-12-20T01:33:41.000Z",
+      "firstSeenAt": "2026-12-20T05:27:50.630Z",
+      "lastSeenAt": "2026-12-20T05:27:50.630Z"
+    },
+    {
+      "id": "event-f5d4a2d8",
+      "category": "brasil",
+      "title": "Rio Nature & Climate Week 2027 abre editais para pavilhões e eventos na Praça Mauá no Rio",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZDVtOFlzRUVpYXRhR2VBVUN2Z1BfcjV5dU1LcHkwZEJrZTRlRl9Xc2RTS1ZOaXJ0SDVpR1RZTkY0TUpWeV9MVDlFcmtCX3pjOHAyOHNaTTdIdHBYTThZek9sZ29mbjJOR2YzZW43TDlnOFhtUDdXQ21OZ3oyMVhuQjNneDJpbGc2UkJxSk1ZS3pSVHQ3aVFLMGdPMXhWckVHaGFTMWZNd0NQQmlkd1BNdzRPLWFULXEwQ3c",
+      "description": "Rio Nature & Climate Week 2027 abre editais para pavilhões e eventos na Praça Mauá no Rio &nbsp;&nbsp; Brasil Inovador",
+      "imageUrl": null,
+      "source": "Brasil Inovador",
+      "publishedAt": "2026-12-20T01:25:05.000Z",
+      "firstSeenAt": "2026-12-20T05:27:50.630Z",
+      "lastSeenAt": "2026-12-20T05:27:50.630Z"
+    },
     {
       "id": "event-7aa26ea4",
       "category": "clima",
@@ -18,7 +66,7 @@
       "source": "Agência Sertão",
       "publishedAt": "2026-12-19T23:51:41.000Z",
       "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+      "lastSeenAt": "2026-12-20T05:27:50.630Z"
     },
     {
       "id": "event-b9d8f4f1",
@@ -30,7 +78,31 @@
       "source": "Terra",
       "publishedAt": "2026-12-19T23:30:00.000Z",
       "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+      "lastSeenAt": "2026-12-20T05:27:50.630Z"
+    },
+    {
+      "id": "event-64bf9b77",
+      "category": "mundo",
+      "title": "Com proibição da Rússia, World Aquatics cancela fase final da Divisão I da Copa do Mundo feminina de Polo Aquático",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdDkwM1hlNUhFWm8taW5adEgySS01c2V1VUFJX2E2ZlQ0YWZ1emx0N0tsODhZRU9UWDhoSEQySjk4Ni1FMldLZ0x4SFp5LXBYVDB6cV9oMWRaUW5XUHRjNTVQZnhXaXVTS3YxVndyeUh1N09qMG9pOHg0VHBXem92TFR2WWNYcW1nUHhFX3U3c3ZZVGhyWmJNYko2V2RUVGFBSngzWld3MmoyWURudVZSVGxBVUd4aFZaRHhkcnBoSXdqTHRxcjFYekRUQmxuUnh3UklEV3hydF9qOWlycjRna1hJdw",
+      "description": "Com proibição da Rússia, World Aquatics cancela fase final da Divisão I da Copa do Mundo feminina de Polo Aquático &nbsp;&nbsp; Surto Olímpico",
+      "imageUrl": null,
+      "source": "Surto Olímpico",
+      "publishedAt": "2026-12-19T23:00:00.000Z",
+      "firstSeenAt": "2026-12-20T05:27:50.630Z",
+      "lastSeenAt": "2026-12-20T05:27:50.630Z"
+    },
+    {
+      "id": "event-fca2960c",
+      "category": "santa-catarina",
+      "title": "Monitoramento Meteorológico DC/SC 19/12 19:30",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTk41NWNLQ2wxUnA1UHdIWldNbWdjeG5QVGtuUGE4UjRLeWh6TFY0b3dZR0UwLWNqNjhUSjMwRlc1aV9pWFcxQjhiQVdRRGxScUxaTDBGYzB6YXhKWjktdjV2c093TndyVWgwRTJ5Rzl3OWQ2bUN4VjVManZacEZ5eQ",
+      "description": "Monitoramento Meteorológico DC/SC 19/12 19:30 &nbsp;&nbsp; Defesa Civil – SC",
+      "imageUrl": null,
+      "source": "Defesa Civil – SC",
+      "publishedAt": "2026-12-19T22:36:47.000Z",
+      "firstSeenAt": "2026-12-20T05:27:50.630Z",
+      "lastSeenAt": "2026-12-20T05:27:50.630Z"
     },
     {
       "id": "event-3a7a17ab",
@@ -54,7 +126,7 @@
       "source": "Tribuna do Sertão",
       "publishedAt": "2026-12-19T22:20:15.000Z",
       "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+      "lastSeenAt": "2026-12-20T05:27:50.630Z"
     },
     {
       "id": "event-7d890c73",
@@ -90,7 +162,7 @@
       "source": "Sou Agro",
       "publishedAt": "2026-12-19T21:34:27.000Z",
       "firstSeenAt": "2026-12-19T21:49:36.320Z",
-      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+      "lastSeenAt": "2026-12-20T05:27:50.630Z"
     },
     {
       "id": "event-f98e120e",
@@ -102,7 +174,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-19T21:20:00.000Z",
       "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+      "lastSeenAt": "2026-12-20T05:27:50.630Z"
     },
     {
       "id": "event-b9215de",
@@ -114,7 +186,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-19T21:06:00.000Z",
       "firstSeenAt": "2026-12-19T21:49:36.320Z",
-      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+      "lastSeenAt": "2026-12-20T05:27:50.630Z"
     },
     {
       "id": "event-9afa33e3",
@@ -258,7 +330,7 @@
       "source": "GZH",
       "publishedAt": "2026-12-19T17:16:37.000Z",
       "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+      "lastSeenAt": "2026-12-20T05:27:50.630Z"
     },
     {
       "id": "event-f42cf69a",
@@ -391,73 +463,9 @@
       "publishedAt": "2026-12-19T08:00:00.000Z",
       "firstSeenAt": "2026-12-19T08:36:51.183Z",
       "lastSeenAt": "2026-12-19T08:36:51.183Z"
-    },
-    {
-      "id": "event-3cf56408",
-      "category": "santa-catarina",
-      "title": "Oeste de SC recebe alertas para temporais com granizo, ventos intensos e enxurradas na madrugada",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWVVNcDljbVZUMzNCZWpVTUFLdXRUWUdTUlI1cTBqWTg5X2dPU3pGUjFPOFJPTlBXY0ZBRGJ4WFpuX0VqX1diX1E1b0hKTnlZZ0t1eDBDdlp2VF9tLWc0VWkwQ24wUjZ3Nk15ZzBzMmd5VFJfSkw5cXZfZWpubndzVzVmLUhLSTAtTjlJQ3hrbTBueU1ZVW5PcnRuWG9XcUZfX1ZrOWVnX0NmUGFEMTVucjlOeTIta3FBZEQ1NC1wZ3AwZw",
-      "description": "Oeste de SC recebe alertas para temporais com granizo, ventos intensos e enxurradas na madrugada &nbsp;&nbsp; ND Mais",
-      "imageUrl": null,
-      "source": "ND Mais",
-      "publishedAt": "2026-12-19T03:07:37.000Z",
-      "firstSeenAt": "2026-12-19T08:36:51.183Z",
-      "lastSeenAt": "2026-12-19T14:39:12.912Z"
-    },
-    {
-      "id": "event-3d4afffb",
-      "category": "brasil",
-      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 19-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbFpvTzMtdi1WUlNiWU9RLTc3b0xWRHRQVTc2UTViZXVTVUlsdE5YM2w0RHNzOGQ0a3pIV1IzVElERjhKMmlUbVBLU0hralFhaDJ6UUsyaUdxNWtieUlrMFpOc1I5dkxSX1I4eFl3dGFrQXZiaGJVSE5hMnU2ZWNDTFRYRjdLS3VJRTRGWUU0emlqdDNteVVTMEsxcTF2Z1JsX0VGbk54YmE2VldqRUl3NlV6Qi0yUzBKSjFrNHJ0bmk1UTA",
-      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 19-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-19T03:06:04.000Z",
-      "firstSeenAt": "2026-12-19T08:36:51.183Z",
-      "lastSeenAt": "2026-12-19T14:39:12.912Z"
-    },
-    {
-      "id": "event-3b8207df",
-      "category": "brasil",
-      "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
-      "description": "O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos próprios parlamentares. Desse total, R$ 57,4 bilhões são de emendas individuais e R$ 11,3 bilhões de recursos que poderão ser negociados pelos parlamentares. Notícias relacionadas: Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões. \"Eu fiquei sabendo agora que o Congresso aprovou R$ 68 bilhões de emendas. Como é possível governar esse país? É o Congresso ter mais dinheiro do que o governo. Essa é uma coisa que nós vamos ter que enfrentar”, disse Lula ao discursar na sede do Sindicato dos Metalúrgicos de São Bernardo do Campo, em evento de filiação de novos membros do Partido dos Trabalhadores (PT). “Eu tenho certeza que vocês, junto com o general [deputado federal André] Janones, vão fazer essa briga [contra o orçamento aprovado], que tem que ser feita. Eu, quando voltar [à Brasília], vou conversar com a liderança do PT para saber o que aconteceu. Porque a gente tinha v",
-      "imageUrl": "https://imagens.ebc.com.br/Mz1zXQhweuWnpW5norvFcTTVIps=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/_int6131-2.jpg?itok=UpUgwcTl",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-19T01:59:00.000Z",
-      "firstSeenAt": "2026-12-19T08:36:51.183Z",
-      "lastSeenAt": "2026-12-19T08:36:51.183Z"
-    },
-    {
-      "id": "event-eef6fdf1",
-      "category": "mundo",
-      "title": "A RedeTV! anunciou nesta sexta-feira (18) o encerramento da parceria com o jornalista e apresentador Nelson Rubens, após 25 anos de trabalho na emissora. Segundo a nota oficial, o",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KdzRtVVdZTllTYWZwMGQ0bDV6YnJLXy1pb3BoM1R6WWpSZEx2WUJvV2EtYW1Mc3diYWhMMW1jSGU4T3ZmMVdkSktsSkJJOU45bFE",
-      "description": "A RedeTV! anunciou nesta sexta-feira (18) o encerramento da parceria com o jornalista e apresentador Nelson Rubens, após 25 anos de trabalho na emissora. Segundo a nota oficial, o desligamento ocorreu em comum acordo. No ar à frente do TV Fama de &nbsp;&nbsp; Instagram",
-      "imageUrl": null,
-      "source": "Instagram",
-      "publishedAt": "2026-12-19T00:40:35.000Z",
-      "firstSeenAt": "2026-12-19T14:39:12.912Z",
-      "lastSeenAt": "2026-12-19T14:39:12.912Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-19T02:41:07.421Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 14,
-      "newArticles": 5,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-19T08:36:51.183Z",
       "ok": true,
@@ -537,19 +545,62 @@
       ],
       "inmetChecked": false,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-20T05:27:50.630Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 6,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 6,
-  "lastSuccessfulAt": "2026-12-20T00:22:00.127Z",
+  "lastSuccessfulAt": "2026-12-20T05:27:50.630Z",
   "latest": {
     "alerts": {
-      "checked": false,
-      "checkedAt": "2026-12-20T00:22:00.127Z",
-      "warnings": []
+      "checked": true,
+      "checkedAt": "2026-12-20T05:27:50.630Z",
+      "warnings": [
+        {
+          "id": "56776",
+          "title": "Baixa Umidade",
+          "severity": "Perigo Potencial",
+          "phase": "vigente",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-18T00:00:00.000Z",
+          "endsAt": "2026-12-21T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56774",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-21T00:00:00.000Z",
+          "endsAt": "2026-12-21T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        }
+      ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-20T00:22:00.127Z",
+      "checkedAt": "2026-12-20T05:27:50.630Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
