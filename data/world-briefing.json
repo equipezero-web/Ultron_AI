@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": "1.0",
-  "fetchedAt": "2026-12-20T05:27:50.630Z",
+  "fetchedAt": "2026-12-20T11:01:49.109Z",
   "priority": [
     "Brasil",
     "Santa Catarina",
@@ -21,6 +21,14 @@
       "id": "brasil",
       "label": "Brasil",
       "articles": [
+        {
+          "title": "O maior escândalo da história do Brasil não pode terminar sem a prisão de Ibaneis",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX1VRZWJJQ01rY3VVYkYxQk1RNTVKRWNPeFV2TGVNeF9CZzRSQ1dmMTdmcC1pcUlIQlhPeG9KdUYyVDNKWktidUUybC1pY1Y4WlBFZmVTaXpGWlh2QkxfamlHTWg2RWlHenkwVzc1c0JFUWdCYmdTOEV5blV5a3hSR3pabW9Pd2oyZm9JdlQxdTRSRXA2dXJwNUtxSDgySW5YbmJtb2E3YjVweVJMU3l2M3oyWkNkUUJEclEw?oc=5",
+          "publishedAt": "2026-12-20T08:17:59.000Z",
+          "description": "O maior escândalo da história do Brasil não pode terminar sem a prisão de Ibaneis &nbsp;&nbsp; Brasil 247",
+          "source": "Brasil 247",
+          "imageUrl": null
+        },
         {
           "title": "Rio Nature & Climate Week 2027 abre editais para pavilhões e eventos na Praça Mauá no Rio",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZDVtOFlzRUVpYXRhR2VBVUN2Z1BfcjV5dU1LcHkwZEJrZTRlRl9Xc2RTS1ZOaXJ0SDVpR1RZTkY0TUpWeV9MVDlFcmtCX3pjOHAyOHNaTTdIdHBYTThZek9sZ29mbjJOR2YzZW43TDlnOFhtUDdXQ21OZ3oyMVhuQjNneDJpbGc2UkJxSk1ZS3pSVHQ3aVFLMGdPMXhWckVHaGFTMWZNd0NQQmlkd1BNdzRPLWFULXEwQ3c?oc=5",
@@ -44,14 +52,6 @@
           "description": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo &nbsp;&nbsp; Agência Brasil",
           "source": "Agência Brasil",
           "imageUrl": null
-        },
-        {
-          "title": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
-          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
-          "publishedAt": "2026-12-19T21:06:00.000Z",
-          "description": "Um avião monomotor caiu no mar no início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul do Rio de Janeiro. A aeronave voava na região com anúncios publicitários direcionados aos banhistas e frequentadores das praias. O Corpo de Bombeiros informou que foi acionado pouco depois das 12h para atender à ocorrência, que foi nas proximidades da Praia do Diabo, no Arpoador. Notícias relacionadas: Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana. Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano. Acesso às praias do Rio terá controle e revista a partir de domingo. Equipes do 3º GMAR e do 17º GBM, ambos de Copacabana, atuaram com recursos terrestres e marítimos. O piloto, de 28 anos, estava sozinho na aeronave, pulou no mar e saiu nadando até as proximidades do Forte de Copacabana. Em seguida, recebeu atendimento dos bombeiros e foi liberado no local, sem ferimentos. O avião foi resgatado do mar e trazido pelos bombeiros para a areia da Praia de Copacabana.",
-          "source": "Agência Brasil",
-          "imageUrl": "https://imagens.ebc.com.br/FtKpT0Q2JoOSEvu560d38axys_g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/19/aviao_monomotor_de_propaganda_cai_no_mar_de_copacabana_e_piloto_se_salva_nadando.jpg?itok=oA1bQLKM"
         }
       ],
       "checked": true,
@@ -60,32 +60,7 @@
     {
       "id": "santa-catarina",
       "label": "Santa Catarina",
-      "articles": [
-        {
-          "title": "Granizo e tempestade causam estragos, queda de muro e alagamentos em cidades de SC",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNalBNVnJjNU1kR2hCUVNrTnFyUzZBRGo4REdTTjVTSC0yd2lLYnZCMmpxdmZRUDJPWEQ5M1ZGY0JXaHhlOGI2Sk13b3BMSEtJZTJ2b3BqMEFaVUxyZkx1bGQtRE9iOVkzQzM0WG95ZkRoSnAyN3BodHlYZ1NlTy1hdUVrOUJrRFVZVFhCVWdNNThNLTIyWXpTXzBfQk1rSXBoSkc3WVduTmwyVl9qOXJMTU9zSW15SXpHa2k4RUYyZXItdw?oc=5",
-          "publishedAt": "2026-12-20T01:44:30.000Z",
-          "description": "Granizo e tempestade causam estragos, queda de muro e alagamentos em cidades de SC &nbsp;&nbsp; Única News",
-          "source": "Única News",
-          "imageUrl": null
-        },
-        {
-          "title": "Verão em Santa Catarina terá calor, temporais e chuva perto da média, mesmo com El Niño muito forte",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFY5UExNb3I2bG5RNmlSUzRKcVhKOU42YXBpU05DSHJGd2FEMkhMRFdWcGIxRnFHZGZTV21GZ2d1OThfcGl1d0ZmaVhRbF9YdXVocGduQk14RE1Vakk0WmxtbnBzSW00NGQ2NlpHa0I4YkNpTFB2MlFmZVhxek85QnEtQzVYWVp3OVNJSGdRX1ZGZldybm05aDRoUmtSVDBIQ0lxbXdSYkdRdy1JUlRaUnlSbFVMcXJjYlc4VTBnNkp6RFJ1?oc=5",
-          "publishedAt": "2026-12-20T01:33:41.000Z",
-          "description": "Verão em Santa Catarina terá calor, temporais e chuva perto da média, mesmo com El Niño muito forte &nbsp;&nbsp; Agora Floripa",
-          "source": "Agora Floripa",
-          "imageUrl": null
-        },
-        {
-          "title": "Monitoramento Meteorológico DC/SC 19/12 19:30",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTk41NWNLQ2wxUnA1UHdIWldNbWdjeG5QVGtuUGE4UjRLeWh6TFY0b3dZR0UwLWNqNjhUSjMwRlc1aV9pWFcxQjhiQVdRRGxScUxaTDBGYzB6YXhKWjktdjV2c093TndyVWgwRTJ5Rzl3OWQ2bUN4VjVManZacEZ5eQ?oc=5",
-          "publishedAt": "2026-12-19T22:36:47.000Z",
-          "description": "Monitoramento Meteorológico DC/SC 19/12 19:30 &nbsp;&nbsp; Defesa Civil – SC",
-          "source": "Defesa Civil – SC",
-          "imageUrl": null
-        }
-      ],
+      "articles": [],
       "checked": true,
       "error": null
     },
@@ -93,6 +68,14 @@
       "id": "clima",
       "label": "Clima e El Niño",
       "articles": [
+        {
+          "title": "Verão na Bahia terá temperaturas acima da média e influência do El Niño",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYUJsNHdCOC1aNDlfaW5uWG9wRFRjaEFTOTdfS0hNYzVjdWVhUFc3V3U4RXYtVnNKQURPa0FCNkpxbE9aaXUwNFJvTXZNdV9VcG5RVjBOWlB3QzhaaUtpQjZkc281UmV2NGhJeTg2TURDUU5fSHZ4bVlnTEJLQVZWd0Q0WXRNbHNnTVU5alBHUGNHalJ6WjF6UDdBZEtqMUM1WlI1dGJmWktVRDA1THM3UGl5WEhDMHVGTlY0?oc=5",
+          "publishedAt": "2026-12-20T10:39:41.000Z",
+          "description": "Verão na Bahia terá temperaturas acima da média e influência do El Niño &nbsp;&nbsp; Folha do Estado da Bahia",
+          "source": "Folha do Estado da Bahia",
+          "imageUrl": null
+        },
         {
           "title": "Verão começa na segunda com previsão de calor acima da média em quase todo o país, diz Inmet",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MY3ZTOFdqb3R1anpOZkpzSGxpQUZjdEI0eEkyNEhCbVkwclZTX2VaQUFXSFBaLWpwTktOSUM0VkxqMXFzWUtYYmpLcWhvcFV0V3VRNkJ4ZHRPbnlSQzE0YUJERkZRMzZaZlNPb3hUUkNnRHBTYW440gF3QVVfeXFMTUxjdlM4V2pvdHVqek5mSnNIbGlBRmN0QjR4STI0SEJtWTByVlNfZVpBQVdIUFotanBOS05JQzRWTGoxcXNZS1hiaktxaG9wVXRXdVE2QnhkdE9ueVJDMTRhQkRGRlEzNlpmU09veFRSQ2dEcFNhbjg?oc=5",
@@ -108,14 +91,6 @@
           "description": "Veja a previsão do tempo para o verão no RS &nbsp;&nbsp; Terra",
           "source": "Terra",
           "imageUrl": null
-        },
-        {
-          "title": "Verão deve ter calor acima da média",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4Nkx3M2JRRU1SWWYwOVpDOHVWaklfYUVRWkItWkxYVVRjc2NZV1BMLTFRSTE5M3NENlh4UkJVOHFrYVRlWGNDNVhORzV0bkoxSDhFWkx2VDI2RUtkcXNWb1AweklldjNUQ1AzVGVnMkRwb0FnWUI2UTNIbXPSAYIBQVVfeXFMTWljSlRqaldEdW5IeE9JX0tSMTd6RWFIUG1KTmQtUXNIM0JaRHZaNGtZV2lZVzZwU01rbDVJcmRaV0d0MVdqdlF1NkhJb3BRRmJOaEhJWTFYU19wN2toNkVDYWhGbV9Bb2RaZkNJLXV0czVwT1pZb2VTMHhlbXhUdkxNQQ?oc=5",
-          "publishedAt": "2026-12-19T21:34:27.000Z",
-          "description": "Verão deve ter calor acima da média &nbsp;&nbsp; Sou Agro",
-          "source": "Sou Agro",
-          "imageUrl": null
         }
       ],
       "checked": true,
@@ -126,6 +101,14 @@
       "label": "Mundo",
       "articles": [
         {
+          "title": "Por que Mohammed bin Salman, o príncipe saudita, está evitando os holofotes",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQV9DM080c05QRmFPRjI1MzBVODU2UXpBeHQ5Rmc1T25YcXB1U0pHaVVIMXZlXzVvOW9hZkp0dkJTOXBvdktnS1lOVy1zNTk4OVFFdlpnNENNYTNiek9Wbjd6cEE0SEQ4dmpxYUE1bThUbWVsU3J4SHRWYmhleHFLRGxmTnJBX3BtbjN2RGN6RUk2ODU2UGhQanVab19sMzhWWW44V1AteEVnanR2bmVKNkV3TTM1VjdWRjhqb1VhNVo?oc=5",
+          "publishedAt": "2026-12-20T07:00:00.000Z",
+          "description": "Por que Mohammed bin Salman, o príncipe saudita, está evitando os holofotes &nbsp;&nbsp; Folha de S.Paulo",
+          "source": "Folha de S.Paulo",
+          "imageUrl": null
+        },
+        {
           "title": "Retrospectiva 2026: veja os principais acontecimentos do esporte em janeiro",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVZDXzV5NXBHVk9SaHJ1WGY0X1l1aFJzb2NkMklYWkVsRWkzYkpGZV9MbE13WU5Lb09YYmJSUzdobzhRYl9jREM0T1ZRN0E5ODNZQ1haUjMyZGh2bk1NRGxmNEtYMXl4R1BiakpXNnFfWVpuY0RTVUhWY0lwRmw1Y2lobEJWVmwyNDl2cDlCc3ljU2N2cG80TUdGZWhTSEgtLTNjUXhXZmtWV055MmZj?oc=5",
           "publishedAt": "2026-12-20T05:00:00.000Z",
@@ -134,19 +117,11 @@
           "imageUrl": null
         },
         {
-          "title": "Com proibição da Rússia, World Aquatics cancela fase final da Divisão I da Copa do Mundo feminina de Polo Aquático",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdDkwM1hlNUhFWm8taW5adEgySS01c2V1VUFJX2E2ZlQ0YWZ1emx0N0tsODhZRU9UWDhoSEQySjk4Ni1FMldLZ0x4SFp5LXBYVDB6cV9oMWRaUW5XUHRjNTVQZnhXaXVTS3YxVndyeUh1N09qMG9pOHg0VHBXem92TFR2WWNYcW1nUHhFX3U3c3ZZVGhyWmJNYko2V2RUVGFBSngzWld3MmoyWURudVZSVGxBVUd4aFZaRHhkcnBoSXdqTHRxcjFYekRUQmxuUnh3UklEV3hydF9qOWlycjRna1hJdw?oc=5",
-          "publishedAt": "2026-12-19T23:00:00.000Z",
-          "description": "Com proibição da Rússia, World Aquatics cancela fase final da Divisão I da Copa do Mundo feminina de Polo Aquático &nbsp;&nbsp; Surto Olímpico",
-          "source": "Surto Olímpico",
-          "imageUrl": null
-        },
-        {
-          "title": "Principais notícias do mundo na noite de hoje (19)",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaVpTempUbDJ0MlBEazJkQXY1RWhpZ3hMOWJoWC1ESHNxV2Y5MEpXU2JlbEhra0lrTjdxX21VbTdwbGFSVjg0QmZrWTBaa21XVkhGNmZseE1SbjBacXB0YXhvNVVxV29zcjl6cUpRX2FzalF5Mk5pM1UyQU1faXdZY0ZQODBGTUx1bF9xMWVSc0hCT1lqVHZVeHRzdkxKWWlObXAwcEs5QnN5cGs1?oc=5",
-          "publishedAt": "2026-12-19T22:20:00.000Z",
-          "description": "Principais notícias do mundo na noite de hoje (19) &nbsp;&nbsp; Tribuna do Sertão",
-          "source": "Tribuna do Sertão",
+          "title": "Metanfetamina inunda Sudeste Asiático após traficantes descobrirem como driblar controles com substâncias legais",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRVpKYVFQNjk3VzFyaFpLQTcyWFEtZmw2MGwxREVGekdUV3hqMlRwdHVndElaU2JaUW5CaHZ5c2tObElwLXVwNTZvTWtrdFg4YWsxMzhrbm1mV1plNmNlYU9aajZpWEZtTjFGd2RBbkVWQW0zTUVJNU1OSDRKYVVsQ2hQZDVaVjg2TC0tTXBwQVZkc3pKc2hldWJrSENBak1aSDZZRktnVVFkSnpVY2xOMFJKXzdXMXhSU2c4LWlBNTNsSXlveDNJRG5nRmFndHdwZE0wZ1FWbHVJVEpIZFBqNWFsaEhtMnk1QTBwOE16M3BnSGVLOEgzOHFYazLSAYsCQVVfeXFMTkVyRkg1VlJpZVYtTHVxdmdlZDJPRGdteG15Z2pSbU40dVNnTlJSbXlmS2Z6Q19xdGNseVh5b3pYNWhJNHQ2N29pendHUGx5SG9pMmpMcVhCNE0yMDd3d1FkNXhKcFVFUEl3Z0laUUdUQU8zVENGNWloRUhFTVZsTG12MTBxLTcxYWw2ZHVENG9OWGhmQU9fbVdUd1ZWT2ZfenVZQ0RjSEhQRk40S3BHbFJGczdQQVYyYXhXQXB5a25UR3J3dTBIcmNzaTRudUJ6RjdRbmw4ZmVsWEZBdmFVMjZhdUZZU21Kb1RlZ0o1T3JaNDV6VTdjeDVNNXh5WEVWTFk4WlNiQ2duQk5J?oc=5",
+          "publishedAt": "2026-12-20T03:00:00.000Z",
+          "description": "Metanfetamina inunda Sudeste Asiático após traficantes descobrirem como driblar controles com substâncias legais &nbsp;&nbsp; O GLOBO",
+          "source": "O GLOBO",
           "imageUrl": null
         }
       ],

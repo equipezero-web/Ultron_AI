@@ -4,10 +4,46 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-20T05:27:50.630Z",
-  "oldestEventAt": "2026-12-19T08:00:00.000Z",
-  "windowStartAt": "2026-12-19T05:27:50.630Z",
+  "updatedAt": "2026-12-20T11:01:49.109Z",
+  "oldestEventAt": "2026-12-19T11:36:00.000Z",
+  "windowStartAt": "2026-12-19T11:01:49.109Z",
   "events": [
+    {
+      "id": "event-7fe80a11",
+      "category": "clima",
+      "title": "Verão na Bahia terá temperaturas acima da média e influência do El Niño",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYUJsNHdCOC1aNDlfaW5uWG9wRFRjaEFTOTdfS0hNYzVjdWVhUFc3V3U4RXYtVnNKQURPa0FCNkpxbE9aaXUwNFJvTXZNdV9VcG5RVjBOWlB3QzhaaUtpQjZkc281UmV2NGhJeTg2TURDUU5fSHZ4bVlnTEJLQVZWd0Q0WXRNbHNnTVU5alBHUGNHalJ6WjF6UDdBZEtqMUM1WlI1dGJmWktVRDA1THM3UGl5WEhDMHVGTlY0",
+      "description": "Verão na Bahia terá temperaturas acima da média e influência do El Niño &nbsp;&nbsp; Folha do Estado da Bahia",
+      "imageUrl": null,
+      "source": "Folha do Estado da Bahia",
+      "publishedAt": "2026-12-20T10:39:41.000Z",
+      "firstSeenAt": "2026-12-20T11:01:49.109Z",
+      "lastSeenAt": "2026-12-20T11:01:49.109Z"
+    },
+    {
+      "id": "event-6bbe7e77",
+      "category": "brasil",
+      "title": "O maior escândalo da história do Brasil não pode terminar sem a prisão de Ibaneis",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX1VRZWJJQ01rY3VVYkYxQk1RNTVKRWNPeFV2TGVNeF9CZzRSQ1dmMTdmcC1pcUlIQlhPeG9KdUYyVDNKWktidUUybC1pY1Y4WlBFZmVTaXpGWlh2QkxfamlHTWg2RWlHenkwVzc1c0JFUWdCYmdTOEV5blV5a3hSR3pabW9Pd2oyZm9JdlQxdTRSRXA2dXJwNUtxSDgySW5YbmJtb2E3YjVweVJMU3l2M3oyWkNkUUJEclEw",
+      "description": "O maior escândalo da história do Brasil não pode terminar sem a prisão de Ibaneis &nbsp;&nbsp; Brasil 247",
+      "imageUrl": null,
+      "source": "Brasil 247",
+      "publishedAt": "2026-12-20T08:17:59.000Z",
+      "firstSeenAt": "2026-12-20T11:01:49.109Z",
+      "lastSeenAt": "2026-12-20T11:01:49.109Z"
+    },
+    {
+      "id": "event-7921803a",
+      "category": "mundo",
+      "title": "Por que Mohammed bin Salman, o príncipe saudita, está evitando os holofotes",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQV9DM080c05QRmFPRjI1MzBVODU2UXpBeHQ5Rmc1T25YcXB1U0pHaVVIMXZlXzVvOW9hZkp0dkJTOXBvdktnS1lOVy1zNTk4OVFFdlpnNENNYTNiek9Wbjd6cEE0SEQ4dmpxYUE1bThUbWVsU3J4SHRWYmhleHFLRGxmTnJBX3BtbjN2RGN6RUk2ODU2UGhQanVab19sMzhWWW44V1AteEVnanR2bmVKNkV3TTM1VjdWRjhqb1VhNVo",
+      "description": "Por que Mohammed bin Salman, o príncipe saudita, está evitando os holofotes &nbsp;&nbsp; Folha de S.Paulo",
+      "imageUrl": null,
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-20T07:00:00.000Z",
+      "firstSeenAt": "2026-12-20T11:01:49.109Z",
+      "lastSeenAt": "2026-12-20T11:01:49.109Z"
+    },
     {
       "id": "event-aa9287e2",
       "category": "mundo",
@@ -18,7 +54,19 @@
       "source": "Metrópoles",
       "publishedAt": "2026-12-20T05:00:00.000Z",
       "firstSeenAt": "2026-12-20T05:27:50.630Z",
-      "lastSeenAt": "2026-12-20T05:27:50.630Z"
+      "lastSeenAt": "2026-12-20T11:01:49.109Z"
+    },
+    {
+      "id": "event-ef829164",
+      "category": "mundo",
+      "title": "Metanfetamina inunda Sudeste Asiático após traficantes descobrirem como driblar controles com substâncias legais",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRVpKYVFQNjk3VzFyaFpLQTcyWFEtZmw2MGwxREVGekdUV3hqMlRwdHVndElaU2JaUW5CaHZ5c2tObElwLXVwNTZvTWtrdFg4YWsxMzhrbm1mV1plNmNlYU9aajZpWEZtTjFGd2RBbkVWQW0zTUVJNU1OSDRKYVVsQ2hQZDVaVjg2TC0tTXBwQVZkc3pKc2hldWJrSENBak1aSDZZRktnVVFkSnpVY2xOMFJKXzdXMXhSU2c4LWlBNTNsSXlveDNJRG5nRmFndHdwZE0wZ1FWbHVJVEpIZFBqNWFsaEhtMnk1QTBwOE16M3BnSGVLOEgzOHFYazLSAYsCQVVfeXFMTkVyRkg1VlJpZVYtTHVxdmdlZDJPRGdteG15Z2pSbU40dVNnTlJSbXlmS2Z6Q19xdGNseVh5b3pYNWhJNHQ2N29pendHUGx5SG9pMmpMcVhCNE0yMDd3d1FkNXhKcFVFUEl3Z0laUUdUQU8zVENGNWloRUhFTVZsTG12MTBxLTcxYWw2ZHVENG9OWGhmQU9fbVdUd1ZWT2ZfenVZQ0RjSEhQRk40S3BHbFJGczdQQVYyYXhXQXB5a25UR3J3dTBIcmNzaTRudUJ6RjdRbmw4ZmVsWEZBdmFVMjZhdUZZU21Kb1RlZ0o1T3JaNDV6VTdjeDVNNXh5WEVWTFk4WlNiQ2duQk5J",
+      "description": "Metanfetamina inunda Sudeste Asiático após traficantes descobrirem como driblar controles com substâncias legais &nbsp;&nbsp; O GLOBO",
+      "imageUrl": null,
+      "source": "O GLOBO",
+      "publishedAt": "2026-12-20T03:00:00.000Z",
+      "firstSeenAt": "2026-12-20T11:01:49.109Z",
+      "lastSeenAt": "2026-12-20T11:01:49.109Z"
     },
     {
       "id": "event-458c92b5",
@@ -54,7 +102,7 @@
       "source": "Brasil Inovador",
       "publishedAt": "2026-12-20T01:25:05.000Z",
       "firstSeenAt": "2026-12-20T05:27:50.630Z",
-      "lastSeenAt": "2026-12-20T05:27:50.630Z"
+      "lastSeenAt": "2026-12-20T11:01:49.109Z"
     },
     {
       "id": "event-7aa26ea4",
@@ -66,7 +114,7 @@
       "source": "Agência Sertão",
       "publishedAt": "2026-12-19T23:51:41.000Z",
       "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T05:27:50.630Z"
+      "lastSeenAt": "2026-12-20T11:01:49.109Z"
     },
     {
       "id": "event-b9d8f4f1",
@@ -78,7 +126,7 @@
       "source": "Terra",
       "publishedAt": "2026-12-19T23:30:00.000Z",
       "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T05:27:50.630Z"
+      "lastSeenAt": "2026-12-20T11:01:49.109Z"
     },
     {
       "id": "event-64bf9b77",
@@ -174,7 +222,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-19T21:20:00.000Z",
       "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T05:27:50.630Z"
+      "lastSeenAt": "2026-12-20T11:01:49.109Z"
     },
     {
       "id": "event-b9215de",
@@ -330,7 +378,7 @@
       "source": "GZH",
       "publishedAt": "2026-12-19T17:16:37.000Z",
       "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-20T05:27:50.630Z"
+      "lastSeenAt": "2026-12-20T11:01:49.109Z"
     },
     {
       "id": "event-f42cf69a",
@@ -451,37 +499,9 @@
       "publishedAt": "2026-12-19T11:36:00.000Z",
       "firstSeenAt": "2026-12-19T14:39:12.912Z",
       "lastSeenAt": "2026-12-19T14:39:12.912Z"
-    },
-    {
-      "id": "event-74d3cfe0",
-      "category": "mundo",
-      "title": "O que é o misterioso mundo no final de Vingadores: Doutor Destino?",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc0kzUUxlZFFNdlBleDhRY3p0Uk85TkdtMk04ZVVyd2I4UlNDNVV4NGV3ZVJyeURsaFFLd0U0X0JOQnNMNEsxU1pPWWhPRGE2ZHFwdFRBME43OXo2UnR1ZEhySGFXQjhmWE9mX2pvMkZ2Zk5vdzVndXZmTHVpYUVDNDVaYTdBRXVSSGxsRVMtUUh0SjIwa3RLbnJqX1BLTnY2elE",
-      "description": "O que é o misterioso mundo no final de Vingadores: Doutor Destino? &nbsp;&nbsp; UOL",
-      "imageUrl": null,
-      "source": "UOL",
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "firstSeenAt": "2026-12-19T08:36:51.183Z",
-      "lastSeenAt": "2026-12-19T08:36:51.183Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-19T08:36:51.183Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 14,
-      "newArticles": 5,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-19T14:39:12.912Z",
       "ok": true,
@@ -560,14 +580,28 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-20T11:01:49.109Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 10,
+      "newArticles": 4,
+      "categories": [
+        "brasil",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 6,
-  "lastSuccessfulAt": "2026-12-20T05:27:50.630Z",
+  "lastSuccessfulAt": "2026-12-20T11:01:49.109Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-20T05:27:50.630Z",
+      "checkedAt": "2026-12-20T11:01:49.109Z",
       "warnings": [
         {
           "id": "56776",
@@ -600,7 +634,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-20T05:27:50.630Z",
+      "checkedAt": "2026-12-20T11:01:49.109Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
