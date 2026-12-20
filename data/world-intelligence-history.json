@@ -4,10 +4,82 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-19T21:49:36.320Z",
-  "oldestEventAt": "2026-12-18T22:04:00.000Z",
-  "windowStartAt": "2026-12-18T21:49:36.320Z",
+  "updatedAt": "2026-12-20T00:22:00.127Z",
+  "oldestEventAt": "2026-12-19T00:40:35.000Z",
+  "windowStartAt": "2026-12-19T00:22:00.127Z",
   "events": [
+    {
+      "id": "event-7aa26ea4",
+      "category": "clima",
+      "title": "Verão começa na segunda com previsão de calor acima da média em quase todo o país, diz Inmet",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MY3ZTOFdqb3R1anpOZkpzSGxpQUZjdEI0eEkyNEhCbVkwclZTX2VaQUFXSFBaLWpwTktOSUM0VkxqMXFzWUtYYmpLcWhvcFV0V3VRNkJ4ZHRPbnlSQzE0YUJERkZRMzZaZlNPb3hUUkNnRHBTYW440gF3QVVfeXFMTUxjdlM4V2pvdHVqek5mSnNIbGlBRmN0QjR4STI0SEJtWTByVlNfZVpBQVdIUFotanBOS05JQzRWTGoxcXNZS1hiaktxaG9wVXRXdVE2QnhkdE9ueVJDMTRhQkRGRlEzNlpmU09veFRSQ2dEcFNhbjg",
+      "description": "Verão começa na segunda com previsão de calor acima da média em quase todo o país, diz Inmet &nbsp;&nbsp; Agência Sertão",
+      "imageUrl": null,
+      "source": "Agência Sertão",
+      "publishedAt": "2026-12-19T23:51:41.000Z",
+      "firstSeenAt": "2026-12-20T00:22:00.127Z",
+      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+    },
+    {
+      "id": "event-b9d8f4f1",
+      "category": "clima",
+      "title": "Veja a previsão do tempo para o verão no RS",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQUtOdWFta0xjODNTb1ZnRFFoWXh4U1hYRWV5NlpuWTB0WURmRHdXUWJZaEtPUG4tbndOQnF2ZnRxM204Y2F6VkZTMENzMVFLTGkwTEc3WlVIWVYya1pGRW9KUGpTcHR5cjRGOUxhTnIxS2NodUF2c2RMd3FfbmM3QWduTUdwZDgzb0wzbHNXaGZsTHU4VG1fUmNhdGdIc3ZISGthdXlUVXlxTDN5ekdGQ2puREZfbEk5RmFNcDNDU1ByZjYzUmh5cVR6V0NNOFRqQkVCdHdZUDI",
+      "description": "Veja a previsão do tempo para o verão no RS &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-12-19T23:30:00.000Z",
+      "firstSeenAt": "2026-12-20T00:22:00.127Z",
+      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+    },
+    {
+      "id": "event-3a7a17ab",
+      "category": "santa-catarina",
+      "title": "Calor acima dos 30°C e risco de temporais marcam o domingo em Santa Ca...",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGU0czZjRm5uNXExajVrc2tjNTA5VHJOMVg3cU9ad0E3cmJQek9KSkNDNDlKZFhubWJOQWNMemp1cFptQldiOTAxUWdpRldhSlhSQ2dXQ2xsMlhuSXRESVlSQ1MzbjJaUzNqVlpZYXFhbVF1b3VXS3N2dkQ1Z0tGSDV2a0dZMnppdnlWNFpHS1BaeTNJSGJ1NkdVM0xqT3p3blZSWTVTOXFJN2NqSHFGWlRkOXlnSFcwU2NMaQ",
+      "description": "Calor acima dos 30°C e risco de temporais marcam o domingo em Santa Ca... &nbsp;&nbsp; Portal Tri Notícias",
+      "imageUrl": null,
+      "source": "Portal Tri Notícias",
+      "publishedAt": "2026-12-19T22:29:15.000Z",
+      "firstSeenAt": "2026-12-20T00:22:00.127Z",
+      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+    },
+    {
+      "id": "event-415fa6c8",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na noite de hoje (19)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaVpTempUbDJ0MlBEazJkQXY1RWhpZ3hMOWJoWC1ESHNxV2Y5MEpXU2JlbEhra0lrTjdxX21VbTdwbGFSVjg0QmZrWTBaa21XVkhGNmZseE1SbjBacXB0YXhvNVVxV29zcjl6cUpRX2FzalF5Mk5pM1UyQU1faXdZY0ZQODBGTUx1bF9xMWVSc0hCT1lqVHZVeHRzdkxKWWlObXAwcEs5QnN5cGs1",
+      "description": "Principais notícias do mundo na noite de hoje (19) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-19T22:20:15.000Z",
+      "firstSeenAt": "2026-12-20T00:22:00.127Z",
+      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+    },
+    {
+      "id": "event-7d890c73",
+      "category": "mundo",
+      "title": "Agência de notícias seleciona fotos mais marcantes de cada mês de 2026",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUzQ4Y2tGdmtGLXRIRzAxU3B5VzlMcElCbTZfSElXNlYyMFRMNTlsWkVHYVNrUzBScVRUay1SM05YM2JCandUbEV0NlptYWNHTVIxeFAwV1hXMjJkU2ZWN0JqRWhmaFJOZE1QWldDV3JuMG5qYnBFRDluUVNkZFQ2dXpEVXNRbHZoLWdjeEtnMmpOcWNpaG9aMHc1bEpzLVNlS095SVQzaWZubmhJYS1nZ0FvRHB0UDVDSFVMYVZNNzJ1TnozMUFVTmhlUjlkU0JHY0VTSmFoX0RnN1hIOXJMN3pPQi1VdjFCckR6VQ",
+      "description": "Agência de notícias seleciona fotos mais marcantes de cada mês de 2026 &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-12-19T22:01:00.000Z",
+      "firstSeenAt": "2026-12-20T00:22:00.127Z",
+      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+    },
+    {
+      "id": "event-520e1395",
+      "category": "mundo",
+      "title": "Quanto Gabriel Medina ganhou em premiações em 2026?",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMXJOUHgxRm84bjZyellGc05xc1hBei04cngzaHZxRm5uRkM1aW0xcVBmMGNKMllhWmF4aW9aNlRTZWZneHRDSlp3UUlaZ0xnSDQxa21lODZVbHFUUFU2UDZkMkQwc0t3YXhTM0o4S0Rac3hyWGcyRWhkbTBDU01BUWFCcHA3MHZKQU5yallEMjljbHNEcWc0R002YUtFSGF1dW5xdW1ycE94SkIxT3FYeWtFUWZvVDF6cV9OMlQ0OA",
+      "description": "Quanto Gabriel Medina ganhou em premiações em 2026? &nbsp;&nbsp; Times Brasil | CNBC",
+      "imageUrl": null,
+      "source": "Times Brasil | CNBC",
+      "publishedAt": "2026-12-19T22:00:00.000Z",
+      "firstSeenAt": "2026-12-20T00:22:00.127Z",
+      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+    },
     {
       "id": "event-f7ebd66",
       "category": "clima",
@@ -18,7 +90,19 @@
       "source": "Sou Agro",
       "publishedAt": "2026-12-19T21:34:27.000Z",
       "firstSeenAt": "2026-12-19T21:49:36.320Z",
-      "lastSeenAt": "2026-12-19T21:49:36.320Z"
+      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+    },
+    {
+      "id": "event-f98e120e",
+      "category": "brasil",
+      "title": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcXJ1WFIxRXV1UEE0cmVwQXFxbkJoSGRuRlZHbC1PSGhCa2ZabHlRWU1JdjRPdldpa2plRXRUa2JVSFRQT0VBT3plZEwycnJ3cDgxZDBhUFJOamM5REJEWGlvcUtYdUFEdUtTZHBmbTBhZk5mOTBIRWhJRTh1N3AwaUVBcDFlME9lMHN3OHVaUV9ZbVplb0NyZWpPTEdTRW9KYkRrT1lMUlBRZWN3M1IwaWcwQWFtRnNNeDZuMVE0SXRWdnc",
+      "description": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo &nbsp;&nbsp; Agência Brasil",
+      "imageUrl": null,
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-19T21:20:00.000Z",
+      "firstSeenAt": "2026-12-20T00:22:00.127Z",
+      "lastSeenAt": "2026-12-20T00:22:00.127Z"
     },
     {
       "id": "event-b9215de",
@@ -30,7 +114,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-19T21:06:00.000Z",
       "firstSeenAt": "2026-12-19T21:49:36.320Z",
-      "lastSeenAt": "2026-12-19T21:49:36.320Z"
+      "lastSeenAt": "2026-12-20T00:22:00.127Z"
     },
     {
       "id": "event-9afa33e3",
@@ -42,7 +126,19 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-19T20:54:00.000Z",
       "firstSeenAt": "2026-12-19T21:49:36.320Z",
-      "lastSeenAt": "2026-12-19T21:49:36.320Z"
+      "lastSeenAt": "2026-12-20T00:22:00.127Z"
+    },
+    {
+      "id": "event-19a2c434",
+      "category": "santa-catarina",
+      "title": "Temporais isolados com alagamentos, raios e rajadas de vento nas próximas 3 horas",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV24zdFl4LVN5LXN1NkNsYm1ibEVSbFpHcEdMWkNtVXY2Wnc4Yng2SGtTbWNGYnQ4STVRTEo4V1Z0czdKTTUxSDBsRzZJWmtOenNpSWk2dXZmUUdvMmp5ZXIxNnN2cXJiMEZ2YkkzdUtVbDlSeFVjVmhqWS1KeEMwUVREaFdFNmNWMEVRRnNBWGc0LTFIRlRiSXhHNk9FOWNrUDFVOUI1UUZ1dWJaRW90bA",
+      "description": "Temporais isolados com alagamentos, raios e rajadas de vento nas próximas 3 horas &nbsp;&nbsp; Defesa Civil – SC",
+      "imageUrl": null,
+      "source": "Defesa Civil – SC",
+      "publishedAt": "2026-12-19T20:31:05.000Z",
+      "firstSeenAt": "2026-12-20T00:22:00.127Z",
+      "lastSeenAt": "2026-12-20T00:22:00.127Z"
     },
     {
       "id": "event-aa71783d",
@@ -102,7 +198,7 @@
       "source": "Oeste Mais",
       "publishedAt": "2026-12-19T18:36:24.000Z",
       "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-19T21:49:36.320Z"
+      "lastSeenAt": "2026-12-20T00:22:00.127Z"
     },
     {
       "id": "event-7c5a1fac",
@@ -162,7 +258,7 @@
       "source": "GZH",
       "publishedAt": "2026-12-19T17:16:37.000Z",
       "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-19T18:50:12.253Z"
+      "lastSeenAt": "2026-12-20T00:22:00.127Z"
     },
     {
       "id": "event-f42cf69a",
@@ -343,120 +439,9 @@
       "publishedAt": "2026-12-19T00:40:35.000Z",
       "firstSeenAt": "2026-12-19T14:39:12.912Z",
       "lastSeenAt": "2026-12-19T14:39:12.912Z"
-    },
-    {
-      "id": "event-6fbc4e3f",
-      "category": "brasil",
-      "title": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
-      "description": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco aplicações, segundo a pasta. As doses entregues fazem parte de um novo lote de 25 mil doses da vacina contra a mpox, quantitativo total que o fabricante do imunizante havia disponibilizado ao Brasil. As primeiras remessas estão sendo destinadas a 18 estados que concentram o maior número de casos da doença ou necessitam reforçar seus estoques locais. Notícias relacionadas: Mpox: entenda sintomas, transmissão, vacinação e tratamento. São Paulo confirma segunda morte por mpox em 2026. >> Siga o canal da Agência Brasil no WhatsApp “A mpox é uma doença diferente e exige uma estratégia diferente, pois não há recomendação da Organização Mundial da Saúde para a vacinação em massa. Então, a estratégia precisa ser muito bem integrada e bem comunicada. Estamos em contato direto com as autoridades de saúde dos estados para fazer esse enfrentamento”, explicou o s",
-      "imageUrl": "https://imagens.ebc.com.br/hOYee9FrLEduEi4vlf78JsfI-84=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/entrega_de_vacinas_mpox.jpeg?itok=MadIlqG-",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T23:42:00.000Z",
-      "firstSeenAt": "2026-12-19T02:41:07.421Z",
-      "lastSeenAt": "2026-12-19T08:36:51.183Z"
-    },
-    {
-      "id": "event-2cdff38c",
-      "category": "brasil",
-      "title": "Governo lança projeto para ampliar cidadania digital em favelas",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
-      "description": "Moradores de favelas de Fortaleza (CE) vão participar da criação e do aprimoramento de serviços públicos digitais do governo federal. O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) firmou parceria com a Universidade Federal do Ceará (UFC) e a Central Única das Favelas (Cufa) para desenvolver o projeto-piloto Favelab Gov, que terá investimento de R$ 1 milhão e duração de 12 meses. Notícias relacionadas: Nova plataforma vai facilitar o reaproveitamento de bens públicos. A iniciativa será realizada na comunidade do Poço da Draga e, de forma complementar, no bairro do Barroso. A proposta é incorporar experiências, conhecimentos e soluções desenvolvidas nos territórios periféricos à transformação digital do Estado. O projeto prevê a criação de um laboratório de cidadania digital, com atividades de pesquisa, formação e desenvolvimento colaborativo de soluções. A estrutura utilizará o Favelab, hub criativo localizado no Poço da Draga, e reunirá a atuação da Cufa na mobilização comunitária, da UFC em pesquisa e inovação e do MGI na transformação digital do governo. Para o pr",
-      "imageUrl": "https://imagens.ebc.com.br/yzKsFxArdvQSZeW70KljGzlCzCc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/favelab.jpeg?itok=Mh_mNwKw",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T23:23:00.000Z",
-      "firstSeenAt": "2026-12-19T02:41:07.421Z",
-      "lastSeenAt": "2026-12-19T08:36:51.183Z"
-    },
-    {
-      "id": "event-43114f86",
-      "category": "brasil",
-      "title": "AGU processa Meta e TikTok por lucros com anúncios de bets",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets",
-      "description": "A Advocacia-Geral da União (AGU) moveu, nesta sexta-feira (18), uma ação civil pública contra as empresas multinacionais Meta e TikTok por causa da veiculação de anúncios pagos para impulsionar sites de bets após a proibição da atividade. A ação argumenta que as empresas não poderiam lucrar com a propaganda de um setor banido por lei, o que configuraria enriquecimento sem causa “à custa da coletividade”. Anúncios Notícias relacionadas: Governo pode devolver outorgas para facilitar fim das bets. Serviços caem 0,3% em outubro, afetados pelo fim de propaganda de bets. A AGU pede pagamento de, ao menos, R$ 3,14 milhões em relação aos lucros obtidos com os anúncios identificados (R$ 1,77 milhão da Meta e R$ 1,37 milhão do TikTok). Outras indenizações por danos morais coletivos podem ser fixadas pela Justiça. Os valores, segundo o governo, devem ser destinados ao Fundo de Defesa de Direitos Difusos (FDD), voltado a projetos em benefício da sociedade. Ferramentas O órgão pediu também à Justiça Federal do Distrito Federal, de forma urgente, que obrigue as empresas a adotar ferramentas automa",
-      "imageUrl": "https://imagens.ebc.com.br/qv20EFBftqD5zkmjwEOePzMrz-E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/22/pzzb9874.jpg?itok=77PCWWGK",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T23:14:00.000Z",
-      "firstSeenAt": "2026-12-19T02:41:07.421Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
-    },
-    {
-      "id": "event-ffe417d7",
-      "category": "brasil",
-      "title": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWsxLWtOMHRQeEF5Xy0wZjlnUGFZWmpqOHhoQm5vbTVZelJYWGVvcGVQUlBNS3lkcVFWNzVaTWw1UWtGc2xCaWJyd3NTaWF2NHlHbFk2aXdKRFl2UTZ2UzUxMjhWeVpuY2k4WGFhX0NjYVk5SHhRaE5xMWJ5VWRNTmlDOXhldzVVNFhaUjVDbkxLVUpRU3pXWWdjRVRTckhuRG16Qw",
-      "description": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz &nbsp;&nbsp; CartaCapital",
-      "imageUrl": null,
-      "source": "CartaCapital",
-      "publishedAt": "2026-12-18T22:57:00.000Z",
-      "firstSeenAt": "2026-12-19T02:41:07.421Z",
-      "lastSeenAt": "2026-12-19T02:41:07.421Z"
-    },
-    {
-      "id": "event-19946526",
-      "category": "brasil",
-      "title": "BC limita repasses de dinheiro à noite e nos fins de semana",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
-      "description": "A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil. O Banco Central (BC) aprovou resolução com limites para a transferência de recursos recebidos nesses horários. Pelas novas regras, as transações realizadas com dinheiro nesses períodos terão limite acumulado de R$ 7 mil para pessoas físicas, incluindo empresários individuais, e de R$ 30 mil para pessoas jurídicas não autorizadas a funcionar pelo Banco Central (empresas que não sejam instituições financeiras reguladas pelo BC). Notícias relacionadas: BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027. Os valores que ultrapassarem esses limites só poderão ser movimentados a partir das 6h do primeiro dia útil seguinte. >> Siga o canal da Agência Brasil no WhatsApp Em nota, o BC informou que a medida pretende dificultar a transferência rápida de valores obtidos por meio de golpes e aumentar as chances de identificação de operações suspeitas e recuperação dos recursos. Como funcionarão os limit",
-      "imageUrl": "https://imagens.ebc.com.br/voll0v2UWNvDmquNcnT9CodBuVA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moeda_dinheiro_mcajr_2904223671.jpg?itok=aw5KJz5a",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T22:46:00.000Z",
-      "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-18T23:41:15.460Z"
-    },
-    {
-      "id": "event-302088de",
-      "category": "brasil",
-      "title": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVnJkbGktU3UyX2E5MWtKczNPY015Q3pMNnNFaWpmTV9Oam03bXoza3h3OXJnSE9ZemNNWGx6eHA3WGo4SkNnUTBhbHBSMEx5YlBucEh4V3ZqNGFFdG1WaFpRM2dfb1RDSDhjRVNwNXNOT3MyZnJlcERndTR1RHlZNmdnSHJUVUtWNVVVaERSRTBfa0lwM1dxd2IxU3VFN1dk",
-      "description": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65 &nbsp;&nbsp; Agência Brasil",
-      "imageUrl": null,
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T22:20:00.000Z",
-      "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-18T23:41:15.460Z"
-    },
-    {
-      "id": "event-cb55a1f0",
-      "category": "brasil",
-      "title": "Homicídio e feminicídio registram queda em 2026, aponta ministério",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio",
-      "description": "Entre janeiro e novembro de 2016 o Brasil registrou 25.936 homicídios dolosos, quando há intenção de matar. De acordo com o levantamento do Ministérios da Justiça e da Segurança Pública, o índice é 10,3% menor que o mesmo período do ano passado , quando foram contabilizados 28.907 crimes desse tipo. Ao todo, foram 2.971 vítimas a menos. De acordo com o governo, o acumulado de 2026 é o menor número da série histórica, iniciada em 2015. O ano com maior número de crimes desse tipo foi em 2017, quando foram registrados 51.136 homicídios no país. Notícias relacionadas: Senado aprova proposta que torna feminicídio e estupro imprescritíveis. IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos. >> Siga o canal da Agência Brasil no WhatsApp Apesar da redução, a taxa de homicídios no Brasil ainda é alta comparada com países vizinhos . Aqui, a taxa de homicídios intencionais é de 12,11 vítimas por 100 mil habitantes. Dados das Nações Unidas de 2024 apontam que o índice brasileiro é maior que nações como Bolívia (4,4 por 100 mil habitantes), Argentina (4,5), Paraguai (6,8) e P",
-      "imageUrl": "https://imagens.ebc.com.br/e1itVWeJtdwPKMyfy4SKVEtegQ4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/31/pint2551.jpg?itok=UIJWHcZ3",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T22:12:00.000Z",
-      "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-18T23:41:15.460Z"
-    },
-    {
-      "id": "event-92826eef",
-      "category": "brasil",
-      "title": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
-      "description": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país. Também foi registrado um leve crescimento dos casos de SRAG por influenza A, impulsionado pelo crescimento das hospitalizações pela doença no Rio de Janeiro. Os demais vírus respiratórios, como influenza B, vírus sincicial respiratório (VSR), rinovírus e metapneumovírus, apresentam tendência de queda ou estabilidade em níveis muito baixos. Os dados são do boletim InfoGripe divulgado nesta quinta-feira (17) pela Fundação Oswaldo Cruz (Fiocruz). Notícias relacionadas: Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026. Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta. De acordo com o Ministério da Saúde (MS), em um ano, o Sistema Único de Saúde (SUS) vacinou mais de 2 milhões de gestantes contra o vírus VSR. >> Siga o canal da Agência Brasil no WhatsApp Regiões De acordo com dados da Fiocruz referentes à semana epidemiológica 49 (6/12 a 12/12), o crescimento de casos de SRAG por covid-19 segue na região Centro-Sul e em parte da região Nordeste . O boletim não",
-      "imageUrl": "https://imagens.ebc.com.br/MynwIHjHqZSfGf55DwUY9mWcs0k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/marcelo-queiroga-testagem-covid_mcamgo_abr_140820211818-3.jpg?itok=6-Bi3cgd",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T22:04:00.000Z",
-      "firstSeenAt": "2026-12-18T23:41:15.460Z",
-      "lastSeenAt": "2026-12-18T23:41:15.460Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-18T23:41:15.460Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 11,
-      "newArticles": 9,
-      "categories": [
-        "brasil",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-19T02:41:07.421Z",
       "ok": true,
@@ -536,62 +521,35 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-20T00:22:00.127Z",
+      "ok": true,
+      "partial": true,
+      "observedArticles": 13,
+      "newArticles": 8,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": false,
+      "ensoChecked": true
     }
   ],
   "checkCount": 6,
-  "lastSuccessfulAt": "2026-12-19T21:49:36.320Z",
+  "lastSuccessfulAt": "2026-12-20T00:22:00.127Z",
   "latest": {
     "alerts": {
-      "checked": true,
-      "checkedAt": "2026-12-19T21:49:36.320Z",
-      "warnings": [
-        {
-          "id": "56776",
-          "title": "Baixa Umidade",
-          "severity": "Perigo Potencial",
-          "phase": "vigente",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-18T00:00:00.000Z",
-          "endsAt": "2026-12-21T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56773",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-20T00:00:00.000Z",
-          "endsAt": "2026-12-20T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56774",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-21T00:00:00.000Z",
-          "endsAt": "2026-12-21T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        }
-      ]
+      "checked": false,
+      "checkedAt": "2026-12-20T00:22:00.127Z",
+      "warnings": []
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-19T21:49:36.320Z",
+      "checkedAt": "2026-12-20T00:22:00.127Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
