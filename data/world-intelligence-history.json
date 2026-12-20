@@ -4,10 +4,154 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-20T16:07:06.671Z",
-  "oldestEventAt": "2026-12-19T16:55:32.000Z",
-  "windowStartAt": "2026-12-19T16:07:06.671Z",
+  "updatedAt": "2026-12-20T20:00:53.138Z",
+  "oldestEventAt": "2026-12-19T20:05:00.000Z",
+  "windowStartAt": "2026-12-19T20:00:53.138Z",
   "events": [
+    {
+      "id": "event-a650ab1a",
+      "category": "clima",
+      "title": "Verão na Bahia terá temperaturas acima da média e influência do El Niño",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWxQN2RZcUFSNTV4dENHZGJIcHkyTk5VeVdqTFB3RGdFanVFb2RYbmZhMGExc2lPYlRvZHhZVU9ISlBZVEM0Q1RuU0M2U0ZNNjZWX1hJS29rYzNoOEk4eTNqOVd2TUFId3E1WGZxZGIwOTZDRXh3eVZBSk9mcGZMNzVCemEyZkh1ajBwQTlPOVBMa01jR3VUcy02VUdyUDlyUWF3alVGVlZtcDZXUGVSM3BHdXVPc1Ixekl3",
+      "description": "Verão na Bahia terá temperaturas acima da média e influência do El Niño &nbsp;&nbsp; Achei Sudoeste",
+      "imageUrl": null,
+      "source": "Achei Sudoeste",
+      "publishedAt": "2026-12-20T19:33:26.000Z",
+      "firstSeenAt": "2026-12-20T20:00:53.138Z",
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
+    {
+      "id": "event-e05a3ccb",
+      "category": "santa-catarina",
+      "title": "Ciclone extratropical coloca sete estados sob risco de temporais antes do Natal",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRTREa0l4cHMxOVZEWlM1cEFXT3JoNnVPV3VaX2tBNzlJZEJNd3dhYzJEeDdPakZyZjNDbS1IRHozbEYxLTE4SVU3N25WNE9KM050OXpha2dJMWdQVjFGQllick56bktzVzRac2tad1Z2Q0hPUlpjVnlrQW5KN3d3YXczeERaU0ljVkNMcTNnTmlSTERfWmVrMjFtODdQY1hodEFFTXZHMzk2c2dpbXF0dmY4SU92T3hUVjVLQmpBTVhGek1ZSHdiQkY0NGtETWkzZFl3NzVR",
+      "description": "Ciclone extratropical coloca sete estados sob risco de temporais antes do Natal &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-20T19:32:37.000Z",
+      "firstSeenAt": "2026-12-20T20:00:53.138Z",
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
+    {
+      "id": "event-a7dde144",
+      "category": "mundo",
+      "title": "Irã proíbe venda e distribuição do jogo GTA 6 no país",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcFRBN0tDZi0tU0FscmR3SDZHUk5Ua2tHTlhzUUJERFQ1SlZSZi0yUzBFWVNuanJGaHNrV1A1WjdmS0JRT3hEUDBMdXlzeEN4RkVad3lEM0hnM0U3TmpIdUFId09WckV6YkxqUWVwdUF1ODRSMkVUVURpQmNxU1p3Znc5Z3BNc01zWE1GSHo0Zi1XVGtIV3hKWDdB",
+      "description": "Irã proíbe venda e distribuição do jogo GTA 6 no país &nbsp;&nbsp; SBT News",
+      "imageUrl": null,
+      "source": "SBT News",
+      "publishedAt": "2026-12-20T19:14:26.000Z",
+      "firstSeenAt": "2026-12-20T20:00:53.138Z",
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
+    {
+      "id": "event-6c06c4d0",
+      "category": "mundo",
+      "title": "Com vista de 360° para o oceano, Hard Rock Cafe na ponta de píer em praia ‘supervalorizada’ de SC ganha rooftop e se torna um dos maiores do mundo",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR2R3QTF0TzFfOVVQWmlSbms5QjRXVTJLUkV0a0xWMU1pcERiVm4wOFlRVVlIWWRqMHhEZmhPX2NLWVA1dmJjZlNnZXo2VFprVWMtSVFWM2l5WU9BREZmaFBkbWg4XzM0cENIclM5MDA5ck1PbkJaQUU2THVFSE9qS2xsSzVOU3dPQ21za3lUb0c4SDNBQVc2NENxMDJNUDkxWHVvSkxQdmt4MFhZMmRJM1hWbHdxS0p0ZWVUVkdlUDBfa3J6SzU0VEpHV01Nc2UtN1YzTkpaYTdQQTJIQV81YkgwNDF5WDl4TVZRQXozUW1NVmJlZDdQQktnczBFWDMxRHhQNmlJd2V4MThjcVY3bQ",
+      "description": "Com vista de 360° para o oceano, Hard Rock Cafe na ponta de píer em praia ‘supervalorizada’ de SC ganha rooftop e se torna um dos maiores do mundo &nbsp;&nbsp; ND Mais",
+      "imageUrl": null,
+      "source": "ND Mais",
+      "publishedAt": "2026-12-20T18:59:08.000Z",
+      "firstSeenAt": "2026-12-20T20:00:53.138Z",
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
+    {
+      "id": "event-8bc95bd6",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na tarde de hoje (20)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWWpkV01jSFR0WGNBaDRZYW04cWlPMkE3cHBmTTlZVFhTN2ZMLVdoQWZwUG83Y25BYnJlbjgwanNiVlVhN3BlSms5ckE5djNkM1dXMzJoelBFNW9BWXVVa1NtNl9DekhINm83eTJxRVF5RFpCcHozNEVZUUN0aEN1REdCWXM5WmJiZGszY2xuRWwwVXRsTExNbzYyeVZndWEydklpSDEwRHRrR0Jq",
+      "description": "Principais notícias do mundo na tarde de hoje (20) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-20T18:22:53.000Z",
+      "firstSeenAt": "2026-12-20T20:00:53.138Z",
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
+    {
+      "id": "event-8803d252",
+      "category": "brasil",
+      "title": "Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca",
+      "description": "O brasileiro Arthur Sales, atleta do clube sul-africano Mamelodi Sundowns, recentemente vice-campeão do Intercontinental de clubes contra o PSG, foi internado após sofrer um choque de cabeça no treinamento do time neste sábado (19). O clube divulgou nota em suas redes sociais demonstrando que o estado de saúde do jogador gera preocupação. Na nota, o Mamelodi Sundowns informa que Arthur segue em cuidados médicos após passar por uma cirurgia de emergência no sábado, na Cidade do Cabo. O texto também pede por privacidade para a família neste momento e solicita orações pelo jogador. Notícias relacionadas: Mamelodi Sundowns encara PSG na quarta em busca de título inédito . A equipe estava na cidade para o confronto contra o Stellenbosch, pela liga sul-africana, que seria realizado neste domingo. No entanto, o duelo foi adiado pela liga justamente em razão da comoção pelo caso do brasileiro. Na nota de divulgação do adiamento , a PSL (liga do país) diz que a decisão foi tomada devido a circunstâncias excepcionais, levando em consideração o bem-estar emocional e mental dos atletas e staff d",
+      "imageUrl": "https://imagens.ebc.com.br/GYSCj9PBZ01Ces5saq08qukd4s0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/2026-12-12t194910z_1753560049_up1emcc1j1xpg_rtrmadp_3_soccer-intercontinental-pal-mls.jpg?itok=Ez-RBLF-",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-20T18:18:00.000Z",
+      "firstSeenAt": "2026-12-20T20:00:53.138Z",
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
+    {
+      "id": "event-13203b3d",
+      "category": "brasil",
+      "title": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
+      "description": "O presidente Luiz Inácio Lula da Silva criticou neste domingo (20) lideranças políticas que adotam uma postura submissa frente a governantes estrangeiros na expectativa de obter apoio político ou econômico externo. Durante uma transmissão ao vivo no Youtube, mediada pelo deputado federal André Janones (Rede-MG), Lula questionou o chamado Escudo das Américas - uma coalizão liderada pelos Estados Unidos e que reúne mais de uma dezena de países latino-americanos com o alegado objetivo de combater cartéis de drogas – e defendeu a integração dos países da América do Sul em um bloco coeso para negociar em igualdade de condições com outras regiões do mundo. Notícias relacionadas: Escudo das Américas usa cartéis para barrar China, dizem especialistas. Trump reúne líderes mundiais no sul da Flórida para cúpula do G20. “Se um presidente acha que tem que lamber botas de outro presidente porque acha que [assim] vai ter ajuda, não vai ter”, disse Lula, afirmando que o reconhecimento internacional e a atração de parcerias dependem de seriedade administrativa, previsibilidade institucional e respon",
+      "imageUrl": "https://imagens.ebc.com.br/mRvrBRCQO1YVnsOV5aDIfGmUAm8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/live_lula.jpg?itok=PDf2bnYh",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-20T18:12:00.000Z",
+      "firstSeenAt": "2026-12-20T20:00:53.138Z",
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
+    {
+      "id": "event-2864f3c5",
+      "category": "clima",
+      "title": "Verão começa às 17h50 de segunda com padrão alterado pelo El Niño",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1ZiUi1tdi12bG9DXy0tRzNmeFJxN0ZkSXJtOHozQUhDVVFVdGJVRnZ1U0tkWTE3b1h5UXVHampUZzVETkhjT292THhBZ0hSLW9Yc3ZITnR1TXBmSVg5elFPMmpxWnJDUFVOVEZoM3pnNWhMaHctaXRNYWlSUUh4cVFlUGd3dVY5bS1neHdqSjR2LVRNam1nNnpkRHk0OFJqeDFrU1NJRQ",
+      "description": "Verão começa às 17h50 de segunda com padrão alterado pelo El Niño &nbsp;&nbsp; Mix Vale",
+      "imageUrl": null,
+      "source": "Mix Vale",
+      "publishedAt": "2026-12-20T17:49:00.000Z",
+      "firstSeenAt": "2026-12-20T20:00:53.138Z",
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
+    {
+      "id": "event-d5893823",
+      "category": "brasil",
+      "title": "Maioria dos consumidores deixa compras de Natal para a última semana",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORnVSYUlfRWpMSXJMa0RZc3VNSlRudTkwajFLWU9JTjhHZ0RJOG4wNlNSQXhPUmNxby1kbXFzOXJ3TlByWHVlZ3Fjd0Z5NmwybkpsUXZpVjZvOUN3cTlzbWFWRFpWdGJZeGJ5Rzh2ZjFuQjJUbEQ0c3N0eE5nd3VoSGo2YVJ0SjlNX193dFozZlhCcWpNNkpUYWhCUTQ4UFc4c1Q3dWJyN1NjQ3JiZ3VPeVlkeEVrekFfV2hsdFU3Zw",
+      "description": "Maioria dos consumidores deixa compras de Natal para a última semana &nbsp;&nbsp; Agência Brasil",
+      "imageUrl": null,
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-20T17:16:00.000Z",
+      "firstSeenAt": "2026-12-20T20:00:53.138Z",
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
+    {
+      "id": "event-eba78789",
+      "category": "brasil",
+      "title": "Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia",
+      "description": "Neste domingo (20), o brasileiro Lucas Pinheiro Braathen mostrou mais uma vez que é o nome a ser batido no esqui alpino mundial. Na etapa de Alta Badia, na Itália, da Copa do Mundo da modalidade, ele levou o ouro no slalom gigante pela quarta vez em cinco oportunidades. Lucas foi o campeão fazendo o melhor tempo nas duas descidas. Notícias relacionadas: Lucas Pinheiro fatura dobradinha nos Alpes Franceses no fim de semana. O brasileiro - campeão olímpico na prova em fevereiro deste ano - registrou 53s06 na primeira descida, ficando apenas um centésimo à frente do suíço Loic Meillard. Na segunda descida, ele fez novamente o melhor tempo entre todos os competidores, com 55s22. No somatório geral, Lucas Pinheiro Braathen fez 1min48s28, levando o ouro, com Meillard conquistando a prata (1min48s45) e o austríaco Stefan Breensteiner ficando com o bronze (1min48s57). O brasileiro já havia sido campeão no slalom gigante nas etapas de Solden (Áustria), Cooper Mountain (Estados Unidos) e Val d&#039;Isère (França). Quando não conquistou o título, levou a prata em Beaver Creek, nos Estados Unido",
+      "imageUrl": "https://imagens.ebc.com.br/WCht3Q7z6H-GU8AoiFxNuXVLfzU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/2026-12-20t140929z_2130110806_up1emck12nwny_rtrmadp_3_alpine-skiing-men.jpg?itok=eCXbUOU5",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-20T16:39:00.000Z",
+      "firstSeenAt": "2026-12-20T20:00:53.138Z",
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
+    {
+      "id": "event-1ac55acc",
+      "category": "santa-catarina",
+      "title": "Verão começa nesta segunda-feira com previsão de calor acima dos 30°C em SC",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUm1VVkY4dUJRNmhlMUxWbXQ4bU1fRl9MQXRaQmdISXA0dHExeDlNb2tUdHdEZzA1dGF3SDZmLWwwOXJ0RWRJNm03enk4aU1Nc1RTY1k3REMyS2Q1UWhGdW5vcVp2SUJfbUIyMy01Q2JVbHRRX01TSno3Mm5zX091ZXZkTjI0TnF5YV8ySFg0MEQtNC03aWpYOFZSTUs1YjZ0YzgxOGd1WjFqeGFkVHdGQ2tzUy1nQkk5SnFtUExBeWU",
+      "description": "Verão começa nesta segunda-feira com previsão de calor acima dos 30°C em SC &nbsp;&nbsp; Jornal de Pomerode",
+      "imageUrl": null,
+      "source": "Jornal de Pomerode",
+      "publishedAt": "2026-12-20T16:31:07.000Z",
+      "firstSeenAt": "2026-12-20T20:00:53.138Z",
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
+    {
+      "id": "event-946fb3b1",
+      "category": "clima",
+      "title": "Domingo com previsão de mais chuva para Mato Grosso do Sul e verão deverá ser com temperatura elevada",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcnE3ZmhrUjdZSWV2WEVsZE1NXzVZcmthMV85TXNWaTVBT3pYRkJyWjhGRlo0QVRaaUliMG0zSGVaZ250eFhoLXJZNGNaeGpkRkVsVXFGckd4UkdBTElYSzlTcGNvYktEaG1KdllKLWJRcTBrejVrNDZDV0NELTdxb2xkQUFZekRDcUszWmlqN3J6R08xbUFicVV4M0U0RnJtT20yVnVwbDJGdkVRbGdSMHZhR29JLVZ5RE9PdV9KeVFTWnlXendxaTBodzZFcGhrQmpHZml3",
+      "description": "Domingo com previsão de mais chuva para Mato Grosso do Sul e verão deverá ser com temperatura elevada &nbsp;&nbsp; Jovem Sul News",
+      "imageUrl": null,
+      "source": "Jovem Sul News",
+      "publishedAt": "2026-12-20T16:25:06.000Z",
+      "firstSeenAt": "2026-12-20T20:00:53.138Z",
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
     {
       "id": "event-53646d01",
       "category": "mundo",
@@ -105,6 +249,18 @@
       "lastSeenAt": "2026-12-20T16:07:06.671Z"
     },
     {
+      "id": "event-9679bb5c",
+      "category": "santa-catarina",
+      "title": "Chuva pontualmente intensa e temporais isolados na tarde deste domingo (20)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGNFUGVPQ0hiNS1MVkZZTnpSSjBoV0ZieTM2aGkzR2hhVGJNQWtKbXc4S0pfZm9YUVRIWXNoMFFFbWdMbUZZNDhrSGFlUkRkUUgxU2FEYmxsX0FITzlZVUUxclhneE5Za2E2T1hHcldSbDByQ2xERFJpbnh0djNJRG95eHNSY3QzUHpMWURISXlIVEx5VW9yZHpObndvYkFxam51cWpGbw",
+      "description": "Chuva pontualmente intensa e temporais isolados na tarde deste domingo (20) &nbsp;&nbsp; Defesa Civil – SC",
+      "imageUrl": null,
+      "source": "Defesa Civil – SC",
+      "publishedAt": "2026-12-20T14:05:17.000Z",
+      "firstSeenAt": "2026-12-20T20:00:53.138Z",
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
+    {
       "id": "event-1ed79aa0",
       "category": "clima",
       "title": "El Niño deve provocar calor intenso e chuvas irregulares na Bahia durante o verão; veja as previsões",
@@ -174,7 +330,7 @@
       "source": "Jornal Noticias",
       "publishedAt": "2026-12-20T08:41:19.000Z",
       "firstSeenAt": "2026-12-20T16:07:06.671Z",
-      "lastSeenAt": "2026-12-20T16:07:06.671Z"
+      "lastSeenAt": "2026-12-20T20:00:53.138Z"
     },
     {
       "id": "event-96230fe1",
@@ -451,145 +607,9 @@
       "publishedAt": "2026-12-19T20:05:00.000Z",
       "firstSeenAt": "2026-12-19T21:49:36.320Z",
       "lastSeenAt": "2026-12-19T21:49:36.320Z"
-    },
-    {
-      "id": "event-835e156b",
-      "category": "mundo",
-      "title": "Protestos perdem força na França, mas seguem marcados por violência e centenas de detenções",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQN0wyNnoxd0tjUmdvR3N3UFE5WU1JZmJwS1FOc2lmaVRUQ3pEdHhBaTlSY3FNNWlFZ0Rfd1BXVkxCNU1VeVFIV0tiNzRtQUlTamxIdDZleGd1MHo0djNNbHJjX015WmtuQ1FsTTNvLUY4eE5MeEVlWkNPX3h1d01nMkt5YkFXeUJZX01HTnJZejRDYVBYRHhiWkc1UG5rODVrSkI2cml2QzFCVHd2QmFZN1I4TnF3a2hfOHNEZnJKOFlYLWxvbVEzdFcxa2NkdGJHLW5oTTZWYWltRkd0aWRPaE5WOGN5aXNBbEtCX1dMSW91TWstMUs4dUx1SGpUbnlabjRRZVlvWDE2OW1fNFNsTA",
-      "description": "Protestos perdem força na França, mas seguem marcados por violência e centenas de detenções &nbsp;&nbsp; Terra",
-      "imageUrl": null,
-      "source": "Terra",
-      "publishedAt": "2026-12-19T18:55:00.000Z",
-      "firstSeenAt": "2026-12-19T21:49:36.320Z",
-      "lastSeenAt": "2026-12-19T21:49:36.320Z"
-    },
-    {
-      "id": "event-b066534a",
-      "category": "mundo",
-      "title": "Principais notícias do mundo na tarde de hoje (19)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdGZrYV8zMm8xcGgyLUZfRVpsMlJQYkt6QnZHMmQ1LTRHREp6UnIzbC1Vc2t5Mm80aEFkcGxUM29EZUtGQm5pYjBxQ3lPbzd6eVpTa01kLXhWREdlY01aR3dtWl9jVlBfZ1ZuTUN6WkU2SFdhLVFpejNHeDFDaW1fQmhWeUptNHZEZjlXYUVUWHR5M29SMV9vY1p6LXFPQTJKTnhuSFItdTNFUFpl",
-      "description": "Principais notícias do mundo na tarde de hoje (19) &nbsp;&nbsp; Tribuna do Sertão",
-      "imageUrl": null,
-      "source": "Tribuna do Sertão",
-      "publishedAt": "2026-12-19T18:40:04.000Z",
-      "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-19T21:49:36.320Z"
-    },
-    {
-      "id": "event-d6621e83",
-      "category": "santa-catarina",
-      "title": "Santa Catarina terá fim de semana com risco de temporais e temperaturas de até 36°C",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON0xvS2RrblZ6TG1NQTg3NDBURGpGS2VUbE0xSDdDSTV1c3BlRVFhNklJOGRCcUFOMmpVMTNxcldBSVhtbUpiZE1UUnZJWU1DSk8tZktBZDA2X2d5WklITEl4Y3hIQ2FLNHJwNmRRbHpMREpiTkpwQkM1RS0ycENHV05EWGJsZVdBRVlZZHE4Z1pVQmdKTWlURTBYT2kwc0F1Wk9Ncm4xVHlSbEZyTElnaV9ON2VjQ3pkNWQwRlNfS3hKT01FRndRTg",
-      "description": "Santa Catarina terá fim de semana com risco de temporais e temperaturas de até 36°C &nbsp;&nbsp; Oeste Mais",
-      "imageUrl": null,
-      "source": "Oeste Mais",
-      "publishedAt": "2026-12-19T18:36:24.000Z",
-      "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-20T00:22:00.127Z"
-    },
-    {
-      "id": "event-7c5a1fac",
-      "category": "mundo",
-      "title": "Dobradinha da Suécia na etapa de 3 Zinnen Dolomites da Copa do Mundo de Esqui Estilo Livre Cross",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQUVDT0taTVY3XzVuOW1kTnVGYURIUkdORjN1ajhEVnphRW5EUVdua2tfUS01a3BFZkM2OUVXaUtCcG8wOHpzRS1oTUJ4MEpJWnFYU2hpZzZobEdrWWhNRjQ2TV8xN05oaTE2YXdabVRiUUpYOGxBdFRaekNLWXdVR3BWT0tyRU10QTdpOG03VTJ0WEpSM2ZLdHJoV3NUWmE0R2dpOWJkS2hrMXh1TG8wS2g4a2R5eTU5ZDRzbjJHVkRmLU90bnRVTFV0LUttaGdfT3c",
-      "description": "Dobradinha da Suécia na etapa de 3 Zinnen Dolomites da Copa do Mundo de Esqui Estilo Livre Cross &nbsp;&nbsp; Surto Olímpico",
-      "imageUrl": null,
-      "source": "Surto Olímpico",
-      "publishedAt": "2026-12-19T18:00:00.000Z",
-      "firstSeenAt": "2026-12-19T21:49:36.320Z",
-      "lastSeenAt": "2026-12-19T21:49:36.320Z"
-    },
-    {
-      "id": "event-34f96406",
-      "category": "brasil",
-      "title": "STF condena ex-assessor de Moraes a 11 anos de prisão",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
-      "description": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas. O ex-assessor foi condenado por quatro crimes: violação de sigilo funcional, coação no curso do processo, obstrução de investigações sobre organização criminosa e tentativa de abolição do Estado Democrático de Direito. Notícias relacionadas: Moraes revoga prisão de ex-chefe da Polícia Civil do Rio. Dosimetria já reduziu penas de 107 condenados por atos golpistas. STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos. Tagliaferro foi chefe da Assessoria Especial de Enfrentamento à Desinformação do TSE durante as eleições de 2022, quando o ministro Alexandre de Moraes, integrante da Primeira Turma, presidiu a Corte Eleitoral. No ano passado, o ex-servidor foi denunciado pela Procuradoria-Geral da República (PGR) por ter vazado para a imprensa, entre 2023 e 2024, informações sigilosas às quais tinha acesso em razão do cargo. Entre os dad",
-      "imageUrl": "https://imagens.ebc.com.br/WZyA0MQT3lwX3L3Vz5dLRzEJFvQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/11/julgamento-trama-golpista-mc_abr_11092025-17.jpg?itok=DCtwcsVw",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-19T17:51:00.000Z",
-      "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-19T18:50:12.253Z"
-    },
-    {
-      "id": "event-6676470c",
-      "category": "mundo",
-      "title": "Costa Rica extradita empresário aos EUA por supostos crimes de tráfico de drogas",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNS09CMFNGaTFYbno5aElmSTllVXllcmdLcS1hUXRnOEljb3RTYWtEQUtJS3RCQkdCd05jeTBnRFAxSkdLZ0RrS3JnMzZwSDdQWGpIY0FrUXdzVGM1cnVDOUhTZE56b1FtZ2hoX1BGWDlrcWNzakp4SmVIbkRFNnIyc1ZSd1ljM1hheXQyN1AwXzNKd0YwekM0SVZDWFR0T0ZjR1FiQjNMQXFRejIyVkVGV1NWZGYyVkZGeHhXWkcwSUdMRVlzY1loTUZPR2k2dE9LbW8zNlNKQ3ozbUpNWFI1d21IQmhBaFZEYTJoUTFZeHZPRGVrNlJwNS13",
-      "description": "Costa Rica extradita empresário aos EUA por supostos crimes de tráfico de drogas &nbsp;&nbsp; Terra",
-      "imageUrl": null,
-      "source": "Terra",
-      "publishedAt": "2026-12-19T17:39:00.000Z",
-      "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-19T18:50:12.253Z"
-    },
-    {
-      "id": "event-8c5f2f18",
-      "category": "brasil",
-      "title": "Brasil adere à Carta Internacional de Dados Abertos",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos",
-      "description": "O Brasil aderiu à Carta Internacional de Dados Abertos, iniciativa voltada à ampliação do acesso a registros governamentais e ao fortalecimento das ações de transparência pública. Com a adesão, o país passa a ser o 30º integrante formal de uma comunidade de nações e especialistas que trabalham para melhorar a disponibilidade, o acesso, a qualidade e o reúso de dados, abrindo espaço para projetos de colaboração internacional entre governos e sociedade civil. Segundo a Secretaria de Comunicação da Presidência da República, a decisão reforça o compromisso do governo federal de avançar na Política de Dados Abertos (Decreto nº 8.777/2016), conjunto de princípios, diretrizes, instrumentos e iniciativas voltados à disponibilização de dados públicos em formato aberto. Notícias relacionadas: Finep lança edital de R$ 50 milhões para cooperativas de reciclagem. Inmet emite alerta laranja para tempestades em quatro estados. Nova plataforma vai facilitar o reaproveitamento de bens públicos. A adesão também fortalece os mecanismos de transparência estabelecidos pelo Decreto nº 11.529/2023, pela Le",
-      "imageUrl": "https://imagens.ebc.com.br/MeatcHPJJet2okJbfBtk3TpbtKY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2022-05-06t162338z_1_lynxnpei450rz_rtroptp_4_data-global-bis.jpg?itok=143d0QZ4",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-19T17:31:00.000Z",
-      "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-19T18:50:12.253Z"
-    },
-    {
-      "id": "event-8fe4592a",
-      "category": "brasil",
-      "title": "Brasil encerra Mundial de Squash masculino com a melhor campanha da história",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaFRPcUhmdl84V195SVpNWnE1QzVyaVhJZGhUdFI2M3RTUlhEVzAtakRyUDlNMWRGVW1EdzdOdS1Yb2NXbE1QeVBjNTVzMU1saW9obDNjYzlfMk1rS0x6eGJFc3lqc25FWHlxdlZFcHQyR0FSUG1rcmpGTVdhNUdkUVJoTE1DUVI3VUlFS0NHdmlyZzBEaFdzM1gxQks3cEJfVFpfSk96U3RUSjJ5MmhjcTlRdzZUREc5ZEdmc1dVcGJ4R2dVVS00UFFGNzhYVWxYM1hFZFdDZFlYQ2t0UERSREstNlBBejRpZjZ0aWIzRkVZX1V5OGRj",
-      "description": "Brasil encerra Mundial de Squash masculino com a melhor campanha da história &nbsp;&nbsp; GZH",
-      "imageUrl": null,
-      "source": "GZH",
-      "publishedAt": "2026-12-19T17:16:37.000Z",
-      "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-20T11:01:49.109Z"
-    },
-    {
-      "id": "event-f42cf69a",
-      "category": "brasil",
-      "title": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
-      "description": "O delegado Marcos Vinicius Amim, ex-secretário de Polícia Civil do Rio de Janeiro, teve a prisão revogada por decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF). Ele deixou a Cadeia Pública Constantino Cokotós, em Niterói, na Região Metropolitana do Rio, neste sábado (19) pela manhã. O alvará de soltura foi expedido na sexta-feira (18), convertendo a prisão preventiva em liberdade provisória com medidas cautelares, como o uso de tornozeleira eletrônica. Notícias relacionadas: STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos. Dosimetria já reduziu penas de 107 condenados por atos golpistas. STF mantém início da reforma tributária em janeiro de 2027. Amim estava com a prisão preventiva decretada desde 15 de outubro de 2026, na 8ª fase da Operação Unha e Carne , deflagrada pela Polícia Federal contra o envolvimento de agentes públicos e políticos com uma organização criminosa que usava uma rede de postos de combustíveis na Região Metropolitana do Rio para lavar dinheiro. As investigações apontam que o grupo é suspeito de movimentar mais de R$ 7",
-      "imageUrl": "https://imagens.ebc.com.br/EvAF8s7JLu3dAOSTG8vSm2eG1K0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mca_abr_numero_de_serie_de_4_digitos_090620_5.jpg?itok=7lrtpBjg",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-19T17:08:00.000Z",
-      "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-19T18:50:12.253Z"
-    },
-    {
-      "id": "event-f2296e64",
-      "category": "mundo",
-      "title": "O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Lek5DZ2FpaHBvSVltdjBmNEl3anliS1lLc3h2S3FyLWRtVDVrWS1QZzVTQklOSVpnd2I3aC1UZlpyemVlY09CVE5iVTJBaWtyOUdfcFpXejlqVURpNFg0X3p6OA",
-      "description": "O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos? &nbsp;&nbsp; BBC",
-      "imageUrl": null,
-      "source": "BBC",
-      "publishedAt": "2026-12-19T16:55:32.000Z",
-      "firstSeenAt": "2026-12-19T18:50:12.253Z",
-      "lastSeenAt": "2026-12-19T18:50:12.253Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-19T18:50:12.253Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 12,
-      "newArticles": 10,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-19T21:49:36.320Z",
       "ok": true,
@@ -666,14 +686,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-20T20:00:53.138Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 13,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 6,
-  "lastSuccessfulAt": "2026-12-20T16:07:06.671Z",
+  "lastSuccessfulAt": "2026-12-20T20:00:53.138Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-20T16:07:06.671Z",
+      "checkedAt": "2026-12-20T20:00:53.138Z",
       "warnings": [
         {
           "id": "56776",
@@ -719,7 +755,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-20T16:07:06.671Z",
+      "checkedAt": "2026-12-20T20:00:53.138Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
