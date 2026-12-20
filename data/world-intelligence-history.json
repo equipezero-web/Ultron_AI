@@ -4,10 +4,106 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-20T20:00:53.138Z",
-  "oldestEventAt": "2026-12-19T20:05:00.000Z",
-  "windowStartAt": "2026-12-19T20:00:53.138Z",
+  "updatedAt": "2026-12-20T23:29:54.720Z",
+  "oldestEventAt": "2026-12-19T23:30:00.000Z",
+  "windowStartAt": "2026-12-19T23:29:54.720Z",
   "events": [
+    {
+      "id": "event-f2b8b7f8",
+      "category": "santa-catarina",
+      "title": "Verão começa com calor de até 35°C em Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVVd4N2hGWFRTNTF3dUtsZ3BxQ0ZvQ0FVMjBXZVgwX3kyLVNzSVdtWmhMNDhVd2RVOHhnTXdUWDZFbHY1YmpRc0szaEJnQk9yUFE0Zno4ZGx6UV9MUjI4WnU0NkFMczRITnREQWJsbVdMaUlrTTRueXVJQS1ZR251ZWlaNkYzWGhnWlpmYi1VSGN1eU12ek45bzRwLVg",
+      "description": "Verão começa com calor de até 35°C em Santa Catarina &nbsp;&nbsp; TV Brusque",
+      "imageUrl": null,
+      "source": "TV Brusque",
+      "publishedAt": "2026-12-20T23:14:49.000Z",
+      "firstSeenAt": "2026-12-20T23:29:54.720Z",
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+    },
+    {
+      "id": "event-e57914b3",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na tarde de hoje (20)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT2h5d0o0SzRleTNqVExQV0loVVJFVUFzejh5QVVNakNLbFdpWDRnTklYTHVpUEZlOWRZOWRsUXdVelpUMmhiZUtTNER5ZkotNDN5bVdqUjYzZ1d0dUpsQWowTXhYY25uWTlQa1l1dnd3V0MxdDdPTjF2V3RpZVQ2OWFuSGxZYkxTUmRaNVAwQ2hnaFgtMUdleFR1eFFMaXJaa3NfZzhBbGozMm9mbXc",
+      "description": "Principais notícias do mundo na tarde de hoje (20) &nbsp;&nbsp; Tribuna do Agreste",
+      "imageUrl": null,
+      "source": "Tribuna do Agreste",
+      "publishedAt": "2026-12-20T22:20:00.000Z",
+      "firstSeenAt": "2026-12-20T23:29:54.720Z",
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+    },
+    {
+      "id": "event-f7a5a731",
+      "category": "mundo",
+      "title": "Netflix faz proposta bilionária para transmitir duas Copas do Mundo; veja o valor",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRzFONXFOcTR4OGE0aklkV3Nqem1ZRnJwOXlSbUlZWXQzelFkWnM3ZHZfdmlPTWdDYV9qeGJCQ0ZQQ1U3SG9WQ0o2RUl2dTA3UTctcGo3dlY4c2N4X1dOVEpybFZPcHZnVFVPMWlnU0huMG54aVR6V3RhUTRGaHk4WHFJNmFveWNtdHMyUWRRZ28wZGc4SkR1NTVQRkdzYkZiX2c0OGd4eTItRnJIaFllbkc1Q19zM2RFai13bTlNQXctRGlZN05LcWIyX29CLS1rUUtz",
+      "description": "Netflix faz proposta bilionária para transmitir duas Copas do Mundo; veja o valor &nbsp;&nbsp; Times Brasil | CNBC",
+      "imageUrl": null,
+      "source": "Times Brasil | CNBC",
+      "publishedAt": "2026-12-20T21:40:00.000Z",
+      "firstSeenAt": "2026-12-20T23:29:54.720Z",
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+    },
+    {
+      "id": "event-7efa20df",
+      "category": "brasil",
+      "title": "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
+      "description": "Em mensagem de despedida do cargo que ocupa há quase quatro anos, o ministro das Relações Exteriores, Mauro Vieira, afirmou, neste domingo (20), que o Brasil deixou o isolamento internacional e passou a ser influente e respeitado no mundo. Vieira publicou o texto no perfil oficial do Itamaraty pouco depois de o presidente Luiz Inácio Lula da Silva dizer que havia conversado com o chanceler e que ele será substituído no próximo mandato, que se iniciará em 5 de janeiro de 2027. Notícias relacionadas: Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros. Mauro Vieira cederá o posto ao embaixador Audo Araújo Faleiro. A mensagem de despedida tem tom de gratidão e enfatiza feitos diplomáticos. “No momento em que concluo minha gestão à frente do Ministério das Relações Exteriores, não posso deixar de registrar minha profunda gratidão ao presidente Lula pela confiança e pelo respaldo que sempre tive dele ao longo desses quatro anos”, escreveu o chanceler. Além de agradecer aos colaboradores diretos e à equipe do Itamaraty, Vieira afirma que se sente honrado por ter participa",
+      "imageUrl": "https://imagens.ebc.com.br/16fBz-iZVc8PNzL4CXoi6ObmUvw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/16/0d7a8302.jpg.jpeg?itok=KnnX5R0A",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-20T20:35:00.000Z",
+      "firstSeenAt": "2026-12-20T23:29:54.720Z",
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+    },
+    {
+      "id": "event-ee7aed15",
+      "category": "santa-catarina",
+      "title": "Ciclone extratropical: tempestades severas e chuva acima de 300 mm no Sul",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNFVFRlBqY3JUSmUwVFBsMEFDZy1sdHlDSzZVNzdnZFItSXZ6WklWbFg0bkpKd0JURW90MnBJS05xeklkMU9BSkV4RVdFS2VwSjBGOVBIamhCNVkyck1JWW1McE53dV9uUnRuMk1rSS1mbGNmTXBRYkJidU9aT1d1bQ",
+      "description": "Ciclone extratropical: tempestades severas e chuva acima de 300 mm no Sul &nbsp;&nbsp; Espaço do Povo",
+      "imageUrl": null,
+      "source": "Espaço do Povo",
+      "publishedAt": "2026-12-20T20:32:07.000Z",
+      "firstSeenAt": "2026-12-20T23:29:54.720Z",
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+    },
+    {
+      "id": "event-bd1335d4",
+      "category": "brasil",
+      "title": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+      "description": "O governo federal publicou uma Medida Provisória (MP) que estabelece um plano de emergência para proteger e garantir a disponibilidade do dinheiro oriundo de processos judiciais, órgãos públicos, dívidas com precatórios e requisições de pequeno valor (RPVs) mantido no Banco de Brasília (BRB). Assinada pelo presidente da República, Luiz Inácio Lula da Silva, e pelo secretário-executivo do Ministério da Fazenda, Rogério Ceron, a Medida Provisória nº 1.408/2026 cria uma regra provisória em consonância com o acordo que o ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologou na última sexta-feira (18). Notícias relacionadas: Fux homologa acordo para salvar o BRB e manter banco público. BRB continuará público após acordo para enfrentar crise, diz Celina. O acordo homologado por Fux foi firmado pelo Governo do Distrito Federal (GDF) - acionista controlador do banco estatal - e pela União, para tentar reestruturar financeiramente o BRB. O banco público, fundado em 1964, enfrenta sua maior crise institucional, devido a perdas bilionárias em operações irregulares com o Banco Master,",
+      "imageUrl": "https://imagens.ebc.com.br/DGKf9BF9SdeDHa6ACO2P5ic3i6s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/27/52306775613_6871610292_o.jpg?itok=L4AkaOmJ",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-20T20:19:00.000Z",
+      "firstSeenAt": "2026-12-20T23:29:54.720Z",
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+    },
+    {
+      "id": "event-7d4e7348",
+      "category": "brasil",
+      "title": "A incrível história do Chester, invenção natalina do Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdHc3WjhUbERLSnlvb0ZjYV9TTEp2cjc0QXNWNENuRW1QUlZOaWxHamNzWVpySnZMLU9oUTFNczlyMmRnTzJfVnpWWml1YlZ0X1BXUlU0Y2Rob2kybjNvZkFPR1Y0OE55SklXc2ltcUNrNUJ5QXhUSXNoV1pza2JxeFhPdXBKX3o5RTVr",
+      "description": "A incrível história do Chester, invenção natalina do Brasil &nbsp;&nbsp; TVBV ONLINE",
+      "imageUrl": null,
+      "source": "TVBV ONLINE",
+      "publishedAt": "2026-12-20T20:03:46.000Z",
+      "firstSeenAt": "2026-12-20T23:29:54.720Z",
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+    },
+    {
+      "id": "event-57b15698",
+      "category": "clima",
+      "title": "Sob influência do El Niño, verão deve ter chuva acima de média e temporais",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTmhFcWtRUC1TX001RVI5NExtd1lhSlItRHM0M3FOVG43Mk5pZ1lLdEVXSUJHY1lmWk9sUThyTmtYXzRBNldlTkdlZnZOQUZHZ3VMZFBibDMxdHJWTHBDR3g3NUE0dXlRc2tyVkt0ZndVc1NjRGswTUxaSndpeGcxUkVHZkdTZ3Z3al9mSlBXaE8xN3U2QllPWG40aExzZDBzbFNjRDJ3N19xYzdMbHdUQUZCZw",
+      "description": "Sob influência do El Niño, verão deve ter chuva acima de média e temporais &nbsp;&nbsp; Folha do Mate",
+      "imageUrl": null,
+      "source": "Folha do Mate",
+      "publishedAt": "2026-12-20T20:00:00.000Z",
+      "firstSeenAt": "2026-12-20T23:29:54.720Z",
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+    },
     {
       "id": "event-a650ab1a",
       "category": "clima",
@@ -18,7 +114,7 @@
       "source": "Achei Sudoeste",
       "publishedAt": "2026-12-20T19:33:26.000Z",
       "firstSeenAt": "2026-12-20T20:00:53.138Z",
-      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
     },
     {
       "id": "event-e05a3ccb",
@@ -30,7 +126,7 @@
       "source": "Tribuna do Sertão",
       "publishedAt": "2026-12-20T19:32:37.000Z",
       "firstSeenAt": "2026-12-20T20:00:53.138Z",
-      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
     },
     {
       "id": "event-a7dde144",
@@ -42,7 +138,7 @@
       "source": "SBT News",
       "publishedAt": "2026-12-20T19:14:26.000Z",
       "firstSeenAt": "2026-12-20T20:00:53.138Z",
-      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
     },
     {
       "id": "event-6c06c4d0",
@@ -81,6 +177,18 @@
       "lastSeenAt": "2026-12-20T20:00:53.138Z"
     },
     {
+      "id": "event-e1aaa8a4",
+      "category": "brasil",
+      "title": "Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm5Salg4NVRHWlA1RU5jTXNnUW1WcGhHYUVrdzVfbkVST0NGY3dRVWs4X01GaXB1eXNJSjc0S1VIV2NYeXRtQmtUV0JVTkVDbmtwVkJQWVVFTzE3RzVkYnlvMGRHNVFCVGxDYjliOERCazNlUlpZLXRaaGhzWFZqUENya2pCUmdKSHRlMko5YkQ5THBJUFNXbXI4VUM1bExjdTllSWZYVVBka2V6R0VuNkMtZ1JMRy1uU1lhdzR1d2c4cHNf",
+      "description": "Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça &nbsp;&nbsp; Agência Brasil",
+      "imageUrl": null,
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-20T18:18:00.000Z",
+      "firstSeenAt": "2026-12-20T23:29:54.720Z",
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+    },
+    {
       "id": "event-13203b3d",
       "category": "brasil",
       "title": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
@@ -102,7 +210,7 @@
       "source": "Mix Vale",
       "publishedAt": "2026-12-20T17:49:00.000Z",
       "firstSeenAt": "2026-12-20T20:00:53.138Z",
-      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
     },
     {
       "id": "event-d5893823",
@@ -330,7 +438,7 @@
       "source": "Jornal Noticias",
       "publishedAt": "2026-12-20T08:41:19.000Z",
       "firstSeenAt": "2026-12-20T16:07:06.671Z",
-      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+      "lastSeenAt": "2026-12-20T23:29:54.720Z"
     },
     {
       "id": "event-96230fe1",
@@ -451,181 +559,9 @@
       "publishedAt": "2026-12-19T23:30:00.000Z",
       "firstSeenAt": "2026-12-20T00:22:00.127Z",
       "lastSeenAt": "2026-12-20T11:01:49.109Z"
-    },
-    {
-      "id": "event-64bf9b77",
-      "category": "mundo",
-      "title": "Com proibição da Rússia, World Aquatics cancela fase final da Divisão I da Copa do Mundo feminina de Polo Aquático",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdDkwM1hlNUhFWm8taW5adEgySS01c2V1VUFJX2E2ZlQ0YWZ1emx0N0tsODhZRU9UWDhoSEQySjk4Ni1FMldLZ0x4SFp5LXBYVDB6cV9oMWRaUW5XUHRjNTVQZnhXaXVTS3YxVndyeUh1N09qMG9pOHg0VHBXem92TFR2WWNYcW1nUHhFX3U3c3ZZVGhyWmJNYko2V2RUVGFBSngzWld3MmoyWURudVZSVGxBVUd4aFZaRHhkcnBoSXdqTHRxcjFYekRUQmxuUnh3UklEV3hydF9qOWlycjRna1hJdw",
-      "description": "Com proibição da Rússia, World Aquatics cancela fase final da Divisão I da Copa do Mundo feminina de Polo Aquático &nbsp;&nbsp; Surto Olímpico",
-      "imageUrl": null,
-      "source": "Surto Olímpico",
-      "publishedAt": "2026-12-19T23:00:00.000Z",
-      "firstSeenAt": "2026-12-20T05:27:50.630Z",
-      "lastSeenAt": "2026-12-20T05:27:50.630Z"
-    },
-    {
-      "id": "event-fca2960c",
-      "category": "santa-catarina",
-      "title": "Monitoramento Meteorológico DC/SC 19/12 19:30",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTk41NWNLQ2wxUnA1UHdIWldNbWdjeG5QVGtuUGE4UjRLeWh6TFY0b3dZR0UwLWNqNjhUSjMwRlc1aV9pWFcxQjhiQVdRRGxScUxaTDBGYzB6YXhKWjktdjV2c093TndyVWgwRTJ5Rzl3OWQ2bUN4VjVManZacEZ5eQ",
-      "description": "Monitoramento Meteorológico DC/SC 19/12 19:30 &nbsp;&nbsp; Defesa Civil – SC",
-      "imageUrl": null,
-      "source": "Defesa Civil – SC",
-      "publishedAt": "2026-12-19T22:36:47.000Z",
-      "firstSeenAt": "2026-12-20T05:27:50.630Z",
-      "lastSeenAt": "2026-12-20T05:27:50.630Z"
-    },
-    {
-      "id": "event-3a7a17ab",
-      "category": "santa-catarina",
-      "title": "Calor acima dos 30°C e risco de temporais marcam o domingo em Santa Ca...",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGU0czZjRm5uNXExajVrc2tjNTA5VHJOMVg3cU9ad0E3cmJQek9KSkNDNDlKZFhubWJOQWNMemp1cFptQldiOTAxUWdpRldhSlhSQ2dXQ2xsMlhuSXRESVlSQ1MzbjJaUzNqVlpZYXFhbVF1b3VXS3N2dkQ1Z0tGSDV2a0dZMnppdnlWNFpHS1BaeTNJSGJ1NkdVM0xqT3p3blZSWTVTOXFJN2NqSHFGWlRkOXlnSFcwU2NMaQ",
-      "description": "Calor acima dos 30°C e risco de temporais marcam o domingo em Santa Ca... &nbsp;&nbsp; Portal Tri Notícias",
-      "imageUrl": null,
-      "source": "Portal Tri Notícias",
-      "publishedAt": "2026-12-19T22:29:15.000Z",
-      "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T00:22:00.127Z"
-    },
-    {
-      "id": "event-415fa6c8",
-      "category": "mundo",
-      "title": "Principais notícias do mundo na noite de hoje (19)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaVpTempUbDJ0MlBEazJkQXY1RWhpZ3hMOWJoWC1ESHNxV2Y5MEpXU2JlbEhra0lrTjdxX21VbTdwbGFSVjg0QmZrWTBaa21XVkhGNmZseE1SbjBacXB0YXhvNVVxV29zcjl6cUpRX2FzalF5Mk5pM1UyQU1faXdZY0ZQODBGTUx1bF9xMWVSc0hCT1lqVHZVeHRzdkxKWWlObXAwcEs5QnN5cGs1",
-      "description": "Principais notícias do mundo na noite de hoje (19) &nbsp;&nbsp; Tribuna do Sertão",
-      "imageUrl": null,
-      "source": "Tribuna do Sertão",
-      "publishedAt": "2026-12-19T22:20:15.000Z",
-      "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T05:27:50.630Z"
-    },
-    {
-      "id": "event-7d890c73",
-      "category": "mundo",
-      "title": "Agência de notícias seleciona fotos mais marcantes de cada mês de 2026",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUzQ4Y2tGdmtGLXRIRzAxU3B5VzlMcElCbTZfSElXNlYyMFRMNTlsWkVHYVNrUzBScVRUay1SM05YM2JCandUbEV0NlptYWNHTVIxeFAwV1hXMjJkU2ZWN0JqRWhmaFJOZE1QWldDV3JuMG5qYnBFRDluUVNkZFQ2dXpEVXNRbHZoLWdjeEtnMmpOcWNpaG9aMHc1bEpzLVNlS095SVQzaWZubmhJYS1nZ0FvRHB0UDVDSFVMYVZNNzJ1TnozMUFVTmhlUjlkU0JHY0VTSmFoX0RnN1hIOXJMN3pPQi1VdjFCckR6VQ",
-      "description": "Agência de notícias seleciona fotos mais marcantes de cada mês de 2026 &nbsp;&nbsp; Terra",
-      "imageUrl": null,
-      "source": "Terra",
-      "publishedAt": "2026-12-19T22:01:00.000Z",
-      "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T00:22:00.127Z"
-    },
-    {
-      "id": "event-520e1395",
-      "category": "mundo",
-      "title": "Quanto Gabriel Medina ganhou em premiações em 2026?",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMXJOUHgxRm84bjZyellGc05xc1hBei04cngzaHZxRm5uRkM1aW0xcVBmMGNKMllhWmF4aW9aNlRTZWZneHRDSlp3UUlaZ0xnSDQxa21lODZVbHFUUFU2UDZkMkQwc0t3YXhTM0o4S0Rac3hyWGcyRWhkbTBDU01BUWFCcHA3MHZKQU5yallEMjljbHNEcWc0R002YUtFSGF1dW5xdW1ycE94SkIxT3FYeWtFUWZvVDF6cV9OMlQ0OA",
-      "description": "Quanto Gabriel Medina ganhou em premiações em 2026? &nbsp;&nbsp; Times Brasil | CNBC",
-      "imageUrl": null,
-      "source": "Times Brasil | CNBC",
-      "publishedAt": "2026-12-19T22:00:00.000Z",
-      "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T00:22:00.127Z"
-    },
-    {
-      "id": "event-f7ebd66",
-      "category": "clima",
-      "title": "Verão deve ter calor acima da média",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4Nkx3M2JRRU1SWWYwOVpDOHVWaklfYUVRWkItWkxYVVRjc2NZV1BMLTFRSTE5M3NENlh4UkJVOHFrYVRlWGNDNVhORzV0bkoxSDhFWkx2VDI2RUtkcXNWb1AweklldjNUQ1AzVGVnMkRwb0FnWUI2UTNIbXPSAYIBQVVfeXFMTWljSlRqaldEdW5IeE9JX0tSMTd6RWFIUG1KTmQtUXNIM0JaRHZaNGtZV2lZVzZwU01rbDVJcmRaV0d0MVdqdlF1NkhJb3BRRmJOaEhJWTFYU19wN2toNkVDYWhGbV9Bb2RaZkNJLXV0czVwT1pZb2VTMHhlbXhUdkxNQQ",
-      "description": "Verão deve ter calor acima da média &nbsp;&nbsp; Sou Agro",
-      "imageUrl": null,
-      "source": "Sou Agro",
-      "publishedAt": "2026-12-19T21:34:27.000Z",
-      "firstSeenAt": "2026-12-19T21:49:36.320Z",
-      "lastSeenAt": "2026-12-20T05:27:50.630Z"
-    },
-    {
-      "id": "event-f98e120e",
-      "category": "brasil",
-      "title": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcXJ1WFIxRXV1UEE0cmVwQXFxbkJoSGRuRlZHbC1PSGhCa2ZabHlRWU1JdjRPdldpa2plRXRUa2JVSFRQT0VBT3plZEwycnJ3cDgxZDBhUFJOamM5REJEWGlvcUtYdUFEdUtTZHBmbTBhZk5mOTBIRWhJRTh1N3AwaUVBcDFlME9lMHN3OHVaUV9ZbVplb0NyZWpPTEdTRW9KYkRrT1lMUlBRZWN3M1IwaWcwQWFtRnNNeDZuMVE0SXRWdnc",
-      "description": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo &nbsp;&nbsp; Agência Brasil",
-      "imageUrl": null,
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-19T21:20:00.000Z",
-      "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T11:01:49.109Z"
-    },
-    {
-      "id": "event-b9215de",
-      "category": "brasil",
-      "title": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
-      "description": "Um avião monomotor caiu no mar no início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul do Rio de Janeiro. A aeronave voava na região com anúncios publicitários direcionados aos banhistas e frequentadores das praias. O Corpo de Bombeiros informou que foi acionado pouco depois das 12h para atender à ocorrência, que foi nas proximidades da Praia do Diabo, no Arpoador. Notícias relacionadas: Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana. Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano. Acesso às praias do Rio terá controle e revista a partir de domingo. Equipes do 3º GMAR e do 17º GBM, ambos de Copacabana, atuaram com recursos terrestres e marítimos. O piloto, de 28 anos, estava sozinho na aeronave, pulou no mar e saiu nadando até as proximidades do Forte de Copacabana. Em seguida, recebeu atendimento dos bombeiros e foi liberado no local, sem ferimentos. O avião foi resgatado do mar e trazido pelos bombeiros para a areia da Praia de Copacabana.",
-      "imageUrl": "https://imagens.ebc.com.br/FtKpT0Q2JoOSEvu560d38axys_g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/19/aviao_monomotor_de_propaganda_cai_no_mar_de_copacabana_e_piloto_se_salva_nadando.jpg?itok=oA1bQLKM",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-19T21:06:00.000Z",
-      "firstSeenAt": "2026-12-19T21:49:36.320Z",
-      "lastSeenAt": "2026-12-20T05:27:50.630Z"
-    },
-    {
-      "id": "event-9afa33e3",
-      "category": "brasil",
-      "title": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
-      "description": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, criou nesta sexta-feira (18) a Câmara de Conformidade de Precatórios, novo órgão que resolverá controvérsias a respeito desses pagamentos. Em alguns casos, o novo colegiado terá o poder para suspender a inclusão no orçamento ou o desembolso de um precatório, que sairá da fila cronológica de quitação . Notícias relacionadas: CNJ e BC assinam acordo para disciplinar pagamento de precatórios. Dino defende investigação sobre precatórios pagos irregularmente . Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi . Isso pode ser feito se o relator do caso decidir abrir um incidente de conformidade, novo procedimento criado para apurar indícios de irregularidades em precatórios. A abertura do processo provoca a imediata suspensão do crédito, de acordo com a resolução assinada por Fachin . Precatórios são dívidas de órgãos públicos reconhecidas em processos já concluídos pela Justiça. Os credores são pessoas físicas e jurídicas que cobraram esses débitos nos tribunais",
-      "imageUrl": "https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-19T20:54:00.000Z",
-      "firstSeenAt": "2026-12-19T21:49:36.320Z",
-      "lastSeenAt": "2026-12-20T00:22:00.127Z"
-    },
-    {
-      "id": "event-19a2c434",
-      "category": "santa-catarina",
-      "title": "Temporais isolados com alagamentos, raios e rajadas de vento nas próximas 3 horas",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV24zdFl4LVN5LXN1NkNsYm1ibEVSbFpHcEdMWkNtVXY2Wnc4Yng2SGtTbWNGYnQ4STVRTEo4V1Z0czdKTTUxSDBsRzZJWmtOenNpSWk2dXZmUUdvMmp5ZXIxNnN2cXJiMEZ2YkkzdUtVbDlSeFVjVmhqWS1KeEMwUVREaFdFNmNWMEVRRnNBWGc0LTFIRlRiSXhHNk9FOWNrUDFVOUI1UUZ1dWJaRW90bA",
-      "description": "Temporais isolados com alagamentos, raios e rajadas de vento nas próximas 3 horas &nbsp;&nbsp; Defesa Civil – SC",
-      "imageUrl": null,
-      "source": "Defesa Civil – SC",
-      "publishedAt": "2026-12-19T20:31:05.000Z",
-      "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T00:22:00.127Z"
-    },
-    {
-      "id": "event-aa71783d",
-      "category": "brasil",
-      "title": "Governo aceita aumentar período de testes da reforma tributária",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-      "description": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da reforma tributária, marcado para 1º de janeiro de 2027. A decisão foi tomada em conjunto com a Advocacia-Geral da União e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS), representante dos estados. Notícias relacionadas: STF mantém início da reforma tributária em janeiro de 2027. Reforma tributária: Senado aprova CBS de 10,5% para 2027. Erros de boa-fé na reforma tributária não terão multa, diz Receita. Caso o acordo seja acolhido pelo STF, o período de testes da reforma será prorrogado em dois meses, até 1º de março de 2027. A transição para o novo modelo tributário ocorrerá de forma progressiva até 2033. Substituição de tributos A data deve marcar o início pleno da cobrança da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo , o chamado imposto do pecado, que será aplicado n",
-      "imageUrl": "https://imagens.ebc.com.br/Ca9X2xV2_Vws-2ASRWzhLXmLvQE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/12/_d6a9016.jpg?itok=Pgmo3HEP",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-19T20:26:00.000Z",
-      "firstSeenAt": "2026-12-19T21:49:36.320Z",
-      "lastSeenAt": "2026-12-19T21:49:36.320Z"
-    },
-    {
-      "id": "event-8d34bac3",
-      "category": "brasil",
-      "title": "Defesa Civil do Rio alerta para possível chuva forte na capital",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
-      "description": "A Defesa Civil da cidade do Rio de Janeiro enviou na tarde deste sábado (19) um alerta severo, via SMS, aos cidadãos, sobre a previsão de chuva moderada a forte com raios na capital fluminense. A recomendação também pede que a população evite áreas alagadas. Alerta da Defesa Civil em celulares do Rio de Janeiro neste sábado (19). Foto: Print Defesa Cívil - RJ Notícias relacionadas: São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas. Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas. Inmet emite alerta laranja para tempestades em quatro estados. Em um sábado abafado, o município do Rio de Janeiro teve o Nível 3 de Calor acionado às 13h, pelo Centro de Operações e Resiliência da prefeitura do Rio (COR-Rio).O patamar indica temperatura entre 36 graus Celsius (º C) e 40º C, com previsão de permanência ou aumento por, pelo menos, três dias seguidos. O tempo neste sábado será influenciado por áreas de instabilidades em diferentes níveis da atmosfera, em conjunto com o calor e umidade. Rajadas de vento moderado a forte podem ocorrer, com a possibilidade de serem",
-      "imageUrl": "https://imagens.ebc.com.br/0Z-ITwUmIwHjeG9oy1OSEdmx0BQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/22/temporalrj_1.jpg?itok=1VPH7zQa",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-19T20:05:00.000Z",
-      "firstSeenAt": "2026-12-19T21:49:36.320Z",
-      "lastSeenAt": "2026-12-19T21:49:36.320Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-19T21:49:36.320Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 11,
-      "newArticles": 7,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-20T00:22:00.127Z",
       "ok": true,
@@ -702,14 +638,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-20T23:29:54.720Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 9,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 6,
-  "lastSuccessfulAt": "2026-12-20T20:00:53.138Z",
+  "lastSuccessfulAt": "2026-12-20T23:29:54.720Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-20T20:00:53.138Z",
+      "checkedAt": "2026-12-20T23:29:54.720Z",
       "warnings": [
         {
           "id": "56776",
@@ -755,7 +707,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-20T20:00:53.138Z",
+      "checkedAt": "2026-12-20T23:29:54.720Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
