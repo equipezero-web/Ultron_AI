@@ -3,6 +3,7 @@ import {runStageBOneShotVerification,loadStageBOneShotVerification} from "./one-
 import {isJarvisProjectOpinion,JARVIS_PROJECT_OPINION} from "./jarvis-project-opinion.js";
 import {clockAnswer} from "./jarvis-time-intent.js";
 import {isProviderDiagnosticsIntent,providerDiagnosticsAnswer} from "./provider-diagnostics.js";
+import {primeCapabilityReport,isPrimeCapabilityQuestion} from "./prime-capabilities.js";
 import {providerCircuitBreaker} from "./provider-circuit-breaker.js";
 import {loadPersistentProviderDiagnostics} from "./provider-diagnostics-db.js";
 import {interfacePreferenceIntent,verifiedSelfArchitectureReply} from "./jarvis-memory-intents.js";
@@ -831,9 +832,15 @@ async function executeAiCore(env, body) {
   });
 
   const aiStartedAt = Date.now();
-  let aiResult = isSelfCapabilityQuestion(message)
-    ? {text:capabilityAnswer({...telemetry,systemCapabilities:{...telemetry.systemCapabilities,deviceBridge:Boolean(env.ULTRON_DB),googleSearch:Boolean(env.SERPER_API_KEY)}}),provider:"jarvis-local",providerLabel:"JARVIS",model:"capability-catalog",attempts:[]}
-    : await unifiedGeneration(aiMessage);
+  // Prime owns its user-facing capability description. Legacy catalog entries
+  // describe the classic UI and cannot prove camera/globe/device access here.
+  const primeMode=telemetry?.primeMode===true;
+  let aiResult = primeMode && (isPrimeCapabilityQuestion(message)||isSelfCapabilityQuestion(message))
+    ? {text:primeCapabilityReport(message),provider:"jarvis-local",
+       providerLabel:"J.A.R.V.I.S. PRIME",model:"prime-capabilities",attempts:[]}
+    : isSelfCapabilityQuestion(message)
+      ? {text:capabilityAnswer({...telemetry,systemCapabilities:{...telemetry.systemCapabilities,deviceBridge:Boolean(env.ULTRON_DB),googleSearch:Boolean(env.SERPER_API_KEY)}}),provider:"jarvis-local",providerLabel:"JARVIS",model:"capability-catalog",attempts:[]}
+      : await unifiedGeneration(aiMessage);
   let aiPasses = 1;
   let researchMs = 0;
   let fallbackResearch = null;

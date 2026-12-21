@@ -1,0 +1,23 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {isPrimeCapabilityQuestion,primeCapabilityReport} from "../backend/prime-capabilities.js";
+import {systemInstructionFor} from "../backend/providers.js";
+const read=path=>readFileSync(new URL("../"+path,import.meta.url),"utf8");
+const worker=read("backend/worker.js"),css=read("modules/ultron-prime.css");
+assert.equal(isPrimeCapabilityQuestion("Jarvis, você consegue acessar a câmera e o globo?"),true);
+assert.equal(isPrimeCapabilityQuestion("Quais são suas funcionalidades?"),true);
+assert.equal(isPrimeCapabilityQuestion("Pode ativar meu microfone?"),true);
+assert.equal(isPrimeCapabilityQuestion("Que câmera é melhor para fotografar?"),false);
+assert.equal(isPrimeCapabilityQuestion("Amanhã vai chover no globo inteiro?"),false);
+const answer=primeCapabilityReport("Você pode acessar a câmera e o globo?");
+assert.match(answer,/J\.A\.R\.V\.I\.S\. Prime/);
+assert.match(answer,/não estão integrados e verificados/);
+assert.match(answer,/painel clássico/);
+assert.doesNotMatch(answer,/systemCapabilities|visualContext|deviceBridge/);
+assert.match(worker,/primeMode && \(isPrimeCapabilityQuestion\(message\)\|\|isSelfCapabilityQuestion\(message\)\)/);
+assert.match(worker,/model:"prime-capabilities"/);
+assert.match(worker,/model:"capability-catalog"/); // Classic route preserved
+assert.match(css,/\.send-button\[hidden\]\{display:none!important\}/);
+assert.match(systemInstructionFor({primeMode:true}),/Não instrua o usuário a alterar systemCapabilities/);
+assert.doesNotMatch(systemInstructionFor({}),/Não instrua o usuário a alterar systemCapabilities/);
+console.log("PRIME CAPABILITY ISOLATION PASS: accurate UI scope, classic compatibility, hidden buttons and no telemetry leakage");

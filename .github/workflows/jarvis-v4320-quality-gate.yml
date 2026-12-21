@@ -102,6 +102,8 @@ jobs:
           node tests/ultron-prime-canvas.test.mjs
           node --check backend/prime-architecture.js
           node tests/jarvis-prime-architecture.test.mjs
+          node --check backend/prime-capabilities.js
+          node tests/jarvis-prime-capability-isolation.test.mjs
           node tests/jarvis-stage-a-frontend-response.mjs
           node tests/jarvis-technical-evidence-ui.mjs
 
