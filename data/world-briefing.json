@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": "1.0",
-  "fetchedAt": "2026-12-21T09:40:33.146Z",
+  "fetchedAt": "2026-12-21T19:27:41.019Z",
   "priority": [
     "Brasil",
     "Santa Catarina",
@@ -22,36 +22,36 @@
       "label": "Brasil",
       "articles": [
         {
-          "title": "O que você precisa saber para começar o dia",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNmYwVHp6V01rTWg0dWpUSGRjX1NKMktzY3JONlBwVW9mLV9TSS1YWGNtZy1uQVJzMlVPOE9MZFZmcmszd2tMOV9zUkZJdFJCVHNBaFI0emhxZU8zcUJlSEl0eGJld2xMMktjNUlSZWE2QzNjTkR6YnUxQm93eEh1bkc5WVIxT1lNNC16TUtCR2UxamhpM180?oc=5",
-          "publishedAt": "2026-12-21T09:30:00.000Z",
-          "description": "O que você precisa saber para começar o dia &nbsp;&nbsp; Rádio Metrópole",
-          "source": "Rádio Metrópole",
+          "title": "Inep divulga resultados individuais do Encceja 2026",
+          "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-divulga-resultados-individuais-do-encceja-2026",
+          "publishedAt": "2026-12-21T18:40:00.000Z",
+          "description": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) tornou públicos, nesta segunda-feira (21), os resultados individuais do Exame Nacional para Certificação de Competências de Jovens e Adultos (Encceja) 2026. Também foram disponibilizados os resultados do exame destinado às pessoas privadas de liberdade e aos jovens que cumprem medida socioeducativa (Encceja PPL). Notícias relacionadas: Inep divulga gabarito oficial do Encceja 2026; saiba como conferir. Para conferir seu desempenho, o candidato deve acessar a Página do Participante, disponível no Sistema Encceja . Os participantes que atingirem o mínimo de 100 pontos em cada área de conhecimento e nota igual ou superior a 5 na redação são considerados habilitados e poderão solicitar o certificado de conclusão dos ensinos fundamental ou médio. Quem alcançar a pontuação mínima em apenas algumas das áreas de conhecimento pode solicitar a Declaração Parcial de Proficiência e aproveitar esses resultados para realizar, em outro momento, apenas as provas das áreas em que ainda não tenham atingido a pontuação exig",
+          "source": "Agência Brasil",
+          "imageUrl": "https://imagens.ebc.com.br/c5JGN1UkwzUKjV8laHE7eneigS4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/encceja.jpeg?itok=X40CN0fK"
+        },
+        {
+          "title": "Ação humana responde por 51,1% das mortes por calor entre pobres",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres",
+          "publishedAt": "2026-12-21T18:30:00.000Z",
+          "description": "Um estudo inédito estima que cerca de 75,8 mil pessoas de baixa renda morreram no país por causas associadas ao calor provocado pela ação humana no período de 2000 a 2018. Isso equivale a uma média de 11 mortes por dia. A estimativa corresponde a pouco mais da metade (51,1%) do total de mortes associadas ao calor entre pessoas de baixa renda. Notícias relacionadas: Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora. Entenda o solstício de verão, fenômeno que marca o início da estação. Verão sob efeito do El Niño terá calor excessivo e chuvas extremas. Isso significa que, em um cenário hipotético sem a influência humana no clima, o número de mortes por causas associadas ao calor seria de 70,3 mil, em vez de 146,1 mil. Os dados fazem parte do estudo Mortalidade Relacionada ao Calor Atribuível às Mudanças Climáticas Induzidas pelo Homem , publicado na edição de novembro da revista científica internacional The Lancet Planetary Health. A publicação é dedicada a pesquisas que investigam as relações entre a saúde humana, o meio ambiente e as mudanças climáticas. Para chegar à ",
+          "source": "Agência Brasil",
+          "imageUrl": "https://imagens.ebc.com.br/sJJ_hk2N6_l0hgG60wPho6KUZBc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/17/_rbr5115.jpg?itok=Gu1z34F9"
+        },
+        {
+          "title": "Retrospectiva 2026: os acontecimentos que marcaram a moda",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOEQwaFBEZUp5RTV2VDJ2UUNZQkczOExZRlJ3RXF0TUxFMFZTNi1qZzRjVEpzS3BQcUVrNC1CODZwOWsza3dUVDZDWEdrTkJ5b0Z6V2NQWHVET1ZxVm5lUEU2X041MEh2b2FwYldLaHhNcS1fVnJuM3Y4cktwLW5ubEEwMEFqOVNf?oc=5",
+          "publishedAt": "2026-12-21T18:22:48.000Z",
+          "description": "Retrospectiva 2026: os acontecimentos que marcaram a moda &nbsp;&nbsp; ELLE Brasil",
+          "source": "ELLE Brasil",
           "imageUrl": null
         },
         {
-          "title": "Bora Brasil: Assista às principais notícias e análises do dia - 21-12-2026",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEpSaS1UVXBWM0VtNXRUT3dKb2NKelpyQXA1RE9yS3dWdnV4SFR5ZVV6NDBRV2I1UmMxWGFvQmtfcE9kZnp4UVBIMmVhOWdTLUdYalVXUno5bEVXT0V2N1NCOTBPVlhQNXFmMWxoNmljT2lGV2kwZ2lfTzZ2bVhWVUMwaDZiaEJ4WnNuV2tvOW9wM0Y4bnBwYXRnYi1Yc2FaNE5vSjJuT3JTV1RPaFVXaA?oc=5",
-          "publishedAt": "2026-12-21T03:04:29.000Z",
-          "description": "Bora Brasil: Assista às principais notícias e análises do dia - 21-12-2026 &nbsp;&nbsp; Band",
-          "source": "Band",
-          "imageUrl": null
-        },
-        {
-          "title": "TOP X #29 – Notícias Mais Acessadas do PSX Brasil em 2026",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xZWlrSnBlOThhelJncDlrcmliMnN5QjlkUlF6Ti11VDQ3UTEza3pDdlBLbU9WT0xTb1hEV0NjY0ZCWEJJMjgwYnF1SGRaVUd6alNTaWFjSVZUTmtmYi04c3hSS2U3aXZMN0Y4?oc=5",
-          "publishedAt": "2026-12-21T00:33:39.000Z",
-          "description": "TOP X #29 – Notícias Mais Acessadas do PSX Brasil em 2026 &nbsp;&nbsp; PSX Brasil",
-          "source": "PSX Brasil",
-          "imageUrl": null
-        },
-        {
-          "title": "NFL no Maracanã quebra recorde de público em eventos esportivos no Brasil em 2026",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOUVpOGw1UE1CSGJmcm5QZXdmc0h5RVc4bnJkY1VNTFFjLUdpLVN3MlBwR1pQZEI1My1qa2RMVVF3dGJLUHg3UlVBbi1tOHNSeFRMY2c1WXVGZEhzekdOeDZ1aVRYY2xzM2hmSm5UQlF0d2ZWcjdrMk5pd3UxYVg0dVc4aWlUMG9oeHlOZkU0SHV1SzVFeGdrNlRnQmRlc3lrX196cXNBWlpORDdNRnhpNENVZXhTRlE3Mmh1OVBXS2dDXzlwVTRKNEE0cEg1VUVzdVViMmV5bGdacTdY?oc=5",
-          "publishedAt": "2026-12-21T00:23:00.000Z",
-          "description": "NFL no Maracanã quebra recorde de público em eventos esportivos no Brasil em 2026 &nbsp;&nbsp; Tribuna do Sertão",
-          "source": "Tribuna do Sertão",
-          "imageUrl": null
+          "title": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+          "publishedAt": "2026-12-21T17:46:00.000Z",
+          "description": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma tributária sobre o consumo. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário da Corte. O acordo foi firmado entre o governo federal e confederações do setor produtivo, que apontaram dificuldades operacionais e pendências na regulamentação do novo sistema tributário. Com a mudança, o período de testes da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) será prorrogado por dois meses. A cobrança do Imposto Seletivo (IS), conhecido como Imposto do Pecado, também começará em março. Por que houve adiamento? Notícias relacionadas: Setor produtivo elogia adiamento da reforma tributária pelo governo. Governo aceita aumentar período de testes da reforma tributária. STF mantém início da reforma tributária em janeiro de 2027. As entidades empresariais alegaram que parte dos contribuintes ainda não estava preparada para cump",
+          "source": "Agência Brasil",
+          "imageUrl": "https://imagens.ebc.com.br/yv7nekcHRSnPjGVI_BZ4Xr_XZ6w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/07/0d9a7633_1.jpg?itok=huNFWthf"
         }
       ],
       "checked": true,
@@ -62,27 +62,27 @@
       "label": "Santa Catarina",
       "articles": [
         {
+          "title": "Verão começa com onda de calor e possibilidade de temporais isolados em Santa Catarina",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU3pUU3E0T0tEZTdHbXdkd0N5cTNpeW5keFd4cVB4NjJjdnFqdnVNQ1EyS2lmOUh2TFhLU3lwdFBoam9UOHBlTlNWSFdlNjlUWE52VDlkbEFhWXRUNzFyaF92VmFMOXZYMVp6dUxEekI2ekx2Y0h3SzJ1cDlwZGNlbVhqTTkyNDZXMUJ2S2JiRU8zeC11b25sNjNhT2lZQVpGOVd2QjhCamh1OGxGU2NtaXVxYlcyOGs?oc=5",
+          "publishedAt": "2026-12-21T18:11:43.000Z",
+          "description": "Verão começa com onda de calor e possibilidade de temporais isolados em Santa Catarina &nbsp;&nbsp; Deolhonailha",
+          "source": "Deolhonailha",
+          "imageUrl": null
+        },
+        {
           "title": "Verão começa com calor e temporais em Santa Catarina nesta segunda-feira (21)",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV21SRGN1YnZVY04tNmNEOFNZbmtqXy1QQmZLZHUxTEFaWWFjNE9JdnNkNWo3RGJScDhOU2dhc2k1cVBmam9mSU9RRDllbnNudFgtM08zLTVZOUUtVmdrLUMtM0l2akY1X3YyNWhNaVItZnVkQm5zbW9vYldEOVpEaGpDUEt2NUlLS0VYNmZSM2pUMGVaYURqRGVyM0NjTWE3WUE?oc=5",
-          "publishedAt": "2026-12-21T09:00:20.000Z",
+          "publishedAt": "2026-12-21T14:58:31.000Z",
           "description": "Verão começa com calor e temporais em Santa Catarina nesta segunda-feira (21) &nbsp;&nbsp; TVBV ONLINE",
           "source": "TVBV ONLINE",
           "imageUrl": null
         },
         {
-          "title": "Ciclone extratropical coloca sete estados sob risco de temporais antes do Natal",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRTREa0l4cHMxOVZEWlM1cEFXT3JoNnVPV3VaX2tBNzlJZEJNd3dhYzJEeDdPakZyZjNDbS1IRHozbEYxLTE4SVU3N25WNE9KM050OXpha2dJMWdQVjFGQllick56bktzVzRac2tad1Z2Q0hPUlpjVnlrQW5KN3d3YXczeERaU0ljVkNMcTNnTmlSTERfWmVrMjFtODdQY1hodEFFTXZHMzk2c2dpbXF0dmY4SU92T3hUVjVLQmpBTVhGek1ZSHdiQkY0NGtETWkzZFl3NzVR?oc=5",
-          "publishedAt": "2026-12-20T19:32:00.000Z",
-          "description": "Ciclone extratropical coloca sete estados sob risco de temporais antes do Natal &nbsp;&nbsp; Tribuna do Sertão",
-          "source": "Tribuna do Sertão",
-          "imageUrl": null
-        },
-        {
-          "title": "Semana de Natal terá calor acima dos 35°C e risco de temporais em Santa Catarina",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOblRSeGFmaUktZkRTcWFzZXlkNXJMTlZaWmlSaDZxOVpwYTdndTZJMF9BVFB4N3NLbXNBbWtyU1FSNzJrVW1jbWY4RUx2RGN5R3J1dHVtdUM2NUdaMzlLQlNnWGlsSDlFcjkzUmE0aVBLc2ZjQkoxdDdYLVNWd2FwaExNUVpWZi0t?oc=5",
-          "publishedAt": "2026-12-20T18:21:37.000Z",
-          "description": "Semana de Natal terá calor acima dos 35°C e risco de temporais em Santa Catarina &nbsp;&nbsp; Correio SC",
-          "source": "Correio SC",
+          "title": "Onda de calor com temperaturas de até 40°C coloca SC em alerta amarelo na semana do Natal",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORllnMXlJOEVWSEY4LTlaQ042UFdWRWVqekhDbVRXU2paa3NmT2t1N2FaWFlCenN2UGRQcUotUnc3bEltYjQxYnk1X0RoQ3hnaDlNR1VQWUl6cG9mMWRZaDAwSXd3N2xXc0ZDUlRBMkZVUlYzbWtYUnhWVkVvNnVUNnFxelRTRjZfVTlMV2ZHaDdyQjN4RC0xYUlUNUhMa1FSRF9NR29wVG5fclVRbHMzeHppU1ZuZDVTSkRRS3RKQQ?oc=5",
+          "publishedAt": "2026-12-21T14:31:05.000Z",
+          "description": "Onda de calor com temperaturas de até 40°C coloca SC em alerta amarelo na semana do Natal &nbsp;&nbsp; NSC Total",
+          "source": "NSC Total",
           "imageUrl": null
         }
       ],
@@ -94,27 +94,27 @@
       "label": "Clima e El Niño",
       "articles": [
         {
-          "title": "El Niño no Paraná: o que é o fenômeno e como ele afeta as chuvas no estado",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3pVZjltWG9zUWcydUkzQU0wTlA3dHIyUTVXU2QzQklmRzVObTlMdUxQbFZlRDN4Z19QTjY3a1lZU2MtTlpObUQ5aVZVV2xHMERBMzFzLXB1d0FHNVhKNzFpeWprN1J4emszVm8zUEpQUGpZRWlEa055QkRMcUh0RWZHbjVPZDM2YVB2TVdqTjNfU3dGYjFBLVhqNWFYZy1CdlFLZGlMcHJ2UmJUY0lIdHVjcw?oc=5",
-          "publishedAt": "2026-12-21T09:05:41.000Z",
-          "description": "El Niño no Paraná: o que é o fenômeno e como ele afeta as chuvas no estado &nbsp;&nbsp; Agora Litoral",
-          "source": "Agora Litoral",
+          "title": "Super El Niño: o que é esse fenômeno e por que o tempo está tão doido em Mato Grosso do Sul?",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDNVb0tYZDM1RzczV0hON0JDZXh6UWFsTWc0b2p6SW5VVWd0Tk42c0dKd0J5YnQ5eWJOeTRvcU45c2lJMVdBWlNyb0VNMWVqNTlLYjdHN05NZERnV0FzRlpuQ0lPb0tmSklwb0ZOZzdjRWNPMmpyRUMzQ2ZLbjhObnJtLTdzbkZ5R3NtcQ?oc=5",
+          "publishedAt": "2026-12-21T14:11:28.000Z",
+          "description": "Super El Niño: o que é esse fenômeno e por que o tempo está tão doido em Mato Grosso do Sul? &nbsp;&nbsp; Hoje Cidades",
+          "source": "Hoje Cidades",
           "imageUrl": null
         },
         {
-          "title": "Verão começa nesta segunda (21); saiba o que esperar da estação no Brasil",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVI2UW9OSUowaVkzZGxaWUZxVTJkQ1dveU1CRTVYeXB1Q1pzZGRHUEdRVDdjTVJDWVJjdUt5WUg1RHJxN3FYVW01bmVFUVVvWUVab0VVSExlMG5jckQwTkNXSzVRRVNNenlqVWNDTGpELU9lMnpWUy1XcXpoNXlJdlp0V2dCUTlFSV8yb21XbFRpUlZGaUxjTUUtdVRuZThLVUFKblRsOE5zTktSbXRhSy13?oc=5",
-          "publishedAt": "2026-12-21T09:00:00.000Z",
-          "description": "Verão começa nesta segunda (21); saiba o que esperar da estação no Brasil &nbsp;&nbsp; SBT News",
-          "source": "SBT News",
+          "title": "Verão começa nesta segunda com previsão de mais calor e chuva no ES",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDNkSlFXa1BXdlZKVmlhWXpCbFpCb19adHhFSTdLYnM4dzZQVGdBN3Vqd182VjlqVS1WQTBMejU0SFgxYklsVlpjdWZGNUpnUmpQM0laa2xlRmV1NHhDaUxhOEFkd2p0dU1PY0lidkc4QXdDRDdZVU95SnhIbDRRaWFEOVg5bkpCZFR3ck83cmNIdXJW?oc=5",
+          "publishedAt": "2026-12-21T13:27:02.000Z",
+          "description": "Verão começa nesta segunda com previsão de mais calor e chuva no ES &nbsp;&nbsp; Folha do ES",
+          "source": "Folha do ES",
           "imageUrl": null
         },
         {
-          "title": "Veja a previsão do tempo para o verão no RS",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQUtOdWFta0xjODNTb1ZnRFFoWXh4U1hYRWV5NlpuWTB0WURmRHdXUWJZaEtPUG4tbndOQnF2ZnRxM204Y2F6VkZTMENzMVFLTGkwTEc3WlVIWVYya1pGRW9KUGpTcHR5cjRGOUxhTnIxS2NodUF2c2RMd3FfbmM3QWduTUdwZDgzb0wzbHNXaGZsTHU4VG1fUmNhdGdIc3ZISGthdXlUVXlxTDN5ekdGQ2puREZfbEk5RmFNcDNDU1ByZjYzUmh5cVR6V0NNOFRqQkVCdHdZUDI?oc=5",
-          "publishedAt": "2026-12-21T03:27:03.000Z",
-          "description": "Veja a previsão do tempo para o verão no RS &nbsp;&nbsp; Terra",
-          "source": "Terra",
+          "title": "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbVYzSl9WU0lMUlZsdHNPM243b2p6QkNlRHBPZjZNRUU3UVlIeDZrU01hQllmQXIxemNfTFJnMTRxX3QySUxjT1Z3d0R5RnktWWRYTjZRZ0E3czFBRV9WQ0ZKZThEQy1kdk1xbm8tbGR4TnBpdzNuNXdURVl6by1lakZ6MkYwN1pmcGswd3hIc2dGdE4ySWpCM3Z5eTN4NV9COXJEdW5QZzdtOWtQcE1pYU12aUZPZHlzZlBtMjVYUm9JQQ?oc=5",
+          "publishedAt": "2026-12-21T12:31:00.000Z",
+          "description": "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste &nbsp;&nbsp; NF Notícias",
+          "source": "NF Notícias",
           "imageUrl": null
         }
       ],
@@ -126,27 +126,27 @@
       "label": "Mundo",
       "articles": [
         {
-          "title": "Verão começa nesta segunda (21), e 2026 pode se tornar o ano mais quente da história",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbjVjY1lFWUR3Z3Zudmw0bHZDZGJHSkFsMHZqclRNcVRMOGtLbVUxS3hRQmI1RkFHODNKZFotdElLWElTakw0dmZyMEh0cDBWN043NFEyX3phRTdTYjFHU3BjTHRia1ZuVzd4dUNJdWIwQTBUaWVJUXc2Ulljdm00clFFeDh1ZUNRYVo3dHQzMEZienhFTGEzcnYyZTNhcFdNeG1mdW84TjFtbUl6NlprOTZLcVNrSlRaU3JLdVJjdm9nOS1pVmZSMVM2SVVuUWQ5S0kxWHpXYWhseHItNEFSY2ZkSDRqZS1MOC1lejlmWnBzRUFMSGFqYnhzS2NGa1JUSnc?oc=5",
-          "publishedAt": "2026-12-21T09:00:19.000Z",
-          "description": "Verão começa nesta segunda (21), e 2026 pode se tornar o ano mais quente da história &nbsp;&nbsp; Diário do Nordeste",
-          "source": "Diário do Nordeste",
+          "title": "Confira as principais notícias do mundo na tarde desta segunda-feira (21)",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdDVGRU4zT21mTmVvc2NzN1ZCeWl0OTNUM1JuTXY0bDBRdHF0VHdNYko2cXg4MGNqZG9QdFdldVFIUXJtTjJEWlp0SmZqRnFGa3ZBVWR2WkV4TTJsbUdvb3BLZ1VGNExSNG9XX2RSelpJZXhyTUhoSUNOdEVJT3FwZ2tyM2ZLcUR3blh3SUhFdVYxSndWcUpCUmw1RzVVZmJRTUF0bHR6QldxLXpDeGQtUWlMeDJudlpEeFRhQTFtUXFadjVYcFQ3Qjlwcw?oc=5",
+          "publishedAt": "2026-12-21T18:32:01.000Z",
+          "description": "Confira as principais notícias do mundo na tarde desta segunda-feira (21) &nbsp;&nbsp; Tribuna do Sertão",
+          "source": "Tribuna do Sertão",
           "imageUrl": null
         },
         {
-          "title": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – segunda-feira (21/12/2026)",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcDkwMXZGSXVqQ3k0czVsZHM1aEs5MENSWlpVai04NXp2Q2kySDI2bjFRLUpGa1hxcEhScGx2SjRwTXZrNFRMNkN5cUJ0cEhSQ2pvcmtUQ3BySmZYM3hfQ01STHF4NHdfcnZfVmpWTWY1OXVRZHZoV1RPdlBFTmFlVXlFZFdIY3pvS3FxQmlSZk1wMlZscGh4bnB3YlBUam83UmtsUlRRU2RmZFhwUlhZcUFWRmJlQV9aYXBDUU5SZ2ZrZkFLc0E?oc=5",
-          "publishedAt": "2026-12-21T08:30:00.000Z",
-          "description": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – segunda-feira (21/12/2026) &nbsp;&nbsp; LANCE!",
-          "source": "LANCE!",
+          "title": "Como preparar o negócio para aproveitar as oportunidades comerciais de 2027",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRU5EQWFLR1hhX2o1VkV0Y1NkdUlZdnAwQUxlazBPaGZlZjVEZVZOdmREQUtfd1VfSk52RG9MRkxxVlV0MjlKbWZpVDB3MGJ5X2ZzQUlIYVBhRENaVXlkTkZTYXNOSUhQSkNpUmFUODBXYW9DZ00tZk5aQS1oaE1xQy1oNFI3QnplejhDVWFUTV9HTGV4aXFyZ0JFcnU0Qk5rcjBvQThVYU51aXBlTWZLaHdEMEdDVktNYzZnTzhhYWlUdm8?oc=5",
+          "publishedAt": "2026-12-21T12:41:52.000Z",
+          "description": "Como preparar o negócio para aproveitar as oportunidades comerciais de 2027 &nbsp;&nbsp; Agência Sebrae de Notícias",
+          "source": "Agência Sebrae de Notícias",
           "imageUrl": null
         },
         {
-          "title": "RETROSPECTIVA 2026 ⏳ | Da prisão de Nicolás Maduro à derrota de Benjamin Netanyahu nas urnas em Israel, retrospectiva em vídeo resume os principais acontecimentos de 2026 em 2 minu",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54OXNPclM1akFfVzRYV3BtUDFPSm5iZW5mNTJjMW50NWNYX0V0UGpUcFd2SEpDdUFiTXdMdmpVaWFoelRDWmI3eld4X1NfamJpY0NmMm53?oc=5",
-          "publishedAt": "2026-12-21T03:27:26.000Z",
-          "description": "RETROSPECTIVA 2026 ⏳ | Da prisão de Nicolás Maduro à derrota de Benjamin Netanyahu nas urnas em Israel, retrospectiva em vídeo resume os principais acontecimentos de 2026 em 2 minutos e 26 segundos.´ 📲Leia mais na #Folha: folha.com/tv 🎥 Pedro &nbsp;&nbsp; Instagram",
-          "source": "Instagram",
+          "title": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1NEVVandTQzJRRnREdVZFRzVLYlRDSGFEbU9fM2FKZmNUVVhQRXBBWk5BQ3QzU28zeTBqSmJOVjdpOV96SHFIeTByTFhJRWhqR29oMWpxWVhWMU81ZHJ5bzhOY9IBaEFVX3lxTE5XLWNzS2NMNUVLQlYwUUFXd1hPTU5JVmJGLWpBV2RfUjhRVmpvOW80QW1xbTJYNVpoWEdIN214a3hkcWNIUV8tSlpTVHVVSm40TUNYTUZxTHhOa2xhVXBiLVE5UUJVb1Jv?oc=5",
+          "publishedAt": "2026-12-21T12:07:30.000Z",
+          "description": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento' &nbsp;&nbsp; BBC",
+          "source": "BBC",
           "imageUrl": null
         }
       ],
@@ -177,7 +177,16 @@
     {
       "id": "africa",
       "label": "África",
-      "articles": [],
+      "articles": [
+        {
+          "title": "Gueta Chapo fortalece laços China-África - www.jornalnoticias.co.mz",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb2xlMVBTOWttYXhhWjdlNlBnU3daZTg0ZDRyZlNuVDhNRlE3Y2poZXJXUGc2N1pOdWVfQVV6a3JpQ0RvUXpHLXhlUWtyVVpMVzlmT0lFQmtSTzdqbmd5R2NCZURfYnlTUElfVXdfTkdMekNwMzBtaFFGOV9YUnByb2pxSjMwR3FtYlVITkM3MHY?oc=5",
+          "publishedAt": "2026-12-20T08:41:19.000Z",
+          "description": "Gueta Chapo fortalece laços China-África &nbsp;&nbsp; www.jornalnoticias.co.mz",
+          "source": "www.jornalnoticias.co.mz",
+          "imageUrl": null
+        }
+      ],
       "checked": true,
       "error": null
     },
@@ -200,15 +209,57 @@
     "checked": true,
     "warnings": [
       {
-        "id": "56781",
+        "id": "56793",
         "title": "Tempestade",
-        "severity": "Perigo Potencial",
+        "severity": "Perigo",
         "phase": "previsto",
         "regions": [
+          "DO",
           "DO"
         ],
         "startsAt": "2026-12-22T00:00:00.000Z",
         "endsAt": "2026-12-22T00:00:00.000Z",
+        "source": "INMET",
+        "url": "https://avisos.inmet.gov.br/"
+      },
+      {
+        "id": "56794",
+        "title": "Chuvas Intensas",
+        "severity": "Perigo Potencial",
+        "phase": "previsto",
+        "regions": [],
+        "startsAt": "2026-12-22T00:00:00.000Z",
+        "endsAt": "2026-12-22T00:00:00.000Z",
+        "source": "INMET",
+        "url": "https://avisos.inmet.gov.br/"
+      },
+      {
+        "id": "56789",
+        "title": "Tempestade",
+        "severity": "Perigo Potencial",
+        "phase": "previsto",
+        "regions": [
+          "DO",
+          "DO",
+          "DE"
+        ],
+        "startsAt": "2026-12-22T00:00:00.000Z",
+        "endsAt": "2026-12-22T00:00:00.000Z",
+        "source": "INMET",
+        "url": "https://avisos.inmet.gov.br/"
+      },
+      {
+        "id": "56795",
+        "title": "Tempestade",
+        "severity": "Perigo Potencial",
+        "phase": "previsto",
+        "regions": [
+          "DO",
+          "DO",
+          "DE"
+        ],
+        "startsAt": "2026-12-23T00:00:00.000Z",
+        "endsAt": "2026-12-23T00:00:00.000Z",
         "source": "INMET",
         "url": "https://avisos.inmet.gov.br/"
       }
