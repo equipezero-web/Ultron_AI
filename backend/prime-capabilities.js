@@ -32,6 +32,6 @@ export function isPrimeCapabilityQuestion(message){
   const q=String(message||"").toLocaleLowerCase("pt-BR").trim();
   // Only direct introspection of Prime capabilities; avoid hijacking ordinary
   // public research or device troubleshooting questions.
-  return /(?:quais? (?:as |são as )?(?:suas |tuas )?(?:funções|funcionalidades|capacidades)|o que (?:você|tu|jarvis|prime) (?:faz|consegue|pode fazer)|(?:habilitar|ativar|acessar|abrir|conectar|controlar|usar|ver) (?:a |o |as |os |minha |meu )?(?:câmera|camera|webcam|globo|microfone|dispositivos)|(?:câmeras|cameras|globo|microfone|devicebridge|visualcontext).*(?:ativ|funcion|acesso|conect|disponív|disponiv))/i.test(q)
+  return /(?:quais? (?:são |as |são as )?(?:suas |tuas )?(?:funções|funcionalidades|capacidades)|o que (?:você|tu|jarvis|prime) (?:faz|consegue|pode fazer)|(?:habilitar|ativar|acessar|abrir|conectar|controlar|usar|ver) (?:a |o |as |os |minha |meu )?(?:câmera|camera|webcam|globo|microfone|dispositivos)|(?:câmeras|cameras|globo|microfone|devicebridge|visualcontext).*(?:ativ|funcion|acesso|conect|disponív|disponiv))/i.test(q)
     || /^(?:você|tu) (?:tem|possui) (?:acesso (?:ao|à|a)|integração com) (?:o |a )?(?:globo|câmera|camera|dispositivos|microfone)/i.test(q);
 }
