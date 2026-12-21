@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0c0d10">
 <meta name="description" content="J.A.R.V.I.S. Prime — conversas naturais, memória de contexto e inteligência multi-IA.">
 <title>J.A.R.V.I.S. Prime — Inteligência conversacional</title>
-<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.4.0">
+<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.5.0">
 </head>
 <body>
 <div class="prime-shell" id="app">
@@ -117,19 +117,20 @@
       <div class="world-globe-footer"><span id="world-globe-status">Abra o globo para iniciar a visualização.</span><button id="world-globe-reset" type="button">Centralizar</button></div>
     </div>
     <div id="world-cameras-view" class="world-cameras-view" hidden>
-      <p class="world-context">Catálogo de webcams públicas. A transmissão depende do provedor; estar no catálogo não confirma sinal ao vivo.</p>
+      <p class="world-context">Selecione uma prévia para ampliar. As miniaturas vêm dos provedores e não confirmam sinal ao vivo.</p>
       <label class="sr-only" for="world-camera-search">Pesquisar câmera pública por cidade ou país</label>
       <input id="world-camera-search" type="search" placeholder="Pesquisar cidade, país ou câmera..." autocomplete="off">
       <p id="world-camera-summary" class="world-camera-summary"></p>
       <div id="world-camera-list" class="world-camera-list" aria-label="Resultados de webcams públicas"></div>
-      <div class="world-camera-preview">
-        <div class="world-camera-preview-head"><span id="world-camera-current">Nenhuma transmissão selecionada.</span><button id="world-camera-stop" type="button">Parar</button></div>
+      <details class="world-camera-catalogs"><summary>Mais câmeras nos catálogos públicos</summary><div id="world-camera-directories"></div></details>
+      <div class="world-camera-preview" id="world-camera-preview" aria-label="Câmera ampliada" hidden>
+        <div class="world-camera-preview-head"><span id="world-camera-current">Nenhuma transmissão selecionada.</span><div class="world-camera-view-actions"><a id="world-camera-source" target="_blank" rel="noopener noreferrer">Fonte ↗</a><button id="world-camera-fullscreen" type="button">Tela cheia</button><button id="world-camera-stop" type="button">Voltar</button></div></div>
         <div id="world-camera-placeholder" class="world-camera-placeholder">Escolha uma câmera para solicitar reprodução. Nenhum vídeo inicia automaticamente.</div>
         <iframe id="world-camera-player" title="Player de câmera pública de terceiro" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe>
       </div>
     </div>
   </section>
 </div>
-<script type="module" src="./modules/ultron-prime.js?v=1.4.0"></script>
+<script type="module" src="./modules/ultron-prime.js?v=1.5.0"></script>
 </body>
 </html>

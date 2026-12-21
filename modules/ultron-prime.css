@@ -103,3 +103,30 @@ button:disabled{cursor:not-allowed;opacity:.45}.sr-only{position:absolute;width:
 .world-globe-frame>.world-globe-stage{position:absolute;inset:0;min-height:0;width:100%;height:100%}
 #world-mapbox-stage .mapboxgl-canvas{touch-action:pan-x pan-y}
 @media(max-width:840px){.world-globe-frame{min-height:200px}.world-globe-mode button{flex:1}}
+
+/* Gallery-first camera workspace. A single selected player consumes bandwidth. */
+.prime-world{position:relative}
+.world-camera-list{max-height:none;min-height:0;flex:1;align-content:start;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;padding:4px 2px 12px}
+.world-camera-result{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;padding:0;overflow:hidden;gap:0;min-height:0}
+.world-camera-thumb,.world-camera-source-tile{width:100%;min-height:110px;aspect-ratio:16/9;position:relative;display:grid;place-items:center;border:0;padding:0;color:#c8f3e3;background:#0b2229;overflow:hidden;text-decoration:none;cursor:pointer;font-size:12px;text-align:center}
+.world-camera-thumb img{width:100%;height:100%;object-fit:cover}
+.world-camera-thumb img[hidden]{display:none}
+.world-camera-thumb-label{position:absolute;bottom:7px;right:7px;color:#f2fff9;background:#091710e8;padding:6px 9px;border-radius:7px;font-size:11px}
+.world-camera-info{padding:10px 10px 4px;gap:5px}
+.world-camera-info strong{font-size:13px}
+.world-camera-state{color:#94c9ba!important}
+.world-camera-actions{padding:8px 10px 10px;justify-content:flex-start;margin-top:auto}
+.world-camera-catalogs{flex-shrink:0;padding:10px 0 0;color:#9dc2b5;font-size:11px}
+.world-camera-catalogs summary{cursor:pointer}
+#world-camera-directories{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;max-height:110px;overflow:auto}
+#world-camera-directories a,.world-camera-view-actions a{color:#b8ecd4;text-decoration:underline}
+.world-camera-preview[hidden]{display:none!important}
+.world-camera-preview{position:absolute;inset:0;z-index:10;border:0;border-radius:0;background:#050a0d;padding:12px;display:flex;flex-direction:column;justify-content:center}
+.world-camera-preview.expanded{position:fixed;z-index:100;inset:0}
+.world-camera-preview:fullscreen{background:#050a0d;padding:12px}
+.world-camera-preview-head{flex-wrap:wrap;border-bottom:1px solid #263c38;padding:10px 0 14px;margin-bottom:12px}
+.world-camera-view-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#world-camera-player{width:100%;min-height:200px;max-height:calc(100% - 80px);flex:1}
+.world-camera-preview-head button{font-size:12px}
+@media(max-width:840px){.prime-world{position:fixed}.world-camera-list{max-height:none}.world-camera-preview{padding:max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom))}.world-camera-result{min-width:0}}
+@media(max-width:350px){.world-camera-list{grid-template-columns:1fr}}

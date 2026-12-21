@@ -37,14 +37,16 @@ function loadPrimeMapbox(){
   return libraryPromise;
 }
 export function createPrimeMapbox({host,onStatus}){
-  let map=null,init=null;
+  let map=null,init=null,ready=false,tokenUsed=null;
+  let navigation=0;
   const status=message=>onStatus?.(message);
   const resize=()=>{try{map?.resize();}catch{}};
   async function open(){
     const token=getPrimeMapboxToken();
     if(!token){status("Mapbox precisa de um token público pk.*. Configure-o neste navegador.");return {ok:false,reason:"TOKEN_MISSING"};}
-    if(map){resize();status("Mapbox ativo · projeção globo, imagens de satélite e ruas.");return {ok:true};}
     if(init)return init;
+    if(map&&ready&&tokenUsed===token){resize();return {ok:true};}
+    if(map){map.remove();map=null;ready=false;}
     init=(async()=>{
       status("Carregando Mapbox GL JS...");
       try{
@@ -62,13 +64,13 @@ export function createPrimeMapbox({host,onStatus}){
           dragPan:true,scrollZoom:true,doubleClickZoom:true,
           touchZoomRotate:true,maxZoom:20
         });
-        map=instance;
+        map=instance;tokenUsed=token;ready=false;
         instance.touchZoomRotate?.disableRotation?.();
         instance.touchPitch?.disable?.();
         instance.on("style.load",()=>{
           try{instance.setFog({color:"rgba(230,240,246,0.45)","high-color":"rgba(40,98,220,0.55)","space-color":"rgb(9,15,25)","horizon-blend":0.08,"star-intensity":0.65});}catch{}
         });
-        instance.on("load",()=>{status("Mapbox conectado · satélite, ruas e zoom detalhado.");resize();});
+        
         instance.on("error",event=>{
           const description=String(event?.error?.message||"");
           if(/unauthoriz|forbidden|access token|401|403/i.test(description)){
@@ -78,8 +80,19 @@ export function createPrimeMapbox({host,onStatus}){
           }
         });
         requestAnimationFrame(resize);
+        await new Promise((resolve,reject)=>{
+          let done=false;
+          const finish=(error)=>{if(done)return;done=true;clearTimeout(timer);instance.off("load",loaded);instance.off("error",failed);error?reject(error):resolve();};
+          const loaded=()=>finish();
+          const failed=event=>{if(/unauthoriz|forbidden|access token|401|403/i.test(String(event?.error?.message||"")))finish(Error("TOKEN_REJECTED"));};
+          const timer=setTimeout(()=>finish(Error("MAPBOX_RENDER_TIMEOUT")),22000);
+          instance.on("load",loaded);instance.on("error",failed);
+          if(instance.loaded())finish();
+        });
+        ready=true;status("Mapbox conectado · satélite, ruas e zoom detalhado.");resize();
         return {ok:true};
       }catch(err){
+        if(map){try{map.remove();}catch{}map=null;}ready=false;
         status("Mapbox não iniciou: "+String(err?.message||"erro desconhecido")+". O globo alternativo permanece disponível.");
         return {ok:false,reason:String(err?.message||"MAPBOX_ERROR")};
       }finally{init=null;}
@@ -91,6 +104,36 @@ export function createPrimeMapbox({host,onStatus}){
     map.flyTo({center:[-34.8770,-8.0476],zoom:2.2,pitch:0,bearing:0,duration:1000,essential:true});
     return true;
   }
-  function close(){map?.stop?.();}
-  return {open,reset,resize,close,get active(){return Boolean(map);}};
+  async function focus(query,{signal,zoom=false}={}){
+    const seq=++navigation;
+    const token=getPrimeMapboxToken();
+    if(!token)return {ok:false,reason:"TOKEN_MISSING"};
+    const initialized=await open();
+    if(!initialized.ok)return initialized;
+    if(signal?.aborted||seq!==navigation)return {ok:false,reason:"CANCELLED"};
+    const term=String(query||"").trim().slice(0,160);
+    if(!term)return {ok:true};
+    status("Localizando "+term+" no Mapbox...");
+    try{
+      const search=new URL("https://api.mapbox.com/search/geocode/v6/forward");
+      search.search=new URLSearchParams({q:term,access_token:token,language:"pt",limit:"1",autocomplete:"false"});
+      const response=await fetch(search,{signal:signal?AbortSignal.any([signal,AbortSignal.timeout(12000)]):AbortSignal.timeout(12000),cache:"no-store"});
+      if(!response.ok)return {ok:false,reason:"GEOCODE_HTTP_"+response.status};
+      const data=await response.json();
+      const feature=data.features?.[0],coordinates=feature?.geometry?.coordinates;
+      if(!Array.isArray(coordinates)||coordinates.length<2||!coordinates.slice(0,2).every(Number.isFinite))return {ok:false,reason:"LOCATION_NOT_FOUND"};
+      if(signal?.aborted||seq!==navigation||!map||!ready)return {ok:false,reason:"CANCELLED"};
+      const p=feature.properties||{},bbox=p.bbox||feature.bbox;
+      const targetZoom=({country:4,region:6,district:8,place:11,locality:12,neighborhood:14,address:16,street:15}[p.feature_type]||10);
+      const label=String(p.full_address||[p.name,p.place_formatted].filter(Boolean).join(", ")||term).slice(0,180);
+      map.stop();
+      if(Array.isArray(bbox)&&bbox.length===4&&bbox.every(Number.isFinite)&&bbox[0]<bbox[2]&&bbox[1]<bbox[3]){
+        map.fitBounds([[bbox[0],bbox[1]],[bbox[2],bbox[3]]],{padding:28,maxZoom:zoom?Math.max(targetZoom,12):targetZoom,duration:0});
+      }else map.jumpTo({center:coordinates.slice(0,2),zoom:targetZoom,pitch:0,bearing:0});
+      status("Mapbox · "+label);
+      return {ok:true,label};
+    }catch(error){return {ok:false,reason:signal?.aborted||seq!==navigation?"CANCELLED":"GEOCODE_UNAVAILABLE"};}
+  }
+  function close(){navigation++;map?.stop?.();}
+  return {open,focus,reset,resize,close,get active(){return Boolean(map&&ready);}};
 }

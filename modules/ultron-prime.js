@@ -2,7 +2,8 @@ import API_CONFIG from "../config.js";
 import {PRIME_NAME} from "../backend/prime-architecture.js";
 import {renderMarkdown} from "./ultron-prime-markdown.js";
 import {createPrimeCanvas} from "./ultron-prime-canvas.js";
-import {createPrimeWorld} from "./jarvis-prime-world.js";
+import {createPrimeWorld} from "./jarvis-prime-world.js?v=1.5.0";
+import {classifyPrimeAction,GATEWAY_DIAGNOSTIC_QUERY,formatGatewayDiagnostics} from "./jarvis-prime-actions.js?v=1.5.0";
 
 const $=id=>document.getElementById(id);
 const BACKEND=String(API_CONFIG?.backendUrl||"").replace(/\/$/,"");
@@ -193,31 +194,31 @@ async function sendMessage(){
   if(chat.title==="Nova conversa")chat.title=message.replace(/\s+/g," ").slice(0,58)||chat.title;
   chat.updatedAt=now();persist();
   $("prompt").value="";resizePrompt();
-  // Prime understands natural requests to open its OWN globe/camera workspace.
-  // This is UI navigation, not an assertion that any camera is broadcasting.
-  if(world?.openFromMessage(message)){
-    canvas?.close();
-    chat.messages.push({role:"assistant",
-      text:"Abri a área de exploração mundial do J.A.R.V.I.S. Prime. "+
-        "No globo, você pode girar e aproximar a Terra. Na aba Câmeras, "+
-        "escolha uma webcam pública para solicitar reprodução; o sinal ao vivo não é garantido.",
-      provider:"J.A.R.V.I.S. PRIME"});
-    chat.updatedAt=now();persist();render();return;
-  }
+  // Only explicit, allowlisted local/read actions may execute without a separate approval.
+  const intent=classifyPrimeAction(message,world?.state);
   const generation=++state.generation;
   const controller=new AbortController();state.controller=controller;state.busy=true;render();
   try{
+    if(intent&&intent.type!=="gateways"){
+      canvas?.close();
+      const outcome=await world?.openFromMessage(message,{signal:controller.signal,intent});
+      if(generation!==state.generation)return;
+      if(!outcome)throw Error("A ferramenta solicitada não está disponível.");
+      chat.messages.push({role:"assistant",text:safeText(outcome.text),provider:"J.A.R.V.I.S. PRIME · ferramenta"});
+      chat.updatedAt=now();persist();return;
+    }
     if(!BACKEND)throw Error("Backend não configurado.");
     const res=await fetch(BACKEND+"/api/ai",{
       method:"POST",headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({message,conversationId:chat.id,memoryKey:operatorKey()||undefined,telemetry:{primeMode:true}}),
+      body:JSON.stringify({message:intent?.type==="gateways"?GATEWAY_DIAGNOSTIC_QUERY:message,conversationId:chat.id,memoryKey:operatorKey()||undefined,telemetry:{primeMode:true}}),
       signal:controller.signal
     });
     const data=await res.json().catch(()=>({}));
     if(!res.ok)throw Error(data.error||"Serviço indisponível (HTTP "+res.status+").");
     if(generation!==state.generation)return;
-    const answer=typeof data.text==="string"?data.text:"";
-    if(!answer.trim())throw Error("O provedor não retornou uma resposta.");
+    const answer=intent?.type==="gateways"?formatGatewayDiagnostics(data):(typeof data.text==="string"?data.text:"");
+    if(intent?.type==="gateways"&&!answer)throw Error("O núcleo não retornou um diagnóstico verificável dos gateways.");
+    if(!answer?.trim())throw Error("O provedor não retornou uma resposta.");
     chat.messages.push({role:"assistant",text:safeText(answer),provider:safeText(data.providerLabel||data.provider||"Multi-IA").slice(0,60)});
     chat.updatedAt=now();persist();
     setConnection("Núcleo conectado",true);

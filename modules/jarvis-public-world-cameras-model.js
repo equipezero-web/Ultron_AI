@@ -218,9 +218,11 @@ export function publicCameraEmbed(camera){
    "?autoplay=1&mute=1&playsinline=1&rel=0");
 }
 export function findPublicCameras({search="",country="",category="",region="",provider=""}={}){
- const term=normalizeCameraText(search),nation=plain(country);
+ const raw=normalizeCameraText(search),nation=plain(country);
+ const aliases={"usa":"estados unidos","eua":"estados unidos","united states":"estados unidos","tokyo":"toquio","jerusalem":"jerusalem","shanghai":"xangai","new york":"nova york","pernambuco":"recife","japan":"japao"};
+ const terms=raw.split(/[,;]+/).map(x=>x.trim()).filter(Boolean).map(x=>aliases[x]||x);
  return PUBLIC_WORLD_CAMERAS.filter(c=>validatePublicCamera(c)&&
-  (!term||normalizeCameraText([c.name,c.city,c.country,c.region,c.category,c.publisher].join(" ")).includes(term))&&
+  (terms.every(term=>plain([c.name,c.city,c.country,c.region,c.category,c.publisher].join(" ")).includes(term)))&&
   (!nation||plain(c.country)===nation)&&(!category||c.category===category)&&
   (!region||c.region===region)&&(!provider||cameraProvider(c)===provider));
 }
