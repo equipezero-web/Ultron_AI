@@ -1,0 +1,42 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {PRIME_NAME,PRIME_MODULES,PRIME_TASK_STATES,PRIME_TOOL_CONTRACT,
+  classifyPrimeOperation,evaluatePrimePermission,nextTaskState,describePrimeArchitecture
+} from "../backend/prime-architecture.js";
+import {systemInstructionFor} from "../backend/providers.js";
+
+assert.equal(PRIME_NAME,"J.A.R.V.I.S. Prime");
+assert.equal(PRIME_MODULES.length,6);
+assert.equal(new Set(PRIME_MODULES.map(m=>m.id)).size,6);
+assert.ok(PRIME_MODULES.every(m=>m.implementation==="partial"));
+assert.equal(describePrimeArchitecture().voiceActive,false);
+assert.equal(describePrimeArchitecture().nativeAppAvailable,false);
+assert.equal(PRIME_TASK_STATES.length,11);
+assert.ok(PRIME_TOOL_CONTRACT.required.includes("executionId"));
+assert.equal(classifyPrimeOperation("research.search"),0);
+assert.equal(classifyPrimeOperation("repo.edit"),2);
+assert.equal(classifyPrimeOperation("deploy.production"),3);
+assert.equal(classifyPrimeOperation("payment.execute"),4);
+assert.equal(classifyPrimeOperation("unregistered.action"),4);
+const clock=1734750000000;
+const request={actor:"operator-1",operation:"repo.publish",resource:"repo/project1",executionId:"task-1"};
+const scoped={actor:"operator-1",operation:"repo.publish",resource:"repo/project1",expiresAt:clock+60000,maxRisk:3,approvedForExecutionId:"task-1"};
+assert.deepEqual(evaluatePrimePermission(request,scoped,clock),{allowed:true,reason:"WITHIN_SCOPE",risk:3});
+assert.equal(evaluatePrimePermission(request,null,clock).reason,"NO_ACTIVE_GRANT");
+assert.equal(evaluatePrimePermission(request,{...scoped,revoked:true},clock).reason,"NO_ACTIVE_GRANT");
+assert.equal(evaluatePrimePermission(request,{...scoped,actor:"operator-2"},clock).reason,"ACTOR_MISMATCH");
+assert.equal(evaluatePrimePermission(request,{...scoped,resource:"other-project"},clock).reason,"RESOURCE_MISMATCH");
+assert.equal(evaluatePrimePermission(request,{...scoped,operation:"files.read"},clock).reason,"OPERATION_MISMATCH");
+assert.equal(evaluatePrimePermission(request,{...scoped,maxRisk:1},clock).reason,"RISK_NOT_AUTHORIZED");
+assert.equal(evaluatePrimePermission(request,{...scoped,expiresAt:clock},clock).reason,"EXPIRED_GRANT");
+assert.equal(evaluatePrimePermission(request,{...scoped,approvedForExecutionId:"different-task"},clock).reason,"EXPLICIT_APPROVAL_REQUIRED");
+assert.equal(evaluatePrimePermission({...request,operation:"unregistered.action"},scoped,clock).allowed,false);
+assert.equal(nextTaskState({state:"received"},"interpreted").ok,true);
+assert.equal(nextTaskState({state:"received"},"completed").error,"INVALID_TRANSITION");
+assert.equal(nextTaskState({state:"completed"},"running").error,"INVALID_TRANSITION");
+assert.equal(systemInstructionFor({primeMode:true}).includes("J.A.R.V.I.S. Prime"),true);
+assert.equal(systemInstructionFor({primeMode:false}).includes("Identidade oficial: J.A.R.V.I.S. Prime"),false);
+const html=readFileSync(new URL("../prime.html",import.meta.url),"utf8");
+assert.match(html,/J\\.A\\.R\\.V\\.I\\.S\\. Prime/);
+assert.doesNotMatch(html,/Ultron Prime/);
+console.log("PRIME ARCHITECTURE PASS: 6 modules, task transitions, fail-closed scope, approval and identity");
