@@ -4,10 +4,106 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-21T02:31:51.798Z",
-  "oldestEventAt": "2026-12-20T03:00:00.000Z",
-  "windowStartAt": "2026-12-20T02:31:51.798Z",
+  "updatedAt": "2026-12-21T09:40:33.146Z",
+  "oldestEventAt": "2026-12-20T10:39:41.000Z",
+  "windowStartAt": "2026-12-20T09:40:33.146Z",
   "events": [
+    {
+      "id": "event-33251464",
+      "category": "brasil",
+      "title": "O que você precisa saber para começar o dia",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNmYwVHp6V01rTWg0dWpUSGRjX1NKMktzY3JONlBwVW9mLV9TSS1YWGNtZy1uQVJzMlVPOE9MZFZmcmszd2tMOV9zUkZJdFJCVHNBaFI0emhxZU8zcUJlSEl0eGJld2xMMktjNUlSZWE2QzNjTkR6YnUxQm93eEh1bkc5WVIxT1lNNC16TUtCR2UxamhpM180",
+      "description": "O que você precisa saber para começar o dia &nbsp;&nbsp; Rádio Metrópole",
+      "imageUrl": null,
+      "source": "Rádio Metrópole",
+      "publishedAt": "2026-12-21T09:30:00.000Z",
+      "firstSeenAt": "2026-12-21T09:40:33.146Z",
+      "lastSeenAt": "2026-12-21T09:40:33.146Z"
+    },
+    {
+      "id": "event-c4a868bc",
+      "category": "clima",
+      "title": "El Niño no Paraná: o que é o fenômeno e como ele afeta as chuvas no estado",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3pVZjltWG9zUWcydUkzQU0wTlA3dHIyUTVXU2QzQklmRzVObTlMdUxQbFZlRDN4Z19QTjY3a1lZU2MtTlpObUQ5aVZVV2xHMERBMzFzLXB1d0FHNVhKNzFpeWprN1J4emszVm8zUEpQUGpZRWlEa055QkRMcUh0RWZHbjVPZDM2YVB2TVdqTjNfU3dGYjFBLVhqNWFYZy1CdlFLZGlMcHJ2UmJUY0lIdHVjcw",
+      "description": "El Niño no Paraná: o que é o fenômeno e como ele afeta as chuvas no estado &nbsp;&nbsp; Agora Litoral",
+      "imageUrl": null,
+      "source": "Agora Litoral",
+      "publishedAt": "2026-12-21T09:05:41.000Z",
+      "firstSeenAt": "2026-12-21T09:40:33.146Z",
+      "lastSeenAt": "2026-12-21T09:40:33.146Z"
+    },
+    {
+      "id": "event-5bf558cf",
+      "category": "santa-catarina",
+      "title": "Verão começa com calor e temporais em Santa Catarina nesta segunda-feira (21)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV21SRGN1YnZVY04tNmNEOFNZbmtqXy1QQmZLZHUxTEFaWWFjNE9JdnNkNWo3RGJScDhOU2dhc2k1cVBmam9mSU9RRDllbnNudFgtM08zLTVZOUUtVmdrLUMtM0l2akY1X3YyNWhNaVItZnVkQm5zbW9vYldEOVpEaGpDUEt2NUlLS0VYNmZSM2pUMGVaYURqRGVyM0NjTWE3WUE",
+      "description": "Verão começa com calor e temporais em Santa Catarina nesta segunda-feira (21) &nbsp;&nbsp; TVBV ONLINE",
+      "imageUrl": null,
+      "source": "TVBV ONLINE",
+      "publishedAt": "2026-12-21T09:00:20.000Z",
+      "firstSeenAt": "2026-12-21T09:40:33.146Z",
+      "lastSeenAt": "2026-12-21T09:40:33.146Z"
+    },
+    {
+      "id": "event-723af352",
+      "category": "mundo",
+      "title": "Verão começa nesta segunda (21), e 2026 pode se tornar o ano mais quente da história",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbjVjY1lFWUR3Z3Zudmw0bHZDZGJHSkFsMHZqclRNcVRMOGtLbVUxS3hRQmI1RkFHODNKZFotdElLWElTakw0dmZyMEh0cDBWN043NFEyX3phRTdTYjFHU3BjTHRia1ZuVzd4dUNJdWIwQTBUaWVJUXc2Ulljdm00clFFeDh1ZUNRYVo3dHQzMEZienhFTGEzcnYyZTNhcFdNeG1mdW84TjFtbUl6NlprOTZLcVNrSlRaU3JLdVJjdm9nOS1pVmZSMVM2SVVuUWQ5S0kxWHpXYWhseHItNEFSY2ZkSDRqZS1MOC1lejlmWnBzRUFMSGFqYnhzS2NGa1JUSnc",
+      "description": "Verão começa nesta segunda (21), e 2026 pode se tornar o ano mais quente da história &nbsp;&nbsp; Diário do Nordeste",
+      "imageUrl": null,
+      "source": "Diário do Nordeste",
+      "publishedAt": "2026-12-21T09:00:19.000Z",
+      "firstSeenAt": "2026-12-21T09:40:33.146Z",
+      "lastSeenAt": "2026-12-21T09:40:33.146Z"
+    },
+    {
+      "id": "event-abaedffb",
+      "category": "clima",
+      "title": "Verão começa nesta segunda (21); saiba o que esperar da estação no Brasil",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVI2UW9OSUowaVkzZGxaWUZxVTJkQ1dveU1CRTVYeXB1Q1pzZGRHUEdRVDdjTVJDWVJjdUt5WUg1RHJxN3FYVW01bmVFUVVvWUVab0VVSExlMG5jckQwTkNXSzVRRVNNenlqVWNDTGpELU9lMnpWUy1XcXpoNXlJdlp0V2dCUTlFSV8yb21XbFRpUlZGaUxjTUUtdVRuZThLVUFKblRsOE5zTktSbXRhSy13",
+      "description": "Verão começa nesta segunda (21); saiba o que esperar da estação no Brasil &nbsp;&nbsp; SBT News",
+      "imageUrl": null,
+      "source": "SBT News",
+      "publishedAt": "2026-12-21T09:00:00.000Z",
+      "firstSeenAt": "2026-12-21T09:40:33.146Z",
+      "lastSeenAt": "2026-12-21T09:40:33.146Z"
+    },
+    {
+      "id": "event-edfd5b85",
+      "category": "mundo",
+      "title": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – segunda-feira (21/12/2026)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcDkwMXZGSXVqQ3k0czVsZHM1aEs5MENSWlpVai04NXp2Q2kySDI2bjFRLUpGa1hxcEhScGx2SjRwTXZrNFRMNkN5cUJ0cEhSQ2pvcmtUQ3BySmZYM3hfQ01STHF4NHdfcnZfVmpWTWY1OXVRZHZoV1RPdlBFTmFlVXlFZFdIY3pvS3FxQmlSZk1wMlZscGh4bnB3YlBUam83UmtsUlRRU2RmZFhwUlhZcUFWRmJlQV9aYXBDUU5SZ2ZrZkFLc0E",
+      "description": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – segunda-feira (21/12/2026) &nbsp;&nbsp; LANCE!",
+      "imageUrl": null,
+      "source": "LANCE!",
+      "publishedAt": "2026-12-21T08:30:00.000Z",
+      "firstSeenAt": "2026-12-21T09:40:33.146Z",
+      "lastSeenAt": "2026-12-21T09:40:33.146Z"
+    },
+    {
+      "id": "event-b9d8f4f1",
+      "category": "clima",
+      "title": "Veja a previsão do tempo para o verão no RS",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQUtOdWFta0xjODNTb1ZnRFFoWXh4U1hYRWV5NlpuWTB0WURmRHdXUWJZaEtPUG4tbndOQnF2ZnRxM204Y2F6VkZTMENzMVFLTGkwTEc3WlVIWVYya1pGRW9KUGpTcHR5cjRGOUxhTnIxS2NodUF2c2RMd3FfbmM3QWduTUdwZDgzb0wzbHNXaGZsTHU4VG1fUmNhdGdIc3ZISGthdXlUVXlxTDN5ekdGQ2puREZfbEk5RmFNcDNDU1ByZjYzUmh5cVR6V0NNOFRqQkVCdHdZUDI",
+      "description": "Veja a previsão do tempo para o verão no RS &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-12-21T03:27:03.000Z",
+      "firstSeenAt": "2026-12-21T09:40:33.146Z",
+      "lastSeenAt": "2026-12-21T09:40:33.146Z"
+    },
+    {
+      "id": "event-f9c14c13",
+      "category": "brasil",
+      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 21-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEpSaS1UVXBWM0VtNXRUT3dKb2NKelpyQXA1RE9yS3dWdnV4SFR5ZVV6NDBRV2I1UmMxWGFvQmtfcE9kZnp4UVBIMmVhOWdTLUdYalVXUno5bEVXT0V2N1NCOTBPVlhQNXFmMWxoNmljT2lGV2kwZ2lfTzZ2bVhWVUMwaDZiaEJ4WnNuV2tvOW9wM0Y4bnBwYXRnYi1Yc2FaNE5vSjJuT3JTV1RPaFVXaA",
+      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 21-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-21T03:04:29.000Z",
+      "firstSeenAt": "2026-12-21T09:40:33.146Z",
+      "lastSeenAt": "2026-12-21T09:40:33.146Z"
+    },
     {
       "id": "event-bee28fd0",
       "category": "brasil",
@@ -30,7 +126,7 @@
       "source": "PSX Brasil",
       "publishedAt": "2026-12-21T00:33:39.000Z",
       "firstSeenAt": "2026-12-21T02:31:51.798Z",
-      "lastSeenAt": "2026-12-21T02:31:51.798Z"
+      "lastSeenAt": "2026-12-21T09:40:33.146Z"
     },
     {
       "id": "event-9926cdd8",
@@ -42,7 +138,7 @@
       "source": "Tribuna do Sertão",
       "publishedAt": "2026-12-21T00:23:00.000Z",
       "firstSeenAt": "2026-12-21T02:31:51.798Z",
-      "lastSeenAt": "2026-12-21T02:31:51.798Z"
+      "lastSeenAt": "2026-12-21T09:40:33.146Z"
     },
     {
       "id": "event-5eaefb98",
@@ -198,7 +294,7 @@
       "source": "Tribuna do Sertão",
       "publishedAt": "2026-12-20T19:32:37.000Z",
       "firstSeenAt": "2026-12-20T20:00:53.138Z",
-      "lastSeenAt": "2026-12-21T02:31:51.798Z"
+      "lastSeenAt": "2026-12-21T09:40:33.146Z"
     },
     {
       "id": "event-a7dde144",
@@ -235,6 +331,18 @@
       "publishedAt": "2026-12-20T18:22:53.000Z",
       "firstSeenAt": "2026-12-20T20:00:53.138Z",
       "lastSeenAt": "2026-12-20T20:00:53.138Z"
+    },
+    {
+      "id": "event-e9913794",
+      "category": "santa-catarina",
+      "title": "Semana de Natal terá calor acima dos 35°C e risco de temporais em Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOblRSeGFmaUktZkRTcWFzZXlkNXJMTlZaWmlSaDZxOVpwYTdndTZJMF9BVFB4N3NLbXNBbWtyU1FSNzJrVW1jbWY4RUx2RGN5R3J1dHVtdUM2NUdaMzlLQlNnWGlsSDlFcjkzUmE0aVBLc2ZjQkoxdDdYLVNWd2FwaExNUVpWZi0t",
+      "description": "Semana de Natal terá calor acima dos 35°C e risco de temporais em Santa Catarina &nbsp;&nbsp; Correio SC",
+      "imageUrl": null,
+      "source": "Correio SC",
+      "publishedAt": "2026-12-20T18:21:37.000Z",
+      "firstSeenAt": "2026-12-21T09:40:33.146Z",
+      "lastSeenAt": "2026-12-21T09:40:33.146Z"
     },
     {
       "id": "event-8803d252",
@@ -342,7 +450,7 @@
       "source": "Instagram",
       "publishedAt": "2026-12-20T15:47:19.000Z",
       "firstSeenAt": "2026-12-20T16:07:06.671Z",
-      "lastSeenAt": "2026-12-20T16:07:06.671Z"
+      "lastSeenAt": "2026-12-21T09:40:33.146Z"
     },
     {
       "id": "event-1662bf86",
@@ -499,96 +607,9 @@
       "publishedAt": "2026-12-20T10:39:41.000Z",
       "firstSeenAt": "2026-12-20T11:01:49.109Z",
       "lastSeenAt": "2026-12-20T11:01:49.109Z"
-    },
-    {
-      "id": "event-1030adaf",
-      "category": "africa",
-      "title": "Gueta Chapo fortalece laços China-África - Jornal Noticias",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa3h0Zi1QOG13MkFmZ2I0WC1ZNGd4V1otSVBWeWd5TmNZRHpOSzdRWGpuelRybmlPZHFpQW94V2Q3UXBuVEJTTW1vd284SEtwTjNRTkd4ZG9hWmtsanhYel9aSEZjaVExUXdROWJCZUtBcFZNUHJmNGZvTkt5T1JCNEhpS1U3NUg3OVdF",
-      "description": "Gueta Chapo fortalece laços China-África &nbsp;&nbsp; Jornal Noticias",
-      "imageUrl": null,
-      "source": "Jornal Noticias",
-      "publishedAt": "2026-12-20T08:41:19.000Z",
-      "firstSeenAt": "2026-12-20T16:07:06.671Z",
-      "lastSeenAt": "2026-12-20T23:29:54.720Z"
-    },
-    {
-      "id": "event-96230fe1",
-      "category": "santa-catarina",
-      "title": "Alerta de tempestade vale para todas as cidades de SC neste domingo; chuva deve vir com granizo e vento",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV2xLMHZFMkdJcExFYVV0c0ZtR1FsYS1JbHltYXRBM2d4NVZkbGcyZlhTMDMzWjZTWTFKb2hCeGlvcW11MW1EOFJ3WWx3dHNpc1BPRUYyVFFoRXBTNmlScE1MNElvakQ3aWljZnRxWDBpQ3ZrcWF3aVF0X2JxMlhYTHVlbHFrOEhaWF9abjNqS2RHUQ",
-      "description": "Alerta de tempestade vale para todas as cidades de SC neste domingo; chuva deve vir com granizo e vento &nbsp;&nbsp; CLICSC",
-      "imageUrl": null,
-      "source": "CLICSC",
-      "publishedAt": "2026-12-20T08:22:28.000Z",
-      "firstSeenAt": "2026-12-20T16:07:06.671Z",
-      "lastSeenAt": "2026-12-20T16:07:06.671Z"
-    },
-    {
-      "id": "event-6bbe7e77",
-      "category": "brasil",
-      "title": "O maior escândalo da história do Brasil não pode terminar sem a prisão de Ibaneis",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX1VRZWJJQ01rY3VVYkYxQk1RNTVKRWNPeFV2TGVNeF9CZzRSQ1dmMTdmcC1pcUlIQlhPeG9KdUYyVDNKWktidUUybC1pY1Y4WlBFZmVTaXpGWlh2QkxfamlHTWg2RWlHenkwVzc1c0JFUWdCYmdTOEV5blV5a3hSR3pabW9Pd2oyZm9JdlQxdTRSRXA2dXJwNUtxSDgySW5YbmJtb2E3YjVweVJMU3l2M3oyWkNkUUJEclEw",
-      "description": "O maior escândalo da história do Brasil não pode terminar sem a prisão de Ibaneis &nbsp;&nbsp; Brasil 247",
-      "imageUrl": null,
-      "source": "Brasil 247",
-      "publishedAt": "2026-12-20T08:17:59.000Z",
-      "firstSeenAt": "2026-12-20T11:01:49.109Z",
-      "lastSeenAt": "2026-12-20T11:01:49.109Z"
-    },
-    {
-      "id": "event-7921803a",
-      "category": "mundo",
-      "title": "Por que Mohammed bin Salman, o príncipe saudita, está evitando os holofotes",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQV9DM080c05QRmFPRjI1MzBVODU2UXpBeHQ5Rmc1T25YcXB1U0pHaVVIMXZlXzVvOW9hZkp0dkJTOXBvdktnS1lOVy1zNTk4OVFFdlpnNENNYTNiek9Wbjd6cEE0SEQ4dmpxYUE1bThUbWVsU3J4SHRWYmhleHFLRGxmTnJBX3BtbjN2RGN6RUk2ODU2UGhQanVab19sMzhWWW44V1AteEVnanR2bmVKNkV3TTM1VjdWRjhqb1VhNVo",
-      "description": "Por que Mohammed bin Salman, o príncipe saudita, está evitando os holofotes &nbsp;&nbsp; Folha de S.Paulo",
-      "imageUrl": null,
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-20T07:00:00.000Z",
-      "firstSeenAt": "2026-12-20T11:01:49.109Z",
-      "lastSeenAt": "2026-12-20T11:01:49.109Z"
-    },
-    {
-      "id": "event-aa9287e2",
-      "category": "mundo",
-      "title": "Retrospectiva 2026: veja os principais acontecimentos do esporte em janeiro",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVZDXzV5NXBHVk9SaHJ1WGY0X1l1aFJzb2NkMklYWkVsRWkzYkpGZV9MbE13WU5Lb09YYmJSUzdobzhRYl9jREM0T1ZRN0E5ODNZQ1haUjMyZGh2bk1NRGxmNEtYMXl4R1BiakpXNnFfWVpuY0RTVUhWY0lwRmw1Y2lobEJWVmwyNDl2cDlCc3ljU2N2cG80TUdGZWhTSEgtLTNjUXhXZmtWV055MmZj",
-      "description": "Retrospectiva 2026: veja os principais acontecimentos do esporte em janeiro &nbsp;&nbsp; Metrópoles",
-      "imageUrl": null,
-      "source": "Metrópoles",
-      "publishedAt": "2026-12-20T05:00:00.000Z",
-      "firstSeenAt": "2026-12-20T05:27:50.630Z",
-      "lastSeenAt": "2026-12-20T11:01:49.109Z"
-    },
-    {
-      "id": "event-ef829164",
-      "category": "mundo",
-      "title": "Metanfetamina inunda Sudeste Asiático após traficantes descobrirem como driblar controles com substâncias legais",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRVpKYVFQNjk3VzFyaFpLQTcyWFEtZmw2MGwxREVGekdUV3hqMlRwdHVndElaU2JaUW5CaHZ5c2tObElwLXVwNTZvTWtrdFg4YWsxMzhrbm1mV1plNmNlYU9aajZpWEZtTjFGd2RBbkVWQW0zTUVJNU1OSDRKYVVsQ2hQZDVaVjg2TC0tTXBwQVZkc3pKc2hldWJrSENBak1aSDZZRktnVVFkSnpVY2xOMFJKXzdXMXhSU2c4LWlBNTNsSXlveDNJRG5nRmFndHdwZE0wZ1FWbHVJVEpIZFBqNWFsaEhtMnk1QTBwOE16M3BnSGVLOEgzOHFYazLSAYsCQVVfeXFMTkVyRkg1VlJpZVYtTHVxdmdlZDJPRGdteG15Z2pSbU40dVNnTlJSbXlmS2Z6Q19xdGNseVh5b3pYNWhJNHQ2N29pendHUGx5SG9pMmpMcVhCNE0yMDd3d1FkNXhKcFVFUEl3Z0laUUdUQU8zVENGNWloRUhFTVZsTG12MTBxLTcxYWw2ZHVENG9OWGhmQU9fbVdUd1ZWT2ZfenVZQ0RjSEhQRk40S3BHbFJGczdQQVYyYXhXQXB5a25UR3J3dTBIcmNzaTRudUJ6RjdRbmw4ZmVsWEZBdmFVMjZhdUZZU21Kb1RlZ0o1T3JaNDV6VTdjeDVNNXh5WEVWTFk4WlNiQ2duQk5J",
-      "description": "Metanfetamina inunda Sudeste Asiático após traficantes descobrirem como driblar controles com substâncias legais &nbsp;&nbsp; O GLOBO",
-      "imageUrl": null,
-      "source": "O GLOBO",
-      "publishedAt": "2026-12-20T03:00:00.000Z",
-      "firstSeenAt": "2026-12-20T11:01:49.109Z",
-      "lastSeenAt": "2026-12-20T11:01:49.109Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-20T05:27:50.630Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 6,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-20T11:01:49.109Z",
       "ok": true,
@@ -665,14 +686,29 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-21T09:40:33.146Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 9,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 6,
-  "lastSuccessfulAt": "2026-12-21T02:31:51.798Z",
+  "lastSuccessfulAt": "2026-12-21T09:40:33.146Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-21T02:31:51.798Z",
+      "checkedAt": "2026-12-21T09:40:33.146Z",
       "warnings": [
         {
           "id": "56781",
@@ -691,7 +727,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-21T02:31:51.798Z",
+      "checkedAt": "2026-12-21T09:40:33.146Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
