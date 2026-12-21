@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0c0d10">
-<meta name="description" content="Ultron Prime — conversas naturais, memória de contexto e inteligência multi-IA.">
-<title>Ultron Prime — Inteligência conversacional</title>
-<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.1.0">
+<meta name="description" content="J.A.R.V.I.S. Prime — conversas naturais, memória de contexto e inteligência multi-IA.">
+<title>J.A.R.V.I.S. Prime — Inteligência conversacional</title>
+<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.2.0">
 </head>
 <body>
 <div class="prime-shell" id="app">
   <aside class="prime-side" id="sidebar" aria-label="Histórico de conversas">
     <div class="side-heading">
-      <div class="prime-brand"><span class="prime-emblem" aria-hidden="true">◇</span><span>ULTRON <b>PRIME</b><small>INTELLIGENCE CORE</small></span></div>
+      <div class="prime-brand"><span class="prime-emblem" aria-hidden="true">◇</span><span>J.A.R.V.I.S. <b>PRIME</b><small>INTELLIGENCE CORE</small></span></div>
       <button id="close-sidebar" class="icon-button mobile-only" aria-label="Fechar menu">×</button>
     </div>
     <button class="new-chat" id="new-chat"><span aria-hidden="true">＋</span> Nova conversa</button>
@@ -30,7 +30,7 @@
     <header class="prime-top">
       <div class="top-left">
         <button id="open-sidebar" class="icon-button mobile-only" aria-label="Abrir menu">☰</button>
-        <div class="model-heading"><strong>Ultron Prime</strong><span class="model-tag">WEB · BETA</span></div>
+        <div class="model-heading"><strong>J.A.R.V.I.S. Prime</strong><span class="model-tag">WEB · BETA</span></div>
       </div>
       <div class="top-right"><button id="canvas-toggle" class="canvas-toggle" type="button" aria-controls="prime-canvas" aria-expanded="false">◫ Canvas</button><span class="text-status" id="model-status">Multi-IA · modo texto</span><button id="top-new-chat" class="icon-button" title="Nova conversa" aria-label="Nova conversa">✎</button></div>
     </header>
@@ -46,19 +46,19 @@
     </section>
     <div class="composer-area">
       <form id="composer" class="composer" autocomplete="off">
-        <label class="sr-only" for="prompt">Sua mensagem para o Ultron Prime</label>
+        <label class="sr-only" for="prompt">Sua mensagem para o J.A.R.V.I.S. Prime</label>
         <textarea id="prompt" name="prompt" rows="1" maxlength="8000" placeholder="Pergunte ou descreva o que precisa..." enterkeyhint="send"></textarea>
         <div class="composer-actions"><span class="composer-tip">Enter para enviar · Shift+Enter para quebrar linha</span>
           <button type="button" id="stop" class="send-button" aria-label="Cancelar resposta" title="Cancelar" hidden>■</button>
           <button type="submit" id="send" class="send-button" aria-label="Enviar mensagem" title="Enviar" disabled>↑</button>
         </div>
       </form>
-      <p class="fineprint">Ultron Prime pode cometer erros. Verifique informações importantes. Conversas ficam neste navegador e podem ser usadas como contexto na memória D1.</p>
+      <p class="fineprint">J.A.R.V.I.S. Prime pode cometer erros. Verifique informações importantes. Conversas ficam neste navegador e podem ser usadas como contexto na memória D1.</p>
     </div>
   </main>
-  <section class="prime-canvas" id="prime-canvas" aria-label="Canvas do Ultron Prime" hidden>
+  <section class="prime-canvas" id="prime-canvas" aria-label="Canvas do J.A.R.V.I.S. Prime" hidden>
     <div class="canvas-heading">
-      <div><span class="canvas-kicker">ESPAÇO DE TRABALHO</span><h2>Canvas <small>Ultron Prime</small></h2></div>
+      <div><span class="canvas-kicker">ESPAÇO DE TRABALHO</span><h2>Canvas <small>J.A.R.V.I.S. Prime</small></h2></div>
       <button id="canvas-close" class="icon-button" type="button" title="Fechar Canvas" aria-label="Fechar Canvas">×</button>
     </div>
     <div class="canvas-toolbar">
@@ -91,6 +91,6 @@
     </div>
   </section>
 </div>
-<script type="module" src="./modules/ultron-prime.js?v=1.1.0"></script>
+<script type="module" src="./modules/ultron-prime.js?v=1.2.0"></script>
 </body>
 </html>
