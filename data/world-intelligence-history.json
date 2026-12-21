@@ -4,10 +4,70 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-20T23:29:54.720Z",
-  "oldestEventAt": "2026-12-19T23:30:00.000Z",
-  "windowStartAt": "2026-12-19T23:29:54.720Z",
+  "updatedAt": "2026-12-21T02:31:51.798Z",
+  "oldestEventAt": "2026-12-20T03:00:00.000Z",
+  "windowStartAt": "2026-12-20T02:31:51.798Z",
   "events": [
+    {
+      "id": "event-bee28fd0",
+      "category": "brasil",
+      "title": "Número de casos de mpox no Brasil passa de 3 mil e quase triplica em 2026; entenda sintomas e contágio",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSFVCMzVpdGQySDZtN1BRRVJwV0FBb05hWjZ4TlZ2TWhZdVV0aEVHMFlZYTZTZC1IRWMxV25JUkVuWUh6NU0zRnF2VG9hS0tjY0ZDRkJLT3JyWElRdHVwcnd4ZUJHeUUwNFdqYmljR3NJNDFSaUtfc0d0U21BaHFqaGpqYTYwcHdvTEhLbnhjQlNINVV3aWJNeDhaWUF1T0ZwSFYzejB0emVsQ3F2V1U4bnpsZGoybXlyTkhyaGN0WDhSZzVqV1Z0THpQVWhycjRobG5uNEpHNkREZ2FJTnFJRnJRSHg4ekV5bjRZTDRWZ9IB_gFBVV95cUxPeldxeHJCSU04UnBtVUdYcW5ybkItcWdDM09Yc2tWZVptbzl0SF9VR1loaGpqd0x3MFB1NlVDRms4QUR3aTFJNFdXS09RQ2hoQS11VjhLY242TjFxcV8wOXR0MWpwd2lmTE5IYnQtaWhEZHpyejlYQnllWWxkdGxyUDRNdTRtNzZDQXBFX1VSZ244LTB2T0dIcE1XMWczTjcxZzB4Z1lBMHc3U09sb0ZJRHBlTG5ZTXVzcmlwY3VKeWZqTFZpZVFVRzFzMEtOOHdJRGVCMTJsZ1dFbzBIaVdyUUNVRVl0WEF1d2I5UTdWREhIVXlqTlZmM05aRU5UQQ",
+      "description": "Número de casos de mpox no Brasil passa de 3 mil e quase triplica em 2026; entenda sintomas e contágio &nbsp;&nbsp; G1",
+      "imageUrl": null,
+      "source": "G1",
+      "publishedAt": "2026-12-21T00:56:05.000Z",
+      "firstSeenAt": "2026-12-21T02:31:51.798Z",
+      "lastSeenAt": "2026-12-21T02:31:51.798Z"
+    },
+    {
+      "id": "event-ec005e0",
+      "category": "brasil",
+      "title": "TOP X #29 – Notícias Mais Acessadas do PSX Brasil em 2026",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xZWlrSnBlOThhelJncDlrcmliMnN5QjlkUlF6Ti11VDQ3UTEza3pDdlBLbU9WT0xTb1hEV0NjY0ZCWEJJMjgwYnF1SGRaVUd6alNTaWFjSVZUTmtmYi04c3hSS2U3aXZMN0Y4",
+      "description": "TOP X #29 – Notícias Mais Acessadas do PSX Brasil em 2026 &nbsp;&nbsp; PSX Brasil",
+      "imageUrl": null,
+      "source": "PSX Brasil",
+      "publishedAt": "2026-12-21T00:33:39.000Z",
+      "firstSeenAt": "2026-12-21T02:31:51.798Z",
+      "lastSeenAt": "2026-12-21T02:31:51.798Z"
+    },
+    {
+      "id": "event-9926cdd8",
+      "category": "brasil",
+      "title": "NFL no Maracanã quebra recorde de público em eventos esportivos no Brasil em 2026",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOUVpOGw1UE1CSGJmcm5QZXdmc0h5RVc4bnJkY1VNTFFjLUdpLVN3MlBwR1pQZEI1My1qa2RMVVF3dGJLUHg3UlVBbi1tOHNSeFRMY2c1WXVGZEhzekdOeDZ1aVRYY2xzM2hmSm5UQlF0d2ZWcjdrMk5pd3UxYVg0dVc4aWlUMG9oeHlOZkU0SHV1SzVFeGdrNlRnQmRlc3lrX196cXNBWlpORDdNRnhpNENVZXhTRlE3Mmh1OVBXS2dDXzlwVTRKNEE0cEg1VUVzdVViMmV5bGdacTdY",
+      "description": "NFL no Maracanã quebra recorde de público em eventos esportivos no Brasil em 2026 &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-21T00:23:00.000Z",
+      "firstSeenAt": "2026-12-21T02:31:51.798Z",
+      "lastSeenAt": "2026-12-21T02:31:51.798Z"
+    },
+    {
+      "id": "event-5eaefb98",
+      "category": "mundo",
+      "title": "Estados Unidos domina a etapa de Copper Mountain da Copa do Mundo de esqui estilo livre halfpipe",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXJaTGRxWklvMlJZUkRMUmFlU2o2dHJpcG9KVWF3czZfV0pIWUxRRDEwNXNJQ2ZKWnAxSWlxcEpjSEtOZVNPQzdGUExwRFFlN2p2NXZkTHV1Q0JDbTgtNFRhaXV1NVduMjhGWFNpOGtzaEhpdHZmNGcycVAtX2dWUEtnS01mSURjQ1VzcjgwSkk2azZXTlF2dW9JNFRtSTJSNkpxcWJxZnBkWVNISno2b1RaTjBLX0trNW14UVc5blRONVl5YURjblNudkFMdUNhRXc",
+      "description": "Estados Unidos domina a etapa de Copper Mountain da Copa do Mundo de esqui estilo livre halfpipe &nbsp;&nbsp; Surto Olímpico",
+      "imageUrl": null,
+      "source": "Surto Olímpico",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-21T02:31:51.798Z",
+      "lastSeenAt": "2026-12-21T02:31:51.798Z"
+    },
+    {
+      "id": "event-b89d6d8e",
+      "category": "mundo",
+      "title": "‘Vestido da vingança’ da princesa Diana é vendido por US$ 7,2 milhões e entra para a história dos leilões",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON1BiRUNwM0pkS25zMlFSYzJWVnAycU5FcFpacnFmdkdiZmlhbVFHN21BbUwtNWVJWno3NFhxcktjbzM4ZWpvWV9kMUxfa1M5Rk1YRG44TTNOSkszZVUtTjhFR3NNam1NQTVXcFF2QjY4NjhiTG1wTlBOaHlXU0hpN2lDa1VaMDliWUtYdGE1dzkyQkxrdDJFNndWaTNjSi1JZnBHb1AwTUxsV19EUHpvdDZkU1c0UkNEdWNpVnd6WFJlR2lFd3VaTkM4OHRxallx",
+      "description": "‘Vestido da vingança’ da princesa Diana é vendido por US$ 7,2 milhões e entra para a história dos leilões &nbsp;&nbsp; Times Brasil | CNBC",
+      "imageUrl": null,
+      "source": "Times Brasil | CNBC",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-21T02:31:51.798Z",
+      "lastSeenAt": "2026-12-21T02:31:51.798Z"
+    },
     {
       "id": "event-f2b8b7f8",
       "category": "santa-catarina",
@@ -18,7 +78,7 @@
       "source": "TV Brusque",
       "publishedAt": "2026-12-20T23:14:49.000Z",
       "firstSeenAt": "2026-12-20T23:29:54.720Z",
-      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+      "lastSeenAt": "2026-12-21T02:31:51.798Z"
     },
     {
       "id": "event-e57914b3",
@@ -30,7 +90,7 @@
       "source": "Tribuna do Agreste",
       "publishedAt": "2026-12-20T22:20:00.000Z",
       "firstSeenAt": "2026-12-20T23:29:54.720Z",
-      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+      "lastSeenAt": "2026-12-21T02:31:51.798Z"
     },
     {
       "id": "event-f7a5a731",
@@ -55,6 +115,18 @@
       "publishedAt": "2026-12-20T20:35:00.000Z",
       "firstSeenAt": "2026-12-20T23:29:54.720Z",
       "lastSeenAt": "2026-12-20T23:29:54.720Z"
+    },
+    {
+      "id": "event-d929935e",
+      "category": "brasil",
+      "title": "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGx3MTNPQWJuQ3c3TE9jVTBHVjdDcXUyOTBEMVVNdjNGbV93aFlydzh1X3VDSTRYQzVkbFJCQmxmZU1xRjhZU1JnSU9FYW9VMXBma09RZ3k3RlU3RG1ZS0ZFaEFTZnhFYkh3ZzhqcG9Ua2ZqMkpWX2dMcHZBN09wY0syYmhpdEFKenRuYlJiU1lLM1pjOXRKOWwzZzdSMVFTWFpXZmVubmZnREgtOE5jeS1aX3FuMnFJUmFENHY4c3NxWXVV",
+      "description": "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento &nbsp;&nbsp; Agência Brasil",
+      "imageUrl": null,
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-20T20:35:00.000Z",
+      "firstSeenAt": "2026-12-21T02:31:51.798Z",
+      "lastSeenAt": "2026-12-21T02:31:51.798Z"
     },
     {
       "id": "event-ee7aed15",
@@ -102,7 +174,7 @@
       "source": "Folha do Mate",
       "publishedAt": "2026-12-20T20:00:00.000Z",
       "firstSeenAt": "2026-12-20T23:29:54.720Z",
-      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+      "lastSeenAt": "2026-12-21T02:31:51.798Z"
     },
     {
       "id": "event-a650ab1a",
@@ -114,7 +186,7 @@
       "source": "Achei Sudoeste",
       "publishedAt": "2026-12-20T19:33:26.000Z",
       "firstSeenAt": "2026-12-20T20:00:53.138Z",
-      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+      "lastSeenAt": "2026-12-21T02:31:51.798Z"
     },
     {
       "id": "event-e05a3ccb",
@@ -126,7 +198,7 @@
       "source": "Tribuna do Sertão",
       "publishedAt": "2026-12-20T19:32:37.000Z",
       "firstSeenAt": "2026-12-20T20:00:53.138Z",
-      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+      "lastSeenAt": "2026-12-21T02:31:51.798Z"
     },
     {
       "id": "event-a7dde144",
@@ -210,7 +282,7 @@
       "source": "Mix Vale",
       "publishedAt": "2026-12-20T17:49:00.000Z",
       "firstSeenAt": "2026-12-20T20:00:53.138Z",
-      "lastSeenAt": "2026-12-20T23:29:54.720Z"
+      "lastSeenAt": "2026-12-21T02:31:51.798Z"
     },
     {
       "id": "event-d5893823",
@@ -246,7 +318,7 @@
       "source": "Jornal de Pomerode",
       "publishedAt": "2026-12-20T16:31:07.000Z",
       "firstSeenAt": "2026-12-20T20:00:53.138Z",
-      "lastSeenAt": "2026-12-20T20:00:53.138Z"
+      "lastSeenAt": "2026-12-21T02:31:51.798Z"
     },
     {
       "id": "event-946fb3b1",
@@ -499,85 +571,9 @@
       "publishedAt": "2026-12-20T03:00:00.000Z",
       "firstSeenAt": "2026-12-20T11:01:49.109Z",
       "lastSeenAt": "2026-12-20T11:01:49.109Z"
-    },
-    {
-      "id": "event-458c92b5",
-      "category": "santa-catarina",
-      "title": "Granizo e tempestade causam estragos, queda de muro e alagamentos em cidades de SC",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNalBNVnJjNU1kR2hCUVNrTnFyUzZBRGo4REdTTjVTSC0yd2lLYnZCMmpxdmZRUDJPWEQ5M1ZGY0JXaHhlOGI2Sk13b3BMSEtJZTJ2b3BqMEFaVUxyZkx1bGQtRE9iOVkzQzM0WG95ZkRoSnAyN3BodHlYZ1NlTy1hdUVrOUJrRFVZVFhCVWdNNThNLTIyWXpTXzBfQk1rSXBoSkc3WVduTmwyVl9qOXJMTU9zSW15SXpHa2k4RUYyZXItdw",
-      "description": "Granizo e tempestade causam estragos, queda de muro e alagamentos em cidades de SC &nbsp;&nbsp; Única News",
-      "imageUrl": null,
-      "source": "Única News",
-      "publishedAt": "2026-12-20T01:44:30.000Z",
-      "firstSeenAt": "2026-12-20T05:27:50.630Z",
-      "lastSeenAt": "2026-12-20T05:27:50.630Z"
-    },
-    {
-      "id": "event-fbd7a00d",
-      "category": "santa-catarina",
-      "title": "Verão em Santa Catarina terá calor, temporais e chuva perto da média, mesmo com El Niño muito forte",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFY5UExNb3I2bG5RNmlSUzRKcVhKOU42YXBpU05DSHJGd2FEMkhMRFdWcGIxRnFHZGZTV21GZ2d1OThfcGl1d0ZmaVhRbF9YdXVocGduQk14RE1Vakk0WmxtbnBzSW00NGQ2NlpHa0I4YkNpTFB2MlFmZVhxek85QnEtQzVYWVp3OVNJSGdRX1ZGZldybm05aDRoUmtSVDBIQ0lxbXdSYkdRdy1JUlRaUnlSbFVMcXJjYlc4VTBnNkp6RFJ1",
-      "description": "Verão em Santa Catarina terá calor, temporais e chuva perto da média, mesmo com El Niño muito forte &nbsp;&nbsp; Agora Floripa",
-      "imageUrl": null,
-      "source": "Agora Floripa",
-      "publishedAt": "2026-12-20T01:33:41.000Z",
-      "firstSeenAt": "2026-12-20T05:27:50.630Z",
-      "lastSeenAt": "2026-12-20T05:27:50.630Z"
-    },
-    {
-      "id": "event-f5d4a2d8",
-      "category": "brasil",
-      "title": "Rio Nature & Climate Week 2027 abre editais para pavilhões e eventos na Praça Mauá no Rio",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZDVtOFlzRUVpYXRhR2VBVUN2Z1BfcjV5dU1LcHkwZEJrZTRlRl9Xc2RTS1ZOaXJ0SDVpR1RZTkY0TUpWeV9MVDlFcmtCX3pjOHAyOHNaTTdIdHBYTThZek9sZ29mbjJOR2YzZW43TDlnOFhtUDdXQ21OZ3oyMVhuQjNneDJpbGc2UkJxSk1ZS3pSVHQ3aVFLMGdPMXhWckVHaGFTMWZNd0NQQmlkd1BNdzRPLWFULXEwQ3c",
-      "description": "Rio Nature & Climate Week 2027 abre editais para pavilhões e eventos na Praça Mauá no Rio &nbsp;&nbsp; Brasil Inovador",
-      "imageUrl": null,
-      "source": "Brasil Inovador",
-      "publishedAt": "2026-12-20T01:25:05.000Z",
-      "firstSeenAt": "2026-12-20T05:27:50.630Z",
-      "lastSeenAt": "2026-12-20T11:01:49.109Z"
-    },
-    {
-      "id": "event-7aa26ea4",
-      "category": "clima",
-      "title": "Verão começa na segunda com previsão de calor acima da média em quase todo o país, diz Inmet",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MY3ZTOFdqb3R1anpOZkpzSGxpQUZjdEI0eEkyNEhCbVkwclZTX2VaQUFXSFBaLWpwTktOSUM0VkxqMXFzWUtYYmpLcWhvcFV0V3VRNkJ4ZHRPbnlSQzE0YUJERkZRMzZaZlNPb3hUUkNnRHBTYW440gF3QVVfeXFMTUxjdlM4V2pvdHVqek5mSnNIbGlBRmN0QjR4STI0SEJtWTByVlNfZVpBQVdIUFotanBOS05JQzRWTGoxcXNZS1hiaktxaG9wVXRXdVE2QnhkdE9ueVJDMTRhQkRGRlEzNlpmU09veFRSQ2dEcFNhbjg",
-      "description": "Verão começa na segunda com previsão de calor acima da média em quase todo o país, diz Inmet &nbsp;&nbsp; Agência Sertão",
-      "imageUrl": null,
-      "source": "Agência Sertão",
-      "publishedAt": "2026-12-19T23:51:41.000Z",
-      "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T11:01:49.109Z"
-    },
-    {
-      "id": "event-b9d8f4f1",
-      "category": "clima",
-      "title": "Veja a previsão do tempo para o verão no RS",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQUtOdWFta0xjODNTb1ZnRFFoWXh4U1hYRWV5NlpuWTB0WURmRHdXUWJZaEtPUG4tbndOQnF2ZnRxM204Y2F6VkZTMENzMVFLTGkwTEc3WlVIWVYya1pGRW9KUGpTcHR5cjRGOUxhTnIxS2NodUF2c2RMd3FfbmM3QWduTUdwZDgzb0wzbHNXaGZsTHU4VG1fUmNhdGdIc3ZISGthdXlUVXlxTDN5ekdGQ2puREZfbEk5RmFNcDNDU1ByZjYzUmh5cVR6V0NNOFRqQkVCdHdZUDI",
-      "description": "Veja a previsão do tempo para o verão no RS &nbsp;&nbsp; Terra",
-      "imageUrl": null,
-      "source": "Terra",
-      "publishedAt": "2026-12-19T23:30:00.000Z",
-      "firstSeenAt": "2026-12-20T00:22:00.127Z",
-      "lastSeenAt": "2026-12-20T11:01:49.109Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-20T00:22:00.127Z",
-      "ok": true,
-      "partial": true,
-      "observedArticles": 13,
-      "newArticles": 8,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": false,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-20T05:27:50.630Z",
       "ok": true,
@@ -654,42 +650,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-21T02:31:51.798Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 6,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 6,
-  "lastSuccessfulAt": "2026-12-20T23:29:54.720Z",
+  "lastSuccessfulAt": "2026-12-21T02:31:51.798Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-20T23:29:54.720Z",
+      "checkedAt": "2026-12-21T02:31:51.798Z",
       "warnings": [
-        {
-          "id": "56776",
-          "title": "Baixa Umidade",
-          "severity": "Perigo Potencial",
-          "phase": "vigente",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-18T00:00:00.000Z",
-          "endsAt": "2026-12-21T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56774",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-21T00:00:00.000Z",
-          "endsAt": "2026-12-21T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
         {
           "id": "56781",
           "title": "Tempestade",
@@ -707,7 +691,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-20T23:29:54.720Z",
+      "checkedAt": "2026-12-21T02:31:51.798Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
