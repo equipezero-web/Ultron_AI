@@ -37,6 +37,6 @@ assert.equal(nextTaskState({state:"completed"},"running").error,"INVALID_TRANSIT
 assert.equal(systemInstructionFor({primeMode:true}).includes("J.A.R.V.I.S. Prime"),true);
 assert.equal(systemInstructionFor({primeMode:false}).includes("Identidade oficial: J.A.R.V.I.S. Prime"),false);
 const html=readFileSync(new URL("../prime.html",import.meta.url),"utf8");
-assert.match(html,/J\\.A\\.R\\.V\\.I\\.S\\. Prime/);
+assert.match(html,/J\.A\.R\.V\.I\.S\. Prime/);
 assert.doesNotMatch(html,/Ultron Prime/);
 console.log("PRIME ARCHITECTURE PASS: 6 modules, task transitions, fail-closed scope, approval and identity");
