@@ -49,3 +49,6 @@ button:disabled{cursor:not-allowed;opacity:.45}.sr-only{position:absolute;width:
 @media(max-width:1200px){.prime-shell:has(.prime-canvas:not([hidden])){grid-template-columns:225px minmax(300px,1fr) minmax(330px,46vw)}}
 @media(max-width:1000px){.prime-shell:has(.prime-canvas:not([hidden])){grid-template-columns:minmax(0,1fr) minmax(330px,52vw)}}
 @media(max-width:840px){.prime-shell:has(.prime-canvas:not([hidden])){display:block}.prime-canvas{position:fixed;inset:0;z-index:25;border-left:0}.prime-canvas .canvas-heading{padding-top:max(14px,env(safe-area-inset-top))}.canvas-toolbar{flex-wrap:wrap}.canvas-toolbar select{width:auto;flex:1}.canvas-toolbar input{flex:2}.canvas-toggle{font-size:11px}.prime-canvas-open .prime-main{visibility:hidden}}
+
+/* Native hidden state must override display:grid on the send/stop controls. */
+.send-button[hidden]{display:none!important}
