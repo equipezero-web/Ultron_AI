@@ -88,3 +88,18 @@ button:disabled{cursor:not-allowed;opacity:.45}.sr-only{position:absolute;width:
 @media(max-width:1250px){.prime-shell:has(.prime-world:not([hidden])){grid-template-columns:minmax(0,1fr) minmax(370px,48vw)}}
 @media(max-width:840px){.prime-shell:has(.prime-world:not([hidden])){display:block}.prime-world{position:fixed;inset:0;z-index:45;border:0}.prime-world-open .prime-main{visibility:hidden}.world-globe-stage{min-height:220px}.world-heading{padding-top:max(14px,env(safe-area-inset-top))}.prime-top .top-right{gap:5px}.prime-top #world-globe-open,.prime-top #world-cameras-open{padding:6px 7px;font-size:10px}.prime-top .model-tag{display:none}.world-camera-list{max-height:34%}}
 @media(max-width:390px){.prime-top #world-globe-open,.prime-top #world-cameras-open{font-size:0;min-width:36px}.prime-top #world-globe-open::before{content:"◎";font-size:19px}.prime-top #world-cameras-open::before{content:"◉";font-size:19px}}
+
+/* Mapbox satellite option: same public pk.* token scope as classic Earth. */
+.world-globe-mode{display:flex;gap:7px;padding:10px 15px;background:#111f23;border-bottom:1px solid #294540;flex-wrap:wrap}
+.world-globe-mode button{padding:8px 12px;border-radius:9px;background:#1c2b2d;color:#b6cbc7;border:1px solid #37514b;font-size:11px;cursor:pointer}
+.world-globe-mode button[aria-pressed="true"]{background:#1c503e;border-color:#65c89d;color:#e4fff1}
+.world-mapbox-setup[hidden],.world-globe-stage[hidden]{display:none!important}
+.world-mapbox-setup{background:#14252a;padding:12px 15px;display:grid;gap:8px;color:#c9e8df;font-size:12px}
+.world-mapbox-token-row{display:flex;gap:8px}
+.world-mapbox-token-row input{flex:1;min-width:0;padding:10px;background:#091a20;border:1px solid #41675c;border-radius:8px;color:#eefdf8}
+.world-mapbox-token-row button{border:1px solid #5c9e83;border-radius:8px;background:#234f3f;color:#e5fff3;padding:8px 13px}
+.world-mapbox-setup small{color:#94aba5;font-size:10px;line-height:1.5}
+.world-globe-frame{flex:1;min-height:260px;position:relative;overflow:hidden}
+.world-globe-frame>.world-globe-stage{position:absolute;inset:0;min-height:0;width:100%;height:100%}
+#world-mapbox-stage .mapboxgl-canvas{touch-action:pan-x pan-y}
+@media(max-width:840px){.world-globe-frame{min-height:200px}.world-globe-mode button{flex:1}}
