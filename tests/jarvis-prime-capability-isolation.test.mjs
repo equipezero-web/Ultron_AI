@@ -11,8 +11,11 @@ assert.equal(isPrimeCapabilityQuestion("Que câmera é melhor para fotografar?")
 assert.equal(isPrimeCapabilityQuestion("Amanhã vai chover no globo inteiro?"),false);
 const answer=primeCapabilityReport("Você pode acessar a câmera e o globo?");
 assert.match(answer,/J\.A\.R\.V\.I\.S\. Prime/);
-assert.match(answer,/não estão integrados e verificados/);
-assert.match(answer,/painel clássico/);
+assert.match(answer,/visualização 3D da Terra/);
+assert.match(answer,/câmeras públicas/);
+assert.match(answer,/não há confirmação automática de sinal ao vivo/);
+assert.match(answer,/Globo/);
+assert.match(answer,/Câmeras/);
 assert.doesNotMatch(answer,/systemCapabilities|visualContext|deviceBridge/);
 assert.match(worker,/primeMode && \(isPrimeCapabilityQuestion\(message\)\|\|isSelfCapabilityQuestion\(message\)\)/);
 assert.match(worker,/model:"prime-capabilities"/);

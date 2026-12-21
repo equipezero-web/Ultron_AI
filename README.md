@@ -6,6 +6,26 @@ Sistema multimodal com interface holográfica 3D, Voice Match, Optical Sensor, m
 
 ## J.A.R.V.I.S. Prime Web (beta)
 
+### Prime World: globo 3D e webcams públicas
+
+A experiência Prime agora oferece **Globo** e **Câmeras** na barra superior, com
+painel responsivo independente do Neural Ring clássico. Pedidos em texto como
+"Jarvis, abra o globo" e "mostre a câmera de Recife" também abrem os painéis.
+
+- Globo 3D usa a biblioteca Globo.gl sob demanda e textura Terra já utilizada
+  no projeto clássico. Depende de WebGL e acesso aos recursos públicos externos;
+  se indisponíveis, aparece o aviso de falha e uma referência estática.
+- Câmeras usam o catálogo existente `jarvis-public-world-cameras-model.js`,
+  com pesquisa por cidade/país e links de origem. Reproduções do YouTube
+  somente após clique; nenhum sinal ao vivo é confirmado automaticamente.
+- **Não** há escuta, ativação de webcam local, acesso a câmera privada,
+  monitoramento contínuo nem retransmissão de streams.
+- O Canvas e o histórico existente permanecem inalterados.
+- Testes automatizados verificam montagem, seleção, catálogo e política de
+  reprodução por clique, mas não substituem verificação real no celular.
+
+
+
 ### Arquitetura dos seis subsistemas (fundação JavaScript)
 
 A especificação conceitual agora possui contratos executáveis em `backend/prime-architecture.js`:

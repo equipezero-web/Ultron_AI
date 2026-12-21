@@ -7,24 +7,20 @@ import {PRIME_NAME,PRIME_MODULES} from "./prime-architecture.js";
  */
 export function primeCapabilityReport(message){
   const q=String(message||"").toLocaleLowerCase("pt-BR");
-  const wantsCamera=/(?:câmera|camera|webcam|filmagem|vídeo|video|microfone|escuta)/i.test(q);
+  const wantsCamera=/(?:câmera|camera|webcam|filmagem|vídeo|video)/i.test(q);
   const wantsGlobe=/(?:globo|globe|terra 3d|earth|planeta|mapa holográfico|mapa holografico)/i.test(q);
-  const wantsVoice=/(?:voz|falar|conversar por áudio|conversar por audio)/i.test(q);
+  const wantsVoice=/(?:microfone|escuta|voz|falar|conversar por áudio|conversar por audio)/i.test(q);
   const wantsDevices=/(?:dispositiv|celular|aparelho|conectar|parear)/i.test(q);
   const sections=[
-    "No "+PRIME_NAME+", você já pode conversar por texto, manter o histórico local e abrir respostas ou código no Canvas editável.",
-    "Os módulos de inteligência e memória usam o backend existente, mas as integrações avançadas ainda precisam de validação específica."
+    "No "+PRIME_NAME+", você pode conversar por texto, usar o Canvas e abrir a área World pelo cabeçalho.",
+    "O World oferece visualização 3D da Terra, conforme compatibilidade do navegador, e um catálogo de câmeras públicas. Cada transmissão precisa ser iniciada pelo usuário e depende do provedor externo; não há confirmação automática de sinal ao vivo."
   ];
-  if(wantsCamera||wantsGlobe||wantsVoice||wantsDevices){
-    const missing=[];
-    if(wantsCamera)missing.push("acesso a câmeras e microfone");
-    if(wantsGlobe)missing.push("globo 3D");
-    if(wantsVoice)missing.push("conversação por voz");
-    if(wantsDevices)missing.push("controle de dispositivos");
-    sections.push("Nesta interface Prime, "+missing.join(", ")+" ainda não "+(missing.length===1?"está integrado e verificado":"estão integrados e verificados")+". O painel clássico do J.A.R.V.I.S. é uma interface separada e pode conter módulos próprios; isso não comprova que funcionem no Prime.");
-    sections.push("Posso ajudar a planejar a integração, mas não vou afirmar que ativei dispositivos ou câmeras sem uma conexão e autorização comprovadas.");
-  }else{
-    sections.push("A arquitetura prevê seis módulos: "+PRIME_MODULES.map(x=>x.name).join(", ")+". Nem todos estão concluídos.");
+  if(wantsGlobe)sections.push("Para abrir o globo, selecione 'Globo' no topo do Prime ou peça 'Jarvis, abra o globo'.");
+  if(wantsCamera)sections.push("Para consultar webcams públicas, selecione 'Câmeras' no topo ou peça para mostrar as câmeras mundiais. Isso não fornece acesso a câmeras privadas.");
+  if(wantsVoice)sections.push("O Prime está em modo texto: microfone, reconhecimento de voz e fala sintetizada não estão ativados nesta interface.");
+  if(wantsDevices)sections.push("Controle remoto de dispositivos pessoais exige integração e permissões específicas; não foi habilitado pelo catálogo de câmeras públicas.");
+  if(!wantsCamera&&!wantsGlobe&&!wantsVoice&&!wantsDevices){
+    sections.push("A arquitetura prevê seis módulos: "+PRIME_MODULES.map(x=>x.name).join(", ")+". Nem todos estão homologados.");
   }
   return sections.join("\n\n");
 }
