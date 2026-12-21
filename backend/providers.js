@@ -1,4 +1,5 @@
 import {JARVIS_CAPABILITIES,JARVIS_AUTONOMY} from "./jarvis-capabilities.js";
+import {PRIME_NAME,PRIME_MODULES} from "./prime-architecture.js";
 import {providerCircuitBreaker} from "./provider-circuit-breaker.js";
 import {isProviderDisabled} from "./provider-policy.js";
 import {providerDiagnostics} from "./provider-diagnostics.js";
@@ -153,7 +154,7 @@ Use respostas bem organizadas, sem blocos gigantes ou listas desnecessárias:
 `;
 export function systemInstructionFor(telemetry){
   return telemetry?.primeMode===true
-    ? SYSTEM_INSTRUCTION+"\\n"+PRIME_SYSTEM_ADDITION
+    ? SYSTEM_INSTRUCTION+"\\n"+PRIME_SYSTEM_ADDITION+"\\nIdentidade oficial: "+PRIME_NAME+"\\nMódulos planejados (NÃO representam recursos todos concluídos): "+PRIME_MODULES.map(m=>m.name+" ["+m.implementation+"]").join("; ")
     : SYSTEM_INSTRUCTION;
 }
 function chatMessages(message, telemetry) {
