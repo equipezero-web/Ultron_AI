@@ -1,3 +1,4 @@
+import {createPrimeMapbox,getPrimeMapboxToken,setPrimeMapboxToken} from "./jarvis-prime-mapbox.js";
 import {PUBLIC_WORLD_CAMERAS,findPublicCameras,publicCameraEmbed,cameraDirectorySummary} from "./jarvis-public-world-cameras-model.js";
 
 const GLOBE_LIBRARY="https://cdn.jsdelivr.net/npm/globe.gl@2.45.0/dist/globe.gl.min.js";
@@ -32,6 +33,9 @@ export function createPrimeWorld({onState}={}){
   const results=$("world-camera-list"),search=$("world-camera-search"),player=$("world-camera-player");
   const placeholder=$("world-camera-placeholder"),current=$("world-camera-current");
   let globe=null,loading=null,mode="globe",opened=false,activeCamera=null,resizeObs=null;
+  let globeProvider="original";
+  const mapbox=createPrimeMapbox({host:$("world-mapbox-stage"),onStatus:message=>{if(globeProvider==="mapbox")status.textContent=message;}});
+  const mapboxSetup=$("world-mapbox-setup");
   const changeState=message=>{if(onState)onState(message);};
   function setMode(next){
     mode=next==="cameras"?"cameras":"globe";
@@ -39,18 +43,41 @@ export function createPrimeWorld({onState}={}){
     $("world-cameras-view").hidden=mode!=="cameras";
     $("world-tab-globe").setAttribute("aria-selected",String(mode==="globe"));
     $("world-tab-cameras").setAttribute("aria-selected",String(mode==="cameras"));
-    if(mode==="globe"&&globe)requestAnimationFrame(()=>globe.width(Math.max(280,stage.clientWidth)).height(Math.max(260,stage.clientHeight)));
+    if(mode==="globe"&&globeProvider==="mapbox")requestAnimationFrame(()=>mapbox.resize());
+    else if(mode==="globe"&&globe)requestAnimationFrame(()=>globe.width(Math.max(280,stage.clientWidth)).height(Math.max(260,stage.clientHeight)));
   }
   function close(){
     opened=false;panel.hidden=true;document.body.classList.remove("prime-world-open");
     stopCamera();
     if(globe&&typeof globe.pauseAnimation==="function")globe.pauseAnimation();
+    mapbox.close();
   }
   function show(next){
     opened=true;panel.hidden=false;document.body.classList.add("prime-world-open");
     setMode(next);
-    if(next==="globe")void loadGlobe();
+    if(next==="globe")void showGlobeProvider();
     if(next==="cameras")renderCameras();
+  }
+  async function showGlobeProvider(){
+    const mapboxChosen=globeProvider==="mapbox";
+    stage.hidden=mapboxChosen;
+    $("world-mapbox-stage").hidden=!mapboxChosen;
+    $("world-globe-standard").setAttribute("aria-pressed",String(!mapboxChosen));
+    $("world-globe-mapbox").setAttribute("aria-pressed",String(mapboxChosen));
+    mapboxSetup.hidden=!mapboxChosen||Boolean(getPrimeMapboxToken());
+    if(!opened||mode!=="globe")return;
+    if(mapboxChosen){
+      if(globe?.pauseAnimation)globe.pauseAnimation();
+      if(!getPrimeMapboxToken()){
+        status.textContent="Configure o token público Mapbox neste navegador para usar o globo com satélite e ruas.";
+        return;
+      }
+      await mapbox.open();
+      requestAnimationFrame(()=>mapbox.resize());
+    }else{
+      mapbox.close();
+      await loadGlobe();
+    }
   }
   function loadLibrary(){
     if(typeof window.Globe==="function")return Promise.resolve();
@@ -140,13 +167,24 @@ export function createPrimeWorld({onState}={}){
     player.hidden=false;placeholder.hidden=true;
     current.textContent="Reprodução solicitada: "+camera.name+". O sinal ao vivo e a incorporação dependem do provedor externo.";
   }
+  $("world-globe-standard").addEventListener("click",()=>{globeProvider="original";void showGlobeProvider();});
+  $("world-globe-mapbox").addEventListener("click",()=>{globeProvider="mapbox";void showGlobeProvider();});
+  $("world-mapbox-save").addEventListener("click",()=>{
+    const input=$("world-mapbox-token");
+    const result=setPrimeMapboxToken(input.value);
+    input.value="";
+    if(!result.ok){status.textContent="Token inválido: utilize somente um token público Mapbox com prefixo pk.*.";return;}
+    mapboxSetup.hidden=true;
+    void showGlobeProvider();
+  });
   $("world-tab-globe").addEventListener("click",()=>show("globe"));
   $("world-tab-cameras").addEventListener("click",()=>show("cameras"));
   $("world-close").addEventListener("click",close);
   $("world-camera-stop").addEventListener("click",stopCamera);
   search.addEventListener("input",renderCameras);
   $("world-globe-reset").addEventListener("click",()=>{
-    if(globe)globe.pointOfView({lat:-8.05,lng:-34.9,altitude:2.6},650);
+    if(globeProvider==="mapbox")mapbox.reset();
+    else if(globe)globe.pointOfView({lat:-8.05,lng:-34.9,altitude:2.6},650);
   });
   function openFromMessage(message){
     const intent=classifyPrimeWorldIntent(message);if(!intent)return false;
@@ -158,5 +196,5 @@ export function createPrimeWorld({onState}={}){
     }
     return true;
   }
-  return {show,close,openFromMessage,get state(){return {opened,mode,globeLoaded:Boolean(globe),cameraSelected:activeCamera?.id||null};}};
+  return {show,close,openFromMessage,get state(){return {opened,mode,globeProvider,globeLoaded:globeProvider==="mapbox"?mapbox.active:Boolean(globe),cameraSelected:activeCamera?.id||null};}};
 }
