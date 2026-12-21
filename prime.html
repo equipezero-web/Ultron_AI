@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0c0d10">
 <meta name="description" content="J.A.R.V.I.S. Prime — conversas naturais, memória de contexto e inteligência multi-IA.">
 <title>J.A.R.V.I.S. Prime — Inteligência conversacional</title>
-<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.2.0">
+<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.3.0">
 </head>
 <body>
 <div class="prime-shell" id="app">
@@ -32,7 +32,7 @@
         <button id="open-sidebar" class="icon-button mobile-only" aria-label="Abrir menu">☰</button>
         <div class="model-heading"><strong>J.A.R.V.I.S. Prime</strong><span class="model-tag">WEB · BETA</span></div>
       </div>
-      <div class="top-right"><button id="canvas-toggle" class="canvas-toggle" type="button" aria-controls="prime-canvas" aria-expanded="false">◫ Canvas</button><span class="text-status" id="model-status">Multi-IA · modo texto</span><button id="top-new-chat" class="icon-button" title="Nova conversa" aria-label="Nova conversa">✎</button></div>
+      <div class="top-right"><button id="world-globe-open" class="canvas-toggle" type="button" aria-controls="prime-world" aria-label="Abrir globo terrestre 3D">◎ Globo</button><button id="world-cameras-open" class="canvas-toggle" type="button" aria-controls="prime-world" aria-label="Abrir câmeras mundiais públicas">◉ Câmeras</button><button id="canvas-toggle" class="canvas-toggle" type="button" aria-controls="prime-canvas" aria-expanded="false">◫ Canvas</button><span class="text-status" id="model-status">Multi-IA · modo texto</span><button id="top-new-chat" class="icon-button" title="Nova conversa" aria-label="Nova conversa">✎</button></div>
     </header>
     <section class="prime-conversation" id="conversation-scroll" aria-label="Conversa" aria-live="polite" aria-relevant="additions">
       <div id="messages" class="messages">
@@ -90,7 +90,34 @@
       <div class="canvas-statusline"><span id="canvas-state">O Canvas está vazio.</span><span id="canvas-status">Salvo neste navegador</span></div>
     </div>
   </section>
+  <section class="prime-world" id="prime-world" aria-label="Globo terrestre e câmeras mundiais públicas" hidden>
+    <div class="world-heading">
+      <div><span class="canvas-kicker">EXPLORAÇÃO GLOBAL</span><h2>J.A.R.V.I.S. World</h2></div>
+      <button id="world-close" class="icon-button" type="button" aria-label="Fechar exploração mundial">×</button>
+    </div>
+    <div class="world-tabs" role="tablist" aria-label="Selecione a visualização">
+      <button id="world-tab-globe" type="button" role="tab" aria-selected="true">◎ Globo 3D</button>
+      <button id="world-tab-cameras" type="button" role="tab" aria-selected="false">◉ Câmeras públicas</button>
+    </div>
+    <div id="world-globe-view" class="world-globe-view">
+      <p class="world-context">Gire a Terra com o dedo ou mouse. Use o gesto de pinça ou a rolagem para aproximar.</p>
+      <div id="world-globe-stage" class="world-globe-stage" aria-label="Terra tridimensional interativa"></div>
+      <div class="world-globe-footer"><span id="world-globe-status">Abra o globo para iniciar a visualização.</span><button id="world-globe-reset" type="button">Centralizar</button></div>
+    </div>
+    <div id="world-cameras-view" class="world-cameras-view" hidden>
+      <p class="world-context">Catálogo de webcams públicas. A transmissão depende do provedor; estar no catálogo não confirma sinal ao vivo.</p>
+      <label class="sr-only" for="world-camera-search">Pesquisar câmera pública por cidade ou país</label>
+      <input id="world-camera-search" type="search" placeholder="Pesquisar cidade, país ou câmera..." autocomplete="off">
+      <p id="world-camera-summary" class="world-camera-summary"></p>
+      <div id="world-camera-list" class="world-camera-list" aria-label="Resultados de webcams públicas"></div>
+      <div class="world-camera-preview">
+        <div class="world-camera-preview-head"><span id="world-camera-current">Nenhuma transmissão selecionada.</span><button id="world-camera-stop" type="button">Parar</button></div>
+        <div id="world-camera-placeholder" class="world-camera-placeholder">Escolha uma câmera para solicitar reprodução. Nenhum vídeo inicia automaticamente.</div>
+        <iframe id="world-camera-player" title="Player de câmera pública de terceiro" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe>
+      </div>
+    </div>
+  </section>
 </div>
-<script type="module" src="./modules/ultron-prime.js?v=1.2.0"></script>
+<script type="module" src="./modules/ultron-prime.js?v=1.3.0"></script>
 </body>
 </html>
