@@ -7,7 +7,7 @@ const js=readFileSync(new URL("../modules/ultron-prime.js",import.meta.url),"utf
 const css=readFileSync(new URL("../modules/ultron-prime.css",import.meta.url),"utf8");
 
 assert.match(html,/<html lang="pt-BR">/);
-assert.match(html,/J\\.A\\.R\\.V\\.I\\.S\\. Prime/);
+assert.match(html,/J\.A\.R\.V\.I\.S\. Prime/);
 assert.match(html,/id="chat-list"/);
 assert.match(html,/id="composer"/);
 assert.match(html,/id="prompt"/);
