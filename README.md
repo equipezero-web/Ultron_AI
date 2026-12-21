@@ -4,9 +4,24 @@ Sistema multimodal com interface holográfica 3D, Voice Match, Optical Sensor, m
 
 > O repositório mantém o nome técnico `Ultron_AI` e alguns identificadores internos `ULTRON_*` por compatibilidade com versões anteriores, mas a marca e a interface oficial do sistema são **J.A.R.V.I.S** a partir da v4.31.0.
 
-## Ultron Prime Web (beta)
+## J.A.R.V.I.S. Prime Web (beta)
 
-A versão **Ultron Prime** oferece uma interface de conversas inspirada em assistentes
+### Arquitetura dos seis subsistemas (fundação JavaScript)
+
+A especificação conceitual agora possui contratos executáveis em `backend/prime-architecture.js`:
+comunicação, inteligência, memória, autonomia, interface/Canvas e segurança/integrações.
+O inventário é usado nas instruções do núcleo Prime; há validação determinística
+para transições de tarefas e concessões de permissão, com operações desconhecidas
+classificadas como críticas. Isso **não ativa** execução de ferramentas nem autenticação.
+O executor de futuras integrações deverá aplicar essas verificações **no servidor**,
+com autenticação real e registro de evidências antes de qualquer operação.
+A interface e a personalidade já utilizam o nome **J.A.R.V.I.S. Prime**; os caminhos
+`Ultron_AI` e `ultron-prime-*` permanecem como identificadores de compatibilidade.
+A memória D1 existente não constitui por si só uma identidade segura entre dispositivos.
+A voz e o aplicativo nativo continuam fora desta entrega.
+
+
+A versão **J.A.R.V.I.S. Prime** oferece uma interface de conversas inspirada em assistentes
 conversacionais modernos, sem substituir o painel holográfico existente.
 
 - **Acesso web:** https://equipezero-web.github.io/Ultron_AI/prime.html
