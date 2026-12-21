@@ -1,4 +1,5 @@
 import API_CONFIG from "../config.js";
+import {PRIME_NAME} from "../backend/prime-architecture.js";
 import {renderMarkdown} from "./ultron-prime-markdown.js";
 import {createPrimeCanvas} from "./ultron-prime-canvas.js";
 
@@ -77,7 +78,7 @@ function renameChat(id){
   if(title){c.title=title;c.updatedAt=now();persist();render();}
 }
 function clearHistory(){
-  if(!confirm("Apagar todo o histórico do Ultron Prime neste navegador? Isso não apaga a memória D1 do servidor."))return;
+  if(!confirm("Apagar todo o histórico do J.A.R.V.I.S. Prime neste navegador? Isso não apaga a memória D1 do servidor."))return;
   cancelRequest();state.chats=[];state.activeId=null;persist();canvas?.selectChat(null);render();
 }
 function closeSidebar(){$("sidebar").classList.remove("open");$("mobile-backdrop").hidden=true;}
@@ -111,7 +112,7 @@ function renderPlainAnswer(parent,text){
 }
 function renderMessage(parent,m,index){
   const item=document.createElement("article");item.className="message "+m.role;
-  if(m.role==="assistant")appendText(item,"span","ULTRON PRIME","assistant-label");
+  if(m.role==="assistant")appendText(item,"span","J.A.R.V.I.S. PRIME","assistant-label");
   const bubble=document.createElement("div");bubble.className="message-bubble";
   if(m.role==="assistant")renderPlainAnswer(bubble,m.text);
   else bubble.textContent=m.text;
@@ -132,7 +133,7 @@ function renderMessage(parent,m,index){
   }
   if(m.role==="assistant"){
     const open=appendText(meta,"button","◫ Abrir no Canvas","prime-answer-canvas");
-    open.type="button";open.addEventListener("click",()=>canvas?.setDocument(m.text,{kind:"document",title:active()?.title||"Resposta do Ultron Prime"}));
+    open.type="button";open.addEventListener("click",()=>canvas?.setDocument(m.text,{kind:"document",title:active()?.title||"Resposta do J.A.R.V.I.S. Prime"}));
   }
   item.append(meta);parent.append(item);
 }
@@ -151,7 +152,7 @@ function render(){
   }else c.messages.forEach((m,i)=>renderMessage(wrap,m,i));
   if(state.busy){
     const typing=document.createElement("div");typing.className="message assistant";typing.id="prime-typing";
-    appendText(typing,"span","ULTRON PRIME","assistant-label");
+    appendText(typing,"span","J.A.R.V.I.S. PRIME","assistant-label");
     const dots=document.createElement("div");dots.className="typing";dots.setAttribute("aria-label","Gerando resposta");
     for(let i=0;i<3;i++)dots.append(document.createElement("i"));
     typing.append(dots);wrap.append(typing);
