@@ -2,6 +2,7 @@ import API_CONFIG from "../config.js";
 import {PRIME_NAME} from "../backend/prime-architecture.js";
 import {renderMarkdown} from "./ultron-prime-markdown.js";
 import {createPrimeCanvas} from "./ultron-prime-canvas.js";
+import {createPrimeWorld} from "./jarvis-prime-world.js";
 
 const $=id=>document.getElementById(id);
 const BACKEND=String(API_CONFIG?.backendUrl||"").replace(/\/$/,"");
@@ -10,6 +11,7 @@ const IDENTITY="ultron-prime-operator-key-v1";
 const MAX_CHATS=40,MAX_MESSAGES=120,MAX_TEXT=18000;
 const state={chats:[],activeId:null,busy:false,controller:null,generation:0};
 let canvas=null;
+let world=null;
 const makeId=()=>crypto.randomUUID();
 const safeText=value=>String(value||"").slice(0,MAX_TEXT);
 const now=()=>new Date().toISOString();
@@ -191,6 +193,17 @@ async function sendMessage(){
   if(chat.title==="Nova conversa")chat.title=message.replace(/\s+/g," ").slice(0,58)||chat.title;
   chat.updatedAt=now();persist();
   $("prompt").value="";resizePrompt();
+  // Prime understands natural requests to open its OWN globe/camera workspace.
+  // This is UI navigation, not an assertion that any camera is broadcasting.
+  if(world?.openFromMessage(message)){
+    canvas?.close();
+    chat.messages.push({role:"assistant",
+      text:"Abri a área de exploração mundial do J.A.R.V.I.S. Prime. "+
+        "No globo, você pode girar e aproximar a Terra. Na aba Câmeras, "+
+        "escolha uma webcam pública para solicitar reprodução; o sinal ao vivo não é garantido.",
+      provider:"J.A.R.V.I.S. PRIME"});
+    chat.updatedAt=now();persist();render();return;
+  }
   const generation=++state.generation;
   const controller=new AbortController();state.controller=controller;state.busy=true;render();
   try{
@@ -234,7 +247,10 @@ function init(){
     canvas.close();$("prompt").focus();
   }});
 
-  $("canvas-toggle").addEventListener("click",()=>{if(!active()){const c=ensureChat();canvas.selectChat(c.id);}}, {capture:true});
+  world=createPrimeWorld();
+  $("world-globe-open").addEventListener("click",()=>{canvas?.close();world.show("globe");});
+  $("world-cameras-open").addEventListener("click",()=>{canvas?.close();world.show("cameras");});
+  $("canvas-toggle").addEventListener("click",()=>{world?.close();if(!active()){const c=ensureChat();canvas.selectChat(c.id);}}, {capture:true});
   $("composer").addEventListener("submit",event=>{event.preventDefault();void sendMessage();});
   $("prompt").addEventListener("input",resizePrompt);
   $("prompt").addEventListener("keydown",event=>{
