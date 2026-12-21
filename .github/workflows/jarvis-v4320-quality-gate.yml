@@ -100,6 +100,8 @@ jobs:
           node --check modules/ultron-prime-canvas.js
           node --check modules/ultron-prime-markdown.js
           node tests/ultron-prime-canvas.test.mjs
+          node --check backend/prime-architecture.js
+          node tests/jarvis-prime-architecture.test.mjs
           node tests/jarvis-stage-a-frontend-response.mjs
           node tests/jarvis-technical-evidence-ui.mjs
 

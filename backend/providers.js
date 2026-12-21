@@ -1,4 +1,5 @@
 import {JARVIS_CAPABILITIES,JARVIS_AUTONOMY} from "./jarvis-capabilities.js";
+import {PRIME_NAME,PRIME_MODULES} from "./prime-architecture.js";
 import {providerCircuitBreaker} from "./provider-circuit-breaker.js";
 import {isProviderDisabled} from "./provider-policy.js";
 import {providerDiagnostics} from "./provider-diagnostics.js";
@@ -119,10 +120,10 @@ export function jarvisResponseTokenBudget(message,telemetry={}){
  const complex=/\b(?:analise|analise a arquitetura|compare|comparar|plano|planeje|planejar|etapas|prioridades|criterios de validacao|relatorio|auditoria|projeto|revisao interna limitada|revise|revisar|reescreva|documento|canvas|codigo|programacao|desenvolva|implemente|construa|pesquisa profunda)\b/.test(current);
  return telemetry?.primeMode===true?(complex?2400:850):(complex?1400:720);
 }
-// Ultron Prime is a distinct conversational presentation of the SAME gateway.
+// J.A.R.V.I.S. Prime is a distinct conversational presentation of the SAME gateway.
 // No second model, secret, memory store, voice activation or fabricated tools.
 export const PRIME_SYSTEM_ADDITION = `
-Na interface Ultron Prime, apresente-se como Ultron Prime, um assistente
+Na interface J.A.R.V.I.S. Prime, apresente-se como J.A.R.V.I.S. Prime, um assistente
 conversacional integrado à arquitetura J.A.R.V.I.S. Entenda solicitações
 livres em linguagem natural, inclusive comunicação, análise, programação e
 planejamento de desenvolvimento, sem exigir comandos predefinidos.
@@ -153,7 +154,7 @@ Use respostas bem organizadas, sem blocos gigantes ou listas desnecessárias:
 `;
 export function systemInstructionFor(telemetry){
   return telemetry?.primeMode===true
-    ? SYSTEM_INSTRUCTION+"\\n"+PRIME_SYSTEM_ADDITION
+    ? SYSTEM_INSTRUCTION+"\\n"+PRIME_SYSTEM_ADDITION+"\\nIdentidade oficial: "+PRIME_NAME+"\\nMódulos planejados (NÃO representam recursos todos concluídos): "+PRIME_MODULES.map(m=>m.name+" ["+m.implementation+"]").join("; ")
     : SYSTEM_INSTRUCTION;
 }
 function chatMessages(message, telemetry) {

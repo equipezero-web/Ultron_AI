@@ -7,7 +7,7 @@ const js=readFileSync(new URL("../modules/ultron-prime.js",import.meta.url),"utf
 const css=readFileSync(new URL("../modules/ultron-prime.css",import.meta.url),"utf8");
 
 assert.match(html,/<html lang="pt-BR">/);
-assert.match(html,/Ultron Prime/);
+assert.match(html,/J\.A\.R\.V\.I\.S\. Prime/);
 assert.match(html,/id="chat-list"/);
 assert.match(html,/id="composer"/);
 assert.match(html,/id="prompt"/);
@@ -26,7 +26,7 @@ assert.doesNotMatch(js,(/eval\s*\(|new Function\s*\(/));
 assert.doesNotMatch(js,(/localStorage\.setItem\([^,]+,\s*JSON\.stringify\([^)]*token/i));
 assert.match(css,/@media\(max-width:840px\)/);
 assert.match(css, /prefers-reduced-motion/);
-assert.ok(!systemInstructionFor({}).includes("Na interface Ultron Prime"));
+assert.ok(!systemInstructionFor({}).includes("Na interface J.A.R.V.I.S. Prime"));
 assert.equal(systemInstructionFor({}),SYSTEM_INSTRUCTION);
 assert.ok(systemInstructionFor({primeMode:true}).includes(PRIME_SYSTEM_ADDITION));
 assert.match(PRIME_SYSTEM_ADDITION,/sem exigir comandos predefinidos/);
