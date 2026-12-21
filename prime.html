@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0c0d10">
 <meta name="description" content="J.A.R.V.I.S. Prime — conversas naturais, memória de contexto e inteligência multi-IA.">
 <title>J.A.R.V.I.S. Prime — Inteligência conversacional</title>
-<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.5.0">
+<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.5.1">
 </head>
 <body>
 <div class="prime-shell" id="app">
@@ -120,6 +120,8 @@
       <p class="world-context">Selecione uma prévia para ampliar. As miniaturas vêm dos provedores e não confirmam sinal ao vivo.</p>
       <label class="sr-only" for="world-camera-search">Pesquisar câmera pública por cidade ou país</label>
       <input id="world-camera-search" type="search" placeholder="Pesquisar cidade, país ou câmera..." autocomplete="off">
+      <label class="sr-only" for="world-camera-filter">Filtrar disponibilidade observada</label>
+      <select id="world-camera-filter" aria-label="Filtrar disponibilidade observada"><option value="all">Todas as fontes</option><option value="played">Reproduzidas nesta sessão</option><option value="failed">Players indisponíveis nesta sessão</option></select>
       <p id="world-camera-summary" class="world-camera-summary"></p>
       <div id="world-camera-list" class="world-camera-list" aria-label="Resultados de webcams públicas"></div>
       <details class="world-camera-catalogs"><summary>Mais câmeras nos catálogos públicos</summary><div id="world-camera-directories"></div></details>
@@ -131,6 +133,6 @@
     </div>
   </section>
 </div>
-<script type="module" src="./modules/ultron-prime.js?v=1.5.0"></script>
+<script type="module" src="./modules/ultron-prime.js?v=1.5.1"></script>
 </body>
 </html>

@@ -33,10 +33,10 @@ const coverage=cameraProviderCoverage();
 const cdm=coverage.find(c=>c.provider==="camerasdomundo");
 const janelas=coverage.find(c=>c.provider==="janelastv");
 const tabi=coverage.find(c=>c.provider==="tabicam");
-assert.equal(PUBLIC_WORLD_CAMERAS.length,48,"25 original + 16 Câmeras do Mundo + 7 Janelas TV");
-assert.equal(summary.embedded,29,"15 original players + 14 verified YouTube IDs");
+assert.equal(PUBLIC_WORLD_CAMERAS.length,49,"48 entries + official Shibuya channel");
+assert.equal(summary.embedded,28,"Removed an unavailable Tokyo video ID");
 assert.equal(cdm.indexed,29,"13 old Câmeras do Mundo + 16 verified new camera pages");
-assert.equal(cdm.embeddable,23,"9 old + 14 new publicly published YouTube embeds");
+assert.equal(cdm.embeddable,22,"Retired one unavailable Tokyo embed");
 assert.equal(cdm.knownUnindexedMin,572,
  "Published more than 600 minus 29 indexed must remain explicitly unindexed");
 assert.equal(janelas.indexed,7,"All 7 cameras on the Janelas TV public main listing");
@@ -135,7 +135,7 @@ assert.equal(validatePublicCamera({...skyline,embedId:"ojTrjv9QxM8"}),false,
  "Never fabricate a YouTube embed for source-link-only page");
 assert.equal(validatePublicCamera({...skyline,id:"arbitrary-other-city"}),false);
 assert.equal(findPublicCameras({search:"Recife"}).length,1);
-assert.equal(findPublicCameras({search:"tóquio"}).length,1);
+assert.equal(findPublicCameras({search:"tóquio"}).length,2);
 assert.ok(findPublicCameras({country:"Japão"}).every(c=>c.country==="Japão"));
 assert.ok(findPublicCameras({region:"Europa"}).every(c=>c.region==="Europa"));
 assert.ok(findPublicCameras({category:"aeroportos"}).every(c=>c.category==="aeroportos"));

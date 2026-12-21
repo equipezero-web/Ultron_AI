@@ -1,7 +1,7 @@
-import {createPrimeMapbox,getPrimeMapboxToken,setPrimeMapboxToken} from "./jarvis-prime-mapbox.js?v=1.5.0";
-import {PUBLIC_WORLD_CAMERAS,findPublicCameras,publicCameraEmbed,cameraDirectorySummary,WORLD_CAMERAS_CATALOGS} from "./jarvis-public-world-cameras-model.js?v=1.5.0";
+import {createPrimeMapbox,getPrimeMapboxToken,setPrimeMapboxToken} from "./jarvis-prime-mapbox.js?v=1.5.1";
+import {PUBLIC_WORLD_CAMERAS,findPublicCameras,publicCameraEmbed,cameraDirectorySummary,WORLD_CAMERAS_CATALOGS} from "./jarvis-public-world-cameras-model.js?v=1.5.1";
 
-import {classifyPrimeAction} from "./jarvis-prime-actions.js?v=1.5.0";
+import {classifyPrimeAction} from "./jarvis-prime-actions.js?v=1.5.1";
 const GLOBE_LIBRARY="https://cdn.jsdelivr.net/npm/globe.gl@2.45.0/dist/globe.gl.min.js";
 const EARTH_TEXTURE="https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg";
 const make=(tag,cls,text)=>{
@@ -35,6 +35,7 @@ export function createPrimeWorld({onState}={}){
   const placeholder=$("world-camera-placeholder"),current=$("world-camera-current");
   let globe=null,loading=null,mode="globe",opened=false,activeCamera=null,resizeObs=null;
   let globeProvider="original",pendingLocation=null,videoPlayer=null,videoGeneration=0,returnFocus=null;
+  const observations=new Map();
   const preview=$("world-camera-preview"),source=$("world-camera-source");
   const mapbox=createPrimeMapbox({host:$("world-mapbox-stage"),onStatus:message=>{if(globeProvider==="mapbox")status.textContent=message;}});
   const mapboxSetup=$("world-mapbox-setup");
@@ -152,9 +153,11 @@ export function createPrimeWorld({onState}={}){
     returnFocus=null;
   }
   function renderCameras(){
-    const q=search.value.trim(),found=findPublicCameras({search:q});
+    const q=search.value.trim(),filter=$("world-camera-filter").value;
+    const found=findPublicCameras({search:q}).filter(c=>filter==="all"||observations.get(c.id)===filter);
     const totals=cameraDirectorySummary();
-    $("world-camera-summary").textContent=found.length+" câmera(s) · "+totals.embedded+" players incorporáveis no catálogo · sinal ao vivo não verificado.";
+    const observed=[...observations.values()].filter(x=>x==="played").length;
+    $("world-camera-summary").textContent=found.length+" câmera(s) · "+totals.embedded+" players incorporáveis · "+observed+" reprodução(ões) observada(s) nesta sessão; sinal ao vivo não confirmado.";
     results.replaceChildren();
     if(!found.length){
       results.append(make("p","world-camera-none","Nenhuma câmera cadastrada para essa busca. Consulte os catálogos públicos abaixo."));return 0;
@@ -175,7 +178,8 @@ export function createPrimeWorld({onState}={}){
         play.append(thumb,make("span","world-camera-thumb-label","▶ Ampliar"));
         play.addEventListener("click",()=>playCamera(c,embed,play));
         row.append(play);
-        info.append(make("small","world-camera-state","Prévia do provedor · status não verificado"));
+        const observed=observations.get(c.id);
+        info.append(make("small","world-camera-state",observed==="played"?"Reprodução observada nesta sessão":observed==="failed"?"Player indisponível nesta sessão · tente a fonte":"Prévia do provedor · status não verificado"));
       }else{
         const fallback=make("a","world-camera-source-tile","◉ Abrir câmera no provedor ↗");fallback.href=c.sourceUrl;fallback.target="_blank";fallback.rel="noopener noreferrer";
         row.append(fallback);
@@ -203,9 +207,11 @@ export function createPrimeWorld({onState}={}){
         onReady:()=>update("player pronto; reprodução ainda não confirmada"),
         onStateChange:event=>{
           const labels={1:"reproduzindo agora (sinal ao vivo não confirmado)",2:"pausado",3:"carregando",0:"reprodução encerrada",5:"pronto para reproduzir"};
+          if(generation!==videoGeneration)return;
+          if(event.data===1)observations.set(camera.id,"played");
           if(labels[event.data])update(labels[event.data]);
         },
-        onError:()=>update("reprodução indisponível; tente a fonte oficial"),
+        onError:()=>{if(generation===videoGeneration)observations.set(camera.id,"failed");update("reprodução indisponível; tente a fonte oficial");},
         onAutoplayBlocked:()=>update("toque no player para iniciar")
       }});
     }).catch(()=>update("estado do player não verificado; use os controles ou a fonte oficial"));
@@ -234,7 +240,8 @@ export function createPrimeWorld({onState}={}){
   $("world-tab-globe").addEventListener("click",()=>show("globe"));
   $("world-tab-cameras").addEventListener("click",()=>show("cameras"));
   $("world-close").addEventListener("click",close);
-  $("world-camera-stop").addEventListener("click",stopCamera);
+  $("world-camera-stop").addEventListener("click",()=>{stopCamera();renderCameras();});
+  $("world-camera-filter").addEventListener("change",()=>{stopCamera();renderCameras();});
   search.addEventListener("input",()=>{stopCamera();renderCameras();});
   $("world-globe-reset").addEventListener("click",()=>{
     if(globeProvider==="mapbox")mapbox.reset();
@@ -265,7 +272,7 @@ export function createPrimeWorld({onState}={}){
     if(intent.type==="close-world"){close();return {ok:true,text:"Exploração mundial fechada."};}
     if(intent.type==="cameras"){
       pendingLocation=null;
-      stopCamera();search.value=intent.search;const count=show("cameras");
+      stopCamera();search.value=intent.search;$("world-camera-filter").value="all";const count=show("cameras");
       const text=count?"Abri "+count+" câmera(s) públicas"+(intent.search?" para "+intent.search:" do catálogo mundial")+". Selecione uma miniatura para ampliar a transmissão; a disponibilidade é informada pelo player ou pela fonte oficial.":"Não encontrei câmeras no catálogo para "+intent.search+". Abri o painel com links aos diretórios públicos.";
       changeState(text);return {ok:true,text};
     }

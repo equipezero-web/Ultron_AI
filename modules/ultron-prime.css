@@ -130,3 +130,8 @@ button:disabled{cursor:not-allowed;opacity:.45}.sr-only{position:absolute;width:
 .world-camera-preview-head button{font-size:12px}
 @media(max-width:840px){.prime-world{position:fixed}.world-camera-list{max-height:none}.world-camera-preview{padding:max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom))}.world-camera-result{min-width:0}}
 @media(max-width:350px){.world-camera-list{grid-template-columns:1fr}}
+
+#world-camera-filter{margin-top:8px;width:100%;background:#20272b;color:#d9ede4;border:1px solid #3a4c4a;border-radius:8px;padding:8px;font-size:12px}
+.prime-shell:has(.prime-world:not([hidden])) .prime-top .model-tag,.prime-shell:has(.prime-world:not([hidden])) .prime-top .text-status{display:none}
+.prime-shell:has(.prime-world:not([hidden])) .prime-top{gap:5px;padding-left:12px;padding-right:12px}
+.prime-shell:has(.prime-world:not([hidden])) .prime-top .top-right{gap:5px}

@@ -29,7 +29,9 @@ export const PUBLIC_WORLD_CAMERAS=Object.freeze([
  entry("geiranger","Fiorde de Geiranger","Geiranger","Noruega","Europa","portos",
   "https://camerasdomundo.com/en/geirangerfjord-cruise-port/","Geirangerfjord Cruise Port"),
  entry("tokyo-rainbow","Rainbow Bridge","Tóquio","Japão","Ásia","cidades",
-  "https://camerasdomundo.com/rainbow-bridge-toquio/","ちんあなご","Sm3nG3DHgBI"),
+  "https://camerasdomundo.com/rainbow-bridge-toquio/","ちんあなご"),
+ entry("tokyo-shibuya-official","Shibuya — câmeras oficiais","Tóquio","Japão","Ásia","cidades",
+  "https://www.youtube.com/channel/UCgdHxnHSXvcAi4PaMIY1Ltg","Shibuya Television"),
  entry("seoul-river","Rio Han — Seul","Seul","Coreia do Sul","Ásia","cidades",
   "https://camerasdomundo.com/en/seoul-city-centre/","RIVERWORKER","vk5BHoDxXf0"),
  entry("tembe-elephants","Tembe Elephant Park — fauna","Emangusi","África do Sul","África","natureza",
@@ -205,7 +207,8 @@ export function validatePublicCamera(camera){
   const earthcam=url.href===WESTERN_WALL_EARTHCAM_YOUTUBE_URL&&
    camera.id===WESTERN_WALL_EARTHCAM_ID&&camera.publisher==="EarthCam"&&
    camera.embedId==="77akujLn4k8";
-  if(url.protocol!=="https:"||(!recognized&&!skyline&&!webcamera24&&!janelas&&!earthcam)||
+  const shibuya=url.href==="https://www.youtube.com/channel/UCgdHxnHSXvcAi4PaMIY1Ltg"&&camera.id==="tokyo-shibuya-official"&&camera.publisher==="Shibuya Television"&&camera.embedId===null;
+  if(url.protocol!=="https:"||(!recognized&&!skyline&&!webcamera24&&!janelas&&!earthcam&&!shibuya)||
    url.username||url.password||url.port)return false;
  }catch{return false;}
  return camera.embedId===null||/^[a-zA-Z0-9_-]{11}$/.test(camera.embedId);

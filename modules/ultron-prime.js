@@ -2,8 +2,8 @@ import API_CONFIG from "../config.js";
 import {PRIME_NAME} from "../backend/prime-architecture.js";
 import {renderMarkdown} from "./ultron-prime-markdown.js";
 import {createPrimeCanvas} from "./ultron-prime-canvas.js";
-import {createPrimeWorld} from "./jarvis-prime-world.js?v=1.5.0";
-import {classifyPrimeAction,GATEWAY_DIAGNOSTIC_QUERY,formatGatewayDiagnostics} from "./jarvis-prime-actions.js?v=1.5.0";
+import {createPrimeWorld} from "./jarvis-prime-world.js?v=1.5.1";
+import {classifyPrimeAction,GATEWAY_DIAGNOSTIC_QUERY,formatGatewayDiagnostics} from "./jarvis-prime-actions.js?v=1.5.1";
 
 const $=id=>document.getElementById(id);
 const BACKEND=String(API_CONFIG?.backendUrl||"").replace(/\/$/,"");
