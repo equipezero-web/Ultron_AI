@@ -14,7 +14,7 @@ export function classifyPrimeWorldIntent(input){
   const q=String(input||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
   if(!q||/(?:codigo|program|site|pagina|como criar|como fazer|explique|o que e|como funciona|desenvolv)/.test(q))return null;
   const action=/(?:abre|abrir|abra|mostr|exib|visualiz|quero ver|acess|entr|ver|lig|inici|pesquis|busc|localiz|explor)/.test(q);
-  const worldCameras=/(?:cameras? (?:ao vivo |publicas? |mundiais? |do mundo|de [a-z])|webcams?|camera publica|monitoramento visual mundial)/.test(q);
+  const worldCameras=/(?:cameras?\\s+(?:ao vivo\\s+)?(?:publicas?|mundiais?|do mundo|de\\s+[a-z]+)|webcams?|camera publica|monitoramento visual mundial)/.test(q);
   const globe=/(?:globo(?: terrestre)?|terra 3d|planeta terra|globe 3d|globo 3d)/.test(q);
   if(!action)return null;
   if(worldCameras)return {type:"cameras",search:extractCameraSearch(input)};
