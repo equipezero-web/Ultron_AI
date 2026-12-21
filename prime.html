@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0c0d10">
 <meta name="description" content="J.A.R.V.I.S. Prime — conversas naturais, memória de contexto e inteligência multi-IA.">
 <title>J.A.R.V.I.S. Prime — Inteligência conversacional</title>
-<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.3.0">
+<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.4.0">
 </head>
 <body>
 <div class="prime-shell" id="app">
@@ -101,7 +101,19 @@
     </div>
     <div id="world-globe-view" class="world-globe-view">
       <p class="world-context">Gire a Terra com o dedo ou mouse. Use o gesto de pinça ou a rolagem para aproximar.</p>
-      <div id="world-globe-stage" class="world-globe-stage" aria-label="Terra tridimensional interativa"></div>
+      <div class="world-globe-mode" role="group" aria-label="Fonte do globo">
+        <button id="world-globe-standard" type="button" aria-pressed="true">Globo original</button>
+        <button id="world-globe-mapbox" type="button" aria-pressed="false">Mapbox · Satélite</button>
+      </div>
+      <div class="world-mapbox-setup" id="world-mapbox-setup" hidden>
+        <label for="world-mapbox-token">Token público Mapbox (pk.*)</label>
+        <div class="world-mapbox-token-row"><input id="world-mapbox-token" type="password" inputmode="text" autocomplete="off" placeholder="pk.eyJ..."><button id="world-mapbox-save" type="button">Configurar</button></div>
+        <small>O token público ficará apenas neste navegador e poderá ser reutilizado pelo Jarvis clássico. Não coloque tokens secretos.</small>
+      </div>
+      <div class="world-globe-frame">
+        <div id="world-globe-stage" class="world-globe-stage" aria-label="Terra tridimensional interativa"></div>
+        <div id="world-mapbox-stage" class="world-globe-stage" aria-label="Globo Mapbox satélite interativo" hidden></div>
+      </div>
       <div class="world-globe-footer"><span id="world-globe-status">Abra o globo para iniciar a visualização.</span><button id="world-globe-reset" type="button">Centralizar</button></div>
     </div>
     <div id="world-cameras-view" class="world-cameras-view" hidden>
@@ -118,6 +130,6 @@
     </div>
   </section>
 </div>
-<script type="module" src="./modules/ultron-prime.js?v=1.3.0"></script>
+<script type="module" src="./modules/ultron-prime.js?v=1.4.0"></script>
 </body>
 </html>

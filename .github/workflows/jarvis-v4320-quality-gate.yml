@@ -106,6 +106,8 @@ jobs:
           node tests/jarvis-prime-capability-isolation.test.mjs
           node --check modules/jarvis-prime-world.js
           node tests/jarvis-prime-world.test.mjs
+          node --check modules/jarvis-prime-mapbox.js
+          node tests/jarvis-prime-mapbox.test.mjs
           node tests/jarvis-stage-a-frontend-response.mjs
           node tests/jarvis-technical-evidence-ui.mjs
 

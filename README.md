@@ -6,6 +6,21 @@ Sistema multimodal com interface holográfica 3D, Voice Match, Optical Sensor, m
 
 ## J.A.R.V.I.S. Prime Web (beta)
 
+### Prime World: Globo 3D, Mapbox e webcams públicas
+
+O painel Globo oferece duas modalidades: **Globo original** (Globe.gl) e
+**Mapbox · Satélite** (Mapbox GL JS v3.30.0, projeção globe e estilo
+satellite-streets-v12). O Mapbox funciona apenas com token **público**
+`pk.*`, que pode ser configurado no próprio Prime e reutiliza a mesma
+chave local `jarvis_mapbox_pk_v1` do Jarvis clássico. Não inclua token
+secreto `sk.*`, não publique credenciais em código nem no chat. A conta
+Mapbox pode exigir configuração das origens autorizadas no painel da Mapbox.
+
+Mapbox depende de WebGL e de conexão ao provedor. O globo original permanece
+disponível se a configuração ou o carregamento do Mapbox falhar.
+A seleção Mapbox não implica que todas as camadas ou dados estejam carregados;
+falhas de mapa e token devem ser indicadas na interface.
+
 ### Prime World: globo 3D e webcams públicas
 
 A experiência Prime agora oferece **Globo** e **Câmeras** na barra superior, com
