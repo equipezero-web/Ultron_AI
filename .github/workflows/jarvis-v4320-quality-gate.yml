@@ -104,6 +104,8 @@ jobs:
           node tests/jarvis-prime-architecture.test.mjs
           node --check backend/prime-capabilities.js
           node tests/jarvis-prime-capability-isolation.test.mjs
+          node --check modules/jarvis-prime-world.js
+          node tests/jarvis-prime-world.test.mjs
           node tests/jarvis-stage-a-frontend-response.mjs
           node tests/jarvis-technical-evidence-ui.mjs
 
