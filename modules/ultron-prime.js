@@ -2,7 +2,7 @@ import API_CONFIG from "../config.js";
 import {PRIME_NAME} from "../backend/prime-architecture.js";
 import {renderMarkdown} from "./ultron-prime-markdown.js";
 import {createPrimeCanvas} from "./ultron-prime-canvas.js";
-import {createPrimeWorld} from "./jarvis-prime-world.js?v=1.5.1";
+import {createPrimeWorld} from "./jarvis-prime-world.js?v=1.6.0";
 import {classifyPrimeAction,GATEWAY_DIAGNOSTIC_QUERY,formatGatewayDiagnostics} from "./jarvis-prime-actions.js?v=1.5.1";
 
 const $=id=>document.getElementById(id);
@@ -146,8 +146,8 @@ function render(){
   const c=active();
   if(!c||!c.messages.length){
     const welcome=document.createElement("section");welcome.className="welcome";welcome.id="welcome";
-    const orb=document.createElement("div");orb.className="welcome-orb";orb.setAttribute("aria-hidden","true");
-    appendText(orb,"span","◇");welcome.append(orb);
+    const orb=document.createElement("div");orb.className="welcome-orb neural-core";orb.setAttribute("aria-hidden","true");
+    for(let i=0;i<3;i++)orb.append(document.createElement("i"));orb.append(document.createElement("span"));welcome.append(orb);
     appendText(welcome,"h1","O que vamos construir hoje?");
     appendText(welcome,"p","Converse naturalmente. Posso analisar ideias, pesquisar, explicar, escrever código e estruturar tarefas com a inteligência do J.A.R.V.I.S.");
     appendText(welcome,"p","Ações em sistemas e dispositivos dependem de integrações e permissões verificadas. Não afirmarei ter executado algo sem confirmação.","welcome-note");
@@ -271,3 +271,4 @@ function init(){
   render();resizePrompt();void ping();
 }
 init();
+

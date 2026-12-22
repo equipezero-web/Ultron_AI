@@ -16,7 +16,7 @@ const playable=PUBLIC_WORLD_CAMERAS.find(c=>publicCameraEmbed(c));
 assert.ok(playable);
 assert.match(publicCameraEmbed(playable),/^https:\/\/www\.youtube-nocookie\.com\/embed\//);
 for(const id of ["world-globe-open","world-cameras-open","prime-world","world-globe-stage",
-  "world-camera-list","world-camera-search","world-camera-stop","world-camera-player","world-close"]){
+  "world-camera-list","world-camera-search","world-camera-stop","world-camera-grid","world-close"]){
   assert.match(html,new RegExp('id="'+id+'"'));
 }
 assert.match(js,/world=createPrimeWorld\(\)/);
@@ -25,8 +25,12 @@ assert.match(css,/\.prime-world\[hidden\]/);
 assert.match(css,/@media\(max-width:840px\)/);
 assert.match(world,/Globe\(\)\(stage\)/);
 assert.match(world,/new ResizeObserver/);
-assert.match(world,/livePlayer\.removeAttribute\("src"\)/);
-assert.match(world,/play\.addEventListener\("click"/);
+assert.match(world,/createPrimeMonitor\(\)/);
+assert.match(world,/monitor\.close\(\)/);
+assert.match(world,/monitor\.open\(\)/);
 assert.doesNotMatch(world,/getUserMedia\s*\(|RTCPeerConnection|\.innerHTML\s*=/);
 assert.doesNotMatch(world,/fetch\s*\(/);
-console.log("PRIME WORLD PASS: lazy globe, native Prime controls, scoped catalog, gallery selection and truthful player status");
+console.log("PRIME WORLD PASS: lazy globe, native Prime controls, scoped catalog, multi-player monitoring and truthful player status");
+
+
+await import("./jarvis-prime-monitor.test.mjs");

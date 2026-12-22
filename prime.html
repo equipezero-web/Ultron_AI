@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0c0d10">
+<meta name="theme-color" content="#071310">
 <meta name="description" content="J.A.R.V.I.S. Prime — conversas naturais, memória de contexto e inteligência multi-IA.">
 <title>J.A.R.V.I.S. Prime — Inteligência conversacional</title>
-<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.5.1">
+<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.6.0">
 </head>
 <body>
 <div class="prime-shell" id="app">
@@ -37,7 +37,7 @@
     <section class="prime-conversation" id="conversation-scroll" aria-label="Conversa" aria-live="polite" aria-relevant="additions">
       <div id="messages" class="messages">
         <section class="welcome" id="welcome">
-          <div class="welcome-orb" aria-hidden="true"><span>◇</span></div>
+          <div class="welcome-orb neural-core" aria-hidden="true"><i></i><i></i><i></i><span></span></div>
           <h1>O que vamos construir hoje?</h1>
           <p>Converse naturalmente. Posso analisar ideias, pesquisar, explicar, escrever código e estruturar tarefas com a inteligência do J.A.R.V.I.S.</p>
           <p class="welcome-note">Ações em sistemas e dispositivos dependem de integrações e permissões verificadas. Não afirmarei ter executado algo sem confirmação.</p>
@@ -117,22 +117,31 @@
       <div class="world-globe-footer"><span id="world-globe-status">Abra o globo para iniciar a visualização.</span><button id="world-globe-reset" type="button">Centralizar</button></div>
     </div>
     <div id="world-cameras-view" class="world-cameras-view" hidden>
-      <p class="world-context">Selecione uma prévia para ampliar. As miniaturas vêm dos provedores e não confirmam sinal ao vivo.</p>
-      <label class="sr-only" for="world-camera-search">Pesquisar câmera pública por cidade ou país</label>
-      <input id="world-camera-search" type="search" placeholder="Pesquisar cidade, país ou câmera..." autocomplete="off">
-      <label class="sr-only" for="world-camera-filter">Filtrar disponibilidade observada</label>
-      <select id="world-camera-filter" aria-label="Filtrar disponibilidade observada"><option value="all">Todas as fontes</option><option value="played">Reproduzidas nesta sessão</option><option value="failed">Players indisponíveis nesta sessão</option></select>
-      <p id="world-camera-summary" class="world-camera-summary"></p>
-      <div id="world-camera-list" class="world-camera-list" aria-label="Resultados de webcams públicas"></div>
-      <details class="world-camera-catalogs"><summary>Mais câmeras nos catálogos públicos</summary><div id="world-camera-directories"></div></details>
-      <div class="world-camera-preview" id="world-camera-preview" aria-label="Câmera ampliada" hidden>
-        <div class="world-camera-preview-head"><span id="world-camera-current">Nenhuma transmissão selecionada.</span><div class="world-camera-view-actions"><a id="world-camera-source" target="_blank" rel="noopener noreferrer">Fonte ↗</a><button id="world-camera-fullscreen" type="button">Tela cheia</button><button id="world-camera-stop" type="button">Voltar</button></div></div>
-        <div id="world-camera-placeholder" class="world-camera-placeholder">Escolha uma câmera para solicitar reprodução. Nenhum vídeo inicia automaticamente.</div>
-        <iframe id="world-camera-player" title="Player de câmera pública de terceiro" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe>
+      <div class="monitor-header">
+        <div><h3>Central de monitoramento</h3><p id="world-camera-summary" aria-live="polite" class="world-camera-summary"></p></div>
+        <div class="monitor-header-actions"><button id="world-camera-prepare" type="button" class="monitor-button">Preparar seleção</button><button id="world-camera-stop" type="button" class="monitor-button">Encerrar todos</button></div>
       </div>
+      <p class="monitor-instruction">Adicione fontes e inicie cada vídeo no próprio player. Imagens atualizadas não são vídeo ao vivo. No celular, gire a tela para ver mais players lado a lado.</p>
+      <div id="world-camera-notice" role="status" class="monitor-notice"></div>
+      <div id="world-camera-empty" class="monitor-empty">Nenhuma transmissão em reprodução. Adicione uma fonte pública abaixo.</div>
+      <div id="world-camera-grid" class="monitor-grid monitor-videos" aria-label="Players do monitoramento" hidden></div>
+      <div id="world-camera-images" class="monitor-grid monitor-images" aria-label="Imagens periódicas de fontes públicas" hidden></div>
+      <section class="monitor-library" aria-label="Catálogo de fontes">
+        <div class="monitor-library-heading"><h3>Adicionar câmeras</h3><span id="world-camera-catalog-count"></span></div>
+        <div class="monitor-filters">
+          <label class="sr-only" for="world-camera-search">Pesquisar câmera pública por cidade ou país</label>
+          <input id="world-camera-search" type="search" placeholder="Cidade, país ou câmera..." autocomplete="off">
+          <label class="sr-only" for="world-camera-filter">Filtrar fontes</label>
+          <select id="world-camera-filter"><option value="available">Sem erro observado</option><option value="all">Todas as fontes</option><option value="failed">Indisponíveis nesta sessão</option></select>
+          <button class="monitor-button" id="world-camera-retry" type="button">Rever fontes</button>
+        </div>
+        <div id="world-camera-list" class="world-camera-list monitor-sources" aria-label="Fontes públicas cadastradas"></div>
+        <details class="world-camera-catalogs"><summary>Mais câmeras nos catálogos públicos</summary><div id="world-camera-directories"></div></details>
+      </section>
     </div>
   </section>
 </div>
-<script type="module" src="./modules/ultron-prime.js?v=1.5.1"></script>
+<script type="module" src="./modules/ultron-prime.js?v=1.6.0"></script>
 </body>
 </html>
+
