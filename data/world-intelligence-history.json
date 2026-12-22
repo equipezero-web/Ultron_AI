@@ -4,10 +4,82 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-22T01:44:13.741Z",
-  "oldestEventAt": "2026-12-21T03:04:29.000Z",
-  "windowStartAt": "2026-12-21T01:44:13.741Z",
+  "updatedAt": "2026-12-22T07:59:14.393Z",
+  "oldestEventAt": "2026-12-21T08:30:00.000Z",
+  "windowStartAt": "2026-12-21T07:59:14.393Z",
   "events": [
+    {
+      "id": "event-266ace58",
+      "category": "mundo",
+      "title": "Opinião: O Brasil e o maior acordo contra as armas biológicas em meio século",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaHB1V2NUX0diempXRUkyYTI3dDJjd2M0ZWxCV1IyenVZTHJxZi1NRjVyZEk3Tk1mUVNyM3pEanRNeGQ4SGxpcjlBd2dMUzBWU0dxM3AwNmNVM3gyS1psX0VlSzQzOEs5NGVMaGJVRmhEU2hXakNvWHNjSTA2VU5MNUhaYkI0dVhXNkdVQ1RLV2h1ZlZya1Z1dGVTUVdLRUw2S19jMnVVOVMxdFFLekRzbUk4X3hvZS1m",
+      "description": "Opinião: O Brasil e o maior acordo contra as armas biológicas em meio século &nbsp;&nbsp; Folha de S.Paulo",
+      "imageUrl": null,
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-22T07:00:00.000Z",
+      "firstSeenAt": "2026-12-22T07:59:14.393Z",
+      "lastSeenAt": "2026-12-22T07:59:14.393Z"
+    },
+    {
+      "id": "event-de8be821",
+      "category": "brasil",
+      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 22-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUZEalFPcGdlbVJjVmE4cS1NX2dfb20zT3FsMy1IWmRjaDNBaG9FNWg2dFlDVHRhRkN5UW9kOEhiQmU5OWJZdkRRb212Ync4MXEzb2Z4b2NoNVd3dzdEWHpEYk9ldTNweVF2cEpWQWVUM0VnVFpZYWtBbmFLaEVYX0ZLcGRSY3Y1ci1vV3dCUXowNEgtVl9nZTJnbG4yQXhpbkFvd0lRb3RtQU9JT29oZg",
+      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 22-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-22T03:04:53.000Z",
+      "firstSeenAt": "2026-12-22T07:59:14.393Z",
+      "lastSeenAt": "2026-12-22T07:59:14.393Z"
+    },
+    {
+      "id": "event-4a248e81",
+      "category": "mundo",
+      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 22-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRzdrX3prMDcwLUd0cTNfSnNRZ29tS3kwdURjdXYtT1RxRGQ0cTRDM2ZHZVlHc2dTcWZpbTFLZTd5WGtKelBjQkFnYzlSVFJGNTBqMWpVTXF3c2xmYTRVOG5sUUFhOWE5Q0FfTEVNYkY4dlFUam5SRGFLNlJERXBmWkd2MHFiUTJNX2lyZm11Vm5IY0luaW5pYllqYWI0T2plcDBlemkwRWNxaEE0VlZsZWNET3g1WFAxSnBDWXBOUnowMVE",
+      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 22-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-22T03:04:49.000Z",
+      "firstSeenAt": "2026-12-22T07:59:14.393Z",
+      "lastSeenAt": "2026-12-22T07:59:14.393Z"
+    },
+    {
+      "id": "event-b9d8f4f1",
+      "category": "clima",
+      "title": "Veja a previsão do tempo para o verão no RS",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQUtOdWFta0xjODNTb1ZnRFFoWXh4U1hYRWV5NlpuWTB0WURmRHdXUWJZaEtPUG4tbndOQnF2ZnRxM204Y2F6VkZTMENzMVFLTGkwTEc3WlVIWVYya1pGRW9KUGpTcHR5cjRGOUxhTnIxS2NodUF2c2RMd3FfbmM3QWduTUdwZDgzb0wzbHNXaGZsTHU4VG1fUmNhdGdIc3ZISGthdXlUVXlxTDN5ekdGQ2puREZfbEk5RmFNcDNDU1ByZjYzUmh5cVR6V0NNOFRqQkVCdHdZUDI",
+      "description": "Veja a previsão do tempo para o verão no RS &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-12-22T02:50:17.000Z",
+      "firstSeenAt": "2026-12-22T07:59:14.393Z",
+      "lastSeenAt": "2026-12-22T07:59:14.393Z"
+    },
+    {
+      "id": "event-11528929",
+      "category": "mundo",
+      "title": "Katy Perry grava especial acústico no Rio para a Globo",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1ZjZkJpN3FjU3FKUnY2S3pHUndyWVlvWklpM1pNVDRqU2RPRHRNaWlsbUpocGhURk1TQlRiR29aQnVwU3diMzBSbHgwa2pEazNiRlg0U2Q5cEVBcjVwMXQ5THJfb0d4ODUzZHlOV1FIRXNBZWoxb0ViNkJNdlJWdk9qOTVBWjZyblJtRVp0OVNnLXdwUV9LaWZaUGo1VDBQY1FFRmo5OUhOa29ZRHdGNzBjQmVsWG1k",
+      "description": "Katy Perry grava especial acústico no Rio para a Globo &nbsp;&nbsp; TV Sim Brasil",
+      "imageUrl": null,
+      "source": "TV Sim Brasil",
+      "publishedAt": "2026-12-22T02:15:00.000Z",
+      "firstSeenAt": "2026-12-22T07:59:14.393Z",
+      "lastSeenAt": "2026-12-22T07:59:14.393Z"
+    },
+    {
+      "id": "event-581868f",
+      "category": "brasil",
+      "title": "Motta diz que inquérito no caso Master comprovará correção de conduta",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta",
+      "description": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou nesta segunda-feira (21), por meio de nota, que não teme investigação da Polícia Federal (PF) sobre suas relações com Daniel Vorcaro , ex-dono do Banco Master, preso desde março sob acusação de ter comandado um grande esquema de fraudes financeiras, corrupção e outros crimes. A abertura de inquérito foi autorizada pelo ministro André Mendonça, do Supremo Tribunal Federal (STF), relator da principal investigação sobre o caso que tramita na Corte. Para Motta, a apuração servirá para esclarecer a correção de sua conduta. Notícias relacionadas: Vanessa Dolce de Faria será secretária-geral do Itamaraty. Congresso aprova tornar obsolescência programada uma prática abusiva. Governador de Sergipe presidirá o Consórcio Nordeste em 2027 . \"A abertura do inquérito determinada pelo ministro André Mendonça servirá para demonstrar o que venho afirmando: que minha conduta sempre foi e será pautada na correção, na ética e no cumprimento dos deveres do cargo que ocupo como parlamentar e presidente da Câmara\", afirmou. Candida",
+      "imageUrl": "https://imagens.ebc.com.br/00cCoM90uMve0RPXN9fGmpgRXBk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/10/reuniao_de_lideres-4.jpg?itok=DBvfTSMF",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-22T01:10:00.000Z",
+      "firstSeenAt": "2026-12-22T07:59:14.393Z",
+      "lastSeenAt": "2026-12-22T07:59:14.393Z"
+    },
     {
       "id": "event-373ee2a9",
       "category": "brasil",
@@ -18,7 +90,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-22T00:44:00.000Z",
       "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T01:44:13.741Z"
+      "lastSeenAt": "2026-12-22T07:59:14.393Z"
     },
     {
       "id": "event-e5a2703f",
@@ -30,7 +102,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-22T00:41:00.000Z",
       "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T01:44:13.741Z"
+      "lastSeenAt": "2026-12-22T07:59:14.393Z"
     },
     {
       "id": "event-8302a90d",
@@ -66,7 +138,7 @@
       "source": "Canoinhas Online",
       "publishedAt": "2026-12-22T00:03:56.000Z",
       "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T01:44:13.741Z"
+      "lastSeenAt": "2026-12-22T07:59:14.393Z"
     },
     {
       "id": "event-f192804a",
@@ -162,7 +234,7 @@
       "source": "Deolhonailha",
       "publishedAt": "2026-12-21T18:11:43.000Z",
       "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-22T01:44:13.741Z"
+      "lastSeenAt": "2026-12-22T07:59:14.393Z"
     },
     {
       "id": "event-6dd38a85",
@@ -186,7 +258,7 @@
       "source": "Tribuna de Petrópolis",
       "publishedAt": "2026-12-21T17:30:32.000Z",
       "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T01:44:13.741Z"
+      "lastSeenAt": "2026-12-22T07:59:14.393Z"
     },
     {
       "id": "event-1f99995e",
@@ -198,7 +270,7 @@
       "source": "TV Brasil |",
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T01:44:13.741Z"
+      "lastSeenAt": "2026-12-22T07:59:14.393Z"
     },
     {
       "id": "event-1fd0e3cb",
@@ -234,7 +306,7 @@
       "source": "Folha do ES",
       "publishedAt": "2026-12-21T13:27:02.000Z",
       "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-22T01:44:13.741Z"
+      "lastSeenAt": "2026-12-22T07:59:14.393Z"
     },
     {
       "id": "event-15423b9e",
@@ -343,48 +415,9 @@
       "publishedAt": "2026-12-21T08:30:00.000Z",
       "firstSeenAt": "2026-12-21T09:40:33.146Z",
       "lastSeenAt": "2026-12-21T09:40:33.146Z"
-    },
-    {
-      "id": "event-b9d8f4f1",
-      "category": "clima",
-      "title": "Veja a previsão do tempo para o verão no RS",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQUtOdWFta0xjODNTb1ZnRFFoWXh4U1hYRWV5NlpuWTB0WURmRHdXUWJZaEtPUG4tbndOQnF2ZnRxM204Y2F6VkZTMENzMVFLTGkwTEc3WlVIWVYya1pGRW9KUGpTcHR5cjRGOUxhTnIxS2NodUF2c2RMd3FfbmM3QWduTUdwZDgzb0wzbHNXaGZsTHU4VG1fUmNhdGdIc3ZISGthdXlUVXlxTDN5ekdGQ2puREZfbEk5RmFNcDNDU1ByZjYzUmh5cVR6V0NNOFRqQkVCdHdZUDI",
-      "description": "Veja a previsão do tempo para o verão no RS &nbsp;&nbsp; Terra",
-      "imageUrl": null,
-      "source": "Terra",
-      "publishedAt": "2026-12-21T03:27:03.000Z",
-      "firstSeenAt": "2026-12-21T09:40:33.146Z",
-      "lastSeenAt": "2026-12-21T09:40:33.146Z"
-    },
-    {
-      "id": "event-f9c14c13",
-      "category": "brasil",
-      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 21-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEpSaS1UVXBWM0VtNXRUT3dKb2NKelpyQXA1RE9yS3dWdnV4SFR5ZVV6NDBRV2I1UmMxWGFvQmtfcE9kZnp4UVBIMmVhOWdTLUdYalVXUno5bEVXT0V2N1NCOTBPVlhQNXFmMWxoNmljT2lGV2kwZ2lfTzZ2bVhWVUMwaDZiaEJ4WnNuV2tvOW9wM0Y4bnBwYXRnYi1Yc2FaNE5vSjJuT3JTV1RPaFVXaA",
-      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 21-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-21T03:04:29.000Z",
-      "firstSeenAt": "2026-12-21T09:40:33.146Z",
-      "lastSeenAt": "2026-12-21T09:40:33.146Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-21T02:31:51.798Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 6,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-21T09:40:33.146Z",
       "ok": true,
@@ -431,14 +464,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-22T07:59:14.393Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 6,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-22T01:44:13.741Z",
+  "lastSuccessfulAt": "2026-12-22T07:59:14.393Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-22T01:44:13.741Z",
+      "checkedAt": "2026-12-22T07:59:14.393Z",
       "warnings": [
         {
           "id": "56795",
@@ -459,7 +508,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-22T01:44:13.741Z",
+      "checkedAt": "2026-12-22T07:59:14.393Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
