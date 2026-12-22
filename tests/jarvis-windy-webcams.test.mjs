@@ -28,7 +28,7 @@ const fetchFn=async(url,opts)=>{
   assert.equal(u.origin,"https://api.windy.com");
   assert.equal(u.pathname,"/webcams/api/v3/webcams");
   assert.equal(opts.headers["x-windy-api-key"],key);
-  assert.equal(opts.redirect,"error");
+  assert.equal(opts.redirect,"manual");
   assert.equal(u.searchParams.get("limit"),"32");
   assert.match(u.searchParams.get("include"),/images/);
   assert.ok(!u.href.includes(key));
@@ -37,7 +37,9 @@ const fetchFn=async(url,opts)=>{
 const success=await fetchWindyScope({WINDY_API_KEY:key},"jp",{fetchFn,now});assert.equal(success.status,200);
 assert.ok(!JSON.stringify(success).includes(key));assert.equal(success.body.webcams[0].image,image);
 const rejected=await fetchWindyScope({WINDY_API_KEY:key},"jp",{fetchFn:async()=>new Response("",{status:403}),now});
-assert.equal(rejected.body.reason,"KEY_REJECTED");
+assert.equal(rejected.body.reason,"KEY_REJECTED");assert.equal(rejected.body.providerStatus,403);
+assert.equal((await fetchWindyScope({WINDY_API_KEY:key},"jp",{fetchFn:async()=>new Response("",{status:400}),now})).body.reason,"PROVIDER_QUERY_REJECTED");
+assert.equal((await fetchWindyScope({WINDY_API_KEY:key},"jp",{fetchFn:async()=>Response.json({unexpected:true}),now})).body.reason,"PROVIDER_SCHEMA_INVALID");
 assert.equal((await fetchWindyScope({},"jp",{fetchFn,now})).body.reason,"KEY_MISSING");
 const before=calls;
 const route="https://worker.example/api/world/windy-webcams?scope=jp";

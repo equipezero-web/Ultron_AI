@@ -7,7 +7,12 @@ const messages={
  KEY_REJECTED:"A Windy recusou a chave ou as restrições de domínio. Confira a chave e as permissões no painel Windy.",
  RATE_LIMITED:"Limite temporário da Windy. Aguarde alguns minutos.",
  UNKNOWN_SCOPE:"Localidade ainda não disponível no seletor.",
- PROVIDER_UNAVAILABLE:"A Windy não respondeu. Tente novamente mais tarde."
+ PROVIDER_UNAVAILABLE:"A Windy não respondeu. Tente novamente mais tarde.",
+ PROVIDER_QUERY_REJECTED:"A Windy recusou os parâmetros da consulta.",
+ PROVIDER_SCHEMA_INVALID:"A Windy respondeu em formato diferente do esperado.",
+ PROVIDER_REDIRECT:"A Windy redirecionou a consulta. O Jarvis não envia a chave a outros endereços.",
+ PROVIDER_TIMEOUT:"A Windy não respondeu dentro do prazo.",
+ PROVIDER_NETWORK_ERROR:"O Worker não conseguiu estabelecer conexão com a API Windy."
 };
 export function validateWindyCard(camera,now=Date.now()){
   const time=Date.parse(camera?.lastUpdatedOn||""),image=safeWindyUrl(camera?.image),sourceUrl=safeWindyUrl(camera?.sourceUrl);
@@ -81,7 +86,7 @@ export function createPrimeWindy({root=document,backend=String(API_CONFIG?.backe
       const data=await response.json().catch(()=>null);
       if(gen!==generation||!opened)return;
       if(!response.ok||!data?.ok||data.provider!=="Windy"){
-        status.textContent=messages[data?.reason]||"Integração Windy indisponível no backend.";schedule();return;
+        status.textContent=(messages[data?.reason]||"Integração Windy indisponível no backend.")+(Number.isInteger(data?.providerStatus)?" (Windy HTTP "+data.providerStatus+")":"");schedule();return;
       }
       const cameras=(Array.isArray(data.webcams)?data.webcams:[]).map(c=>validateWindyCard(c)).filter(Boolean).slice(0,12);
       if(!cameras.length){status.textContent="Nenhuma imagem pública recente encontrada nesta região. Selecione outra região.";schedule();return;}

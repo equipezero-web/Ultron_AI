@@ -1,5 +1,5 @@
 import {createPrimeMapbox,getPrimeMapboxToken,setPrimeMapboxToken} from "./jarvis-prime-mapbox.js?v=1.5.1";
-import {createPrimeWindy} from "./jarvis-prime-windy.js?v=1.7.0";
+import {createPrimeWindy} from "./jarvis-prime-windy.js?v=1.7.1";
 import {scopeFromSearch} from "./jarvis-windy-scopes.js?v=1.7.0";
 import {createPrimeMonitor} from "./jarvis-prime-monitor.js?v=1.7.0";
 

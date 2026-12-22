@@ -32,7 +32,7 @@ export function normalizeWindyWebcams(payload,now=Date.now(),scopeId="world"){
   }
   return {ok:true,provider:"Windy",scope:scopeId,webcams,returned:webcams.length,checkedAt:new Date(now).toISOString(),refreshAfterSeconds:240};
 }
-const result=(code,status)=>({status,body:{ok:false,provider:"Windy",reason:code}});
+const result=(code,status,providerStatus)=>({status,body:{ok:false,provider:"Windy",reason:code,...(Number.isInteger(providerStatus)?{providerStatus}:{})}});
 export async function fetchWindyScope(env,id,{fetchFn=fetch,now=Date.now()}={}){
   const scope=windyScope(id);
   if(!scope)return result("UNKNOWN_SCOPE",400);
@@ -45,13 +45,16 @@ export async function fetchWindyScope(env,id,{fetchFn=fetch,now=Date.now()}={}){
   const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),10000);
   try{
     // Do not send the key to redirects or user-controlled endpoints.
-    const response=await fetchFn(url.href,{method:"GET",headers:{"x-windy-api-key":key,Accept:"application/json"},redirect:"error",signal:controller.signal});
-    if(response.status===401||response.status===403)return result("KEY_REJECTED",503);
-    if(response.status===429)return result("RATE_LIMITED",503);
-    if(!response.ok)return result("PROVIDER_UNAVAILABLE",502);
-    const data=await response.json();
+    const response=await fetchFn(url.href,{method:"GET",headers:{"x-windy-api-key":key,Accept:"application/json"},redirect:"manual",signal:controller.signal});
+    if(response.status===401||response.status===403)return result("KEY_REJECTED",503,response.status);
+    if(response.status===429)return result("RATE_LIMITED",503,response.status);
+    if(response.status>=300&&response.status<400)return result("PROVIDER_REDIRECT",502,response.status);
+    if(response.status===400||response.status===422)return result("PROVIDER_QUERY_REJECTED",502,response.status);
+    if(!response.ok)return result("PROVIDER_UNAVAILABLE",502,response.status);
+    let data;try{data=await response.json();}catch{return result("PROVIDER_SCHEMA_INVALID",502,response.status);}
+    if(!Array.isArray(data?.webcams))return result("PROVIDER_SCHEMA_INVALID",502,response.status);
     return {status:200,body:normalizeWindyWebcams(data,now,id)};
-  }catch{return result("PROVIDER_UNAVAILABLE",502);}finally{clearTimeout(timeout);}
+  }catch{return result(controller.signal.aborted?"PROVIDER_TIMEOUT":"PROVIDER_NETWORK_ERROR",502);}finally{clearTimeout(timeout);}
 }
 const headers=(origin,cache=false)=>({
  "Access-Control-Allow-Origin":origin===PRIME_ORIGIN?PRIME_ORIGIN:"https://equipezero-web.github.io",
