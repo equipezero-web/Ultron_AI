@@ -48,7 +48,7 @@ function loadAPI(){
   }).catch(e=>{apiPromise=null;throw e;});
   return apiPromise;
 }
-export function createPrimeMonitor({root=document,origin=location.origin,loadPlayer=loadAPI}={}){
+export function createPrimeMonitor({root=document,origin=location.origin,loadPlayer=loadAPI,windy=null}={}){
   const $=id=>root.getElementById(id);
   const search=$("world-camera-search"),filter=$("world-camera-filter"),catalog=$("world-camera-list");
   const grid=$("world-camera-grid"),images=$("world-camera-images"),summary=$("world-camera-summary"),empty=$("world-camera-empty"),notice=$("world-camera-notice");
@@ -61,7 +61,7 @@ export function createPrimeMonitor({root=document,origin=location.origin,loadPla
     summary.textContent=c.playing+" em reprodução · "+c.images+" imagens recebidas · "+(c.active-c.playing)+" players aguardando";
     empty.hidden=c.active+c.images>0;
     grid.hidden=!c.active;images.hidden=!c.images;
-    $("world-camera-stop").disabled=!c.active&&!snapshots.size;
+    $("world-camera-stop").disabled=!opened;
   }
   function unexpand(r){
     if(expanded!==r)return;
@@ -178,10 +178,11 @@ export function createPrimeMonitor({root=document,origin=location.origin,loadPla
     // Only freely reusable still images are requested automatically.
     // The received images are labeled as snapshots, never live video.
     for(const c of found)if(c.image&&!failures.has(c.id))addSnapshot(c);
+    windy?.open(search.value);
     const n=renderCatalog();update();return n;
   }
   function close(){
-    opened=false;for(const r of [...active.values()])remove(r);for(const r of [...snapshots.values()])stopSnapshot(r);update();
+    opened=false;windy?.close();for(const r of [...active.values()])remove(r);for(const r of [...snapshots.values()])stopSnapshot(r);update();
   }
   $("world-camera-prepare").addEventListener("click",()=>{
     const candidates=findMonitorSources(search.value).filter(c=>c.embedId&&!failures.has(c.id));
@@ -191,11 +192,13 @@ export function createPrimeMonitor({root=document,origin=location.origin,loadPla
     notice.textContent=active.size?"Players preparados. Inicie cada vídeo no controle do provedor.":"Nenhuma fonte de vídeo incorporável nessa seleção.";
   });
   search.addEventListener("input",renderCatalog);
+  search.addEventListener("change",()=>{if(opened)windy?.open(search.value);});
   filter.addEventListener("change",renderCatalog);
-  $("world-camera-stop").addEventListener("click",()=>{close();opened=true;notice.textContent="Monitoramento encerrado.";});
+  $("world-camera-stop").addEventListener("click",()=>{close();opened=true;update();notice.textContent="Monitoramento encerrado.";});
   $("world-camera-retry").addEventListener("click",()=>{failures.clear();notice.textContent="Fontes liberadas para nova tentativa.";open();});
   document.addEventListener("fullscreenchange",()=>{if(expanded&&!document.fullscreenElement&&!expanded.card.classList.contains("monitor-expanded"))expanded=null;});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&expanded)unexpand(expanded);});
   for(const item of WORLD_CAMERAS_CATALOGS){const a=link({sourceUrl:item.all});a.textContent=item.label+" ↗";$("world-camera-directories").append(a);}
   return {open,close,counts,renderCatalog};
 }
+

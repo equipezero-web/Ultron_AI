@@ -25,7 +25,7 @@ assert.match(css,/\.prime-world\[hidden\]/);
 assert.match(css,/@media\(max-width:840px\)/);
 assert.match(world,/Globe\(\)\(stage\)/);
 assert.match(world,/new ResizeObserver/);
-assert.match(world,/createPrimeMonitor\(\)/);
+assert.match(world,/createPrimeMonitor\(\{windy:createPrimeWindy\(\)\}\)/);
 assert.match(world,/monitor\.close\(\)/);
 assert.match(world,/monitor\.open\(\)/);
 assert.doesNotMatch(world,/getUserMedia\s*\(|RTCPeerConnection|\.innerHTML\s*=/);
@@ -34,3 +34,6 @@ console.log("PRIME WORLD PASS: lazy globe, native Prime controls, scoped catalog
 
 
 await import("./jarvis-prime-monitor.test.mjs");
+
+
+await import("./jarvis-windy-webcams.test.mjs");

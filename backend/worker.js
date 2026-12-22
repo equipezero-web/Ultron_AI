@@ -1,3 +1,4 @@
+import {handleWindyWebcams} from "./windy-webcams.js";
 import {handleProviderProbe} from "./provider-active-probe.js";
 import {runStageBOneShotVerification,loadStageBOneShotVerification} from "./one-shot-provider-verification.js";
 import {isJarvisProjectOpinion,JARVIS_PROJECT_OPINION} from "./jarvis-project-opinion.js";
@@ -1505,6 +1506,8 @@ export default {
     const url = new URL(request.url);
     const path = url.pathname;
 
+    if(path==="/api/world/windy-webcams")return handleWindyWebcams(request,env,ctx);
+
     if(path.startsWith("/api/account/")){
       if(request.method==="OPTIONS"){
         const headers=accountAccessHeaders(request,env);
@@ -2161,3 +2164,4 @@ export default {
     ctx.waitUntil(pollOfficialPush(env).catch(()=>console.warn("JARVIS official push collection unavailable")));
   }
 };
+

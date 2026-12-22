@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#071310">
 <meta name="description" content="J.A.R.V.I.S. Prime — conversas naturais, memória de contexto e inteligência multi-IA.">
 <title>J.A.R.V.I.S. Prime — Inteligência conversacional</title>
-<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.6.0">
+<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.7.0">
 </head>
 <body>
 <div class="prime-shell" id="app">
@@ -126,6 +126,17 @@
       <div id="world-camera-empty" class="monitor-empty">Nenhuma transmissão em reprodução. Adicione uma fonte pública abaixo.</div>
       <div id="world-camera-grid" class="monitor-grid monitor-videos" aria-label="Players do monitoramento" hidden></div>
       <div id="world-camera-images" class="monitor-grid monitor-images" aria-label="Imagens periódicas de fontes públicas" hidden></div>
+      <section class="monitor-library windy-section" aria-label="Imagens recentes Windy">
+        <div class="monitor-library-heading"><h3>Imagens recentes · Windy</h3><span>Não são vídeo contínuo</span></div>
+        <div class="monitor-filters">
+          <label class="sr-only" for="world-windy-scope">Selecionar região Windy</label>
+          <select id="world-windy-scope" aria-label="Selecionar região Windy"></select>
+          <button class="monitor-button" type="button" id="world-windy-refresh">Atualizar imagens</button>
+        </div>
+        <p class="monitor-instruction" id="world-windy-status" role="status">Abra a central para consultar as fontes.</p>
+        <div id="world-windy-grid" class="monitor-grid windy-grid" aria-label="Imagens recentes confirmadas por carregamento" hidden></div>
+        <p class="windy-credit">Webcams fornecidas por <a href="https://www.windy.com/" target="_blank" rel="noopener noreferrer">Windy.com</a> — <a href="https://www.windy.com/webcams/add" target="_blank" rel="noopener noreferrer">adicionar uma webcam</a>. </p>
+      </section>
       <section class="monitor-library" aria-label="Catálogo de fontes">
         <div class="monitor-library-heading"><h3>Adicionar câmeras</h3><span id="world-camera-catalog-count"></span></div>
         <div class="monitor-filters">
@@ -141,7 +152,8 @@
     </div>
   </section>
 </div>
-<script type="module" src="./modules/ultron-prime.js?v=1.6.0"></script>
+<script type="module" src="./modules/ultron-prime.js?v=1.7.0"></script>
 </body>
 </html>
+
 

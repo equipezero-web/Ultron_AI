@@ -1,5 +1,7 @@
 import {createPrimeMapbox,getPrimeMapboxToken,setPrimeMapboxToken} from "./jarvis-prime-mapbox.js?v=1.5.1";
-import {createPrimeMonitor} from "./jarvis-prime-monitor.js?v=1.6.0";
+import {createPrimeWindy} from "./jarvis-prime-windy.js?v=1.7.0";
+import {scopeFromSearch} from "./jarvis-windy-scopes.js?v=1.7.0";
+import {createPrimeMonitor} from "./jarvis-prime-monitor.js?v=1.7.0";
 
 import {classifyPrimeAction} from "./jarvis-prime-actions.js?v=1.5.1";
 const GLOBE_LIBRARY="https://cdn.jsdelivr.net/npm/globe.gl@2.45.0/dist/globe.gl.min.js";
@@ -18,7 +20,7 @@ export function classifyPrimeWorldIntent(input,context){
 }
 export function createPrimeWorld({onState}={}){
   const panel=$("prime-world"),stage=$("world-globe-stage"),status=$("world-globe-status");
-  const monitor=createPrimeMonitor();
+  const monitor=createPrimeMonitor({windy:createPrimeWindy()});
   let globe=null,loading=null,mode="globe",opened=false,resizeObs=null;
   let globeProvider="original",pendingLocation=null;
   const mapbox=createPrimeMapbox({host:$("world-mapbox-stage"),onStatus:message=>{if(globeProvider==="mapbox")status.textContent=message;}});
@@ -169,7 +171,8 @@ export function createPrimeWorld({onState}={}){
       pendingLocation=null;
       $("world-camera-search").value=intent.search;
       const count=show("cameras");
-      const text=count?"Abri a central mundial com "+count+" fontes públicas"+(intent.search?" para "+intent.search:"")+". Imagens periódicas são exibidas quando recebidas; adicione vídeos ao painel e inicie cada um no próprio player. Fontes com erro são retiradas automaticamente.":"Não encontrei fontes cadastradas para "+intent.search+". Consulte os diretórios públicos na central.";
+      const windyScope=scopeFromSearch(intent.search);
+      const text="Abri a central mundial"+(intent.search?" para "+intent.search:"")+". "+count+" fontes no catálogo local. "+(windyScope?"Consulta Windy solicitada para "+windyScope.label+"; as imagens aparecem após validação. ":"Selecione uma região Windy para consultar imagens recentes. ")+"Vídeos e imagens têm status separados; nenhuma transmissão é declarada ativa antes de ser observada.";
       changeState(text);return {ok:true,text};
     }
     if(intent.type==="globe"){
@@ -183,4 +186,5 @@ export function createPrimeWorld({onState}={}){
   }
   return {show,close,openFromMessage,get state(){return {opened,mode,globeProvider,globeLoaded:globeProvider==="mapbox"?mapbox.active:Boolean(globe),cameraSelected:null,cameraMonitoring:monitor.counts()};}};
 }
+
 

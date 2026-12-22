@@ -203,3 +203,17 @@ button:disabled{cursor:not-allowed;opacity:.45}.sr-only{position:absolute;width:
 @media(max-width:330px){.monitor-sources,.monitor-images{grid-template-columns:1fr}}
 
 .monitor-header-actions{display:flex;gap:8px;flex-wrap:wrap}
+
+
+/* Windy provides recent stills, not confirmed video. Preserve original size. */
+.windy-section{flex-shrink:0}
+#world-windy-scope{flex:1;min-width:160px;max-width:420px;border:1px solid #346950;border-radius:8px;background:#10241d;color:#d9ede4;padding:8px;font-size:13px}
+.windy-grid{margin-top:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr))}
+.windy-card{display:flex;flex-direction:column;height:100%}
+.windy-preview{display:flex;justify-content:center;align-items:center;min-height:60px;background:#030806;flex:1;padding:4px}
+.windy-preview img{display:block;width:auto;height:auto;max-width:100%;object-fit:contain}
+.windy-card .monitor-card-head{padding:8px;gap:6px}
+.windy-credit{font-size:11px;color:#a2b7ae;margin:12px 0 0;line-height:1.5}
+.windy-credit a{color:#b4f3d5;text-decoration:underline}
+@media(min-width:1100px){.windy-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:350px){.windy-grid{grid-template-columns:1fr}}
