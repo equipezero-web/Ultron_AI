@@ -4,10 +4,130 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-22T07:59:14.393Z",
-  "oldestEventAt": "2026-12-21T08:30:00.000Z",
-  "windowStartAt": "2026-12-21T07:59:14.393Z",
+  "updatedAt": "2026-12-22T15:42:04.519Z",
+  "oldestEventAt": "2026-12-21T16:00:00.000Z",
+  "windowStartAt": "2026-12-21T15:42:04.519Z",
   "events": [
+    {
+      "id": "event-a78a3a4e",
+      "category": "mundo",
+      "title": "Em um mundo de notícias produzidas por máquinas, qual será o valor do jornalismo feito nas ruas?",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZUtaSkNoV1liNzNRZDJ2cmRyMm1kTnl5Sml3MkxPRERhVEdrVzEzVURtWTJhekxZWG1UaWRZSHpDYlJsSHR1WnU3TUVEVkNESTRPYWRvSFg4OEh6ckw3aWJ2Z0hKU3pib1ZxWjdRZWZQTTR2TTZtWVc5d19OeG1lck9iYV96elBILXd4ZXc5dF8zalZaYU1XTnpsNkFORFNNUURmLURiYVl6NXBkLXAzSWpzVV93bFlZdmlZRXRhVno",
+      "description": "Em um mundo de notícias produzidas por máquinas, qual será o valor do jornalismo feito nas ruas? &nbsp;&nbsp; Espaço do Povo",
+      "imageUrl": null,
+      "source": "Espaço do Povo",
+      "publishedAt": "2026-12-22T15:23:22.000Z",
+      "firstSeenAt": "2026-12-22T15:42:04.519Z",
+      "lastSeenAt": "2026-12-22T15:42:04.519Z"
+    },
+    {
+      "id": "event-f6339ca6",
+      "category": "brasil",
+      "title": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
+      "description": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou a revisão das penas de mais 50 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. A decisão foi publicada nesta terça-feira (22). Com isso, já são 220 os condenados que tiveram as penas revisadas para baixo por Moraes, com base na aplicação da Lei da Dosimetria ( Lei 15.402/2026 ). Na quinta-feira (18), foram 37 processos despachados, seguidos de 30, na sexta-feira (19), 40 no sábado (19) e, 64, ontem (21). Notícias relacionadas: Dosimetria já reduziu penas de 107 condenados por atos golpistas. Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena . A análise é feita com prioridade para condenados presos e aqueles com as menores penas , informou o gabinete do ministro. Todas as decisões podem ser encontradas no portal do STF. O novo cálculo tem por base os critérios definidos no julgamento que validou a Lei da Dosimetria. A análise foi encerrada na terça-feira (15) pelo plenár",
+      "imageUrl": "https://imagens.ebc.com.br/Kk5Rs39WF_AyZ_OPWvUw41dSZMo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/atos_golpistas_23.jpg?itok=fu5BQ94f",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-22T14:59:00.000Z",
+      "firstSeenAt": "2026-12-22T15:42:04.519Z",
+      "lastSeenAt": "2026-12-22T15:42:04.519Z"
+    },
+    {
+      "id": "event-49462ba2",
+      "category": "brasil",
+      "title": "Recesso parlamentar começa nesta quarta-feira",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira",
+      "description": "Com o começo do recesso parlamentar, a Comissão Representativa do Congresso Nacional começa a atuar oficialmente a partir de amanhã (23) até 1º fevereiro de 2027. Composta por 16 deputados e 7 senadores titulares e mesmo número de suplentes, o colegiado exercerá as atribuições de caráter urgente que não possam aguardar o início do período legislativo . Nessa segunda-feira (21), a Câmara dos Deputados aprovou a lista de deputados que irão compor a comissão. Os nomes são indicados pelos partidos, com base no número das bancadas. Notícias relacionadas: Cresce número de mulheres eleitas para o Congresso Nacional. Cresce número de mulheres eleitas para o Congresso Nacional. Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões. Na semana passada, o Senado já havia definido os senadores que farão parte do colegiado. Confira a composição da comissão representativa da Câmara: Alencar Santana (PT-SP) André Figueiredo (PDT-CE) Cabo Gilberto Silva (PL-PB) Carlos Veras (PT-PE) Coronel Assis (PL-MT) Damião Feliciano (União-PB) Fernando Coelho Filho (União-PE) Dr. Ismael Alexandrino",
+      "imageUrl": "https://imagens.ebc.com.br/Rr9-fzZyp4bq7v6ReSn4lU-UjNg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb1951-2.jpg?itok=IHUPRKMV",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-22T14:39:00.000Z",
+      "firstSeenAt": "2026-12-22T15:42:04.519Z",
+      "lastSeenAt": "2026-12-22T15:42:04.519Z"
+    },
+    {
+      "id": "event-5a4f98b",
+      "category": "brasil",
+      "title": "Identidade visual da plataforma SouGov passa por mudança",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/identidade-visual-da-plataforma-sougov-passa-por-mudanca",
+      "description": "A plataforma SouGov, utilizada por servidores do governo federal para gestão de pessoas, tem nova identidade visual. A mudança começa a ser implantada nesta terça-feira (22) com a atualização da marca no aplicativo, sem interrupção dos serviços. De acordo com nota divulgada pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI), além de fortalecer a marca, a nova identidade visual também busca diferenciar a ferramenta da plataforma Gov.Br, que reúne serviços públicos para todos os cidadãos. “O projeto se estrutura em quatro pilares: facilitar, aproximar, evoluir e confiar. O visual escolhido é moderno e adaptável em vários formatos”, destaca o comunicado. A nova marca traz o nome da ferramenta SouGov, com as duas letras “o” formando uma figura humana estilizada. O objetivo é reforçar a ideia das pessoas no centro dos serviços digitais prestados. No fundo da marca, a cor azul foi mantida em um tom mais claro e intenso, aumentando o contraste com as cores branco e amarelo das letras e facilitando a leitura e a acessibilidade. De acordo com o MGI, a nova identidade visual fo",
+      "imageUrl": "https://imagens.ebc.com.br/08Qh1it0KvR1hhn_whMZYurrDBs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/22/65d19d26-46ed-4c1e-a212-c0acde107a38.jpeg?itok=c34GwrEN",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-22T14:28:00.000Z",
+      "firstSeenAt": "2026-12-22T15:42:04.519Z",
+      "lastSeenAt": "2026-12-22T15:42:04.519Z"
+    },
+    {
+      "id": "event-dd6ee3ea",
+      "category": "brasil",
+      "title": "Brasil realiza as maiores eleições de sua história, com recorde de participação popular",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQVNwYjNmNGlHcFlWcGwzWTZMZ2s5N0VkTDhJejZXZ1RWNWtTX01FSTRUZVJVQXBRM2MxbWJEd3RzVzIwQ081cFJieVc5ZnE5cWxsaU5SQURvOUVMRVNpTXM4WlZPV2ZNWVEwUHJpRXRXNnhESXozS2UxTjhUYURaM1hmTG1GRG82cnRPcFIzWjJFODBvMGZDVHlHTEV5VFRHbU1QbThYd1I3TG5TdVMycHdzY3pEOG8tQjU4MHY0WWpDd0dtZDV4Mk5GLWFZNU1hemhoSHUxQURjS0xNWHhxYQ",
+      "description": "Brasil realiza as maiores eleições de sua história, com recorde de participação popular &nbsp;&nbsp; Tribunal Regional Eleitoral do Piauí",
+      "imageUrl": null,
+      "source": "Tribunal Regional Eleitoral do Piauí",
+      "publishedAt": "2026-12-22T13:56:00.000Z",
+      "firstSeenAt": "2026-12-22T15:42:04.519Z",
+      "lastSeenAt": "2026-12-22T15:42:04.519Z"
+    },
+    {
+      "id": "event-4441141",
+      "category": "santa-catarina",
+      "title": "Defesa Civil alerta para temporais em áreas de São Paulo nesta terça-feira",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUwxd2w2eUJIY1duaDFsRDNEcnBxZW5iTFZBZXlWbnhOLXlRaVEtRzhRWTVZU25INkRzWG4xd2dDOWc4eVB3b2JNMW5pSXItY3R2dEhkMHZGU3FBaU9iVS1OYWg4cFIwS0lxYnhrZjBHMU9aM0hCcC1uRVhMVzJPbkN4T0pfNlhLOXowOUVsRDlscXNoVmI5UXpFVUt2UUNIV1BudWgtRS1LSmZoZkpNaWlFckY",
+      "description": "Defesa Civil alerta para temporais em áreas de São Paulo nesta terça-feira &nbsp;&nbsp; Canal Rural",
+      "imageUrl": null,
+      "source": "Canal Rural",
+      "publishedAt": "2026-12-22T12:43:24.000Z",
+      "firstSeenAt": "2026-12-22T15:42:04.519Z",
+      "lastSeenAt": "2026-12-22T15:42:04.519Z"
+    },
+    {
+      "id": "event-3fefeb6a",
+      "category": "santa-catarina",
+      "title": "Defesa Civil de São Paulo alerta para temporais em partes do estado",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUTRBazYxWmpwYmR1eExLc3pOVmJJQnAwWWJjcURhdWJEbmo5NXlRTUROdzBnQTk1UXRWblRaTHd4ZUFCOE1BR0s0anlFaFQ4OURkcF9CaDRISXFVZGdDenhSeTdfWG1qUHU4WlcyVkdSbGNnN1RKa0hEY2tTdm1EcG83aV9xN25hUzFkZTAtM3hDdy1xOUVNYVltRUlkQmtfZ0hlTnIxRTltUGZEQ3ZhaDFaZzdNNFpqYi05S3oza0VNU3N4TmI5Y1R3",
+      "description": "Defesa Civil de São Paulo alerta para temporais em partes do estado &nbsp;&nbsp; Agência Brasil",
+      "imageUrl": null,
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-22T12:33:00.000Z",
+      "firstSeenAt": "2026-12-22T15:42:04.519Z",
+      "lastSeenAt": "2026-12-22T15:42:04.519Z"
+    },
+    {
+      "id": "event-7b8bfdfb",
+      "category": "mundo",
+      "title": "Retrospectiva 2026 na saúde: os principais acontecimentos que marcaram o ano",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU2twQUNnNmRUMVpxcjRBMzJDRnp3VFZ6R3BGVTNVcWRvSHNPbXFRbHBGRUpXc2lmUHU1YkhfMHB0T01JSHNsNjNFdkF5ZXFIc2F0UkpxVWxoUjFlWXFCQm5MUGpOaFBKSWlZdzNOWlF5QXlSSldjMEV2MmNBWlVWcW1UNXNGSmxFSFdRVWpDbzgtYlhqTDhBZERVUTA2QlI0SWlKam45RVU",
+      "description": "Retrospectiva 2026 na saúde: os principais acontecimentos que marcaram o ano &nbsp;&nbsp; Futuro da Saúde",
+      "imageUrl": null,
+      "source": "Futuro da Saúde",
+      "publishedAt": "2026-12-22T12:11:35.000Z",
+      "firstSeenAt": "2026-12-22T15:42:04.519Z",
+      "lastSeenAt": "2026-12-22T15:42:04.519Z"
+    },
+    {
+      "id": "event-d33b0076",
+      "category": "mundo",
+      "title": "Confira os principais destaques do Jornal O Dia desta terça (22)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSDRXSV94S0o3LTl6MVFqdnY2eGc4U1FKTnp6bVNqT1BGbzR4eWhscHlWMllKQ3ZYa0p3V2Fqd1JGSDV3VnBkbFdUZC1oRTB5Nk54OWdrQnVtVUExdXc0bVhsYnM0ZENhcHNQRFQzS3FJQ2V4N3NQODVDUmItUVpQWGowZEhkbVVsMFk4S1VpVDZQZjVKN0Fxay02ZHFBdWdtZVlFcXY3UmxPOWcwMkdvV0drdTJNQQ",
+      "description": "Confira os principais destaques do Jornal O Dia desta terça (22) &nbsp;&nbsp; Portal O Dia",
+      "imageUrl": null,
+      "source": "Portal O Dia",
+      "publishedAt": "2026-12-22T11:11:53.000Z",
+      "firstSeenAt": "2026-12-22T15:42:04.519Z",
+      "lastSeenAt": "2026-12-22T15:42:04.519Z"
+    },
+    {
+      "id": "event-c0363dfd",
+      "category": "santa-catarina",
+      "title": "SC entra em alerta de perigo para tempestades com chuva de até 100 mm e ventos fortes em meio a \"calorão\"",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaW05YmdOdnB5VTlBVXhXc3BoVlQ5NmRTdUNTaHdjQ0pNWVZvdGpBbFFsZzlvUEt4eU9IclNSWm5QeGtFTnpKQ2s4WXVSZ1lnRjljOVVmUW85NWM4YjlOUF9kT0JZMzNKYWhXRW9vVnpoVDFORHJMZUhNbE1jdUNDdk5mWkIyTmJnSFVBV2h6TXRsaVB3V0NOTVdsWUdYSGVUOTlOdEtkTHlIcUoyWDhOQmdkdkdMSk5kT3d4VmU0Y1c3ZEpIcUI1RnB4b3RUdE1RVzRV",
+      "description": "SC entra em alerta de perigo para tempestades com chuva de até 100 mm e ventos fortes em meio a \"calorão\" &nbsp;&nbsp; NSC Total",
+      "imageUrl": null,
+      "source": "NSC Total",
+      "publishedAt": "2026-12-22T09:51:04.000Z",
+      "firstSeenAt": "2026-12-22T15:42:04.519Z",
+      "lastSeenAt": "2026-12-22T15:42:04.519Z"
+    },
     {
       "id": "event-266ace58",
       "category": "mundo",
@@ -271,168 +391,9 @@
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "firstSeenAt": "2026-12-22T01:44:13.741Z",
       "lastSeenAt": "2026-12-22T07:59:14.393Z"
-    },
-    {
-      "id": "event-1fd0e3cb",
-      "category": "santa-catarina",
-      "title": "Onda de calor com temperaturas de até 40°C coloca SC em alerta amarelo na semana do Natal",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORllnMXlJOEVWSEY4LTlaQ042UFdWRWVqekhDbVRXU2paa3NmT2t1N2FaWFlCenN2UGRQcUotUnc3bEltYjQxYnk1X0RoQ3hnaDlNR1VQWUl6cG9mMWRZaDAwSXd3N2xXc0ZDUlRBMkZVUlYzbWtYUnhWVkVvNnVUNnFxelRTRjZfVTlMV2ZHaDdyQjN4RC0xYUlUNUhMa1FSRF9NR29wVG5fclVRbHMzeHppU1ZuZDVTSkRRS3RKQQ",
-      "description": "Onda de calor com temperaturas de até 40°C coloca SC em alerta amarelo na semana do Natal &nbsp;&nbsp; NSC Total",
-      "imageUrl": null,
-      "source": "NSC Total",
-      "publishedAt": "2026-12-21T14:31:05.000Z",
-      "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-21T19:27:41.019Z"
-    },
-    {
-      "id": "event-a2993f5",
-      "category": "clima",
-      "title": "Super El Niño: o que é esse fenômeno e por que o tempo está tão doido em Mato Grosso do Sul?",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDNVb0tYZDM1RzczV0hON0JDZXh6UWFsTWc0b2p6SW5VVWd0Tk42c0dKd0J5YnQ5eWJOeTRvcU45c2lJMVdBWlNyb0VNMWVqNTlLYjdHN05NZERnV0FzRlpuQ0lPb0tmSklwb0ZOZzdjRWNPMmpyRUMzQ2ZLbjhObnJtLTdzbkZ5R3NtcQ",
-      "description": "Super El Niño: o que é esse fenômeno e por que o tempo está tão doido em Mato Grosso do Sul? &nbsp;&nbsp; Hoje Cidades",
-      "imageUrl": null,
-      "source": "Hoje Cidades",
-      "publishedAt": "2026-12-21T14:11:28.000Z",
-      "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-21T19:27:41.019Z"
-    },
-    {
-      "id": "event-b6c1abf2",
-      "category": "clima",
-      "title": "Verão começa nesta segunda com previsão de mais calor e chuva no ES",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDNkSlFXa1BXdlZKVmlhWXpCbFpCb19adHhFSTdLYnM4dzZQVGdBN3Vqd182VjlqVS1WQTBMejU0SFgxYklsVlpjdWZGNUpnUmpQM0laa2xlRmV1NHhDaUxhOEFkd2p0dU1PY0lidkc4QXdDRDdZVU95SnhIbDRRaWFEOVg5bkpCZFR3ck83cmNIdXJW",
-      "description": "Verão começa nesta segunda com previsão de mais calor e chuva no ES &nbsp;&nbsp; Folha do ES",
-      "imageUrl": null,
-      "source": "Folha do ES",
-      "publishedAt": "2026-12-21T13:27:02.000Z",
-      "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-22T07:59:14.393Z"
-    },
-    {
-      "id": "event-15423b9e",
-      "category": "mundo",
-      "title": "Como preparar o negócio para aproveitar as oportunidades comerciais de 2027",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRU5EQWFLR1hhX2o1VkV0Y1NkdUlZdnAwQUxlazBPaGZlZjVEZVZOdmREQUtfd1VfSk52RG9MRkxxVlV0MjlKbWZpVDB3MGJ5X2ZzQUlIYVBhRENaVXlkTkZTYXNOSUhQSkNpUmFUODBXYW9DZ00tZk5aQS1oaE1xQy1oNFI3QnplejhDVWFUTV9HTGV4aXFyZ0JFcnU0Qk5rcjBvQThVYU51aXBlTWZLaHdEMEdDVktNYzZnTzhhYWlUdm8",
-      "description": "Como preparar o negócio para aproveitar as oportunidades comerciais de 2027 &nbsp;&nbsp; Agência Sebrae de Notícias",
-      "imageUrl": null,
-      "source": "Agência Sebrae de Notícias",
-      "publishedAt": "2026-12-21T12:41:52.000Z",
-      "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-21T19:27:41.019Z"
-    },
-    {
-      "id": "event-26299e71",
-      "category": "clima",
-      "title": "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbVYzSl9WU0lMUlZsdHNPM243b2p6QkNlRHBPZjZNRUU3UVlIeDZrU01hQllmQXIxemNfTFJnMTRxX3QySUxjT1Z3d0R5RnktWWRYTjZRZ0E3czFBRV9WQ0ZKZThEQy1kdk1xbm8tbGR4TnBpdzNuNXdURVl6by1lakZ6MkYwN1pmcGswd3hIc2dGdE4ySWpCM3Z5eTN4NV9COXJEdW5QZzdtOWtQcE1pYU12aUZPZHlzZlBtMjVYUm9JQQ",
-      "description": "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste &nbsp;&nbsp; NF Notícias",
-      "imageUrl": null,
-      "source": "NF Notícias",
-      "publishedAt": "2026-12-21T12:31:00.000Z",
-      "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-22T01:44:13.741Z"
-    },
-    {
-      "id": "event-cd1159d4",
-      "category": "mundo",
-      "title": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1NEVVandTQzJRRnREdVZFRzVLYlRDSGFEbU9fM2FKZmNUVVhQRXBBWk5BQ3QzU28zeTBqSmJOVjdpOV96SHFIeTByTFhJRWhqR29oMWpxWVhWMU81ZHJ5bzhOY9IBaEFVX3lxTE5XLWNzS2NMNUVLQlYwUUFXd1hPTU5JVmJGLWpBV2RfUjhRVmpvOW80QW1xbTJYNVpoWEdIN214a3hkcWNIUV8tSlpTVHVVSm40TUNYTUZxTHhOa2xhVXBiLVE5UUJVb1Jv",
-      "description": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento' &nbsp;&nbsp; BBC",
-      "imageUrl": null,
-      "source": "BBC",
-      "publishedAt": "2026-12-21T12:07:30.000Z",
-      "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-21T19:27:41.019Z"
-    },
-    {
-      "id": "event-33251464",
-      "category": "brasil",
-      "title": "O que você precisa saber para começar o dia",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNmYwVHp6V01rTWg0dWpUSGRjX1NKMktzY3JONlBwVW9mLV9TSS1YWGNtZy1uQVJzMlVPOE9MZFZmcmszd2tMOV9zUkZJdFJCVHNBaFI0emhxZU8zcUJlSEl0eGJld2xMMktjNUlSZWE2QzNjTkR6YnUxQm93eEh1bkc5WVIxT1lNNC16TUtCR2UxamhpM180",
-      "description": "O que você precisa saber para começar o dia &nbsp;&nbsp; Rádio Metrópole",
-      "imageUrl": null,
-      "source": "Rádio Metrópole",
-      "publishedAt": "2026-12-21T09:30:00.000Z",
-      "firstSeenAt": "2026-12-21T09:40:33.146Z",
-      "lastSeenAt": "2026-12-21T09:40:33.146Z"
-    },
-    {
-      "id": "event-c4a868bc",
-      "category": "clima",
-      "title": "El Niño no Paraná: o que é o fenômeno e como ele afeta as chuvas no estado",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3pVZjltWG9zUWcydUkzQU0wTlA3dHIyUTVXU2QzQklmRzVObTlMdUxQbFZlRDN4Z19QTjY3a1lZU2MtTlpObUQ5aVZVV2xHMERBMzFzLXB1d0FHNVhKNzFpeWprN1J4emszVm8zUEpQUGpZRWlEa055QkRMcUh0RWZHbjVPZDM2YVB2TVdqTjNfU3dGYjFBLVhqNWFYZy1CdlFLZGlMcHJ2UmJUY0lIdHVjcw",
-      "description": "El Niño no Paraná: o que é o fenômeno e como ele afeta as chuvas no estado &nbsp;&nbsp; Agora Litoral",
-      "imageUrl": null,
-      "source": "Agora Litoral",
-      "publishedAt": "2026-12-21T09:05:41.000Z",
-      "firstSeenAt": "2026-12-21T09:40:33.146Z",
-      "lastSeenAt": "2026-12-21T09:40:33.146Z"
-    },
-    {
-      "id": "event-5bf558cf",
-      "category": "santa-catarina",
-      "title": "Verão começa com calor e temporais em Santa Catarina nesta segunda-feira (21)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV21SRGN1YnZVY04tNmNEOFNZbmtqXy1QQmZLZHUxTEFaWWFjNE9JdnNkNWo3RGJScDhOU2dhc2k1cVBmam9mSU9RRDllbnNudFgtM08zLTVZOUUtVmdrLUMtM0l2akY1X3YyNWhNaVItZnVkQm5zbW9vYldEOVpEaGpDUEt2NUlLS0VYNmZSM2pUMGVaYURqRGVyM0NjTWE3WUE",
-      "description": "Verão começa com calor e temporais em Santa Catarina nesta segunda-feira (21) &nbsp;&nbsp; TVBV ONLINE",
-      "imageUrl": null,
-      "source": "TVBV ONLINE",
-      "publishedAt": "2026-12-21T09:00:20.000Z",
-      "firstSeenAt": "2026-12-21T09:40:33.146Z",
-      "lastSeenAt": "2026-12-21T19:27:41.019Z"
-    },
-    {
-      "id": "event-723af352",
-      "category": "mundo",
-      "title": "Verão começa nesta segunda (21), e 2026 pode se tornar o ano mais quente da história",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbjVjY1lFWUR3Z3Zudmw0bHZDZGJHSkFsMHZqclRNcVRMOGtLbVUxS3hRQmI1RkFHODNKZFotdElLWElTakw0dmZyMEh0cDBWN043NFEyX3phRTdTYjFHU3BjTHRia1ZuVzd4dUNJdWIwQTBUaWVJUXc2Ulljdm00clFFeDh1ZUNRYVo3dHQzMEZienhFTGEzcnYyZTNhcFdNeG1mdW84TjFtbUl6NlprOTZLcVNrSlRaU3JLdVJjdm9nOS1pVmZSMVM2SVVuUWQ5S0kxWHpXYWhseHItNEFSY2ZkSDRqZS1MOC1lejlmWnBzRUFMSGFqYnhzS2NGa1JUSnc",
-      "description": "Verão começa nesta segunda (21), e 2026 pode se tornar o ano mais quente da história &nbsp;&nbsp; Diário do Nordeste",
-      "imageUrl": null,
-      "source": "Diário do Nordeste",
-      "publishedAt": "2026-12-21T09:00:19.000Z",
-      "firstSeenAt": "2026-12-21T09:40:33.146Z",
-      "lastSeenAt": "2026-12-21T09:40:33.146Z"
-    },
-    {
-      "id": "event-abaedffb",
-      "category": "clima",
-      "title": "Verão começa nesta segunda (21); saiba o que esperar da estação no Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVI2UW9OSUowaVkzZGxaWUZxVTJkQ1dveU1CRTVYeXB1Q1pzZGRHUEdRVDdjTVJDWVJjdUt5WUg1RHJxN3FYVW01bmVFUVVvWUVab0VVSExlMG5jckQwTkNXSzVRRVNNenlqVWNDTGpELU9lMnpWUy1XcXpoNXlJdlp0V2dCUTlFSV8yb21XbFRpUlZGaUxjTUUtdVRuZThLVUFKblRsOE5zTktSbXRhSy13",
-      "description": "Verão começa nesta segunda (21); saiba o que esperar da estação no Brasil &nbsp;&nbsp; SBT News",
-      "imageUrl": null,
-      "source": "SBT News",
-      "publishedAt": "2026-12-21T09:00:00.000Z",
-      "firstSeenAt": "2026-12-21T09:40:33.146Z",
-      "lastSeenAt": "2026-12-21T09:40:33.146Z"
-    },
-    {
-      "id": "event-edfd5b85",
-      "category": "mundo",
-      "title": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – segunda-feira (21/12/2026)",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcDkwMXZGSXVqQ3k0czVsZHM1aEs5MENSWlpVai04NXp2Q2kySDI2bjFRLUpGa1hxcEhScGx2SjRwTXZrNFRMNkN5cUJ0cEhSQ2pvcmtUQ3BySmZYM3hfQ01STHF4NHdfcnZfVmpWTWY1OXVRZHZoV1RPdlBFTmFlVXlFZFdIY3pvS3FxQmlSZk1wMlZscGh4bnB3YlBUam83UmtsUlRRU2RmZFhwUlhZcUFWRmJlQV9aYXBDUU5SZ2ZrZkFLc0E",
-      "description": "Jogos de hoje: quem joga no futebol e onde assistir ao vivo – segunda-feira (21/12/2026) &nbsp;&nbsp; LANCE!",
-      "imageUrl": null,
-      "source": "LANCE!",
-      "publishedAt": "2026-12-21T08:30:00.000Z",
-      "firstSeenAt": "2026-12-21T09:40:33.146Z",
-      "lastSeenAt": "2026-12-21T09:40:33.146Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-21T09:40:33.146Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 9,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-21T19:27:41.019Z",
       "ok": true,
@@ -480,35 +441,34 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-22T15:42:04.519Z",
+      "ok": true,
+      "partial": true,
+      "observedArticles": 10,
+      "newArticles": 10,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "mundo",
+        "africa"
+      ],
+      "inmetChecked": false,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-22T07:59:14.393Z",
+  "lastSuccessfulAt": "2026-12-22T15:42:04.519Z",
   "latest": {
     "alerts": {
-      "checked": true,
-      "checkedAt": "2026-12-22T07:59:14.393Z",
-      "warnings": [
-        {
-          "id": "56795",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-23T00:00:00.000Z",
-          "endsAt": "2026-12-23T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        }
-      ]
+      "checked": false,
+      "checkedAt": "2026-12-22T15:42:04.519Z",
+      "warnings": []
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-22T07:59:14.393Z",
+      "checkedAt": "2026-12-22T15:42:04.519Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
