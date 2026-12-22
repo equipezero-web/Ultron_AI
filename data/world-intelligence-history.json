@@ -4,10 +4,142 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-22T15:42:04.519Z",
-  "oldestEventAt": "2026-12-21T16:00:00.000Z",
-  "windowStartAt": "2026-12-21T15:42:04.519Z",
+  "updatedAt": "2026-12-22T21:02:52.376Z",
+  "oldestEventAt": "2026-12-21T22:18:07.000Z",
+  "windowStartAt": "2026-12-21T21:02:52.376Z",
   "events": [
+    {
+      "id": "event-3a60caed",
+      "category": "mundo",
+      "title": "‘Depende de um empenho político’, diz executiva da Copa do Mundo Feminina sobre Manaus ficar de fora do campeonato - Portal",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2RsUnpkT0taU1EwSVZYb20xQzEyVWNNbVRIYjBTM3pxNk1FWGcybmlNWFFKdDUxekgzUDBWUXQ4eW1lTk03WGRiNlRUWmgtV216ZDhDSVZsVDdUNlJrYWNKZWNtUjIyaVFkeGJubUY3ZkNHRlJKTXNuQVBYQm1rbnE0QWROdkhTVDRnYzU1LWFrVjVEMi1sWlo5dHo0TC1PaGI5aDRQNjNTc05xd1VWeVRVblNZWGFzT3FJaW5lWEtJNXlCeG1kU2RxUWVfdVhpNWxlT2JqNnoxQWFqeVpR",
+      "description": "‘Depende de um empenho político’, diz executiva da Copa do Mundo Feminina sobre Manaus ficar de fora do campeonato &nbsp;&nbsp; Portal - Rios de Notícias",
+      "imageUrl": null,
+      "source": "Portal - Rios de Notícias",
+      "publishedAt": "2026-12-22T20:35:40.000Z",
+      "firstSeenAt": "2026-12-22T21:02:52.376Z",
+      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+    },
+    {
+      "id": "event-64d68507",
+      "category": "brasil",
+      "title": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico",
+      "description": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou, nesta terça-feira (22), a proibição de produtos como incensos, cosméticos e dispositivo médico. Ausência de regularização e fórmulas diferentes das aprovadas são alguns dos problemas. O órgão determinou a apreensão dos seguintes produtos: Incenso HXJ Chen, Incenso Aromatizador de Ambiente HXJ Chen e Aromatizador de Ambiente Repelente de Mosquito HXJ Chen. Notícias relacionadas: Anvisa proíbe venda de produto antimofo, sem registro sanitário. Anvisa proíbe importação de insumos para canetas emagrecedoras. Anvisa suspende suplementos e proíbe venda de coxinha contaminada. Segundo a agência, os produtos importados não têm regularização e são comercializados por empresa sem autorização de funcionamento para importação. A medida proíbe a importação, a venda e a divulgação dos itens. Ainda nesta data foi publicada medida de recolhimento do dispositivo médico Beta-Pro Inject, cujos lotes tenham sido fabricados a partir de 13/11/2026. O produto é da empresa Procell Indústria Comércio Importação e Exportação de Biomateriais e Pro",
+      "imageUrl": "https://imagens.ebc.com.br/uO9eJaMe5PBo7fSYtnqHT73SWoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/09/0d7a5833.jpg?itok=ry8qeRZ_",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-22T20:16:00.000Z",
+      "firstSeenAt": "2026-12-22T21:02:52.376Z",
+      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+    },
+    {
+      "id": "event-910b4e00",
+      "category": "brasil",
+      "title": "Brasileira se torna primeira mestra surdocega da América Latina",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
+      "description": "O ano era 1992, a cidade era Itabuna, no sul da Bahia. Grávida de seis meses, Sandra Farias deu à luz duas meninas, Janinne e Jéssica. Em decorrência da prematuridade do parto, Janinne ficou surdocega. Em busca de profissionais que ajudassem no desenvolvimento da criança, a família se mudou para Salvador. Essa mudança selou o destino de toda a família. Trinta e quatro anos depois, Janinne Pires Farias se tornaria a primeira pessoa surdocega congênita total da América Latina a obter o título de mestra. A defesa de sua dissertação ocorreu em 14 de dezembro, na Universidade Federal do Oeste da Bahia (Ufob), em Barreiras. Antes, ela já havia se formado em pedagogia pela Universidade do Estado da Bahia, em Salvador, sendo a primeira estudante surdocega congênita total a ingressar e se formar em uma universidade pública no Brasil. O tema de sua dissertação de mestrado foi inteiramente inspirado em sua vida: Narrativas Autobiográficas de Uma Pessoa Surdocega . O trabalho foi aprovado com nota máxima por uma banca formada por professores da instituição, professoras da Universidade Estadual d",
+      "imageUrl": "https://imagens.ebc.com.br/QoilE_B74cgCfUIOPP7ZaqHZedo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/22/bedd6a90-70b6-4a51-8a25-49f9f49dffc7.jpg?itok=fbtsNhuD",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-22T19:54:00.000Z",
+      "firstSeenAt": "2026-12-22T21:02:52.376Z",
+      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+    },
+    {
+      "id": "event-7577e3be",
+      "category": "mundo",
+      "title": "Vitor Tavares fecha 2026 como número 1 do mundo do parabadminton; Brasil soma 20 posições no top 10",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdFVrRUhnNFEybV9MOGM4SGxpenEyMVRoU0lwXy03eHdYMTg3Q2I0djhFMUlnZG8zYi1jcThSWms0WlRMak05Z3BRdF9ERllNY2l1ZlgwSUFtR1hqeFRvVi1helY3M1lFRmkwWEVJZTBhNlI3OEtRcUpSc1BWZDBJUjBEVjdBNlBnWnFpaGNkVTBqZkpvYzNqVkFCbXdrbEpaalFuR3lCcTdfOUYyVGhvd1FNOXdkVm9RdkdXZFRqb0tid1JvcG1DaE1qMVg3a1BORG9teg",
+      "description": "Vitor Tavares fecha 2026 como número 1 do mundo do parabadminton; Brasil soma 20 posições no top 10 &nbsp;&nbsp; Surto Olímpico",
+      "imageUrl": null,
+      "source": "Surto Olímpico",
+      "publishedAt": "2026-12-22T19:30:00.000Z",
+      "firstSeenAt": "2026-12-22T21:02:52.376Z",
+      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+    },
+    {
+      "id": "event-ca65c086",
+      "category": "brasil",
+      "title": "10 comentaristas e influenciadores que acompanham o Big Brother Brasil nas redes sociais",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YdzBkV2hDNUcxQzZJbkRKYm9PcmdjemZRYkxTSTlQTTZWZHJsT3g4VnRaYUlrTUh5SlRxU0pqQmdtRmVTUEdWWVJnZWNwUmJWSGd5TEhrdw",
+      "description": "10 comentaristas e influenciadores que acompanham o Big Brother Brasil nas redes sociais &nbsp;&nbsp; EldoGomes.com.br",
+      "imageUrl": null,
+      "source": "EldoGomes.com.br",
+      "publishedAt": "2026-12-22T19:05:41.000Z",
+      "firstSeenAt": "2026-12-22T21:02:52.376Z",
+      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+    },
+    {
+      "id": "event-c510ddf8",
+      "category": "clima",
+      "title": "Sob efeito do El Niño, verão no Acre terá menos chuva e calor até 3 °C acima da média",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRE5jRVlzcF9Tc245d1U3VHNlOFRPenlrMlBkdnZBLXNiOTRmbWluMmh3aXBhUkdOWUJJd1ZQdllSVE5Pcl9PN2pIdmpxRnFoRWZ4ampER3NFLVBONFEyR3RacEdDbk5zbkUyZ1BFS015NXoyN0Q0ZEt5bUVFdXBvOGpRMmRDV0wtLThGRkdCUkVSM29xZ19oR2ZKTE9RNU5SQWNsNlh2MW9ZUmk0X2JSWU5DNlZlS19tWDlMYXRTbS15cjR5eko4bHF0cmJPQQ",
+      "description": "Sob efeito do El Niño, verão no Acre terá menos chuva e calor até 3 °C acima da média &nbsp;&nbsp; A Gazeta do Acre",
+      "imageUrl": null,
+      "source": "A Gazeta do Acre",
+      "publishedAt": "2026-12-22T19:00:19.000Z",
+      "firstSeenAt": "2026-12-22T21:02:52.376Z",
+      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+    },
+    {
+      "id": "event-6fe4daae",
+      "category": "santa-catarina",
+      "title": "Chuva forte e calor: Defesa Civil alerta para temporais em São Paulo e outros estados",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40SmRzdzFNMHFtanBBeFR1YzhJNkRyaGFaRk1Hd19ZWjdTam0yNUw3eDR0OXgtNHp1NTJMYVRkenN2SEs4aDFIR3Z6alhhSHB5d0YwelRJdU44aGgzWjZwVk5CVGxJa1g2bGdRWHIzYmlrcHlmQ3ZVQm1IbU81bFE",
+      "description": "Chuva forte e calor: Defesa Civil alerta para temporais em São Paulo e outros estados &nbsp;&nbsp; TVT News",
+      "imageUrl": null,
+      "source": "TVT News",
+      "publishedAt": "2026-12-22T18:58:38.000Z",
+      "firstSeenAt": "2026-12-22T21:02:52.376Z",
+      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+    },
+    {
+      "id": "event-8b8a8ab4",
+      "category": "santa-catarina",
+      "title": "Defesa Civil alerta para risco de temporais em Santa Catarina entre terça e quinta-feira",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFVKTmhSMTJpUHdWQVUzRGRwUm1PMk5kSkNZYkJCRUM5dWZ0QVBnbTBzVE5ZdEtlVmE5Yk1maEozNTJIb0ttNnphZjJRcUxFNzVBWHhSUldnakthRlZNTElpREZJbDdfblVDVVMyYy1udk1tZjlFMEtuUEZwcWtsbUpQdGdMdnpNc0RwbkZzU2tZaXcxWUkzMkZDb2VGTTNtSnJYSUlDNWNiTmxrMDkwZjBtcHctU2RNNTBRTkdvUEZ2UUxYUENBanpUNnNsbXhJRHhwSlFFLXlHVEdZ",
+      "description": "Defesa Civil alerta para risco de temporais em Santa Catarina entre terça e quinta-feira &nbsp;&nbsp; Tudo Sobre Xanxerê",
+      "imageUrl": null,
+      "source": "Tudo Sobre Xanxerê",
+      "publishedAt": "2026-12-22T18:54:00.000Z",
+      "firstSeenAt": "2026-12-22T21:02:52.376Z",
+      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+    },
+    {
+      "id": "event-23d10488",
+      "category": "brasil",
+      "title": "Neymar chama Nikolas Ferreira de “futuro presidente do Brasil”",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEFiT0hnbE5PVkNaX0g2ZW9vNDdIQ1AtYjFGalh5VWNCanR2b3U2X0U5bEpMWlRBRnZzWTIzTHoxSklRenY4R08wa2tTMktrX1dLTjJDZUxmQzRKenJydDhNYjVJUHIyNkVzTWg4QVNKZG0yblFSUWg1N1duVGIwR1YwNFZjeFkyWkZJS2wtYWtFVnZzVnJLd09XcDcwVkhZLUN3dWZB",
+      "description": "Neymar chama Nikolas Ferreira de “futuro presidente do Brasil” &nbsp;&nbsp; Brasil Paralelo",
+      "imageUrl": null,
+      "source": "Brasil Paralelo",
+      "publishedAt": "2026-12-22T18:33:35.000Z",
+      "firstSeenAt": "2026-12-22T21:02:52.376Z",
+      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+    },
+    {
+      "id": "event-236c928b",
+      "category": "santa-catarina",
+      "title": "Temporais na Região Sul geram 7,9 mil acionamentos de seguros, aponta FenSeg | SEGS Portal Nacional de...",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRkxFOXdvMHQzZGxqVUstSGZ6cWdRVmR0dHdwZEFGbFJlWmNzTEFGakhTQmNVdGlzbFkwUjV0WF9vTFFUZVVleE5jNmdEa0p6N2pEdDVPQXM3YkhnUUEwWUwzdVhMblRHdjZLejVuYmRMNHlxd01DTm04TVZvX3hQdEkyNFRpcThpMEFFQUtNMkEyRGxpT1BvOTRHWWNkSVNJUmVJOUlZd3J6cTRqZUw2Q1ItaU95ei1kMUHSAboBQVVfeXFMTUZMRTl3bzB0M2RsalVLLUhmenFnUVZkdHR3cGRBRmxSZVpjc0xBRmpIU0JjVXRpc2xZMFI1dFhfb0xRVGVVZXhOYzZnRGtKejdqRHQ1T0FzN2JIZ1FBMFlMM3VYTG5UR3Y2S3o1bmJkTDR5cXdNQ05tOE1Wb194UHRJMjRUaXE4aTBBRUFLTTJBMkRsaU9Qbzk0R1ljZElTSVJlSTlJWXdyenE0amVMNkNSLWlPeXotZDFB",
+      "description": "Temporais na Região Sul geram 7,9 mil acionamentos de seguros, aponta FenSeg | SEGS Portal Nacional de... &nbsp;&nbsp; SEGS Portal Nacional",
+      "imageUrl": null,
+      "source": "SEGS Portal Nacional",
+      "publishedAt": "2026-12-22T18:08:24.000Z",
+      "firstSeenAt": "2026-12-22T21:02:52.376Z",
+      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+    },
+    {
+      "id": "event-7bc088c9",
+      "category": "mundo",
+      "title": "Por que cena que aparece depois dos créditos de 'Vingadores' está gerando revolta nos fãs da Marvel",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnNEVWU0trcHRNSEtxUjNnWXBfc2VSR01MWmo1NW52a0JOSTJiTzd6b2V1bTBQalVHYUpCei1GSDZOWWhXUUFGcUpHRDczem5uZlh6SFFTZy1tVHRLNmJLZ0xiSQ",
+      "description": "Por que cena que aparece depois dos créditos de 'Vingadores' está gerando revolta nos fãs da Marvel &nbsp;&nbsp; BBC",
+      "imageUrl": null,
+      "source": "BBC",
+      "publishedAt": "2026-12-22T17:48:48.000Z",
+      "firstSeenAt": "2026-12-22T21:02:52.376Z",
+      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+    },
     {
       "id": "event-a78a3a4e",
       "category": "mundo",
@@ -105,6 +237,18 @@
       "lastSeenAt": "2026-12-22T15:42:04.519Z"
     },
     {
+      "id": "event-60a96e13",
+      "category": "clima",
+      "title": "La Niña pode voltar em 2027 e mudar o ritmo dos rios da Amazônia",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZHFFRjhFSDdGU0hFY2M5bFFvQ2dVcEdCRFl3VFNYaEFLTTdfWWtJdjFMVGZqZTZTenUzOVZJTTY1MU0tU3JfVkRvQXBRejlzWkNsUTdkV19ET3RvcWlnNGNpbzdXeDdhVWpHbGdVckc0MHpGRV9WODN6YVdnVXRwMnpTRVpYd1RzZHc",
+      "description": "La Niña pode voltar em 2027 e mudar o ritmo dos rios da Amazônia &nbsp;&nbsp; Revista Amazônia",
+      "imageUrl": null,
+      "source": "Revista Amazônia",
+      "publishedAt": "2026-12-22T11:30:00.000Z",
+      "firstSeenAt": "2026-12-22T21:02:52.376Z",
+      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+    },
+    {
       "id": "event-d33b0076",
       "category": "mundo",
       "title": "Confira os principais destaques do Jornal O Dia desta terça (22)",
@@ -115,6 +259,18 @@
       "publishedAt": "2026-12-22T11:11:53.000Z",
       "firstSeenAt": "2026-12-22T15:42:04.519Z",
       "lastSeenAt": "2026-12-22T15:42:04.519Z"
+    },
+    {
+      "id": "event-7976f8b",
+      "category": "clima",
+      "title": "Calor de até 38 °C e El Niño forte: se o desperdício continuar, a torneira vai secar de vez na região",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2FlM3FBa0ZMLWx5WnNiMkVaQkFTa0JEWlFkTUktZTIwSzN2ME9ydU5rdmRXUjZBZlg1STZqZmNuMGhXdE5tWTZJVWRmd1FsTmR0OXZKcTFtdkVWNk5nYklFQXZFUy1TMmpYRE0zeTVkSzdFTEV6R2UtejZCS2xsMVRILWFTMWdWWlIyV05pS05RNjA1MVRTMG92Qnl0UVJIYzd0YkNKajh4b2dRX3I0SVFPczR1ODVwbGFmc19BbEgtLVY2OXE1WmZB",
+      "description": "Calor de até 38 °C e El Niño forte: se o desperdício continuar, a torneira vai secar de vez na região &nbsp;&nbsp; Por Dentro de Tudo",
+      "imageUrl": null,
+      "source": "Por Dentro de Tudo",
+      "publishedAt": "2026-12-22T10:57:00.000Z",
+      "firstSeenAt": "2026-12-22T21:02:52.376Z",
+      "lastSeenAt": "2026-12-22T21:02:52.376Z"
     },
     {
       "id": "event-c0363dfd",
@@ -295,121 +451,9 @@
       "publishedAt": "2026-12-21T22:18:07.000Z",
       "firstSeenAt": "2026-12-22T01:44:13.741Z",
       "lastSeenAt": "2026-12-22T01:44:13.741Z"
-    },
-    {
-      "id": "event-372186c5",
-      "category": "brasil",
-      "title": "Inep divulga resultados individuais do Encceja 2026",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-divulga-resultados-individuais-do-encceja-2026",
-      "description": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) tornou públicos, nesta segunda-feira (21), os resultados individuais do Exame Nacional para Certificação de Competências de Jovens e Adultos (Encceja) 2026. Também foram disponibilizados os resultados do exame destinado às pessoas privadas de liberdade e aos jovens que cumprem medida socioeducativa (Encceja PPL). Notícias relacionadas: Inep divulga gabarito oficial do Encceja 2026; saiba como conferir. Para conferir seu desempenho, o candidato deve acessar a Página do Participante, disponível no Sistema Encceja . Os participantes que atingirem o mínimo de 100 pontos em cada área de conhecimento e nota igual ou superior a 5 na redação são considerados habilitados e poderão solicitar o certificado de conclusão dos ensinos fundamental ou médio. Quem alcançar a pontuação mínima em apenas algumas das áreas de conhecimento pode solicitar a Declaração Parcial de Proficiência e aproveitar esses resultados para realizar, em outro momento, apenas as provas das áreas em que ainda não tenham atingido a pontuação exig",
-      "imageUrl": "https://imagens.ebc.com.br/c5JGN1UkwzUKjV8laHE7eneigS4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/encceja.jpeg?itok=X40CN0fK",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-21T18:40:00.000Z",
-      "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-21T19:27:41.019Z"
-    },
-    {
-      "id": "event-2c1a6104",
-      "category": "mundo",
-      "title": "Confira as principais notícias do mundo na tarde desta segunda-feira (21)",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdDVGRU4zT21mTmVvc2NzN1ZCeWl0OTNUM1JuTXY0bDBRdHF0VHdNYko2cXg4MGNqZG9QdFdldVFIUXJtTjJEWlp0SmZqRnFGa3ZBVWR2WkV4TTJsbUdvb3BLZ1VGNExSNG9XX2RSelpJZXhyTUhoSUNOdEVJT3FwZ2tyM2ZLcUR3blh3SUhFdVYxSndWcUpCUmw1RzVVZmJRTUF0bHR6QldxLXpDeGQtUWlMeDJudlpEeFRhQTFtUXFadjVYcFQ3Qjlwcw",
-      "description": "Confira as principais notícias do mundo na tarde desta segunda-feira (21) &nbsp;&nbsp; Tribuna do Sertão",
-      "imageUrl": null,
-      "source": "Tribuna do Sertão",
-      "publishedAt": "2026-12-21T18:32:01.000Z",
-      "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-21T19:27:41.019Z"
-    },
-    {
-      "id": "event-5cf938e2",
-      "category": "brasil",
-      "title": "Ação humana responde por 51,1% das mortes por calor entre pobres",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres",
-      "description": "Um estudo inédito estima que cerca de 75,8 mil pessoas de baixa renda morreram no país por causas associadas ao calor provocado pela ação humana no período de 2000 a 2018. Isso equivale a uma média de 11 mortes por dia. A estimativa corresponde a pouco mais da metade (51,1%) do total de mortes associadas ao calor entre pessoas de baixa renda. Notícias relacionadas: Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora. Entenda o solstício de verão, fenômeno que marca o início da estação. Verão sob efeito do El Niño terá calor excessivo e chuvas extremas. Isso significa que, em um cenário hipotético sem a influência humana no clima, o número de mortes por causas associadas ao calor seria de 70,3 mil, em vez de 146,1 mil. Os dados fazem parte do estudo Mortalidade Relacionada ao Calor Atribuível às Mudanças Climáticas Induzidas pelo Homem , publicado na edição de novembro da revista científica internacional The Lancet Planetary Health. A publicação é dedicada a pesquisas que investigam as relações entre a saúde humana, o meio ambiente e as mudanças climáticas. Para chegar à",
-      "imageUrl": "https://imagens.ebc.com.br/sJJ_hk2N6_l0hgG60wPho6KUZBc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/17/_rbr5115.jpg?itok=Gu1z34F9",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-21T18:30:00.000Z",
-      "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-21T19:27:41.019Z"
-    },
-    {
-      "id": "event-239a8b1a",
-      "category": "brasil",
-      "title": "Retrospectiva 2026: os acontecimentos que marcaram a moda",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOEQwaFBEZUp5RTV2VDJ2UUNZQkczOExZRlJ3RXF0TUxFMFZTNi1qZzRjVEpzS3BQcUVrNC1CODZwOWsza3dUVDZDWEdrTkJ5b0Z6V2NQWHVET1ZxVm5lUEU2X041MEh2b2FwYldLaHhNcS1fVnJuM3Y4cktwLW5ubEEwMEFqOVNf",
-      "description": "Retrospectiva 2026: os acontecimentos que marcaram a moda &nbsp;&nbsp; ELLE Brasil",
-      "imageUrl": null,
-      "source": "ELLE Brasil",
-      "publishedAt": "2026-12-21T18:22:48.000Z",
-      "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-21T19:27:41.019Z"
-    },
-    {
-      "id": "event-75b37aa8",
-      "category": "santa-catarina",
-      "title": "Verão começa com onda de calor e possibilidade de temporais isolados em Santa Catarina",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU3pUU3E0T0tEZTdHbXdkd0N5cTNpeW5keFd4cVB4NjJjdnFqdnVNQ1EyS2lmOUh2TFhLU3lwdFBoam9UOHBlTlNWSFdlNjlUWE52VDlkbEFhWXRUNzFyaF92VmFMOXZYMVp6dUxEekI2ekx2Y0h3SzJ1cDlwZGNlbVhqTTkyNDZXMUJ2S2JiRU8zeC11b25sNjNhT2lZQVpGOVd2QjhCamh1OGxGU2NtaXVxYlcyOGs",
-      "description": "Verão começa com onda de calor e possibilidade de temporais isolados em Santa Catarina &nbsp;&nbsp; Deolhonailha",
-      "imageUrl": null,
-      "source": "Deolhonailha",
-      "publishedAt": "2026-12-21T18:11:43.000Z",
-      "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-22T07:59:14.393Z"
-    },
-    {
-      "id": "event-6dd38a85",
-      "category": "brasil",
-      "title": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
-      "description": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma tributária sobre o consumo. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário da Corte. O acordo foi firmado entre o governo federal e confederações do setor produtivo, que apontaram dificuldades operacionais e pendências na regulamentação do novo sistema tributário. Com a mudança, o período de testes da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) será prorrogado por dois meses. A cobrança do Imposto Seletivo (IS), conhecido como Imposto do Pecado, também começará em março. Por que houve adiamento? Notícias relacionadas: Setor produtivo elogia adiamento da reforma tributária pelo governo. Governo aceita aumentar período de testes da reforma tributária. STF mantém início da reforma tributária em janeiro de 2027. As entidades empresariais alegaram que parte dos contribuintes ainda não estava preparada para cump",
-      "imageUrl": "https://imagens.ebc.com.br/yv7nekcHRSnPjGVI_BZ4Xr_XZ6w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/07/0d9a7633_1.jpg?itok=huNFWthf",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-21T17:46:00.000Z",
-      "firstSeenAt": "2026-12-21T19:27:41.019Z",
-      "lastSeenAt": "2026-12-21T19:27:41.019Z"
-    },
-    {
-      "id": "event-48c7469f",
-      "category": "clima",
-      "title": "Verão em Petrópolis será mais quente e com chuva acima da média",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeDNGdGFzWElObWRHV3hyTVZLSW9teDBod3VDM0NnNXNvcjZmZWllMFU5U2lMM0FSSDhSZk9lcmdjT1p0cGhxMFlmeWxySXd6VVhpdXpkUzl1eXN6SHpKOHQ2d1FPVG1jR0hBa2dPX2ozQzlSVTREVkdjTTlOd0JhOFZ6cjhTUW45dWVaV2dtSFNTdjg1ZkhoNFhJX3laZjJVUzIyRTR6Zk9DazNq",
-      "description": "Verão em Petrópolis será mais quente e com chuva acima da média &nbsp;&nbsp; Tribuna de Petrópolis",
-      "imageUrl": null,
-      "source": "Tribuna de Petrópolis",
-      "publishedAt": "2026-12-21T17:30:32.000Z",
-      "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T07:59:14.393Z"
-    },
-    {
-      "id": "event-1f99995e",
-      "category": "santa-catarina",
-      "title": "Primavera chega ao fim com sete tornados registrados no Paraná | Repórter Brasil Tarde | TV Brasil | Notícias",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZGZtQkMzRVZFR0Naem9Ra2NvbUNNMEJyU1RXTXRzcVM3UDZ2c3ZqV003S3dVZDl3ZUJvNHFKSEhCTjBlTW5jLXRRaVpEbFVqOGZaREFULWZuaWFYdmFBdWtPZVVCSGhReXJ2OGZYOW5FQ1NrUlV1a2dNaWRKSTZqenNHQ3JFZkxmTnRUNFFibk9KUWhNaHhCRzBHRXgzZERYMnlodFYtU3kwZlFqSF92b2x0OEx4TkNSTVBBaA",
-      "description": "Primavera chega ao fim com sete tornados registrados no Paraná | Repórter Brasil Tarde | TV Brasil | Notícias &nbsp;&nbsp; TV Brasil |",
-      "imageUrl": null,
-      "source": "TV Brasil |",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T07:59:14.393Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-21T19:27:41.019Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 12,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-22T01:44:13.741Z",
       "ok": true,
@@ -456,19 +500,97 @@
       ],
       "inmetChecked": false,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-22T21:02:52.376Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 13,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-22T15:42:04.519Z",
+  "lastSuccessfulAt": "2026-12-22T21:02:52.376Z",
   "latest": {
     "alerts": {
-      "checked": false,
-      "checkedAt": "2026-12-22T15:42:04.519Z",
-      "warnings": []
+      "checked": true,
+      "checkedAt": "2026-12-22T21:02:52.376Z",
+      "warnings": [
+        {
+          "id": "56808",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-23T00:00:00.000Z",
+          "endsAt": "2026-12-23T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56801",
+          "title": "Chuvas Intensas",
+          "severity": "Perigo Potencial",
+          "phase": "vigente",
+          "regions": [],
+          "startsAt": "2026-12-22T00:00:00.000Z",
+          "endsAt": "2026-12-23T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56807",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-23T00:00:00.000Z",
+          "endsAt": "2026-12-24T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56802",
+          "title": "Baixa Umidade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-23T00:00:00.000Z",
+          "endsAt": "2026-12-23T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56803",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [],
+          "startsAt": "2026-12-23T00:00:00.000Z",
+          "endsAt": "2026-12-23T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        }
+      ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-22T15:42:04.519Z",
+      "checkedAt": "2026-12-22T21:02:52.376Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
