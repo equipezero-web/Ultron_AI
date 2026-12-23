@@ -4,10 +4,154 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-23T15:13:02.340Z",
-  "oldestEventAt": "2026-12-22T15:23:22.000Z",
-  "windowStartAt": "2026-12-22T15:13:02.340Z",
+  "updatedAt": "2026-12-23T20:43:05.229Z",
+  "oldestEventAt": "2026-12-22T22:31:36.000Z",
+  "windowStartAt": "2026-12-22T20:43:05.229Z",
   "events": [
+    {
+      "id": "event-20128e3e",
+      "category": "santa-catarina",
+      "title": "Defesa Civil alerta para temporal com raios, ventos fortes e risco de alagamentos no Norte de SC",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeTczbWFGRnpjVXVOV0lLTGJBQzQ4endJbUk2azJleGtjWHNyOWNNV3lqVFhBOUJmRFNyVWljc2ZjS0xaOWxUcVcwN2phSDFUdjBtX2xZX3VicThVdXQ2OWNQUXIyRzAybFpzcldaajFuM3Nma2x4OEY0OG1GVnlkd3ppYlhWMldxbkRGcWZtZzhaZXVjeEhCYkxRREVvaXhkRF9FQjlXZWlGZEVRc05oOUlYeUIyaDRxN3RBemlSMA",
+      "description": "Defesa Civil alerta para temporal com raios, ventos fortes e risco de alagamentos no Norte de SC &nbsp;&nbsp; OCP News",
+      "imageUrl": null,
+      "source": "OCP News",
+      "publishedAt": "2026-12-23T20:23:41.000Z",
+      "firstSeenAt": "2026-12-23T20:43:05.229Z",
+      "lastSeenAt": "2026-12-23T20:43:05.229Z"
+    },
+    {
+      "id": "event-e3eaadbc",
+      "category": "mundo",
+      "title": "Canadá diz que drone russo danificou acomodações diplomáticas em Kiev",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYlVoakNVMjhBalJ4eHRrRXA2QURYSkNMckIzdUcxQnoydDBhUWxuMGZ5X1E1ODNlUm1YUi1CdEFJbDZWZEF6bThzTHhfV0hGeVlUMGtwRkxZWGdkdDZFYkRqWFVWNzJ2WHAtcG5iXzNxM2R2emJzQk9meVR3Y1N5YTJyS0p2bTRmcXZrUTY1LWhoUWNuZm5zMWV0VHR3ejZpR2NHQW5SV1FycUtWcGZn",
+      "description": "Canadá diz que drone russo danificou acomodações diplomáticas em Kiev &nbsp;&nbsp; SBT News",
+      "imageUrl": null,
+      "source": "SBT News",
+      "publishedAt": "2026-12-23T20:17:54.000Z",
+      "firstSeenAt": "2026-12-23T20:43:05.229Z",
+      "lastSeenAt": "2026-12-23T20:43:05.229Z"
+    },
+    {
+      "id": "event-e2d0f9ab",
+      "category": "mundo",
+      "title": "FIFA escolhe Rabat, no Marrocos, para sediar partidas decisivas da repescagem da Copa 2027",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV0pCUGFDclV5dzFlRm8tbVpSUjhCbUt6MHM5MmJGb1BsbVJaTTlYdXZELXhwNHVZME84SFY0b0lBRmpSRTVuT2dpSEx3MVdxallMNW9VYkM5REdfd3FESFY0cHJzQlB5OXlyTDI5eHBVc3BMYmpoQzhiZXBHVmR4UjVlRjdnc3B1TmRxd1pic19OR1lmOTRUUDl0cFFCOVo2Z0dwSk1YVkJkS0pkYmt4RGhvQzU0TXlvcWNtRTR0ZnVTdw",
+      "description": "FIFA escolhe Rabat, no Marrocos, para sediar partidas decisivas da repescagem da Copa 2027 &nbsp;&nbsp; Surto Olímpico",
+      "imageUrl": null,
+      "source": "Surto Olímpico",
+      "publishedAt": "2026-12-23T20:02:42.000Z",
+      "firstSeenAt": "2026-12-23T20:43:05.229Z",
+      "lastSeenAt": "2026-12-23T20:43:05.229Z"
+    },
+    {
+      "id": "event-4d620328",
+      "category": "brasil",
+      "title": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus",
+      "description": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender aproximadamente 10 mil pacientes que tratam cinco tipos de câncer. A estimativa foi anunciada, nesta quarta-feira (23), pelo ministro da Saúde, Alexandre Padilha. Notícias relacionadas: Saúde abre consulta pública sobre inclusão de remédio contra câncer. Ele fez o anúncio ao encerrar a primeira rodada do Comitê de Negociação de Preços do ministério. Atualmente, a prescrição dessa medicação já é aprovada pela Comissão Nacional de Incorporação de Tecnologias (Conitec) para o câncer do tipo melanoma. Os pacientes, no entanto, são atendidos principalmente a partir de ações judiciais. Agora, caso aprovado, conforme o ministério defende, a incorporação vai beneficiar também quem trata o câncer de mama, o de colo de útero, o de pulmão e o de esôfago. A projeção de alcançar 10 mil novos pacientes e o cronograma de chegada às unidades no primeiro semestre do ano que vem ainda não estão garantidos e dependem da deliberaç",
+      "imageUrl": "https://imagens.ebc.com.br/F95GDvyYmeX-AcmVWtzl8ImaSqc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc8182_2.jpg?itok=HQrvFG9I",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-23T19:55:00.000Z",
+      "firstSeenAt": "2026-12-23T20:43:05.229Z",
+      "lastSeenAt": "2026-12-23T20:43:05.229Z"
+    },
+    {
+      "id": "event-8e610238",
+      "category": "brasil",
+      "title": "Governo e Justiça reconhecem erro na prisão de chineses na ditadura",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura",
+      "description": "Apenas três dias depois do Brasil mergulhar nas trevas que durariam mais de 20 anos, nove cidadãos chineses sentiram a mão pesada da ditadura militar instaurada no país. Eram comerciantes, jornalistas e economistas, todos vivendo regularmente no Brasil. Mas isso não impediu o governo recém imposto de prendê-los e julgá-los sem respeitar o processo legal. Wang Weizhen, Ju Qingdong, Hou Fazeng, Wang Zhi, Su Ziping, Zhang Baosheng, Wang Yaoting, Ma Yaozeng e Song Guibao foram arrancados das próprias casas no Rio de Janeiro, sem ordem judicial, em abril de 1964. Notícias relacionadas: Funai vai usar tecnologia para comprovar presença ancestral indígena. Crimes contra mulheres tem aumento no estado de São Paulo. Natal no RJ: Plantão Judiciário atenderá mulheres vítimas de violência. Foram acusados de espionagem e “atividades subversivas”. Em janeiro de 1965, foram condenados a dez anos de reclusão. Meses depois, em abril, foram expulsos do Brasil antes mesmo do julgamento do recurso apresentado pela defesa. E agora, 62 anos depois da prisão, a Justiça Militar e o Ministério da Justiça ped",
+      "imageUrl": "https://imagens.ebc.com.br/a-XpO0H4NKhiK5pdsASmXj-WkGQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/design_sem_nome_4.jpg?itok=e8DfzIZA",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-23T19:50:00.000Z",
+      "firstSeenAt": "2026-12-23T20:43:05.229Z",
+      "lastSeenAt": "2026-12-23T20:43:05.229Z"
+    },
+    {
+      "id": "event-e4421ad5",
+      "category": "brasil",
+      "title": "Radialista Mara Régia entra para galeria do Museu da Imagem e do Som",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som",
+      "description": "A jornalista e radialista da Empresa Brasil de Comunicação (EBC) Mara Régia vai integrar a galeria do tradicional projeto “Depoimentos para a Posteridade”, promovido pela Fundação Museu da Imagem e do Som do Rio de Janeiro (MIS-RJ). A honraria marca um momento simbólico na carreira da comunicadora, coincidindo com a celebração dos 45 anos do programa Viva Maria , apresentado por Mara Régia na Rádio Nacional. Criada com o objetivo de preservar a memória cultural do Brasil, a série “Depoimentos para a Posteridade” reúne relatos de personalidades dos mais diversos campos da cultura. Desde 1966, o projeto pioneiro do MIS eterniza histórias que contribuem para construir a identidade do país. Notícias relacionadas: Programa Viva Maria, da Nacional, faz 33 anos e é homenageado na Argentina. “Este reconhecimento me toca ainda mais neste ano em que o programa Viva Maria completa 45 anos no ar. O contato chegou como uma oportunidade de revisitar minha trajetória, recordar os caminhos que me levaram aos microfones da Rádio Nacional de Brasília e compartilhar lembranças de uma história construíd",
+      "imageUrl": "https://imagens.ebc.com.br/bTKTlb18bVcs2EOGhmawdniJ58w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/radio-nacional-mara-regia-credito-fabio-rodrigues-pozzebom-agencia-brasil-1-.jpg?itok=01gkj5bz",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-23T19:33:00.000Z",
+      "firstSeenAt": "2026-12-23T20:43:05.229Z",
+      "lastSeenAt": "2026-12-23T20:43:05.229Z"
+    },
+    {
+      "id": "event-3934d710",
+      "category": "brasil",
+      "title": "Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio",
+      "description": "O alerta sonoro da Defesa Civil municipal do Rio de Janeiro sobre o calor extremo, enviado pelo sistema Cell Broadcast na tarde de terça-feira (22), foi o primeiro já utilizado pela cidade para chamar a atenção para os cuidados com a alta temperatura. O envio ocorreu às 13h30, informando que a cidade havia entrado no nível Calor 4 , que se caracteriza quando há registro de temperaturas muito elevadas, entre 40 graus Celsius (°C) e 44°C, com previsão de continuidade ou aumento por, pelo menos, três dias seguidos. Notícias relacionadas: Onda de calor: DF e 15 estados devem esquentar 5ºC acima da média. Governo do Rio alerta municípios para cuidados com calor extremo. Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos. O único registro anterior de Calor 4 na cidade foi em 17 de fevereiro de 2025, mas os avisos de alerta naquele dia foram feitos por meio de SMS e WhatsApp. A escala com níveis de calor foi criada em 2024. A tecnologia de envio de alertas em massa é resultado de uma determinação da Agência Nacional de Telecomunicações (Anatel), encaminhada às operadoras",
+      "imageUrl": "https://imagens.ebc.com.br/wWPzdMubkhPoqB8KCJVBC9daPL0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/20/calorff_3.jpg?itok=xDiPQkp2",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-23T19:25:00.000Z",
+      "firstSeenAt": "2026-12-23T20:43:05.229Z",
+      "lastSeenAt": "2026-12-23T20:43:05.229Z"
+    },
+    {
+      "id": "event-6ac37b05",
+      "category": "clima",
+      "title": "Norte e parte do Nordeste têm previsão de chuvas durante o Natal",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZG9iQzZybjJMbzZQemNGVHpwWVZraHBwN0ppcDAySURVd2NURkl1MHozR19jd09zb3RXd1I4QnlSWnZtYmJwZXhyaUZIX3doNThwaGFnd3VIZlItVzlJTnZ2aWZaYTZyWXd5SUxfd2NheW9MRmk5WC1rdnJyaHhDb18zNXI1WUVtUHNGbXFtb3NsYkFKbmdIbl9jUWZiS3lIanhYZUxpOUVsMmpsa1Q3bWR0VW41M3hFdTIxSHhhbGhYMnVIWXFLWXQybm92UzZ6VnfSAdcBQVVfeXFMUDJGZGFHN2kyRDQzLXRmRUhhZmxhRVlYbTh0RE9IS0F6NWN4TDlWY1RHTnlta0VTUXB1SUw3VTlhbzhtUGRscDhZbkNWMFYwSmlvSVh3Y1dKaUd1ZTBOOW9zcDlDZ092NjY0YmJ6ck9kbUh2LTNmdFgzR0RGT1VSeXozT2M5LUxIQ2Zmcl96b3NmdzBYZExHSnhpRm9SeWVpNjNHaTdaWkhSSzRpb0p2bkJfYkhodmFmODZlT0FUenFhQnpnbUxsUUpSM045SllObzlwcC1oQVU",
+      "description": "Norte e parte do Nordeste têm previsão de chuvas durante o Natal &nbsp;&nbsp; Notícias Agrícolas",
+      "imageUrl": null,
+      "source": "Notícias Agrícolas",
+      "publishedAt": "2026-12-23T18:40:05.000Z",
+      "firstSeenAt": "2026-12-23T20:43:05.229Z",
+      "lastSeenAt": "2026-12-23T20:43:05.229Z"
+    },
+    {
+      "id": "event-d730756b",
+      "category": "clima",
+      "title": "Inmet: Semana do Natal deve ter calor acima da média em grande parte do Brasil, chuva no RS e no Norte e tempo seco no interior do Nordeste",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQT0NkUk9HWnpwZW81RHl3MEIzc294UDQ3QzZKbFRlVFFvTnhRbXFYNTM1NDJUaVNQSUxTa1pnc3ZlSnRETVl3VFF4Z1VBRWE4Z2MzQXF5RW0zbFdYN0ZUcXVHei1ONzRCN0hIYUF4bHdZck42M2RVeHdPWVFVVzE2LVNkR1F2UmFuSXRpTWZWdFlIRUlTY3hReGltYXdmTHl0SHBwLTN4ZjQxdXJFWDJtZDY4eUpZWUdPY1hfRkZ6S21TNm5QTkl4X3B2OWJLZ3BheVhMM19rMWtjYnRYUUJfUl9JQkkwaWdIVDZBcHFNYVRCU0xJWW51OWcxbU5Hd0pJWFM4cVBNdzlWM3JEU25TT0lGaGJNcDJNeGZKd3ZUQldlbFFXNGlObmc5RjZaV253dWFv0gG4AkFVX3lxTFA1ZUlreXUzRmFqUzNncVJHRDlIakVrbm94aTVGUEFqcGZ4Zmw1RENfQ25EQ2tfMGdoRFU3V2o5bkM4b3kwZ0VsXzRiOXNFTjd4dkpNb3pDRFJJLTgxUTgtbDd3N0pZOG9VX3Qzck9zM1dvcmxoNmVhUzhxbkQxUUEwZTJfSnhTNnlSaHVsWjhBOUlJaHhWaS1FN01ZemtSVEo5YzRzbmtCMGgxUXFCbHMtSWE0WWxldTRqR1pUNzBKVGVzRjJBVUZCMVIxSmFERHlOM1FBLXktb1pTYm1KeDJ3cG52QWFpSlo4SWtucmRrYXk4a3F4Xzl4QWs1SHZZWkltUXZ5WmhZZlNGR1E4aVI5N3o3Zjg3RGdHZkhDTGg3Q25neTduYXRPVEp2OGM2MDQ1V29FbHQ1Tg",
+      "description": "Inmet: Semana do Natal deve ter calor acima da média em grande parte do Brasil, chuva no RS e no Norte e tempo seco no interior do Nordeste &nbsp;&nbsp; Notícias Agrícolas",
+      "imageUrl": null,
+      "source": "Notícias Agrícolas",
+      "publishedAt": "2026-12-23T18:16:15.000Z",
+      "firstSeenAt": "2026-12-23T20:43:05.229Z",
+      "lastSeenAt": "2026-12-23T20:43:05.229Z"
+    },
+    {
+      "id": "event-d1dc5b2d",
+      "category": "mundo",
+      "title": "Reveja os principais acontecimentos do mundo das celebridades na Retrospectiva dos Famosos 2026",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSzR3RjZOS1NXZ2UyWHNvV2tTUjlmR2cyanBsN1pDQm1WMklzNl9RcUtJVHZ3WWprdnFrVjAtX2s0YXRFWVM5em14UTJWQkszOVJ5V1l1SzJidVpfS2piWEV0QjNveVJLWGpHT2JQQl9oSzdXMWd5OUtaaEZfT2N1dUFMZW9wUDA2WktqUVZUajU5OTlxbFBLc3JrcGFhVDBrY0dwNWt0X2VuVlhvdDktYi1pckNXQmR5RXVDS2c5U0RLX2J0NkZWWVdNNUhwcGZNcFRoeVN2d3VrTEM3dkJRS1hjOEVJRHpmLTkzVk5odmVZaFdEZ0ZR",
+      "description": "Reveja os principais acontecimentos do mundo das celebridades na Retrospectiva dos Famosos 2026 &nbsp;&nbsp; R7",
+      "imageUrl": null,
+      "source": "R7",
+      "publishedAt": "2026-12-23T16:11:42.000Z",
+      "firstSeenAt": "2026-12-23T20:43:05.229Z",
+      "lastSeenAt": "2026-12-23T20:43:05.229Z"
+    },
+    {
+      "id": "event-dcfa22e5",
+      "category": "santa-catarina",
+      "title": "Calor se intensifica e SC pode passar dos 42 °C entre a véspera de Natal e sábado",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSC1Gd0JnaklTUU1CLW8tU19tUk85Sl9BZ1dQUkxjTUpkZFlDMnhBYmdBQ2JuVTZFNk16UUhnMGtyWGdCaVc4dHh6cVJPU0F1U2dRdlpxR3Q2ZHFNX21xbmNEN05iMWh1Vlppck9keFU1Znh1NFFtbzJpM1hHTVYzUVlQS1BJeUdpbHp1QjJwQ1RJM1FSbTRyZjhNNy1PUVM2VTJiZ0syek5Ka2d2MFprY0hqaGJnb2pq",
+      "description": "Calor se intensifica e SC pode passar dos 42 °C entre a véspera de Natal e sábado &nbsp;&nbsp; TopElegance",
+      "imageUrl": null,
+      "source": "TopElegance",
+      "publishedAt": "2026-12-23T15:53:00.000Z",
+      "firstSeenAt": "2026-12-23T20:43:05.229Z",
+      "lastSeenAt": "2026-12-23T20:43:05.229Z"
+    },
+    {
+      "id": "event-ee02b96b",
+      "category": "santa-catarina",
+      "title": "De olho no termômetro: calor pode passar dos 40°C em SC durante o Natal",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdVhzZ0hjLUI3SXJPdXRoNC04d1ZFNVczdU4xRUVvbWlrd1lCeW5HbjIyampGODFCcWtjNTNqUFVvcklIUWpsT0tXb1dqcW5yN3VRODJIZnE5RDNlV0RIRmRwM09VbURwcEFQZ3p6OHQ4YlhBa2N3M3daYnhMRzd0WEVLSGh1UThvcmQzSWFiTmlkQ19qSkI5Y0lvYUhoekFoZUJRSDB3OW4yXzE0S0E",
+      "description": "De olho no termômetro: calor pode passar dos 40°C em SC durante o Natal &nbsp;&nbsp; 4oito",
+      "imageUrl": null,
+      "source": "4oito",
+      "publishedAt": "2026-12-23T15:42:00.000Z",
+      "firstSeenAt": "2026-12-23T20:43:05.229Z",
+      "lastSeenAt": "2026-12-23T20:43:05.229Z"
+    },
     {
       "id": "event-50046e41",
       "category": "mundo",
@@ -271,192 +415,9 @@
       "publishedAt": "2026-12-22T22:31:36.000Z",
       "firstSeenAt": "2026-12-23T01:21:49.500Z",
       "lastSeenAt": "2026-12-23T01:21:49.500Z"
-    },
-    {
-      "id": "event-3a60caed",
-      "category": "mundo",
-      "title": "‘Depende de um empenho político’, diz executiva da Copa do Mundo Feminina sobre Manaus ficar de fora do campeonato - Portal",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2RsUnpkT0taU1EwSVZYb20xQzEyVWNNbVRIYjBTM3pxNk1FWGcybmlNWFFKdDUxekgzUDBWUXQ4eW1lTk03WGRiNlRUWmgtV216ZDhDSVZsVDdUNlJrYWNKZWNtUjIyaVFkeGJubUY3ZkNHRlJKTXNuQVBYQm1rbnE0QWROdkhTVDRnYzU1LWFrVjVEMi1sWlo5dHo0TC1PaGI5aDRQNjNTc05xd1VWeVRVblNZWGFzT3FJaW5lWEtJNXlCeG1kU2RxUWVfdVhpNWxlT2JqNnoxQWFqeVpR",
-      "description": "‘Depende de um empenho político’, diz executiva da Copa do Mundo Feminina sobre Manaus ficar de fora do campeonato &nbsp;&nbsp; Portal - Rios de Notícias",
-      "imageUrl": null,
-      "source": "Portal - Rios de Notícias",
-      "publishedAt": "2026-12-22T20:35:40.000Z",
-      "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-22T21:02:52.376Z"
-    },
-    {
-      "id": "event-64d68507",
-      "category": "brasil",
-      "title": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico",
-      "description": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou, nesta terça-feira (22), a proibição de produtos como incensos, cosméticos e dispositivo médico. Ausência de regularização e fórmulas diferentes das aprovadas são alguns dos problemas. O órgão determinou a apreensão dos seguintes produtos: Incenso HXJ Chen, Incenso Aromatizador de Ambiente HXJ Chen e Aromatizador de Ambiente Repelente de Mosquito HXJ Chen. Notícias relacionadas: Anvisa proíbe venda de produto antimofo, sem registro sanitário. Anvisa proíbe importação de insumos para canetas emagrecedoras. Anvisa suspende suplementos e proíbe venda de coxinha contaminada. Segundo a agência, os produtos importados não têm regularização e são comercializados por empresa sem autorização de funcionamento para importação. A medida proíbe a importação, a venda e a divulgação dos itens. Ainda nesta data foi publicada medida de recolhimento do dispositivo médico Beta-Pro Inject, cujos lotes tenham sido fabricados a partir de 13/11/2026. O produto é da empresa Procell Indústria Comércio Importação e Exportação de Biomateriais e Pro",
-      "imageUrl": "https://imagens.ebc.com.br/uO9eJaMe5PBo7fSYtnqHT73SWoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/09/0d7a5833.jpg?itok=ry8qeRZ_",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-22T20:16:00.000Z",
-      "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-22T21:02:52.376Z"
-    },
-    {
-      "id": "event-910b4e00",
-      "category": "brasil",
-      "title": "Brasileira se torna primeira mestra surdocega da América Latina",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
-      "description": "O ano era 1992, a cidade era Itabuna, no sul da Bahia. Grávida de seis meses, Sandra Farias deu à luz duas meninas, Janinne e Jéssica. Em decorrência da prematuridade do parto, Janinne ficou surdocega. Em busca de profissionais que ajudassem no desenvolvimento da criança, a família se mudou para Salvador. Essa mudança selou o destino de toda a família. Trinta e quatro anos depois, Janinne Pires Farias se tornaria a primeira pessoa surdocega congênita total da América Latina a obter o título de mestra. A defesa de sua dissertação ocorreu em 14 de dezembro, na Universidade Federal do Oeste da Bahia (Ufob), em Barreiras. Antes, ela já havia se formado em pedagogia pela Universidade do Estado da Bahia, em Salvador, sendo a primeira estudante surdocega congênita total a ingressar e se formar em uma universidade pública no Brasil. O tema de sua dissertação de mestrado foi inteiramente inspirado em sua vida: Narrativas Autobiográficas de Uma Pessoa Surdocega . O trabalho foi aprovado com nota máxima por uma banca formada por professores da instituição, professoras da Universidade Estadual d",
-      "imageUrl": "https://imagens.ebc.com.br/QoilE_B74cgCfUIOPP7ZaqHZedo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/22/bedd6a90-70b6-4a51-8a25-49f9f49dffc7.jpg?itok=fbtsNhuD",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-22T19:54:00.000Z",
-      "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-22T21:02:52.376Z"
-    },
-    {
-      "id": "event-7577e3be",
-      "category": "mundo",
-      "title": "Vitor Tavares fecha 2026 como número 1 do mundo do parabadminton; Brasil soma 20 posições no top 10",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdFVrRUhnNFEybV9MOGM4SGxpenEyMVRoU0lwXy03eHdYMTg3Q2I0djhFMUlnZG8zYi1jcThSWms0WlRMak05Z3BRdF9ERllNY2l1ZlgwSUFtR1hqeFRvVi1helY3M1lFRmkwWEVJZTBhNlI3OEtRcUpSc1BWZDBJUjBEVjdBNlBnWnFpaGNkVTBqZkpvYzNqVkFCbXdrbEpaalFuR3lCcTdfOUYyVGhvd1FNOXdkVm9RdkdXZFRqb0tid1JvcG1DaE1qMVg3a1BORG9teg",
-      "description": "Vitor Tavares fecha 2026 como número 1 do mundo do parabadminton; Brasil soma 20 posições no top 10 &nbsp;&nbsp; Surto Olímpico",
-      "imageUrl": null,
-      "source": "Surto Olímpico",
-      "publishedAt": "2026-12-22T19:30:00.000Z",
-      "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-22T21:02:52.376Z"
-    },
-    {
-      "id": "event-ca65c086",
-      "category": "brasil",
-      "title": "10 comentaristas e influenciadores que acompanham o Big Brother Brasil nas redes sociais",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YdzBkV2hDNUcxQzZJbkRKYm9PcmdjemZRYkxTSTlQTTZWZHJsT3g4VnRaYUlrTUh5SlRxU0pqQmdtRmVTUEdWWVJnZWNwUmJWSGd5TEhrdw",
-      "description": "10 comentaristas e influenciadores que acompanham o Big Brother Brasil nas redes sociais &nbsp;&nbsp; EldoGomes.com.br",
-      "imageUrl": null,
-      "source": "EldoGomes.com.br",
-      "publishedAt": "2026-12-22T19:05:41.000Z",
-      "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-22T21:02:52.376Z"
-    },
-    {
-      "id": "event-c510ddf8",
-      "category": "clima",
-      "title": "Sob efeito do El Niño, verão no Acre terá menos chuva e calor até 3 °C acima da média",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRE5jRVlzcF9Tc245d1U3VHNlOFRPenlrMlBkdnZBLXNiOTRmbWluMmh3aXBhUkdOWUJJd1ZQdllSVE5Pcl9PN2pIdmpxRnFoRWZ4ampER3NFLVBONFEyR3RacEdDbk5zbkUyZ1BFS015NXoyN0Q0ZEt5bUVFdXBvOGpRMmRDV0wtLThGRkdCUkVSM29xZ19oR2ZKTE9RNU5SQWNsNlh2MW9ZUmk0X2JSWU5DNlZlS19tWDlMYXRTbS15cjR5eko4bHF0cmJPQQ",
-      "description": "Sob efeito do El Niño, verão no Acre terá menos chuva e calor até 3 °C acima da média &nbsp;&nbsp; A Gazeta do Acre",
-      "imageUrl": null,
-      "source": "A Gazeta do Acre",
-      "publishedAt": "2026-12-22T19:00:19.000Z",
-      "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-23T15:13:02.340Z"
-    },
-    {
-      "id": "event-6fe4daae",
-      "category": "santa-catarina",
-      "title": "Chuva forte e calor: Defesa Civil alerta para temporais em São Paulo e outros estados",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40SmRzdzFNMHFtanBBeFR1YzhJNkRyaGFaRk1Hd19ZWjdTam0yNUw3eDR0OXgtNHp1NTJMYVRkenN2SEs4aDFIR3Z6alhhSHB5d0YwelRJdU44aGgzWjZwVk5CVGxJa1g2bGdRWHIzYmlrcHlmQ3ZVQm1IbU81bFE",
-      "description": "Chuva forte e calor: Defesa Civil alerta para temporais em São Paulo e outros estados &nbsp;&nbsp; TVT News",
-      "imageUrl": null,
-      "source": "TVT News",
-      "publishedAt": "2026-12-22T18:58:38.000Z",
-      "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-23T07:34:04.770Z"
-    },
-    {
-      "id": "event-8b8a8ab4",
-      "category": "santa-catarina",
-      "title": "Defesa Civil alerta para risco de temporais em Santa Catarina entre terça e quinta-feira",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFVKTmhSMTJpUHdWQVUzRGRwUm1PMk5kSkNZYkJCRUM5dWZ0QVBnbTBzVE5ZdEtlVmE5Yk1maEozNTJIb0ttNnphZjJRcUxFNzVBWHhSUldnakthRlZNTElpREZJbDdfblVDVVMyYy1udk1tZjlFMEtuUEZwcWtsbUpQdGdMdnpNc0RwbkZzU2tZaXcxWUkzMkZDb2VGTTNtSnJYSUlDNWNiTmxrMDkwZjBtcHctU2RNNTBRTkdvUEZ2UUxYUENBanpUNnNsbXhJRHhwSlFFLXlHVEdZ",
-      "description": "Defesa Civil alerta para risco de temporais em Santa Catarina entre terça e quinta-feira &nbsp;&nbsp; Tudo Sobre Xanxerê",
-      "imageUrl": null,
-      "source": "Tudo Sobre Xanxerê",
-      "publishedAt": "2026-12-22T18:54:00.000Z",
-      "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-23T07:34:04.770Z"
-    },
-    {
-      "id": "event-23d10488",
-      "category": "brasil",
-      "title": "Neymar chama Nikolas Ferreira de “futuro presidente do Brasil”",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEFiT0hnbE5PVkNaX0g2ZW9vNDdIQ1AtYjFGalh5VWNCanR2b3U2X0U5bEpMWlRBRnZzWTIzTHoxSklRenY4R08wa2tTMktrX1dLTjJDZUxmQzRKenJydDhNYjVJUHIyNkVzTWg4QVNKZG0yblFSUWg1N1duVGIwR1YwNFZjeFkyWkZJS2wtYWtFVnZzVnJLd09XcDcwVkhZLUN3dWZB",
-      "description": "Neymar chama Nikolas Ferreira de “futuro presidente do Brasil” &nbsp;&nbsp; Brasil Paralelo",
-      "imageUrl": null,
-      "source": "Brasil Paralelo",
-      "publishedAt": "2026-12-22T18:33:35.000Z",
-      "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-22T21:02:52.376Z"
-    },
-    {
-      "id": "event-236c928b",
-      "category": "santa-catarina",
-      "title": "Temporais na Região Sul geram 7,9 mil acionamentos de seguros, aponta FenSeg | SEGS Portal Nacional de...",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRkxFOXdvMHQzZGxqVUstSGZ6cWdRVmR0dHdwZEFGbFJlWmNzTEFGakhTQmNVdGlzbFkwUjV0WF9vTFFUZVVleE5jNmdEa0p6N2pEdDVPQXM3YkhnUUEwWUwzdVhMblRHdjZLejVuYmRMNHlxd01DTm04TVZvX3hQdEkyNFRpcThpMEFFQUtNMkEyRGxpT1BvOTRHWWNkSVNJUmVJOUlZd3J6cTRqZUw2Q1ItaU95ei1kMUHSAboBQVVfeXFMTUZMRTl3bzB0M2RsalVLLUhmenFnUVZkdHR3cGRBRmxSZVpjc0xBRmpIU0JjVXRpc2xZMFI1dFhfb0xRVGVVZXhOYzZnRGtKejdqRHQ1T0FzN2JIZ1FBMFlMM3VYTG5UR3Y2S3o1bmJkTDR5cXdNQ05tOE1Wb194UHRJMjRUaXE4aTBBRUFLTTJBMkRsaU9Qbzk0R1ljZElTSVJlSTlJWXdyenE0amVMNkNSLWlPeXotZDFB",
-      "description": "Temporais na Região Sul geram 7,9 mil acionamentos de seguros, aponta FenSeg | SEGS Portal Nacional de... &nbsp;&nbsp; SEGS Portal Nacional",
-      "imageUrl": null,
-      "source": "SEGS Portal Nacional",
-      "publishedAt": "2026-12-22T18:08:24.000Z",
-      "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-23T07:34:04.770Z"
-    },
-    {
-      "id": "event-7bc088c9",
-      "category": "mundo",
-      "title": "Por que cena que aparece depois dos créditos de 'Vingadores' está gerando revolta nos fãs da Marvel",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnNEVWU0trcHRNSEtxUjNnWXBfc2VSR01MWmo1NW52a0JOSTJiTzd6b2V1bTBQalVHYUpCei1GSDZOWWhXUUFGcUpHRDczem5uZlh6SFFTZy1tVHRLNmJLZ0xiSQ",
-      "description": "Por que cena que aparece depois dos créditos de 'Vingadores' está gerando revolta nos fãs da Marvel &nbsp;&nbsp; BBC",
-      "imageUrl": null,
-      "source": "BBC",
-      "publishedAt": "2026-12-22T17:48:48.000Z",
-      "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-22T21:02:52.376Z"
-    },
-    {
-      "id": "event-c19f973e",
-      "category": "clima",
-      "title": "Pico do Super El Niño é previsto para janeiro de 2027",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHRBcllHNlZLdklzZzVkbGFXTHhjbHVTSjVjZktLQ3A5M0NWUEFObHFBbGNaUjE5X0RKWlBjS2ZUcENqSjZoSmpJSlJsUG9OazlCeVNsMW8wQkFoMDBQT1ZsWU9ldXJubjgyREVtbFlfeElNVVdPUjM5RzFWV00xZnRLbWszWVE1TUV5eWFiMURDN2xSTEdF",
-      "description": "Pico do Super El Niño é previsto para janeiro de 2027 &nbsp;&nbsp; Mix Vale",
-      "imageUrl": null,
-      "source": "Mix Vale",
-      "publishedAt": "2026-12-22T16:40:32.000Z",
-      "firstSeenAt": "2026-12-23T15:13:02.340Z",
-      "lastSeenAt": "2026-12-23T15:13:02.340Z"
-    },
-    {
-      "id": "event-90088ddf",
-      "category": "clima",
-      "title": "Piauí pode ter chuva até 60% acima do normal em janeiro de 2027",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX2huWHhOM1ZYTDJtdnhheTdTZ1N2dXZSSFJxeV9nQW45eXVJTzNzWjFmRC1zcnZzclhFYXBWWHJwUUdRQ2NVOEFnN3h6T2FhMElCcFZTYl8zbFZZeDRRa1p0b0I3bWZnSEtNTlNleGFjYmFzX05DSUJLb1Ata3JaQTdXUFVhZzJzTzFGdVBYNUQ5YXNzdkMzSUowanl3alRfOHFVdktSUnBfakh2NmdCWV9SYw",
-      "description": "Piauí pode ter chuva até 60% acima do normal em janeiro de 2027 &nbsp;&nbsp; Jornal Diário do Povo",
-      "imageUrl": null,
-      "source": "Jornal Diário do Povo",
-      "publishedAt": "2026-12-22T15:46:00.000Z",
-      "firstSeenAt": "2026-12-23T01:21:49.500Z",
-      "lastSeenAt": "2026-12-23T15:13:02.340Z"
-    },
-    {
-      "id": "event-a78a3a4e",
-      "category": "mundo",
-      "title": "Em um mundo de notícias produzidas por máquinas, qual será o valor do jornalismo feito nas ruas?",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZUtaSkNoV1liNzNRZDJ2cmRyMm1kTnl5Sml3MkxPRERhVEdrVzEzVURtWTJhekxZWG1UaWRZSHpDYlJsSHR1WnU3TUVEVkNESTRPYWRvSFg4OEh6ckw3aWJ2Z0hKU3pib1ZxWjdRZWZQTTR2TTZtWVc5d19OeG1lck9iYV96elBILXd4ZXc5dF8zalZaYU1XTnpsNkFORFNNUURmLURiYVl6NXBkLXAzSWpzVV93bFlZdmlZRXRhVno",
-      "description": "Em um mundo de notícias produzidas por máquinas, qual será o valor do jornalismo feito nas ruas? &nbsp;&nbsp; Espaço do Povo",
-      "imageUrl": null,
-      "source": "Espaço do Povo",
-      "publishedAt": "2026-12-22T15:23:22.000Z",
-      "firstSeenAt": "2026-12-22T15:42:04.519Z",
-      "lastSeenAt": "2026-12-22T15:42:04.519Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-22T15:42:04.519Z",
-      "ok": true,
-      "partial": true,
-      "observedArticles": 10,
-      "newArticles": 10,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": false,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-22T21:02:52.376Z",
       "ok": true,
@@ -516,24 +477,39 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-23T20:43:05.229Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 12,
+      "newArticles": 12,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-23T15:13:02.340Z",
+  "lastSuccessfulAt": "2026-12-23T20:43:05.229Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-23T15:13:02.340Z",
+      "checkedAt": "2026-12-23T20:43:05.229Z",
       "warnings": [
         {
-          "id": "56816",
+          "id": "56826",
           "title": "Onda de Calor",
           "severity": "Grande Perigo",
           "phase": "vigente",
           "regions": [
             "DO",
-            "DO",
-            "DE"
+            "DE",
+            "DO"
           ],
           "startsAt": "2026-12-23T00:00:00.000Z",
           "endsAt": "2026-12-28T00:00:00.000Z",
@@ -610,7 +586,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-23T15:13:02.340Z",
+      "checkedAt": "2026-12-23T20:43:05.229Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
