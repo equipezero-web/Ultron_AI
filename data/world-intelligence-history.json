@@ -4,10 +4,130 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-23T07:34:04.770Z",
-  "oldestEventAt": "2026-12-22T09:51:04.000Z",
-  "windowStartAt": "2026-12-22T07:34:04.770Z",
+  "updatedAt": "2026-12-23T15:13:02.340Z",
+  "oldestEventAt": "2026-12-22T15:23:22.000Z",
+  "windowStartAt": "2026-12-22T15:13:02.340Z",
   "events": [
+    {
+      "id": "event-50046e41",
+      "category": "mundo",
+      "title": "Nelson de Sá: Brasil e China, agora sem intermediários também nos livros",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbll1bGMzS2hvY3lPVTFaYzdBekt5MDNJQWMxdjY4akM0U2V1NXBJSDF3azJJbnY2TlF4YkRWdW5QSnBfRmROZTctSUprdDg4anJMaTQ4ZmI1dWRzakIwTVkzcWVmb1ROOW1WZWZaT1pnRG1fMGlEUmFoX0s4RUZMa09tWWRqWlQtMlR4NG51dXoxdG91eTd1X1dfSFBHSG9iaDIxZy1md0QwNXFFVFp5VlJ3NHpxSmlxMWpDaXNB",
+      "description": "Nelson de Sá: Brasil e China, agora sem intermediários também nos livros &nbsp;&nbsp; UOL Notícias",
+      "imageUrl": null,
+      "source": "UOL Notícias",
+      "publishedAt": "2026-12-23T14:58:02.000Z",
+      "firstSeenAt": "2026-12-23T15:13:02.340Z",
+      "lastSeenAt": "2026-12-23T15:13:02.340Z"
+    },
+    {
+      "id": "event-b10d26fe",
+      "category": "mundo",
+      "title": "Paraguai declara catástrofe climática em todo o país",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
+      "description": "O presidente do Paraguai, Pedro Alliana, declarou nesta quarta-feira (23) uma catástrofe climática em todo o país. A medida que, segundo ele, permitirá ao governo mobilizar as Forças Armadas para auxiliar nos trabalhos de retirada e resgate em meio a inundações generalizadas. O El Niño mais intenso já registrado está provocando fortes chuvas em grande parte da América do Sul e causou graves inundações no Paraguai. Notícias relacionadas: Verão sob efeito do El Niño terá calor excessivo e chuvas extremas. Segundo o relatório atualizado da Administração Nacional de Navegação e Portos, o rio Paraguai voltou a ter seu nível elevado em aproximadamente 15 centímetros, nas estações de medição localizadas nas principais cidades ao longo de sua margem. Concepción registrou uma alta de 15 centímetros, atingindo 9,65 metros. Assunção, por sua vez, apresentou uma subida de 15 centímetros nas últimas 24 horas, alcançando um nível de 8,82 metros. Alberdi foi um dos pontos que registrou a maior elevação, de 22 centímetros, chegando a uma altura de 9,56 metros, enquanto Pilar atingiu 8,81 metros, com",
+      "imageUrl": "https://imagens.ebc.com.br/FyQuV2G7kIwXEGVDVpgKNd7UFS0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/2026-12-23t142316z_1_lynxmpembm12y_rtroptp_4_paraguay-weather.jpg?itok=VJg03akc",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-23T14:48:00.000Z",
+      "firstSeenAt": "2026-12-23T15:13:02.340Z",
+      "lastSeenAt": "2026-12-23T15:13:02.340Z"
+    },
+    {
+      "id": "event-ad9ab4bf",
+      "category": "brasil",
+      "title": "Prefeito do Rio sanciona taxa do turismo na cidade",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+      "description": "Os visitantes que forem ao Rio de Janeiro na Semana Santa deverão pagar a cobrança diária de turismo da cidade, de até R$ 20. O prefeito do Rio, Eduardo Cavaliere, sancionou, sem vetos, a lei que institui a Taxa de Promoção e Fomento ao Turismo (TPFT). Publicada no Diário Oficial do Município nesta quarta-feira (23), a lei tem prazo mínimo de 90 dias para entrar em vigor. Notícias relacionadas: Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano. Câmara do Rio aprova taxa para turistas que se hospedarem na cidade. “Esta lei entra em vigor na data de sua publicação, produzindo efeitos quanto à incidência da Taxa de Promoção e Fomento ao Turismo - TPFT a partir do primeiro dia do exercício financeiro subsequente ao de sua publicação, observado o prazo mínimo de noventa dias, contados da data de sua publicação”, diz o texto da sanção do prefeito. Os turistas que moram no exterior terão que pagar R$ 20,00 por dia de hospedagem ou estadia de curta duração , com o limite de até sete dias por permanência em um mesmo período contínuo na capital fluminense. Esse valor será re",
+      "imageUrl": "https://imagens.ebc.com.br/0iWq44rj56zw1G496a-n5jv2WDo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/trbr5482.jpg?itok=hIOWwe1n",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-23T14:34:00.000Z",
+      "firstSeenAt": "2026-12-23T15:13:02.340Z",
+      "lastSeenAt": "2026-12-23T15:13:02.340Z"
+    },
+    {
+      "id": "event-a0954bdf",
+      "category": "brasil",
+      "title": "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
+      "description": "O Corpo de Bombeiros localizou o corpo de uma mulher no imóvel de três andares que desabou em Franco da Rocha, na Grande São Paulo, na madrugada desta quarta-feira (23). Os bombeiros continuam buscando mais duas pessoas que estão desaparecidas. Mais cedo, uma adolescente foi resgatada com vida dos escombros . Mais três pessoas estariam no imóvel no momento do desabamento: o pai, a mãe e a avó da jovem. Notícias relacionadas: Casa de três andares desaba na Grande São Paulo. Por enquanto, os bombeiros não sabem dizer se o corpo encontrado é da mãe ou da avó. Neste momento, eles tentam retirar os últimos escombros sobre a vítima para conseguir retirar o corpo. As buscas seguem pelos outros dois desaparecidos, de acordo com o Corpo de Bombeiros.",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-23T13:49:00.000Z",
+      "firstSeenAt": "2026-12-23T15:13:02.340Z",
+      "lastSeenAt": "2026-12-23T15:13:02.340Z"
+    },
+    {
+      "id": "event-547c4da5",
+      "category": "brasil",
+      "title": "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira",
+      "description": "A Polícia Rodoviária Federal (PRF) inicia à zero hora desta quinta-feira (24) a Operação Natal, nas rodovias federais do país. Com reforço do efetivo de policiais e maior fiscalização, a ação vai até o dia 27 de dezembro. Durante o período, os policiais atuarão em pontos estratégicos das rodovias, equipados com viaturas, etilômetros para identificar o consumo de álcool pelos motoristas, além de radares portáteis. Notícias relacionadas: Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ. Este ano, a operação tem como foco a segurança da viagem em família. Além de identificar condutas de risco, o trabalho também tem como objetivo garantir o transporte adequado de passageiros, animais de estimação e acomodação adequada de bagagens. De acordo com nota divulgada pela corporação, o excesso de passageiros compromete a visibilidade do motorista, dificulta manobras evasivas, sobrecarrega o sistema de suspensão e aumenta o risco de lesões graves ou fatais em colisões e freadas bruscas . “Não dá para transportar as crianças de qualquer forma só porque são pequenas e facilment",
+      "imageUrl": "https://imagens.ebc.com.br/MiznGvMQcsEvG7GHCK_o3hdogFI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/17/e1be976d-9fc6-4526-85bb-61d906611a13_0.jpeg?itok=OWnGbYpA",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-23T13:42:00.000Z",
+      "firstSeenAt": "2026-12-23T15:13:02.340Z",
+      "lastSeenAt": "2026-12-23T15:13:02.340Z"
+    },
+    {
+      "id": "event-344b6757",
+      "category": "brasil",
+      "title": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+      "description": "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Notícias relacionadas: Anac amplia presença de fiscais em 19 aeroportos do país. BC comunica exposição de dados de 471 mil chaves Pix. Celina envia à Câmara projeto para executar reestruturação do BRB. O resultado de dezembro veio abaixo da mediana das expectativas de mercado levantadas pela agência Bloomberg (intervalo de 0,55% a 0,77%; mediana de 0,68%), de acordo com a Secretaria da Política Econômica do Ministério da Fazenda. A alta de 5,08% fica acima do limite de tolerância do Banco Central (BC), que é de 3% ao ano, com intervalo de 1,5 ponto percentual (p.p.) para mais ou para menos, ou seja, indo até 4,5%. A meta é considerada descumprida se o índice de 12 meses ficar seis meses seguidos fora da janela de tolerância. O IPCA-15 acumul",
+      "imageUrl": "https://imagens.ebc.com.br/j-4JD_wTps-Hwky88vv__RNPTzQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco_de_imagens_vac_abr_2907221184.jpg?itok=RyrB93eH",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-23T13:36:00.000Z",
+      "firstSeenAt": "2026-12-23T15:13:02.340Z",
+      "lastSeenAt": "2026-12-23T15:13:02.340Z"
+    },
+    {
+      "id": "event-c1063c9",
+      "category": "mundo",
+      "title": "Rumo a LA28: os principais eventos de 2027 na corrida por vagas Olímpicas",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTC1Tc2hLc3V1cTdyWE5IZTBNakxSbS1DbkNCaEhQeWFWaWwyUzFUenBvdmhSRGM1eFp4Z1pLOVZqY0NBaVliZFo1X09IR1F0VWM4ak5SU1VlbUo3dHdmMWJpVkVJbENDX2ZPRDVvV3J5Vi1yZy1qX0xJLU1XUzdaYmlyNGlBaEtXUmJRMktjaUE4LVpFSW8xOHBnVUtfOWpzQ1ZJTGIyQlU",
+      "description": "Rumo a LA28: os principais eventos de 2027 na corrida por vagas Olímpicas &nbsp;&nbsp; Olympics",
+      "imageUrl": null,
+      "source": "Olympics",
+      "publishedAt": "2026-12-23T13:03:00.000Z",
+      "firstSeenAt": "2026-12-23T15:13:02.340Z",
+      "lastSeenAt": "2026-12-23T15:13:02.340Z"
+    },
+    {
+      "id": "event-97fd586b",
+      "category": "santa-catarina",
+      "title": "El Niño não deve aumentar chuva no verão de SC",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUDFSQW9ObDh3Wkx4b2VvM1Y1S1N0VXNkRHU2dURRUFFTQks4WFMtZXN3M3JKazhmYmdoLWhVV1BBeFR5eVF4U0gzNVp4V2t6NnBmWUFoWnhqLUhiS2NxT2FVWFpQYURqdE5VWUstalh6QlVNa1J0VEVWalRNcnpjY1ZpVzBkaEU2eFhTbA",
+      "description": "El Niño não deve aumentar chuva no verão de SC &nbsp;&nbsp; Imagem da Ilha",
+      "imageUrl": null,
+      "source": "Imagem da Ilha",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "firstSeenAt": "2026-12-23T15:13:02.340Z",
+      "lastSeenAt": "2026-12-23T15:13:02.340Z"
+    },
+    {
+      "id": "event-e1cf39cc",
+      "category": "santa-catarina",
+      "title": "Calor intenso predomina nesta quarta-feira (23) e aumenta risco de temporais em Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRDNhS19FbUFpQlZRal9TNEtrbjRnNTRJa2NVWVZSTTMyNGt5QnJkUTRJNjhVWC1SN2xPQ0wzWFY4ZjQ0TTR3dnhMc3JKMXExMnBsQkhObWQ3NWh6bjVOVS1mT0lidUpiY0ZyVEFFd2pELWplTG00T3pKaHBNUi1xeHAxZkNDQTVMMG9Kd09tV1JYVk9pMVhpb043N3ExeVpETzV5UlR1cmM0d01pODBnTlk1VEkzMlBWdDR6TWV0OEM3YXEtaE1GMA",
+      "description": "Calor intenso predomina nesta quarta-feira (23) e aumenta risco de temporais em Santa Catarina &nbsp;&nbsp; No Ponto SC",
+      "imageUrl": null,
+      "source": "No Ponto SC",
+      "publishedAt": "2026-12-23T09:28:34.000Z",
+      "firstSeenAt": "2026-12-23T15:13:02.340Z",
+      "lastSeenAt": "2026-12-23T15:13:02.340Z"
+    },
+    {
+      "id": "event-ccd4f19b",
+      "category": "santa-catarina",
+      "title": "Previsão para os próximos 5 dias - Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wOGdqTFpEN1JPOUFuZkdnZ0Y5NjRlekVKaDdYOXUyZXcwU0VvTF9xaHpSd2dJSi1SemZydG5yNmpJcVlHeGpZcXdwWTBUWEczdmF3ZFRKNnVtdkt1RHFGaUZnZE5INWJyNV9VeHVKQUM0c3M",
+      "description": "Previsão para os próximos 5 dias &nbsp;&nbsp; Defesa Civil - SC",
+      "imageUrl": null,
+      "source": "Defesa Civil - SC",
+      "publishedAt": "2026-12-23T07:56:34.000Z",
+      "firstSeenAt": "2026-12-23T15:13:02.340Z",
+      "lastSeenAt": "2026-12-23T15:13:02.340Z"
+    },
     {
       "id": "event-57b853e5",
       "category": "mundo",
@@ -222,7 +342,7 @@
       "source": "A Gazeta do Acre",
       "publishedAt": "2026-12-22T19:00:19.000Z",
       "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-23T07:34:04.770Z"
+      "lastSeenAt": "2026-12-23T15:13:02.340Z"
     },
     {
       "id": "event-6fe4daae",
@@ -285,6 +405,18 @@
       "lastSeenAt": "2026-12-22T21:02:52.376Z"
     },
     {
+      "id": "event-c19f973e",
+      "category": "clima",
+      "title": "Pico do Super El Niño é previsto para janeiro de 2027",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHRBcllHNlZLdklzZzVkbGFXTHhjbHVTSjVjZktLQ3A5M0NWUEFObHFBbGNaUjE5X0RKWlBjS2ZUcENqSjZoSmpJSlJsUG9OazlCeVNsMW8wQkFoMDBQT1ZsWU9ldXJubjgyREVtbFlfeElNVVdPUjM5RzFWV00xZnRLbWszWVE1TUV5eWFiMURDN2xSTEdF",
+      "description": "Pico do Super El Niño é previsto para janeiro de 2027 &nbsp;&nbsp; Mix Vale",
+      "imageUrl": null,
+      "source": "Mix Vale",
+      "publishedAt": "2026-12-22T16:40:32.000Z",
+      "firstSeenAt": "2026-12-23T15:13:02.340Z",
+      "lastSeenAt": "2026-12-23T15:13:02.340Z"
+    },
+    {
       "id": "event-90088ddf",
       "category": "clima",
       "title": "Piauí pode ter chuva até 60% acima do normal em janeiro de 2027",
@@ -294,7 +426,7 @@
       "source": "Jornal Diário do Povo",
       "publishedAt": "2026-12-22T15:46:00.000Z",
       "firstSeenAt": "2026-12-23T01:21:49.500Z",
-      "lastSeenAt": "2026-12-23T07:34:04.770Z"
+      "lastSeenAt": "2026-12-23T15:13:02.340Z"
     },
     {
       "id": "event-a78a3a4e",
@@ -307,157 +439,9 @@
       "publishedAt": "2026-12-22T15:23:22.000Z",
       "firstSeenAt": "2026-12-22T15:42:04.519Z",
       "lastSeenAt": "2026-12-22T15:42:04.519Z"
-    },
-    {
-      "id": "event-f6339ca6",
-      "category": "brasil",
-      "title": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
-      "description": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou a revisão das penas de mais 50 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. A decisão foi publicada nesta terça-feira (22). Com isso, já são 220 os condenados que tiveram as penas revisadas para baixo por Moraes, com base na aplicação da Lei da Dosimetria ( Lei 15.402/2026 ). Na quinta-feira (18), foram 37 processos despachados, seguidos de 30, na sexta-feira (19), 40 no sábado (19) e, 64, ontem (21). Notícias relacionadas: Dosimetria já reduziu penas de 107 condenados por atos golpistas. Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena . A análise é feita com prioridade para condenados presos e aqueles com as menores penas , informou o gabinete do ministro. Todas as decisões podem ser encontradas no portal do STF. O novo cálculo tem por base os critérios definidos no julgamento que validou a Lei da Dosimetria. A análise foi encerrada na terça-feira (15) pelo plenár",
-      "imageUrl": "https://imagens.ebc.com.br/Kk5Rs39WF_AyZ_OPWvUw41dSZMo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/atos_golpistas_23.jpg?itok=fu5BQ94f",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-22T14:59:00.000Z",
-      "firstSeenAt": "2026-12-22T15:42:04.519Z",
-      "lastSeenAt": "2026-12-22T15:42:04.519Z"
-    },
-    {
-      "id": "event-49462ba2",
-      "category": "brasil",
-      "title": "Recesso parlamentar começa nesta quarta-feira",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira",
-      "description": "Com o começo do recesso parlamentar, a Comissão Representativa do Congresso Nacional começa a atuar oficialmente a partir de amanhã (23) até 1º fevereiro de 2027. Composta por 16 deputados e 7 senadores titulares e mesmo número de suplentes, o colegiado exercerá as atribuições de caráter urgente que não possam aguardar o início do período legislativo . Nessa segunda-feira (21), a Câmara dos Deputados aprovou a lista de deputados que irão compor a comissão. Os nomes são indicados pelos partidos, com base no número das bancadas. Notícias relacionadas: Cresce número de mulheres eleitas para o Congresso Nacional. Cresce número de mulheres eleitas para o Congresso Nacional. Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões. Na semana passada, o Senado já havia definido os senadores que farão parte do colegiado. Confira a composição da comissão representativa da Câmara: Alencar Santana (PT-SP) André Figueiredo (PDT-CE) Cabo Gilberto Silva (PL-PB) Carlos Veras (PT-PE) Coronel Assis (PL-MT) Damião Feliciano (União-PB) Fernando Coelho Filho (União-PE) Dr. Ismael Alexandrino",
-      "imageUrl": "https://imagens.ebc.com.br/Rr9-fzZyp4bq7v6ReSn4lU-UjNg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb1951-2.jpg?itok=IHUPRKMV",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-22T14:39:00.000Z",
-      "firstSeenAt": "2026-12-22T15:42:04.519Z",
-      "lastSeenAt": "2026-12-22T15:42:04.519Z"
-    },
-    {
-      "id": "event-5a4f98b",
-      "category": "brasil",
-      "title": "Identidade visual da plataforma SouGov passa por mudança",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/identidade-visual-da-plataforma-sougov-passa-por-mudanca",
-      "description": "A plataforma SouGov, utilizada por servidores do governo federal para gestão de pessoas, tem nova identidade visual. A mudança começa a ser implantada nesta terça-feira (22) com a atualização da marca no aplicativo, sem interrupção dos serviços. De acordo com nota divulgada pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI), além de fortalecer a marca, a nova identidade visual também busca diferenciar a ferramenta da plataforma Gov.Br, que reúne serviços públicos para todos os cidadãos. “O projeto se estrutura em quatro pilares: facilitar, aproximar, evoluir e confiar. O visual escolhido é moderno e adaptável em vários formatos”, destaca o comunicado. A nova marca traz o nome da ferramenta SouGov, com as duas letras “o” formando uma figura humana estilizada. O objetivo é reforçar a ideia das pessoas no centro dos serviços digitais prestados. No fundo da marca, a cor azul foi mantida em um tom mais claro e intenso, aumentando o contraste com as cores branco e amarelo das letras e facilitando a leitura e a acessibilidade. De acordo com o MGI, a nova identidade visual fo",
-      "imageUrl": "https://imagens.ebc.com.br/08Qh1it0KvR1hhn_whMZYurrDBs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/22/65d19d26-46ed-4c1e-a212-c0acde107a38.jpeg?itok=c34GwrEN",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-22T14:28:00.000Z",
-      "firstSeenAt": "2026-12-22T15:42:04.519Z",
-      "lastSeenAt": "2026-12-22T15:42:04.519Z"
-    },
-    {
-      "id": "event-dd6ee3ea",
-      "category": "brasil",
-      "title": "Brasil realiza as maiores eleições de sua história, com recorde de participação popular",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQVNwYjNmNGlHcFlWcGwzWTZMZ2s5N0VkTDhJejZXZ1RWNWtTX01FSTRUZVJVQXBRM2MxbWJEd3RzVzIwQ081cFJieVc5ZnE5cWxsaU5SQURvOUVMRVNpTXM4WlZPV2ZNWVEwUHJpRXRXNnhESXozS2UxTjhUYURaM1hmTG1GRG82cnRPcFIzWjJFODBvMGZDVHlHTEV5VFRHbU1QbThYd1I3TG5TdVMycHdzY3pEOG8tQjU4MHY0WWpDd0dtZDV4Mk5GLWFZNU1hemhoSHUxQURjS0xNWHhxYQ",
-      "description": "Brasil realiza as maiores eleições de sua história, com recorde de participação popular &nbsp;&nbsp; Tribunal Regional Eleitoral do Piauí",
-      "imageUrl": null,
-      "source": "Tribunal Regional Eleitoral do Piauí",
-      "publishedAt": "2026-12-22T13:56:00.000Z",
-      "firstSeenAt": "2026-12-22T15:42:04.519Z",
-      "lastSeenAt": "2026-12-22T15:42:04.519Z"
-    },
-    {
-      "id": "event-4441141",
-      "category": "santa-catarina",
-      "title": "Defesa Civil alerta para temporais em áreas de São Paulo nesta terça-feira",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUwxd2w2eUJIY1duaDFsRDNEcnBxZW5iTFZBZXlWbnhOLXlRaVEtRzhRWTVZU25INkRzWG4xd2dDOWc4eVB3b2JNMW5pSXItY3R2dEhkMHZGU3FBaU9iVS1OYWg4cFIwS0lxYnhrZjBHMU9aM0hCcC1uRVhMVzJPbkN4T0pfNlhLOXowOUVsRDlscXNoVmI5UXpFVUt2UUNIV1BudWgtRS1LSmZoZkpNaWlFckY",
-      "description": "Defesa Civil alerta para temporais em áreas de São Paulo nesta terça-feira &nbsp;&nbsp; Canal Rural",
-      "imageUrl": null,
-      "source": "Canal Rural",
-      "publishedAt": "2026-12-22T12:43:24.000Z",
-      "firstSeenAt": "2026-12-22T15:42:04.519Z",
-      "lastSeenAt": "2026-12-22T15:42:04.519Z"
-    },
-    {
-      "id": "event-3fefeb6a",
-      "category": "santa-catarina",
-      "title": "Defesa Civil de São Paulo alerta para temporais em partes do estado",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUTRBazYxWmpwYmR1eExLc3pOVmJJQnAwWWJjcURhdWJEbmo5NXlRTUROdzBnQTk1UXRWblRaTHd4ZUFCOE1BR0s0anlFaFQ4OURkcF9CaDRISXFVZGdDenhSeTdfWG1qUHU4WlcyVkdSbGNnN1RKa0hEY2tTdm1EcG83aV9xN25hUzFkZTAtM3hDdy1xOUVNYVltRUlkQmtfZ0hlTnIxRTltUGZEQ3ZhaDFaZzdNNFpqYi05S3oza0VNU3N4TmI5Y1R3",
-      "description": "Defesa Civil de São Paulo alerta para temporais em partes do estado &nbsp;&nbsp; Agência Brasil",
-      "imageUrl": null,
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-22T12:33:00.000Z",
-      "firstSeenAt": "2026-12-22T15:42:04.519Z",
-      "lastSeenAt": "2026-12-22T15:42:04.519Z"
-    },
-    {
-      "id": "event-7b8bfdfb",
-      "category": "mundo",
-      "title": "Retrospectiva 2026 na saúde: os principais acontecimentos que marcaram o ano",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU2twQUNnNmRUMVpxcjRBMzJDRnp3VFZ6R3BGVTNVcWRvSHNPbXFRbHBGRUpXc2lmUHU1YkhfMHB0T01JSHNsNjNFdkF5ZXFIc2F0UkpxVWxoUjFlWXFCQm5MUGpOaFBKSWlZdzNOWlF5QXlSSldjMEV2MmNBWlVWcW1UNXNGSmxFSFdRVWpDbzgtYlhqTDhBZERVUTA2QlI0SWlKam45RVU",
-      "description": "Retrospectiva 2026 na saúde: os principais acontecimentos que marcaram o ano &nbsp;&nbsp; Futuro da Saúde",
-      "imageUrl": null,
-      "source": "Futuro da Saúde",
-      "publishedAt": "2026-12-22T12:11:35.000Z",
-      "firstSeenAt": "2026-12-22T15:42:04.519Z",
-      "lastSeenAt": "2026-12-22T15:42:04.519Z"
-    },
-    {
-      "id": "event-60a96e13",
-      "category": "clima",
-      "title": "La Niña pode voltar em 2027 e mudar o ritmo dos rios da Amazônia",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZHFFRjhFSDdGU0hFY2M5bFFvQ2dVcEdCRFl3VFNYaEFLTTdfWWtJdjFMVGZqZTZTenUzOVZJTTY1MU0tU3JfVkRvQXBRejlzWkNsUTdkV19ET3RvcWlnNGNpbzdXeDdhVWpHbGdVckc0MHpGRV9WODN6YVdnVXRwMnpTRVpYd1RzZHc",
-      "description": "La Niña pode voltar em 2027 e mudar o ritmo dos rios da Amazônia &nbsp;&nbsp; Revista Amazônia",
-      "imageUrl": null,
-      "source": "Revista Amazônia",
-      "publishedAt": "2026-12-22T11:30:00.000Z",
-      "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-23T07:34:04.770Z"
-    },
-    {
-      "id": "event-d33b0076",
-      "category": "mundo",
-      "title": "Confira os principais destaques do Jornal O Dia desta terça (22)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSDRXSV94S0o3LTl6MVFqdnY2eGc4U1FKTnp6bVNqT1BGbzR4eWhscHlWMllKQ3ZYa0p3V2Fqd1JGSDV3VnBkbFdUZC1oRTB5Nk54OWdrQnVtVUExdXc0bVhsYnM0ZENhcHNQRFQzS3FJQ2V4N3NQODVDUmItUVpQWGowZEhkbVVsMFk4S1VpVDZQZjVKN0Fxay02ZHFBdWdtZVlFcXY3UmxPOWcwMkdvV0drdTJNQQ",
-      "description": "Confira os principais destaques do Jornal O Dia desta terça (22) &nbsp;&nbsp; Portal O Dia",
-      "imageUrl": null,
-      "source": "Portal O Dia",
-      "publishedAt": "2026-12-22T11:11:53.000Z",
-      "firstSeenAt": "2026-12-22T15:42:04.519Z",
-      "lastSeenAt": "2026-12-22T15:42:04.519Z"
-    },
-    {
-      "id": "event-7976f8b",
-      "category": "clima",
-      "title": "Calor de até 38 °C e El Niño forte: se o desperdício continuar, a torneira vai secar de vez na região",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2FlM3FBa0ZMLWx5WnNiMkVaQkFTa0JEWlFkTUktZTIwSzN2ME9ydU5rdmRXUjZBZlg1STZqZmNuMGhXdE5tWTZJVWRmd1FsTmR0OXZKcTFtdkVWNk5nYklFQXZFUy1TMmpYRE0zeTVkSzdFTEV6R2UtejZCS2xsMVRILWFTMWdWWlIyV05pS05RNjA1MVRTMG92Qnl0UVJIYzd0YkNKajh4b2dRX3I0SVFPczR1ODVwbGFmc19BbEgtLVY2OXE1WmZB",
-      "description": "Calor de até 38 °C e El Niño forte: se o desperdício continuar, a torneira vai secar de vez na região &nbsp;&nbsp; Por Dentro de Tudo",
-      "imageUrl": null,
-      "source": "Por Dentro de Tudo",
-      "publishedAt": "2026-12-22T10:57:00.000Z",
-      "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-22T21:02:52.376Z"
-    },
-    {
-      "id": "event-c0363dfd",
-      "category": "santa-catarina",
-      "title": "SC entra em alerta de perigo para tempestades com chuva de até 100 mm e ventos fortes em meio a \"calorão\"",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaW05YmdOdnB5VTlBVXhXc3BoVlQ5NmRTdUNTaHdjQ0pNWVZvdGpBbFFsZzlvUEt4eU9IclNSWm5QeGtFTnpKQ2s4WXVSZ1lnRjljOVVmUW85NWM4YjlOUF9kT0JZMzNKYWhXRW9vVnpoVDFORHJMZUhNbE1jdUNDdk5mWkIyTmJnSFVBV2h6TXRsaVB3V0NOTVdsWUdYSGVUOTlOdEtkTHlIcUoyWDhOQmdkdkdMSk5kT3d4VmU0Y1c3ZEpIcUI1RnB4b3RUdE1RVzRV",
-      "description": "SC entra em alerta de perigo para tempestades com chuva de até 100 mm e ventos fortes em meio a \"calorão\" &nbsp;&nbsp; NSC Total",
-      "imageUrl": null,
-      "source": "NSC Total",
-      "publishedAt": "2026-12-22T09:51:04.000Z",
-      "firstSeenAt": "2026-12-22T15:42:04.519Z",
-      "lastSeenAt": "2026-12-22T15:42:04.519Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-22T07:59:14.393Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 6,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-22T15:42:04.519Z",
       "ok": true,
@@ -517,26 +501,108 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-23T15:13:02.340Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 11,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-23T07:34:04.770Z",
+  "lastSuccessfulAt": "2026-12-23T15:13:02.340Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-23T07:34:04.770Z",
+      "checkedAt": "2026-12-23T15:13:02.340Z",
       "warnings": [
         {
-          "id": "56807",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
+          "id": "56816",
+          "title": "Onda de Calor",
+          "severity": "Grande Perigo",
           "phase": "vigente",
           "regions": [
+            "DO",
             "DO",
             "DE"
           ],
           "startsAt": "2026-12-23T00:00:00.000Z",
+          "endsAt": "2026-12-28T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56812",
+          "title": "Acumulado de Chuva",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-25T00:00:00.000Z",
+          "endsAt": "2026-12-25T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56820",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-26T00:00:00.000Z",
+          "endsAt": "2026-12-26T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56824",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-24T00:00:00.000Z",
           "endsAt": "2026-12-24T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56814",
+          "title": "Baixa Umidade",
+          "severity": "Perigo Potencial",
+          "phase": "vigente",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-23T00:00:00.000Z",
+          "endsAt": "2026-12-25T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56811",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-25T00:00:00.000Z",
+          "endsAt": "2026-12-25T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         }
@@ -544,7 +610,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-23T07:34:04.770Z",
+      "checkedAt": "2026-12-23T15:13:02.340Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
