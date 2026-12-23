@@ -4,10 +4,94 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-22T21:02:52.376Z",
-  "oldestEventAt": "2026-12-21T22:18:07.000Z",
-  "windowStartAt": "2026-12-21T21:02:52.376Z",
+  "updatedAt": "2026-12-23T01:21:49.500Z",
+  "oldestEventAt": "2026-12-22T02:15:00.000Z",
+  "windowStartAt": "2026-12-22T01:21:49.500Z",
   "events": [
+    {
+      "id": "event-7447c0cb",
+      "category": "mundo",
+      "title": "Brasil aceita embaixador dos EUA e países fecham acordo",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
+      "description": "O governo brasileiro divulgou, nesta terça (22), que vai conceder o aval (agrément ) para que o embaixador Daniel Perez, indicado pelos Estados Unidos, atue em Brasília. Com a decisão, os países entraram em acordo para que o visto diplomático da embaixadora Maria Luiza Viotti fosse restaurado para trabalhar em Washington. Acordo por telefone Notícias relacionadas: Jazida de ouro na Venezuela é objeto de disputa no governo Trump. China adverte EUA para que não prejudiquem relações com América Latina. Projéteis israelenses atingem depósito da ONU em Gaza e matam três. O acordo foi selado em uma conversa por telefone entre o ministro das Relações Exteriores, Mauro Vieira, e o secretário de Estado dos Estados Unidos, Marco Rubio , conforme foi divulgado pelos governos dos dois países em notas à imprensa. O Itamaraty divulgou que, com a chegada do novo embaixador ao Brasil, serão “iniciadas tratativas para regularizar a situação de vistos de outras autoridades brasileiras”. Os documentos divulgados pelos governos têm teor semelhante e informam que serão retomadas negociações em áreas de i",
+      "imageUrl": "https://imagens.ebc.com.br/QaIwF0LC9wzQCAJsbSIz1F9oVv4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/30/52135407906_56bdd43e2d_o.jpg?itok=B3rOceP5",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-23T00:50:00.000Z",
+      "firstSeenAt": "2026-12-23T01:21:49.500Z",
+      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+    },
+    {
+      "id": "event-ce78ba9",
+      "category": "brasil",
+      "title": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+      "description": "O ministro Cristiano Zanin antecipou voto nesta terça-feira (22) e acompanhou o entendimento de Gilmar Mendes a favor de limitar decisões monocráticas (decisões individuais de ministros) no Supremo Tribunal Federal (STF). Com a manifestação, o placar passou a ser de 2 a 1 pela proposta que busca impedir que um ministro suspenda ou derrube, individualmente, decisões de outro integrante da Corte em processos diferentes. Notícias relacionadas: Gilmar Mendes vota contra guerra de decisões monocráticas no STF. André Mendonça suspende julgamento de decisões monocráticas. O julgamento está suspenso após o ministro André Mendonça pedir vista na segunda-feira (21), para analisar o caso por mais tempo. Apesar da interrupção, os demais integrantes do Supremo podem antecipar os votos até o encerramento da sessão virtual, previsto para 8 de janeiro de 2027. Até o momento, votaram a favor Gilmar Mendes, relator da questão de ordem, e Cristiano Zanin. Luiz Fux divergiu. Mendonça pediu vista. Os outros seis ministros ainda não se manifestaram. O que muda A proposta de Gilmar Mendes parte do entendim",
+      "imageUrl": "https://imagens.ebc.com.br/NyTr0UfnAEEi1b0lpju4-nhLiJ4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53186968519_a5fc7f7042_o.jpg?itok=3vC7JfPh",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-22T23:39:00.000Z",
+      "firstSeenAt": "2026-12-23T01:21:49.500Z",
+      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+    },
+    {
+      "id": "event-965e188c",
+      "category": "brasil",
+      "title": "Principais notícias da noite desta terça-feira (22)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlBfdkVDMUVfSjRKR2t6eEZqaFFDdV9IMlpId0prZ1BtY0ZoOV9vNWNCTVFJN1pfNnl1aXdCbEVmbVItZWt4elh6c3Rtdk9pZkY3R3cxNzdETUJnaUNEbWlYQ0hpQllreU54Q1NYWURjVzEweFpsdTBKQzJub09qMkNZdVk2RkhtUnUtX3pxdnN1cUFvVDJwcHY0OXVpUVl0MVhpc3NNOGdNMmZQc2c",
+      "description": "Principais notícias da noite desta terça-feira (22) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-22T23:31:01.000Z",
+      "firstSeenAt": "2026-12-23T01:21:49.500Z",
+      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+    },
+    {
+      "id": "event-e4b144b8",
+      "category": "brasil",
+      "title": "Anac amplia presença de fiscais em 19 aeroportos do país",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
+      "description": "Com os aeroportos brasileiros mais movimentados no final de ano, a Agência Nacional de Aviação Civil (Anac) vai ampliar a presença de fiscais em 19 terminais aéreos até o dia 6 de janeiro. O objetivo da operação batizada de Fim de Ano é verificar o cumprimento das normas que garantem os direitos dos passageiros, as condições de acessibilidade e a qualidade dos serviços das empresas. Irregularidades como atrasos e cancelamentos de voos que afetem um “grande número de passageiros” serão notificadas. Notícias relacionadas: BC comunica exposição de dados de 471 mil chaves Pix. Rio espera receber 1,1 milhão de turistas nas próximas duas semanas. Celina envia à Câmara projeto para executar reestruturação do BRB. A fiscalização busca identificar problemas relacionados a práticas das empresas aéreas que estejam em desacordo com a regulamentação. “Quando constatadas irregularidades, a Agência poderá adotar medidas preventivas, aplicar multas e outras sanções previstas nas normas do setor”, apontou o órgão em nota à imprensa. Direitos Nos casos de atrasos e cancelamentos, segundo a Anac, as co",
+      "imageUrl": "https://imagens.ebc.com.br/mgUs6U1bsRy5mvmwSTDBvG7Qk8k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/17/img_6623.jpg.jpg?itok=iD9bi2Fm",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-22T23:12:00.000Z",
+      "firstSeenAt": "2026-12-23T01:21:49.500Z",
+      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+    },
+    {
+      "id": "event-859da466",
+      "category": "brasil",
+      "title": "Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos",
+      "description": "Os termômetros podem superar os 40 graus Celsius (ºC) na cidade do Rio de Janeiro nos próximos três dias. A capital fluminense entrou nesta terça-feira (22) no nível de Calor 4, acionado pela prefeitura quando há previsão de permanência ou aumento de temperatura já muito alta, entre 40ºC e 44ºC, por ao menos três dias consecutivos. Por volta das 13h30, a Defesa Civil municipal enviou um alerta severo aos celulares da cidade para recomendar que a população se hidrate, evite exercícios nos horários de pico de temperatura, das 10h às 16h, e use roupas leves . Notícias relacionadas: Com 34,9°C, São Paulo tem recorde de calor do ano nesta terça-feira. Ação humana responde por 51,1% das mortes por calor entre pobres. Verão sob efeito do El Niño terá calor excessivo e chuvas extremas. Nesta terça-feira (22), a temperatura máxima registrada foi de 36,7°C, às 14h, na estação São Cristóvão, na zona norte do Rio. O nível de Calor 4 é o segundo mais crítico na escala adotada pelo município do Rio. Cuidados recomendados A Secretaria Municipal de Saúde orienta que a população fique atenta aos sina",
+      "imageUrl": "https://imagens.ebc.com.br/YVwRXciD1SH9zgECPXtujGT9itU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/20/calorff_a.jpg?itok=sihiSvFs",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-22T23:11:00.000Z",
+      "firstSeenAt": "2026-12-23T01:21:49.500Z",
+      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+    },
+    {
+      "id": "event-6587415a",
+      "category": "mundo",
+      "title": "Alemanha se destaca na etapa de Yangqing da Copa do Mundo de Luge",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQURBa25ZalJYY19QNThTRGRBSzFMT1FKYk90N3gxNnFFaEhuUUhyVTVyTEpINUFlWjZjU2FFZ3hLLWV0ZnUwaTQ0dk45RnFNeEwwN00zTFNSOXhsSHplYU9fak5POEFaakZ1cGNqNWhwU1hlclBtT1dUZVl4aFRsVFAxa04",
+      "description": "Alemanha se destaca na etapa de Yangqing da Copa do Mundo de Luge &nbsp;&nbsp; Surto Olímpico",
+      "imageUrl": null,
+      "source": "Surto Olímpico",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "firstSeenAt": "2026-12-23T01:21:49.500Z",
+      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+    },
+    {
+      "id": "event-820f76a4",
+      "category": "mundo",
+      "title": "Trump recebe novo primeiro-ministro de Israel para discutir Irã e Gaza",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkM3alFkN1lpaXdSX1gxUWhOb1Bibm01SkV1alVwdktEQ1puSHJRVU5aeTVENHNFRHdIRU9tMF9RT1Rlb2w0S0lYYlk4S25sLXpFeGE0WVgtRjdDVUx1OFBPVU5Wd3lRYU1JU1VyMWhFNU9HMW9wYVdMSVVOMDZPbVhzRkVSY0ctM2c0aDR3UVV4MXIwemJIdTlBbEd4ZG00WnBuYXVTWk9DSVhUY2hhTw",
+      "description": "Trump recebe novo primeiro-ministro de Israel para discutir Irã e Gaza &nbsp;&nbsp; SBT News",
+      "imageUrl": null,
+      "source": "SBT News",
+      "publishedAt": "2026-12-22T22:31:36.000Z",
+      "firstSeenAt": "2026-12-23T01:21:49.500Z",
+      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+    },
     {
       "id": "event-3a60caed",
       "category": "mundo",
@@ -78,7 +162,7 @@
       "source": "A Gazeta do Acre",
       "publishedAt": "2026-12-22T19:00:19.000Z",
       "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+      "lastSeenAt": "2026-12-23T01:21:49.500Z"
     },
     {
       "id": "event-6fe4daae",
@@ -90,7 +174,7 @@
       "source": "TVT News",
       "publishedAt": "2026-12-22T18:58:38.000Z",
       "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+      "lastSeenAt": "2026-12-23T01:21:49.500Z"
     },
     {
       "id": "event-8b8a8ab4",
@@ -102,7 +186,7 @@
       "source": "Tudo Sobre Xanxerê",
       "publishedAt": "2026-12-22T18:54:00.000Z",
       "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+      "lastSeenAt": "2026-12-23T01:21:49.500Z"
     },
     {
       "id": "event-23d10488",
@@ -126,7 +210,7 @@
       "source": "SEGS Portal Nacional",
       "publishedAt": "2026-12-22T18:08:24.000Z",
       "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+      "lastSeenAt": "2026-12-23T01:21:49.500Z"
     },
     {
       "id": "event-7bc088c9",
@@ -139,6 +223,18 @@
       "publishedAt": "2026-12-22T17:48:48.000Z",
       "firstSeenAt": "2026-12-22T21:02:52.376Z",
       "lastSeenAt": "2026-12-22T21:02:52.376Z"
+    },
+    {
+      "id": "event-90088ddf",
+      "category": "clima",
+      "title": "Piauí pode ter chuva até 60% acima do normal em janeiro de 2027",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX2huWHhOM1ZYTDJtdnhheTdTZ1N2dXZSSFJxeV9nQW45eXVJTzNzWjFmRC1zcnZzclhFYXBWWHJwUUdRQ2NVOEFnN3h6T2FhMElCcFZTYl8zbFZZeDRRa1p0b0I3bWZnSEtNTlNleGFjYmFzX05DSUJLb1Ata3JaQTdXUFVhZzJzTzFGdVBYNUQ5YXNzdkMzSUowanl3alRfOHFVdktSUnBfakh2NmdCWV9SYw",
+      "description": "Piauí pode ter chuva até 60% acima do normal em janeiro de 2027 &nbsp;&nbsp; Jornal Diário do Povo",
+      "imageUrl": null,
+      "source": "Jornal Diário do Povo",
+      "publishedAt": "2026-12-22T15:46:00.000Z",
+      "firstSeenAt": "2026-12-23T01:21:49.500Z",
+      "lastSeenAt": "2026-12-23T01:21:49.500Z"
     },
     {
       "id": "event-a78a3a4e",
@@ -246,7 +342,7 @@
       "source": "Revista Amazônia",
       "publishedAt": "2026-12-22T11:30:00.000Z",
       "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-22T21:02:52.376Z"
+      "lastSeenAt": "2026-12-23T01:21:49.500Z"
     },
     {
       "id": "event-d33b0076",
@@ -343,114 +439,6 @@
       "publishedAt": "2026-12-22T02:15:00.000Z",
       "firstSeenAt": "2026-12-22T07:59:14.393Z",
       "lastSeenAt": "2026-12-22T07:59:14.393Z"
-    },
-    {
-      "id": "event-581868f",
-      "category": "brasil",
-      "title": "Motta diz que inquérito no caso Master comprovará correção de conduta",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta",
-      "description": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou nesta segunda-feira (21), por meio de nota, que não teme investigação da Polícia Federal (PF) sobre suas relações com Daniel Vorcaro , ex-dono do Banco Master, preso desde março sob acusação de ter comandado um grande esquema de fraudes financeiras, corrupção e outros crimes. A abertura de inquérito foi autorizada pelo ministro André Mendonça, do Supremo Tribunal Federal (STF), relator da principal investigação sobre o caso que tramita na Corte. Para Motta, a apuração servirá para esclarecer a correção de sua conduta. Notícias relacionadas: Vanessa Dolce de Faria será secretária-geral do Itamaraty. Congresso aprova tornar obsolescência programada uma prática abusiva. Governador de Sergipe presidirá o Consórcio Nordeste em 2027 . \"A abertura do inquérito determinada pelo ministro André Mendonça servirá para demonstrar o que venho afirmando: que minha conduta sempre foi e será pautada na correção, na ética e no cumprimento dos deveres do cargo que ocupo como parlamentar e presidente da Câmara\", afirmou. Candida",
-      "imageUrl": "https://imagens.ebc.com.br/00cCoM90uMve0RPXN9fGmpgRXBk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/10/reuniao_de_lideres-4.jpg?itok=DBvfTSMF",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-22T01:10:00.000Z",
-      "firstSeenAt": "2026-12-22T07:59:14.393Z",
-      "lastSeenAt": "2026-12-22T07:59:14.393Z"
-    },
-    {
-      "id": "event-373ee2a9",
-      "category": "brasil",
-      "title": "Brasil encerra World Masters de Judô com um ouro e dois bronzes",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-encerra-world-masters-de-judo-com-um-ouro-e-dois-bronzes",
-      "description": "O Brasil subiu ao pódio três vezes (um ouro e dois bronzes) no World Masters de Judô, última competição de 2026, com os atletas mais bem ranqueados de cada categoria de peso. No encerramento da disputa em Dushanbe (Tajiquistão) no domingo (20), o brasiliense Guilherme Schimidt garantiu a medalha de bronze na categoria até 90 quilos. Na véspera, a paulista Nauana Silva já havia conquistado o ouro nos 70 kg e Shirlen Nascimento o bronze nos 57 kg na sexta (18), primeiro dia de lutas. Os medalhistas somaram pontos no ranking classificatório para a Olimpíada de Los Angeles 2028. É BRONZEEEE!! GUILHERME SCHIMIDT CONQUISTA MAIS UMA MEDALHA EM 2026 E SOBE AO PÓDIO DO WORLD MASTERS PELA SEGUNDA VEZ! Em 2023, ainda no -81kg, ele foi prata. Agora, no -90kg, é bronze!! SÉTIMA medalha internacional em 2026 😱 https://t.co/Elkt40nntK — Judô Brasil (@JudoCBJ) December 20, 2026 Notícias relacionadas: Em nova posição, Raphina lidera Barça na campanha pelo título espanhol. Sindicato alerta para excesso de carga de trabalho sobre jogadoras. Gabriel Medina conquista tetracampeonato mundial de surfe no",
-      "imageUrl": "https://imagens.ebc.com.br/2b17V0btgHIkB9Ac5tPq1CJB828=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/21/guilherme_schimidt_bronze_world_masters_judo_2026.jpg.jpg?itok=tGSdmMle",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-22T00:44:00.000Z",
-      "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T07:59:14.393Z"
-    },
-    {
-      "id": "event-e5a2703f",
-      "category": "brasil",
-      "title": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
-      "description": "Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF). O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a decisão do ministro Dias Toffoli de homologar o acordo. A análise será reiniciada no plenário físico da Corte, em data ainda a ser definida pelo presidente do tribunal, Edson Fachin . Antes da interrupção, três ministros haviam votado a favor do adiamento: Toffoli , Luiz Fux e André Mendonça. A decisão do relator prevê que a Contribuição sobre Bens e Serviços (CBS), o Imposto sobre Bens e Serviços (IBS) e o Imposto Seletivo comecem a ser cobrados em 1º de março de 2027. Notícias relacionadas: Toffoli homologa acordo que adia reforma tributária em dois meses. Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária. Moraes reduz penas de mais 27 condenados por atos golpistas . O pedido de destaque interrompe o julgamento virtual e leva a discussão para uma sessão presencial, mas não altera a decisão de Toffoli. Contin",
-      "imageUrl": "https://imagens.ebc.com.br/7R9Zfi64JVTFaVpNl2pPWsjYmRw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/03/17/0g0a0907.jpg?itok=sJ0v_O2h",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-22T00:41:00.000Z",
-      "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T07:59:14.393Z"
-    },
-    {
-      "id": "event-8302a90d",
-      "category": "mundo",
-      "title": "Coluna Coelho Olímpico: Brazilian Storm se consolida como o novo normal do clima no surfe, que vive mais um auge no país",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVy1SZmJpWEx3b0w1eFpKVXZBT25Sa2JLQ1ZRcGpmZDExWjNrMnlVX1V4blpqRUZHV3JxM3IzRC11ZlRTYl9VNGNCWmdqQmg5VU9lUnFxZG02emZPY005NTNqdjU4cDVSRVotdmJzTU8xd0tHUXdSSU9kY2x3OFVBcENOUjJuWnNQbXh2UzdWMV9jdzZZdEJsUWhiVkU3X3FpRmk1NjFoTkVrQkR3dTRMUTBYMFNlYVV2TjJEcmxnczlhMkZ3dVRlbkk1UFNNc2FNR1U4WTNOVHlqMVBIdGVYTUlwYlFRV0ZfcTBCMGpfTQ",
-      "description": "Coluna Coelho Olímpico: Brazilian Storm se consolida como o novo normal do clima no surfe, que vive mais um auge no país &nbsp;&nbsp; Surto Olímpico",
-      "imageUrl": null,
-      "source": "Surto Olímpico",
-      "publishedAt": "2026-12-22T00:30:00.000Z",
-      "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T01:44:13.741Z"
-    },
-    {
-      "id": "event-9f891217",
-      "category": "brasil",
-      "title": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online",
-      "description": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo aplicativo ou site oficial da concessionária. A venda digital será encerrada às 18h do dia 31 ou antes, caso os bilhetes se esgotem. Somente passageiros que tiverem o passaporte (QR Code e pulseira de retorno) poderão embarcar no sistema durante a operação especial na noite do dia 31, a partir das 19h, respeitando o horário da faixa do bilhete adquirido; e no retorno até as 5h da madrugada do dia 1º. A venda presencial do bilhete especial na estação Carioca/Centro foi encerrada no último domingo (20). Notícias relacionadas: Exposição fotográfica em São Luís faz homenagem aos impérios africanos. Defesa Civil do Rio alerta para chuva intensa na maior parte do estado. Este ano também haverá pulseira de retorno, que será entregue assim que o cliente validar o bilhete especial nas catracas na ida ao evento, e que tem como objetivo agilizar e melhorar o fluxo de embarque da volta. O preço do passaporte do metrô para o réveillo",
-      "imageUrl": "https://imagens.ebc.com.br/4KHwGsEeEmtqfbtw-fPI-OaWWRY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/51792433796_74980ba530_o.jpg?itok=i79UMouh",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-22T00:26:00.000Z",
-      "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T01:44:13.741Z"
-    },
-    {
-      "id": "event-3c33ec07",
-      "category": "santa-catarina",
-      "title": "Mesmo com El Niño muito forte, Defesa Civil prevê verão típico em Santa Catarina",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUUJQcDJQWUd4UnRYY3JCVF9OWXFvRFlkUnpWWmpITkNKYU96NmhFRldQaF9CUkU4bGJDdE04NmRTcWt2bmZmNkg5NVhpOWZOS1AwaGtqeXFrNmY4R3pHVk9mX1VCeEZ3OG1iUUVBUFdNU3pvVlFfU090eXM0MlVBdGVqQUNiNUFTZnBhNnY2X0JFS1VSMTNHZHU0N1lNNG9zWDJBczRfTjl4ekhHX3lZSjJGQ1NFRjg4YXg0WXZlUmU",
-      "description": "Mesmo com El Niño muito forte, Defesa Civil prevê verão típico em Santa Catarina &nbsp;&nbsp; Canoinhas Online",
-      "imageUrl": null,
-      "source": "Canoinhas Online",
-      "publishedAt": "2026-12-22T00:03:56.000Z",
-      "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T07:59:14.393Z"
-    },
-    {
-      "id": "event-f192804a",
-      "category": "brasil",
-      "title": "TSE vai apurar redução na frota de ônibus em Salvador durante eleição",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
-      "description": "O Tribunal Superior Eleitoral (TSE) vai apurar a redução na frota de ônibus em circulação na cidade de Salvador durante o dia 25 de outubro, quando foi realizado o segundo turno das eleições de 2026. A Ação de Investigação Judicial Eleitoral (Aije) foi recebida pelo corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, segundo informou o TSE nesta segunda-feira (21). Notícias relacionadas: Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária. Policiais são denunciados por tortura na Operação Contenção, no RJ. Moraes reduz penas de mais 27 condenados por atos golpistas . Os alvos da ação são os candidatos a presidente e vice-presidente da República do Partido Liberal (PL), Flávio Bolsonaro e Alfredo Gaspar; o prefeito de Salvador, Bruno Reis, e o secretário municipal de Mobilidade, Pablo Souza. Para os autores da ação, a Coligação Brasil Pronto pra Mais e pela Federação Brasil da Esperança (PT, PCdoB e PV), houve prática de conduta vedada pela legislação eleitoral e abuso de poder político. Na manhã do dia 25 de outubro, eleitores relataram dific",
-      "imageUrl": "https://imagens.ebc.com.br/pVMYaeyEK3l_on8cGWKdlljgCe8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/25/2026-10-25t230426z_156509754_rc2kaoatrp41_rtrmadp_3_brazil-election.jpg?itok=Ft_FIlIv",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-21T23:32:00.000Z",
-      "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T01:44:13.741Z"
-    },
-    {
-      "id": "event-304b0276",
-      "category": "mundo",
-      "title": "Presidente do México pede que EUA não intervenham militarmente em Cuba",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUmxwSHBNQ2hUZ3NvNzlFbzUyeVFsV09WWWFOV0phbld6SWk3bXFnY0dFMDh0OU9XbS1xanNEaUFYNk0yd0J4UU10NGg4U2RyWkJIVEZzUC1kLWJRMmNHQm1zWG1hOW42eDdLUkxscDVkOHZYTUtiQ1JweXlPaV9fMWFwNjRjQW9iR0psU01Uc2RyM1duNTNRVkpIZG9jOU42QnVMRk1pSVBKbUVmM2lWbw",
-      "description": "Presidente do México pede que EUA não intervenham militarmente em Cuba &nbsp;&nbsp; SBT News",
-      "imageUrl": null,
-      "source": "SBT News",
-      "publishedAt": "2026-12-21T23:06:34.000Z",
-      "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T01:44:13.741Z"
-    },
-    {
-      "id": "event-7af49bf6",
-      "category": "mundo",
-      "title": "A causa da morte de Frankie Valli foi revelada nesta segunda-feira (21), pela @people. À revista, um representante contou qual era o quadro de saúde do cantor. O vocalista do The F",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJc3oyZkNvbWVGb0doQVkzMjZsZENFYnNYbUxUZlgxWGFEOGtyS3lmcndpbEhDQmlVa0VxNzNad2pmWnp1R0s2ZDdwYnJMOC1zTGc",
-      "description": "A causa da morte de Frankie Valli foi revelada nesta segunda-feira (21), pela @people. À revista, um representante contou qual era o quadro de saúde do cantor. O vocalista do The Four Seasons, conhecido por sucessos como “Can’t Take My Eyes Off You” &nbsp;&nbsp; Instagram",
-      "imageUrl": null,
-      "source": "Instagram",
-      "publishedAt": "2026-12-21T22:18:07.000Z",
-      "firstSeenAt": "2026-12-22T01:44:13.741Z",
-      "lastSeenAt": "2026-12-22T01:44:13.741Z"
     }
   ],
   "checks": [
@@ -515,39 +503,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-23T01:21:49.500Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 8,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
-  "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-22T21:02:52.376Z",
+  "checkCount": 5,
+  "lastSuccessfulAt": "2026-12-23T01:21:49.500Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-22T21:02:52.376Z",
+      "checkedAt": "2026-12-23T01:21:49.500Z",
       "warnings": [
-        {
-          "id": "56808",
-          "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-23T00:00:00.000Z",
-          "endsAt": "2026-12-23T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56801",
-          "title": "Chuvas Intensas",
-          "severity": "Perigo Potencial",
-          "phase": "vigente",
-          "regions": [],
-          "startsAt": "2026-12-22T00:00:00.000Z",
-          "endsAt": "2026-12-23T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
         {
           "id": "56807",
           "title": "Tempestade",
@@ -561,36 +540,12 @@
           "endsAt": "2026-12-24T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56802",
-          "title": "Baixa Umidade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-23T00:00:00.000Z",
-          "endsAt": "2026-12-23T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56803",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2026-12-23T00:00:00.000Z",
-          "endsAt": "2026-12-23T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-22T21:02:52.376Z",
+      "checkedAt": "2026-12-23T01:21:49.500Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
