@@ -4,10 +4,70 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-23T01:21:49.500Z",
-  "oldestEventAt": "2026-12-22T02:15:00.000Z",
-  "windowStartAt": "2026-12-22T01:21:49.500Z",
+  "updatedAt": "2026-12-23T07:34:04.770Z",
+  "oldestEventAt": "2026-12-22T09:51:04.000Z",
+  "windowStartAt": "2026-12-22T07:34:04.770Z",
   "events": [
+    {
+      "id": "event-57b853e5",
+      "category": "mundo",
+      "title": "Com Richarlison na mira, futebol turco mantém apetite milionário após janela histórica",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR09faWFBeE5rVG91bW5HT0Nhb01aaXRBdzRtREtqd250M09lSTBPSmlwMjlqa3BUX1ppUzFZQlBUVDBMVDVQcERyTGV0ZFhvOWRWY2tCdkxsamlrU0h3alJZaENOWHduTEo2UDk3WXBaYktqUlpkSGxwZVJNN0RqbjNaOE1rY1JLX2RpRXQyQTFicHk2RlpWM2NUaTlZa05jOU11OW1CU1NKQVZYcUJSYWhvaElFb2VjazlqVTd6cm1kRHRzWG40Q2l3OHdkb3VoTEI5N2NSUHY0RTdFREtuenoyekFPbTI1S2c",
+      "description": "Com Richarlison na mira, futebol turco mantém apetite milionário após janela histórica &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-23T07:00:25.000Z",
+      "firstSeenAt": "2026-12-23T07:34:04.770Z",
+      "lastSeenAt": "2026-12-23T07:34:04.770Z"
+    },
+    {
+      "id": "event-d41938b4",
+      "category": "mundo",
+      "title": "Veja os principais games com lançamento previsto para 2027",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXJhUk9vS0Q4REdubVlTS0QtVHEzTWZTY1Z1WkVacnBqSXYyY2F6QVVOdURaQi1oSG9QTXBMY3I2aFhfVWRDNWV4QU80RDZaUG1jY2ctNlpXbGRjSDFna0Ffd2tjTkJneGRZSWpBcVhLekxpWXFaTnZPXy1KU21ic29EXy0zUHZOOHh5NUh2bDAyOUdLeGRWS3dQV1FmYThaU3BmV2lEeDV6RnNoMm1xNjB3",
+      "description": "Veja os principais games com lançamento previsto para 2027 &nbsp;&nbsp; Folha de S.Paulo",
+      "imageUrl": null,
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-23T07:00:00.000Z",
+      "firstSeenAt": "2026-12-23T07:34:04.770Z",
+      "lastSeenAt": "2026-12-23T07:34:04.770Z"
+    },
+    {
+      "id": "event-6b2f56f6",
+      "category": "brasil",
+      "title": "Exposições da King Eventos percorrem shoppings do Brasil",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWVFJVWtsWlFmbmdKaFBaY1d2WWd5a0VabE1Ec2N2U0k2ajdON2RTQllfLWNsN2Y3UzM2MFhIRUd0ZGNmWGdpcy11WW9RbjFiaEJSdlBNSUdOT3ZrVmtqV05TNDlRZ2ZBVGlMQUdVS1l0a3dLV1o2S0lCRDM4eWV1MkI5S2lsYTNUV2J1VTFHNnFCdw",
+      "description": "Exposições da King Eventos percorrem shoppings do Brasil &nbsp;&nbsp; realnews.com.br",
+      "imageUrl": null,
+      "source": "realnews.com.br",
+      "publishedAt": "2026-12-23T06:29:49.000Z",
+      "firstSeenAt": "2026-12-23T07:34:04.770Z",
+      "lastSeenAt": "2026-12-23T07:34:04.770Z"
+    },
+    {
+      "id": "event-842d6b71",
+      "category": "brasil",
+      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 23-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEJRN0pPRndQZkEtT3FxRmEwWTB1QkVXRURLRHNLQ0R4UXdHWDFkRVlwWWFheGo1Q0Y0bzdyenliSnp2emo4YTl3RjQ0SjBpNEg5UG5wWWhOSzlEaXB5dmo5QVhvRDNOdWFkbUVvOTZOdFNyQldyRWstQ2R1T3l3Yk9KUXJZbmVQTVZKTzdVellLZENhWW1HTXJEdF9Fc3FfNElSMmZ6TF9Mc3kzTGFjVg",
+      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 23-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-23T03:04:00.000Z",
+      "firstSeenAt": "2026-12-23T07:34:04.770Z",
+      "lastSeenAt": "2026-12-23T07:34:04.770Z"
+    },
+    {
+      "id": "event-c8d8fd03",
+      "category": "brasil",
+      "title": "Você esteve atento às notícias de 2026? Responda ao quiz e teste seus conhecimentos sobre o que aconteceu no Brasil e fora dele",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPX2lKMHcxOWNURnI2bDBrQTlycFU1ZV9ZeEtOYllqTWVtdTRIb19sWEFSNklGdzRzbVV5T0FkcUdBbHRGTU9pS2lBM25Qa2QwZ1VfTUk0eWlnLURlbmoyX3NtYXpBQW1TOTlNdUlQcmticDJCZXhKZTBtT0hPRTNjT3JLR2NNS0QyeGJGTm5xdEltMTgwelRrSVAtaVBYc3hudUhsWjB2eWFiNGxaZFh2MHRMVDJGcS1rTU41X3BXWFB0dGVHQ2kxa2ZqN0ZXYmotdDh2UU5aNnA5Vm1CdkNlVF95WHo3Qms3S29fRTlGTzdqaHZzLTM5Y0VYS3h5d0xYcE1JNXRPdE1vMno4T3h4TtIBnwJBVV95cUxOdVQ1R2FxcWRlN3FSU2duUDJYTWhoLUhfV3FMakxsR2NYLXNCWjR5LUNDcU1CVGdWV3JsZnZOLUgzWmFtbzdOYXM4U0RHSFI2V1FQOExCR1kzU3ZxaDcwQUVYSkNDMlYtU1IyTEsxT0RxNlFmTXN1bGNaYWZkR0JZRFNhQ3lXWV9laUdHX3hQWW45VjZ6WVEwdk0xZm1vbXN0RWxhaEhvbm1LYk5WUmRDMkhfMEYzXzFuVDZWSW54S0hON1NKd2Z0bkp3WnZvQTd5WDA0LXVteHpsY2pQdmQ0MUF2VnNtUEcxd1B4OWIxdkNHcHkxUGxfaWZXVEtldDFVZS1UUGY0MHlLSE81dllGR0c5Yk5XYW1MRVlsdExkRQ",
+      "description": "Você esteve atento às notícias de 2026? Responda ao quiz e teste seus conhecimentos sobre o que aconteceu no Brasil e fora dele &nbsp;&nbsp; O GLOBO",
+      "imageUrl": null,
+      "source": "O GLOBO",
+      "publishedAt": "2026-12-23T03:00:00.000Z",
+      "firstSeenAt": "2026-12-23T07:34:04.770Z",
+      "lastSeenAt": "2026-12-23T07:34:04.770Z"
+    },
     {
       "id": "event-7447c0cb",
       "category": "mundo",
@@ -18,7 +78,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-23T00:50:00.000Z",
       "firstSeenAt": "2026-12-23T01:21:49.500Z",
-      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+      "lastSeenAt": "2026-12-23T07:34:04.770Z"
     },
     {
       "id": "event-ce78ba9",
@@ -162,7 +222,7 @@
       "source": "A Gazeta do Acre",
       "publishedAt": "2026-12-22T19:00:19.000Z",
       "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+      "lastSeenAt": "2026-12-23T07:34:04.770Z"
     },
     {
       "id": "event-6fe4daae",
@@ -174,7 +234,7 @@
       "source": "TVT News",
       "publishedAt": "2026-12-22T18:58:38.000Z",
       "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+      "lastSeenAt": "2026-12-23T07:34:04.770Z"
     },
     {
       "id": "event-8b8a8ab4",
@@ -186,7 +246,7 @@
       "source": "Tudo Sobre Xanxerê",
       "publishedAt": "2026-12-22T18:54:00.000Z",
       "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+      "lastSeenAt": "2026-12-23T07:34:04.770Z"
     },
     {
       "id": "event-23d10488",
@@ -210,7 +270,7 @@
       "source": "SEGS Portal Nacional",
       "publishedAt": "2026-12-22T18:08:24.000Z",
       "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+      "lastSeenAt": "2026-12-23T07:34:04.770Z"
     },
     {
       "id": "event-7bc088c9",
@@ -234,7 +294,7 @@
       "source": "Jornal Diário do Povo",
       "publishedAt": "2026-12-22T15:46:00.000Z",
       "firstSeenAt": "2026-12-23T01:21:49.500Z",
-      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+      "lastSeenAt": "2026-12-23T07:34:04.770Z"
     },
     {
       "id": "event-a78a3a4e",
@@ -342,7 +402,7 @@
       "source": "Revista Amazônia",
       "publishedAt": "2026-12-22T11:30:00.000Z",
       "firstSeenAt": "2026-12-22T21:02:52.376Z",
-      "lastSeenAt": "2026-12-23T01:21:49.500Z"
+      "lastSeenAt": "2026-12-23T07:34:04.770Z"
     },
     {
       "id": "event-d33b0076",
@@ -379,85 +439,9 @@
       "publishedAt": "2026-12-22T09:51:04.000Z",
       "firstSeenAt": "2026-12-22T15:42:04.519Z",
       "lastSeenAt": "2026-12-22T15:42:04.519Z"
-    },
-    {
-      "id": "event-266ace58",
-      "category": "mundo",
-      "title": "Opinião: O Brasil e o maior acordo contra as armas biológicas em meio século",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaHB1V2NUX0diempXRUkyYTI3dDJjd2M0ZWxCV1IyenVZTHJxZi1NRjVyZEk3Tk1mUVNyM3pEanRNeGQ4SGxpcjlBd2dMUzBWU0dxM3AwNmNVM3gyS1psX0VlSzQzOEs5NGVMaGJVRmhEU2hXakNvWHNjSTA2VU5MNUhaYkI0dVhXNkdVQ1RLV2h1ZlZya1Z1dGVTUVdLRUw2S19jMnVVOVMxdFFLekRzbUk4X3hvZS1m",
-      "description": "Opinião: O Brasil e o maior acordo contra as armas biológicas em meio século &nbsp;&nbsp; Folha de S.Paulo",
-      "imageUrl": null,
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-22T07:00:00.000Z",
-      "firstSeenAt": "2026-12-22T07:59:14.393Z",
-      "lastSeenAt": "2026-12-22T07:59:14.393Z"
-    },
-    {
-      "id": "event-de8be821",
-      "category": "brasil",
-      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 22-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUZEalFPcGdlbVJjVmE4cS1NX2dfb20zT3FsMy1IWmRjaDNBaG9FNWg2dFlDVHRhRkN5UW9kOEhiQmU5OWJZdkRRb212Ync4MXEzb2Z4b2NoNVd3dzdEWHpEYk9ldTNweVF2cEpWQWVUM0VnVFpZYWtBbmFLaEVYX0ZLcGRSY3Y1ci1vV3dCUXowNEgtVl9nZTJnbG4yQXhpbkFvd0lRb3RtQU9JT29oZg",
-      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 22-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-22T03:04:53.000Z",
-      "firstSeenAt": "2026-12-22T07:59:14.393Z",
-      "lastSeenAt": "2026-12-22T07:59:14.393Z"
-    },
-    {
-      "id": "event-4a248e81",
-      "category": "mundo",
-      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 22-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRzdrX3prMDcwLUd0cTNfSnNRZ29tS3kwdURjdXYtT1RxRGQ0cTRDM2ZHZVlHc2dTcWZpbTFLZTd5WGtKelBjQkFnYzlSVFJGNTBqMWpVTXF3c2xmYTRVOG5sUUFhOWE5Q0FfTEVNYkY4dlFUam5SRGFLNlJERXBmWkd2MHFiUTJNX2lyZm11Vm5IY0luaW5pYllqYWI0T2plcDBlemkwRWNxaEE0VlZsZWNET3g1WFAxSnBDWXBOUnowMVE",
-      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 22-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-22T03:04:49.000Z",
-      "firstSeenAt": "2026-12-22T07:59:14.393Z",
-      "lastSeenAt": "2026-12-22T07:59:14.393Z"
-    },
-    {
-      "id": "event-b9d8f4f1",
-      "category": "clima",
-      "title": "Veja a previsão do tempo para o verão no RS",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQUtOdWFta0xjODNTb1ZnRFFoWXh4U1hYRWV5NlpuWTB0WURmRHdXUWJZaEtPUG4tbndOQnF2ZnRxM204Y2F6VkZTMENzMVFLTGkwTEc3WlVIWVYya1pGRW9KUGpTcHR5cjRGOUxhTnIxS2NodUF2c2RMd3FfbmM3QWduTUdwZDgzb0wzbHNXaGZsTHU4VG1fUmNhdGdIc3ZISGthdXlUVXlxTDN5ekdGQ2puREZfbEk5RmFNcDNDU1ByZjYzUmh5cVR6V0NNOFRqQkVCdHdZUDI",
-      "description": "Veja a previsão do tempo para o verão no RS &nbsp;&nbsp; Terra",
-      "imageUrl": null,
-      "source": "Terra",
-      "publishedAt": "2026-12-22T02:50:17.000Z",
-      "firstSeenAt": "2026-12-22T07:59:14.393Z",
-      "lastSeenAt": "2026-12-22T07:59:14.393Z"
-    },
-    {
-      "id": "event-11528929",
-      "category": "mundo",
-      "title": "Katy Perry grava especial acústico no Rio para a Globo",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1ZjZkJpN3FjU3FKUnY2S3pHUndyWVlvWklpM1pNVDRqU2RPRHRNaWlsbUpocGhURk1TQlRiR29aQnVwU3diMzBSbHgwa2pEazNiRlg0U2Q5cEVBcjVwMXQ5THJfb0d4ODUzZHlOV1FIRXNBZWoxb0ViNkJNdlJWdk9qOTVBWjZyblJtRVp0OVNnLXdwUV9LaWZaUGo1VDBQY1FFRmo5OUhOa29ZRHdGNzBjQmVsWG1k",
-      "description": "Katy Perry grava especial acústico no Rio para a Globo &nbsp;&nbsp; TV Sim Brasil",
-      "imageUrl": null,
-      "source": "TV Sim Brasil",
-      "publishedAt": "2026-12-22T02:15:00.000Z",
-      "firstSeenAt": "2026-12-22T07:59:14.393Z",
-      "lastSeenAt": "2026-12-22T07:59:14.393Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-22T01:44:13.741Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 10,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "africa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-22T07:59:14.393Z",
       "ok": true,
@@ -518,20 +502,35 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-23T07:34:04.770Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 5,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-23T01:21:49.500Z",
+  "lastSuccessfulAt": "2026-12-23T07:34:04.770Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-23T01:21:49.500Z",
+      "checkedAt": "2026-12-23T07:34:04.770Z",
       "warnings": [
         {
           "id": "56807",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
-          "phase": "previsto",
+          "phase": "vigente",
           "regions": [
             "DO",
             "DE"
@@ -545,7 +544,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-23T01:21:49.500Z",
+      "checkedAt": "2026-12-23T07:34:04.770Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
