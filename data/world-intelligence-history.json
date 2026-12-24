@@ -4,10 +4,142 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-24T06:58:29.792Z",
-  "oldestEventAt": "2026-12-23T07:00:00.000Z",
-  "windowStartAt": "2026-12-23T06:58:29.792Z",
+  "updatedAt": "2026-12-24T14:42:25.666Z",
+  "oldestEventAt": "2026-12-23T14:48:00.000Z",
+  "windowStartAt": "2026-12-23T14:42:25.666Z",
   "events": [
+    {
+      "id": "event-9539ac48",
+      "category": "clima",
+      "title": "Super El Niño causa onda de calor extremo, se aproxima do pico e será o fenômeno mais forte dos últimos 150 anos",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLWZRaURBYXU4RWIyUjZ4UzBNMTMtOXRkYVpuSTlBZnNoUkNKVHhIYW9aSDhtbUhOT1FWckJQcml1M0VZZUlBV3VDQnB3OWE1MEItUUlzVUxsamNyVG1ZNmtRQlQ1a0R3Mlphc0dpSnpqSFVwR2R3ZlJZNS1SUWhHWWN3Z3ZSZ2YzdDF3dVdsWW4",
+      "description": "Super El Niño causa onda de calor extremo, se aproxima do pico e será o fenômeno mais forte dos últimos 150 anos &nbsp;&nbsp; Portal Tempo Novo",
+      "imageUrl": null,
+      "source": "Portal Tempo Novo",
+      "publishedAt": "2026-12-24T14:21:00.000Z",
+      "firstSeenAt": "2026-12-24T14:42:25.666Z",
+      "lastSeenAt": "2026-12-24T14:42:25.666Z"
+    },
+    {
+      "id": "event-9f75cda6",
+      "category": "mundo",
+      "title": "Calor, petróleo e ciência sob pressão: os fatos que marcaram a cobertura ambiental em 2026",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPV3dwVE9tcjdkV2pLTHljSUVhVlpXTDdMdjhWUVNfNWxkT19EMlFJLWZwQjdpR01wcnpRdWUtamJseVJ6Smo4cExSUmYxQTdvMUl6U054Vm5uZmxDYWVqNktqVVFTYUUtRk9UYTNXN2J3OVg5cHFvdnp6ckN1dlVnNnMtbU43eXVrUkZ5djdLc1VUNkN0TXJMYnlzUzVJd0lSU1NOVUJQX2xpMmU4UGhKUEdXdVFEQUo1WVJKVmFJMlhPeXVFRHBpTTJBQWxVNkVBUnNNZ0VBUGFDTl9tNkxPWTNnT1hNeGs",
+      "description": "Calor, petróleo e ciência sob pressão: os fatos que marcaram a cobertura ambiental em 2026 &nbsp;&nbsp; UOL Notícias",
+      "imageUrl": null,
+      "source": "UOL Notícias",
+      "publishedAt": "2026-12-24T14:03:24.000Z",
+      "firstSeenAt": "2026-12-24T14:42:25.666Z",
+      "lastSeenAt": "2026-12-24T14:42:25.666Z"
+    },
+    {
+      "id": "event-a8281bbb",
+      "category": "brasil",
+      "title": "Série de Harry Potter estreia no Natal; veja onde assistir e horários",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWNHOHV4dG00QUdkZ3E5YTBybjJQN3RsUTBoWHF0YlNXMXd6clAwbVJFaXRMZk8yc0pseDEyZFQ4ZDllNDBDdzQxN3Vkdk5YTlpqZGhmaWlWUnR1aXVhRmcxQXRXZ1NmdTR4eFI2bEthUXM0clgxb0dqWmJyLXNvVWRuWlBBZFpQNVU0bWlMZ3VkQURHNUdJSUo0Z0JULUhlSEhZQ2psQWo",
+      "description": "Série de Harry Potter estreia no Natal; veja onde assistir e horários &nbsp;&nbsp; BHAZ",
+      "imageUrl": null,
+      "source": "BHAZ",
+      "publishedAt": "2026-12-24T13:52:26.000Z",
+      "firstSeenAt": "2026-12-24T14:42:25.666Z",
+      "lastSeenAt": "2026-12-24T14:42:25.666Z"
+    },
+    {
+      "id": "event-fcaa8282",
+      "category": "santa-catarina",
+      "title": "No dia mais quente do ano, temporal causa destelhamentos em cinco bairros de Jaraguá do Sul - JDV",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOFFnSXcwSFRTXzVSZGVaTldueFhHa3d3WUk2eG1NMFRnZ2tTZzY4MDBFcTF4SlRhZ1paUEswdHVDd1NhNFotMGxNZlAwUTRTTmJsdG5Fa29paFlZZnFMajh0TVV3enNmWjdpSk5oTVUteDdUVEJibk9sNVlESlpBeTNB",
+      "description": "No dia mais quente do ano, temporal causa destelhamentos em cinco bairros de Jaraguá do Sul &nbsp;&nbsp; JDV - Jornal do Vale",
+      "imageUrl": null,
+      "source": "JDV - Jornal do Vale",
+      "publishedAt": "2026-12-24T13:44:55.000Z",
+      "firstSeenAt": "2026-12-24T14:42:25.666Z",
+      "lastSeenAt": "2026-12-24T14:42:25.666Z"
+    },
+    {
+      "id": "event-e99ef075",
+      "category": "brasil",
+      "title": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp",
+      "description": "O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira pessoa que perdeu a vida do desabamento ocorrido em Franco da Rocha, na Grande São Paulo. A vítima é um homem adulto. Os corpos de duas mulheres já tinham sido resgatados na própria quarta-feira (23), dia do incidente. As vítimas são parte de uma mesma família, que morava em uma casa de três andares. Uma adolescente de 17 anos foi resgatada com vida. Os mortos seriam o pai, a mãe e a avó da jovem. Notícias relacionadas: Sobe para dois número de mortos em desabamento na Grande SP. Pai e dois filhos morrem em desabamento de casa em São Paulo. Prédio em chamas está sob risco de desabamento próximo à 25 de Março. Pelo menos quatro imóveis que ficam na parte de cima do talude que deslizou e derrubou o imóvel foram preventivamente interditados pela Defesa Civil.",
+      "imageUrl": "https://imagens.ebc.com.br/Irmw8kOw_R6pCeglL246Ji6ZJFQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/casa.jpg?itok=1W2nrKt6",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-24T13:41:00.000Z",
+      "firstSeenAt": "2026-12-24T14:42:25.666Z",
+      "lastSeenAt": "2026-12-24T14:42:25.666Z"
+    },
+    {
+      "id": "event-fbbbbaef",
+      "category": "mundo",
+      "title": "Retrospectiva 2026: os 10 momentos mais marcantes do mundo da guitarra",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsMDNmN2hreHQyV1hycXBqLWxqZ09fdTlnSGozOGVYeWpTdHdlU2Q5cVd5Z0xBWllFdkNWWTg3X0JSejh2NHRxUjJYVE9fa3VyRXVzVTYzRWlPOVJfRDRtc0hhcWo2OHVZODRlYWRKeHBFOEFCcXYzdzVmcC1xUQ",
+      "description": "Retrospectiva 2026: os 10 momentos mais marcantes do mundo da guitarra &nbsp;&nbsp; Guitarload",
+      "imageUrl": null,
+      "source": "Guitarload",
+      "publishedAt": "2026-12-24T13:29:55.000Z",
+      "firstSeenAt": "2026-12-24T14:42:25.666Z",
+      "lastSeenAt": "2026-12-24T14:42:25.666Z"
+    },
+    {
+      "id": "event-4e33eea3",
+      "category": "brasil",
+      "title": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
+      "description": "Para celebrar a noite de Natal, a TV Brasil e a Rádio Nacional levam ao ar um programa especial com a sambista Teresa Cristina, em um tributo a Cartola, nesta quinta-feira (24), às 23h. O espetáculo foi gravado em 12 de dezembro, no Teatro da Caixa Cultural, em Brasília, marcando o encerramento do 17° Festival de Música da Rádio Nacional . Notícias relacionadas: TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV. TV Brasil passa a exibir Caminhos da Reportagem aos sábados. EBC e Ancine lançam edital para produções audiovisuais independentes. O especial de Natal das emissoras públicas tem apresentação de Karina Carvalho e Mario Sartorello, com direção artística de Waldecir de Oliveira. Durante a atração, a cantora e compositora carioca interpreta clássicos de Cartola em uma formação intimista, acompanhada pelo violão de sete cordas de Samara Líbano. Uma das principais vozes do samba na atualidade, Teresa Cristina é conhecida por suas interpretações de clássicos do gênero e pela valorização da obra de grandes sambistas. A artista também está à frente do programa Samb",
+      "imageUrl": "https://imagens.ebc.com.br/_AkVC4SYTIurw9mMafk15axsKsU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/tv-brasil-e-radio-nacional-especial-de-natal-teresa-cristina-divulgacao-tv-brasil.jpg?itok=csAvwmTb",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-24T12:30:00.000Z",
+      "firstSeenAt": "2026-12-24T14:42:25.666Z",
+      "lastSeenAt": "2026-12-24T14:42:25.666Z"
+    },
+    {
+      "id": "event-7f0a0a",
+      "category": "santa-catarina",
+      "title": "Temperatura em SC passa dos 40°C na véspera de Natal e Defesa Civil alerta para risco de insolação",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ0tzYW54MFQ2bk0tbkFDYXgtMWRwa1k0N2FSV2J4UHlRQlBYejdBR3pwWk1kT1MwWk5IV051NHR3cU9OLWptS1RRaFNoa3dVU05xakhwT0lKVC1SaER6SlNZalZDQVVSVmRIcDViclZkYzlmdkotUkN4N0RaRUxqNnJacDlMQjZhb3U5eFJiSHpiZjRTbEhuQ2dTbzUtdDIxTHVlWkx2YWhpVVg1S2k5aHRESWsyZC1GdW0yUnRuWU9scTlXbUlQM0xMZw",
+      "description": "Temperatura em SC passa dos 40°C na véspera de Natal e Defesa Civil alerta para risco de insolação &nbsp;&nbsp; NSC Total",
+      "imageUrl": null,
+      "source": "NSC Total",
+      "publishedAt": "2026-12-24T12:25:28.000Z",
+      "firstSeenAt": "2026-12-24T14:42:25.666Z",
+      "lastSeenAt": "2026-12-24T14:42:25.666Z"
+    },
+    {
+      "id": "event-d6b68e1a",
+      "category": "brasil",
+      "title": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo",
+      "description": "No dia 25 de dezembro, cristãos de todo o mundo celebram o Natal, data que marca o nascimento de Jesus Cristo. Aqui no Brasil e em muitos países, o dia é rodeada por simbolismos: árvore, presépio, presentes, ceia. Mas nem todo mundo vive o espírito natalino da mesma forma. Na Igreja Católica, a comemoração é permeada por rituais. Frei Flávio, reitor e pároco da Basílica Santuário São Francisco de Assis, em Brasília, diz que a data é, junto com a Páscoa, a mais importante celebração da Igreja. A preparação começa quatro semanas antes, período chamado de Advento e que celebra “o Jesus que um dia esteve no mundo e que voltará”. Na semana anterior ao dia 25, há missas especiais com exaltação aos títulos de Jesus. No dia 24 os católicos participam da Missa do Galo, que tradicionalmente vai até a meia noite, quando os fiéis comemoram a chegada do Natal. “Mas em muitas cidades encerramos a missa antes, porque as pessoas querem festejar”, diz Frei Flávio ao emendar: “E está tudo bem, porque a Igreja quer que as pessoas comemorem mesmo a data, se reúnam com suas famílias e celebrem o amor e a",
+      "imageUrl": "https://imagens.ebc.com.br/2bmw9p_eUK2jmZh1o5ybvs39Jck=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/natal-sp_rvrsa_2012215403.jpg?itok=8jACNj2o",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-24T12:15:00.000Z",
+      "firstSeenAt": "2026-12-24T14:42:25.666Z",
+      "lastSeenAt": "2026-12-24T14:42:25.666Z"
+    },
+    {
+      "id": "event-4e3871d",
+      "category": "mundo",
+      "title": "Captura de Maduro, guerra no Irã e viagem à Lua: relembre os fatos internacionais de 2026",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdEZlV3UwR0xtTy02OWlzOGdhdWNwZ1JrUTZZa2JmMTlONXMyNU1xbEZleVdfNTJfMEl0aXBPaXY5YTFvMmxYWnpteGNGYVlNcC03UGZTbDQxaUMtN05oc2ZQNzNVbmFZSllRME1OXzJBYVBvZmJ1UWl1OU4xenlocFp6ZzlMTmROUHNSWl9qZlg1LU1qQnBpZjFEOVZtUDd0UzkxcTlHMlpUSXMyallkSlFQTmhEWTlCOHc",
+      "description": "Captura de Maduro, guerra no Irã e viagem à Lua: relembre os fatos internacionais de 2026 &nbsp;&nbsp; Jovem Pan",
+      "imageUrl": null,
+      "source": "Jovem Pan",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "firstSeenAt": "2026-12-24T14:42:25.666Z",
+      "lastSeenAt": "2026-12-24T14:42:25.666Z"
+    },
+    {
+      "id": "event-ff48e088",
+      "category": "santa-catarina",
+      "title": "Criciúma pode chegar a 38ºC na véspera de Natal",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3BfRkV3M1MtN0JJelhoZzNqWmlqTFEtUUtKcjNFZnljQS1xb2wzY3dzcDh2OUtzcUJKR1BseFVTR3pfM3RsSDJWZVBfeGYzUWxxeW9hUkV2Ry02QVBFNkMtWXphdU5tT1Izdlg5N3FrX0lDczZMTVc2dE1SZGNILXFTVDlpdw",
+      "description": "Criciúma pode chegar a 38ºC na véspera de Natal &nbsp;&nbsp; Portal Engeplus",
+      "imageUrl": null,
+      "source": "Portal Engeplus",
+      "publishedAt": "2026-12-24T11:55:00.000Z",
+      "firstSeenAt": "2026-12-24T14:42:25.666Z",
+      "lastSeenAt": "2026-12-24T14:42:25.666Z"
+    },
     {
       "id": "event-2653a0bf",
       "category": "mundo",
@@ -66,7 +198,7 @@
       "source": "PIRANOT",
       "publishedAt": "2026-12-24T01:00:12.000Z",
       "firstSeenAt": "2026-12-24T06:58:29.792Z",
-      "lastSeenAt": "2026-12-24T06:58:29.792Z"
+      "lastSeenAt": "2026-12-24T14:42:25.666Z"
     },
     {
       "id": "event-804bde79",
@@ -294,7 +426,7 @@
       "source": "Notícias Agrícolas",
       "publishedAt": "2026-12-23T18:40:05.000Z",
       "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-24T06:58:29.792Z"
+      "lastSeenAt": "2026-12-24T14:42:25.666Z"
     },
     {
       "id": "event-d730756b",
@@ -367,156 +499,9 @@
       "publishedAt": "2026-12-23T14:48:00.000Z",
       "firstSeenAt": "2026-12-23T15:13:02.340Z",
       "lastSeenAt": "2026-12-23T15:13:02.340Z"
-    },
-    {
-      "id": "event-ad9ab4bf",
-      "category": "brasil",
-      "title": "Prefeito do Rio sanciona taxa do turismo na cidade",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
-      "description": "Os visitantes que forem ao Rio de Janeiro na Semana Santa deverão pagar a cobrança diária de turismo da cidade, de até R$ 20. O prefeito do Rio, Eduardo Cavaliere, sancionou, sem vetos, a lei que institui a Taxa de Promoção e Fomento ao Turismo (TPFT). Publicada no Diário Oficial do Município nesta quarta-feira (23), a lei tem prazo mínimo de 90 dias para entrar em vigor. Notícias relacionadas: Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano. Câmara do Rio aprova taxa para turistas que se hospedarem na cidade. “Esta lei entra em vigor na data de sua publicação, produzindo efeitos quanto à incidência da Taxa de Promoção e Fomento ao Turismo - TPFT a partir do primeiro dia do exercício financeiro subsequente ao de sua publicação, observado o prazo mínimo de noventa dias, contados da data de sua publicação”, diz o texto da sanção do prefeito. Os turistas que moram no exterior terão que pagar R$ 20,00 por dia de hospedagem ou estadia de curta duração , com o limite de até sete dias por permanência em um mesmo período contínuo na capital fluminense. Esse valor será re",
-      "imageUrl": "https://imagens.ebc.com.br/0iWq44rj56zw1G496a-n5jv2WDo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/trbr5482.jpg?itok=hIOWwe1n",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-23T14:34:00.000Z",
-      "firstSeenAt": "2026-12-23T15:13:02.340Z",
-      "lastSeenAt": "2026-12-23T15:13:02.340Z"
-    },
-    {
-      "id": "event-a0954bdf",
-      "category": "brasil",
-      "title": "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
-      "description": "O Corpo de Bombeiros localizou o corpo de uma mulher no imóvel de três andares que desabou em Franco da Rocha, na Grande São Paulo, na madrugada desta quarta-feira (23). Os bombeiros continuam buscando mais duas pessoas que estão desaparecidas. Mais cedo, uma adolescente foi resgatada com vida dos escombros . Mais três pessoas estariam no imóvel no momento do desabamento: o pai, a mãe e a avó da jovem. Notícias relacionadas: Casa de três andares desaba na Grande São Paulo. Por enquanto, os bombeiros não sabem dizer se o corpo encontrado é da mãe ou da avó. Neste momento, eles tentam retirar os últimos escombros sobre a vítima para conseguir retirar o corpo. As buscas seguem pelos outros dois desaparecidos, de acordo com o Corpo de Bombeiros.",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-23T13:49:00.000Z",
-      "firstSeenAt": "2026-12-23T15:13:02.340Z",
-      "lastSeenAt": "2026-12-23T15:13:02.340Z"
-    },
-    {
-      "id": "event-547c4da5",
-      "category": "brasil",
-      "title": "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira",
-      "description": "A Polícia Rodoviária Federal (PRF) inicia à zero hora desta quinta-feira (24) a Operação Natal, nas rodovias federais do país. Com reforço do efetivo de policiais e maior fiscalização, a ação vai até o dia 27 de dezembro. Durante o período, os policiais atuarão em pontos estratégicos das rodovias, equipados com viaturas, etilômetros para identificar o consumo de álcool pelos motoristas, além de radares portáteis. Notícias relacionadas: Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ. Este ano, a operação tem como foco a segurança da viagem em família. Além de identificar condutas de risco, o trabalho também tem como objetivo garantir o transporte adequado de passageiros, animais de estimação e acomodação adequada de bagagens. De acordo com nota divulgada pela corporação, o excesso de passageiros compromete a visibilidade do motorista, dificulta manobras evasivas, sobrecarrega o sistema de suspensão e aumenta o risco de lesões graves ou fatais em colisões e freadas bruscas . “Não dá para transportar as crianças de qualquer forma só porque são pequenas e facilment",
-      "imageUrl": "https://imagens.ebc.com.br/MiznGvMQcsEvG7GHCK_o3hdogFI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/17/e1be976d-9fc6-4526-85bb-61d906611a13_0.jpeg?itok=OWnGbYpA",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-23T13:42:00.000Z",
-      "firstSeenAt": "2026-12-23T15:13:02.340Z",
-      "lastSeenAt": "2026-12-23T15:13:02.340Z"
-    },
-    {
-      "id": "event-344b6757",
-      "category": "brasil",
-      "title": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
-      "description": "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Notícias relacionadas: Anac amplia presença de fiscais em 19 aeroportos do país. BC comunica exposição de dados de 471 mil chaves Pix. Celina envia à Câmara projeto para executar reestruturação do BRB. O resultado de dezembro veio abaixo da mediana das expectativas de mercado levantadas pela agência Bloomberg (intervalo de 0,55% a 0,77%; mediana de 0,68%), de acordo com a Secretaria da Política Econômica do Ministério da Fazenda. A alta de 5,08% fica acima do limite de tolerância do Banco Central (BC), que é de 3% ao ano, com intervalo de 1,5 ponto percentual (p.p.) para mais ou para menos, ou seja, indo até 4,5%. A meta é considerada descumprida se o índice de 12 meses ficar seis meses seguidos fora da janela de tolerância. O IPCA-15 acumul",
-      "imageUrl": "https://imagens.ebc.com.br/j-4JD_wTps-Hwky88vv__RNPTzQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco_de_imagens_vac_abr_2907221184.jpg?itok=RyrB93eH",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-23T13:36:00.000Z",
-      "firstSeenAt": "2026-12-23T15:13:02.340Z",
-      "lastSeenAt": "2026-12-23T15:13:02.340Z"
-    },
-    {
-      "id": "event-3f1203d6",
-      "category": "clima",
-      "title": "São Paulo bate recorde de temperatura do ano e entra em alerta vermelho de onda de calor",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdzQyTGR6X2pITlhneVdOVUdmSldGSFAxamlKdkVXeGw3QnQ0cTlNNXZVRV9TY1A3Qy13T2xGY0hsa1hKX2FPcHh5YXY1Rk5aQ1VHUkVPWHpVcGsySU56MFJZY2QwSENyWjlSQ0FLZmxHc3RvZ0FZR1V2S3dIeUE3U0lGd0xjUTNfcmVHUm9raVl2MldOUHpWX25PU21nRVNGRGZZNnFoOU1YN2VMQ0lHNGl1WHJ3SDZpVjV4dFVidk01TmZGUXFvRTlwbTRXVE9tRENQYjY3eTkzNVlFbjFWY1pXaFk5SUV2V1VRQlRsYjBxZ9IB9wFBVV95cUxQQ1B3LUgyUTVhUThWWEJFcTF5VjhSZDdwSTNZT1VkNEhHcGl3LVNSN0h4WFlxZVpqcHJoV3gtQmI3RlB6YlRVSWRDYmUzSVV2YkJZYkc1cE1JNmE1NVlSVjV2aWNxUW02RGs2SVRIcDNkZ0NhSzVzSEZCcHhuMXBwaXhPSUc0QVhkNmdkcWx6NVNWdGFQaS1oQ2xGZ0psZ1ZQQkNCaTJISEcyTGVqc21LVzdtMk05ODRIY1g2VHRtdkNhbXI4RDdLYVlvTklyMWduMTlRNGgxck9rMGhhUWY4UWR2M2h5bmtXM2RzRVhiaGRoS2Z5dUlR",
-      "description": "São Paulo bate recorde de temperatura do ano e entra em alerta vermelho de onda de calor &nbsp;&nbsp; Notícias Agrícolas",
-      "imageUrl": null,
-      "source": "Notícias Agrícolas",
-      "publishedAt": "2026-12-23T13:20:11.000Z",
-      "firstSeenAt": "2026-12-24T00:53:17.883Z",
-      "lastSeenAt": "2026-12-24T00:53:17.883Z"
-    },
-    {
-      "id": "event-c1063c9",
-      "category": "mundo",
-      "title": "Rumo a LA28: os principais eventos de 2027 na corrida por vagas Olímpicas",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTC1Tc2hLc3V1cTdyWE5IZTBNakxSbS1DbkNCaEhQeWFWaWwyUzFUenBvdmhSRGM1eFp4Z1pLOVZqY0NBaVliZFo1X09IR1F0VWM4ak5SU1VlbUo3dHdmMWJpVkVJbENDX2ZPRDVvV3J5Vi1yZy1qX0xJLU1XUzdaYmlyNGlBaEtXUmJRMktjaUE4LVpFSW8xOHBnVUtfOWpzQ1ZJTGIyQlU",
-      "description": "Rumo a LA28: os principais eventos de 2027 na corrida por vagas Olímpicas &nbsp;&nbsp; Olympics",
-      "imageUrl": null,
-      "source": "Olympics",
-      "publishedAt": "2026-12-23T13:03:00.000Z",
-      "firstSeenAt": "2026-12-23T15:13:02.340Z",
-      "lastSeenAt": "2026-12-23T15:13:02.340Z"
-    },
-    {
-      "id": "event-97fd586b",
-      "category": "santa-catarina",
-      "title": "El Niño não deve aumentar chuva no verão de SC",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUDFSQW9ObDh3Wkx4b2VvM1Y1S1N0VXNkRHU2dURRUFFTQks4WFMtZXN3M3JKazhmYmdoLWhVV1BBeFR5eVF4U0gzNVp4V2t6NnBmWUFoWnhqLUhiS2NxT2FVWFpQYURqdE5VWUstalh6QlVNa1J0VEVWalRNcnpjY1ZpVzBkaEU2eFhTbA",
-      "description": "El Niño não deve aumentar chuva no verão de SC &nbsp;&nbsp; Imagem da Ilha",
-      "imageUrl": null,
-      "source": "Imagem da Ilha",
-      "publishedAt": "2026-12-23T11:00:00.000Z",
-      "firstSeenAt": "2026-12-23T15:13:02.340Z",
-      "lastSeenAt": "2026-12-23T15:13:02.340Z"
-    },
-    {
-      "id": "event-e1cf39cc",
-      "category": "santa-catarina",
-      "title": "Calor intenso predomina nesta quarta-feira (23) e aumenta risco de temporais em Santa Catarina",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRDNhS19FbUFpQlZRal9TNEtrbjRnNTRJa2NVWVZSTTMyNGt5QnJkUTRJNjhVWC1SN2xPQ0wzWFY4ZjQ0TTR3dnhMc3JKMXExMnBsQkhObWQ3NWh6bjVOVS1mT0lidUpiY0ZyVEFFd2pELWplTG00T3pKaHBNUi1xeHAxZkNDQTVMMG9Kd09tV1JYVk9pMVhpb043N3ExeVpETzV5UlR1cmM0d01pODBnTlk1VEkzMlBWdDR6TWV0OEM3YXEtaE1GMA",
-      "description": "Calor intenso predomina nesta quarta-feira (23) e aumenta risco de temporais em Santa Catarina &nbsp;&nbsp; No Ponto SC",
-      "imageUrl": null,
-      "source": "No Ponto SC",
-      "publishedAt": "2026-12-23T09:28:34.000Z",
-      "firstSeenAt": "2026-12-23T15:13:02.340Z",
-      "lastSeenAt": "2026-12-23T15:13:02.340Z"
-    },
-    {
-      "id": "event-ccd4f19b",
-      "category": "santa-catarina",
-      "title": "Previsão para os próximos 5 dias - Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wOGdqTFpEN1JPOUFuZkdnZ0Y5NjRlekVKaDdYOXUyZXcwU0VvTF9xaHpSd2dJSi1SemZydG5yNmpJcVlHeGpZcXdwWTBUWEczdmF3ZFRKNnVtdkt1RHFGaUZnZE5INWJyNV9VeHVKQUM0c3M",
-      "description": "Previsão para os próximos 5 dias &nbsp;&nbsp; Defesa Civil - SC",
-      "imageUrl": null,
-      "source": "Defesa Civil - SC",
-      "publishedAt": "2026-12-23T07:56:34.000Z",
-      "firstSeenAt": "2026-12-23T15:13:02.340Z",
-      "lastSeenAt": "2026-12-23T15:13:02.340Z"
-    },
-    {
-      "id": "event-57b853e5",
-      "category": "mundo",
-      "title": "Com Richarlison na mira, futebol turco mantém apetite milionário após janela histórica",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR09faWFBeE5rVG91bW5HT0Nhb01aaXRBdzRtREtqd250M09lSTBPSmlwMjlqa3BUX1ppUzFZQlBUVDBMVDVQcERyTGV0ZFhvOWRWY2tCdkxsamlrU0h3alJZaENOWHduTEo2UDk3WXBaYktqUlpkSGxwZVJNN0RqbjNaOE1rY1JLX2RpRXQyQTFicHk2RlpWM2NUaTlZa05jOU11OW1CU1NKQVZYcUJSYWhvaElFb2VjazlqVTd6cm1kRHRzWG40Q2l3OHdkb3VoTEI5N2NSUHY0RTdFREtuenoyekFPbTI1S2c",
-      "description": "Com Richarlison na mira, futebol turco mantém apetite milionário após janela histórica &nbsp;&nbsp; CNN Brasil",
-      "imageUrl": null,
-      "source": "CNN Brasil",
-      "publishedAt": "2026-12-23T07:00:25.000Z",
-      "firstSeenAt": "2026-12-23T07:34:04.770Z",
-      "lastSeenAt": "2026-12-23T07:34:04.770Z"
-    },
-    {
-      "id": "event-d41938b4",
-      "category": "mundo",
-      "title": "Veja os principais games com lançamento previsto para 2027",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXJhUk9vS0Q4REdubVlTS0QtVHEzTWZTY1Z1WkVacnBqSXYyY2F6QVVOdURaQi1oSG9QTXBMY3I2aFhfVWRDNWV4QU80RDZaUG1jY2ctNlpXbGRjSDFna0Ffd2tjTkJneGRZSWpBcVhLekxpWXFaTnZPXy1KU21ic29EXy0zUHZOOHh5NUh2bDAyOUdLeGRWS3dQV1FmYThaU3BmV2lEeDV6RnNoMm1xNjB3",
-      "description": "Veja os principais games com lançamento previsto para 2027 &nbsp;&nbsp; Folha de S.Paulo",
-      "imageUrl": null,
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-23T07:00:00.000Z",
-      "firstSeenAt": "2026-12-23T07:34:04.770Z",
-      "lastSeenAt": "2026-12-23T07:34:04.770Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-23T07:34:04.770Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 5,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-23T15:13:02.340Z",
       "ok": true,
@@ -576,14 +561,29 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-24T14:42:25.666Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 11,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-24T06:58:29.792Z",
+  "lastSuccessfulAt": "2026-12-24T14:42:25.666Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-24T06:58:29.792Z",
+      "checkedAt": "2026-12-24T14:42:25.666Z",
       "warnings": [
         {
           "id": "56826",
@@ -601,8 +601,8 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56812",
-          "title": "Acumulado de Chuva",
+          "id": "56840",
+          "title": "Tempestade",
           "severity": "Perigo",
           "phase": "previsto",
           "regions": [
@@ -614,7 +614,7 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56820",
+          "id": "56842",
           "title": "Tempestade",
           "severity": "Perigo",
           "phase": "previsto",
@@ -627,7 +627,7 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56814",
+          "id": "56851",
           "title": "Baixa Umidade",
           "severity": "Perigo Potencial",
           "phase": "vigente",
@@ -635,18 +635,17 @@
             "DO"
           ],
           "startsAt": "2026-12-23T00:00:00.000Z",
-          "endsAt": "2026-12-25T00:00:00.000Z",
+          "endsAt": "2026-12-28T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56811",
+          "id": "56837",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
           "regions": [
-            "DO",
-            "DE"
+            "DO"
           ],
           "startsAt": "2026-12-25T00:00:00.000Z",
           "endsAt": "2026-12-25T00:00:00.000Z",
@@ -654,15 +653,11 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56815",
-          "title": "Tempestade",
+          "id": "56843",
+          "title": "Chuvas Intensas",
           "severity": "Perigo Potencial",
           "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO",
-            "DE"
-          ],
+          "regions": [],
           "startsAt": "2026-12-26T00:00:00.000Z",
           "endsAt": "2026-12-26T00:00:00.000Z",
           "source": "INMET",
@@ -672,7 +667,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-24T06:58:29.792Z",
+      "checkedAt": "2026-12-24T14:42:25.666Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
