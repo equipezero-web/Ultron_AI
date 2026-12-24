@@ -4,10 +4,94 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-24T00:53:17.883Z",
-  "oldestEventAt": "2026-12-23T03:00:00.000Z",
-  "windowStartAt": "2026-12-23T00:53:17.883Z",
+  "updatedAt": "2026-12-24T06:58:29.792Z",
+  "oldestEventAt": "2026-12-23T07:00:00.000Z",
+  "windowStartAt": "2026-12-23T06:58:29.792Z",
   "events": [
+    {
+      "id": "event-2653a0bf",
+      "category": "mundo",
+      "title": "Seleção Brasileira Feminina reúne mais de 160 mil torcedores em 2026 e intensifica preparação para a Copa do Mundo de 2027",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSExIaTdTMWRtUTJZT3FoQkhWb0lCcGd4S3ZPak50cUkwSFlIN0lfOGxzOGE0ZFBuNG80cDFkeVJCTUY2SHRraDBndjlBUTRTSGVfZk1kVG9hSGV1XzlSanpHR0NOalZoTDZPUHhhVEhHcXh2X01IclR4c1kyQVo4OG0ySFFBWkgxSzhCcFdXV3g3MHVFVFdvakMtZ0ZQUXVDWEJXSE5rdkdBd3hmQXRwUzFRaGJqLUhyVTZzaW1KczFORm1IRkM5OWNxclZjNndITVFLYnQ0UzUwNWFtSF82ZnpSV3FMWV85RjdoTjhnSXpfTG4wWUtr",
+      "description": "Seleção Brasileira Feminina reúne mais de 160 mil torcedores em 2026 e intensifica preparação para a Copa do Mundo de 2027 &nbsp;&nbsp; Jornal Grande Bahia",
+      "imageUrl": null,
+      "source": "Jornal Grande Bahia",
+      "publishedAt": "2026-12-24T05:00:17.000Z",
+      "firstSeenAt": "2026-12-24T06:58:29.792Z",
+      "lastSeenAt": "2026-12-24T06:58:29.792Z"
+    },
+    {
+      "id": "event-8897d0bb",
+      "category": "brasil",
+      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 24-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOamYxa2lvZ2d6NTg4VXk4ZHJHSGN6emVxQ0JMT3dtQWZsTG91dlNkRWdsNE9OcTJCeXNvLWxYUEtmaGF5ajdUdEtTQUxGZ09oQWtNbTY2c3Q1dkpyeE0tVi1EWUpieGI1bmFOWmdzTVlrNHR3RE9naUJvNjV2SDByMUZpTnRid3Vva1MzQmJXc0x6enhPclhwOVlLYjdJam1Bdkc1VFFWcjBvX0RTUkFJXw",
+      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 24-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-24T03:04:04.000Z",
+      "firstSeenAt": "2026-12-24T06:58:29.792Z",
+      "lastSeenAt": "2026-12-24T06:58:29.792Z"
+    },
+    {
+      "id": "event-c8424507",
+      "category": "mundo",
+      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 24-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZjc0WURFUjcwU3NodEJHTG5iNkJtMl9ra2hYVG9kQXFBWnZMM0k2aTkwNVRYVjRjSDVQbTNXR0g3THdqOFpLT01VZEt3RG9sWW4wVmhNOWU5SzU5VmptclBYaDBiQnBISUVvblRURXhlTG1rX2xpQk9aNlRwN0oyZTczMGQ1TzVhNlJfRnJHNWZHOXhzWUw2VElfcWNUdlB0VXhkWUNiN242UUpyenJJbElVa3RSSzBYMGh6Y25hbE9wS0E",
+      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 24-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-24T03:04:00.000Z",
+      "firstSeenAt": "2026-12-24T06:58:29.792Z",
+      "lastSeenAt": "2026-12-24T06:58:29.792Z"
+    },
+    {
+      "id": "event-6554ebb2",
+      "category": "mundo",
+      "title": "O mundo do esporte em 2026: Faça o quiz e mostre o quanto você lembra dos grandes acontecimentos do ano",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZGprZVBHdGxrWHB0cUdpYnRYUXJqX0lfdEN6S3VXVEZCZmVOazN1czE1VVh6Q1E0dUhJVWx3ZDlmMDM0QklSS0x6Rm84bFpuMkNmQ2Y0dzBKcFBpZ0hFUXpWd0lQVzM2OGpRRldXYVZXTy1Jbzk2NWdQQkRpdVpiQjlVNS1aeUJtR3hOX2stbTd0OTNfbHlUQnpVOVd0XzRDSGVEdHpEUXVxZjFiMmhfWTM2ODIzTWxlMHQxelVBckZEMkdOaDA3cXFwYmxJUnJ3XzhFM2FRaHhQTDVKeW9UYTRJOTVJYmpMcUlKZUxKeFlfSDjSAYICQVVfeXFMTnplY2RheUc2VWFXTlRQaFhaNFJfR0NQS05mbGJXZEJuazdyVVVsczZEQUM1M3JvOXdLUlVzdmN2MGhZN0ZkSlAyNUxMZVJRcDJ0STMycFd6ZWIxV2JWTWNPNHVvVzdEMDFnUEV2Mkg1WXRIYUdhRGZjMEVxdzZBbERJSXhvU2hLS3JPWjMwTEc4bEV3d0pZaldsRFp1NWVob1ZRczF2Vmw0d2NXcmtrc2x4NGthQ3QweGt2V1N1eU1HSF9xU043SWNndEg4Y0JhcGh6R28xUWNlbTBtN1NyWWhIUGF2RVJOVnRGbm5nNzNBQi1iOURGYkJpamVpRkRsMkFn",
+      "description": "O mundo do esporte em 2026: Faça o quiz e mostre o quanto você lembra dos grandes acontecimentos do ano &nbsp;&nbsp; O GLOBO",
+      "imageUrl": null,
+      "source": "O GLOBO",
+      "publishedAt": "2026-12-24T03:00:00.000Z",
+      "firstSeenAt": "2026-12-24T06:58:29.792Z",
+      "lastSeenAt": "2026-12-24T06:58:29.792Z"
+    },
+    {
+      "id": "event-b042d9c3",
+      "category": "clima",
+      "title": "Brasil bate recorde de consumo de energia e passa de 90 mil MW médios em dezembro",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaXV0Q0lIeFBGa0lnZ21PS2tmdE04OEFyMm42eElSeXR6emcxNjBmOWE0dlhBNHk0dHl5blNPaTA1YXhuaDMtSHJ1alBPdVpxT3llVjhJZ051VlM4c1lucGM5VFdZaGpHSmRSQUI5RFhMcUhDZFdGM2huc3dHQ1ZUOE9zaUZUYnliQ1RUUkVCbDNDWGFU",
+      "description": "Brasil bate recorde de consumo de energia e passa de 90 mil MW médios em dezembro &nbsp;&nbsp; PIRANOT",
+      "imageUrl": null,
+      "source": "PIRANOT",
+      "publishedAt": "2026-12-24T01:00:12.000Z",
+      "firstSeenAt": "2026-12-24T06:58:29.792Z",
+      "lastSeenAt": "2026-12-24T06:58:29.792Z"
+    },
+    {
+      "id": "event-804bde79",
+      "category": "brasil",
+      "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+      "description": "O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo quarto mês seguido. Segundo a Aneel, a manutenção da bandeira verde reflete as condições favoráveis de geração de energia no país, que torna menos necessário a geração de energia termelétrica, mais cara. Notícias relacionadas: Dólar cai para R$ 5,64 após confirmação de equipe econômica. Receita apreende produtos com indícios de irregularidades no Rio. MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026. \"O volume atual de chuvas e os níveis dos reservatórios das usinas hidrelétricas do país permitem que a bandeira verde, que está em vigor desde outubro, permaneça acionada no mês de janeiro. \", explica a agência. Criado em 2015 pela Aneel, o sistema de bandeiras tarifárias reflete os custos variáveis da geração de energia elétrica. Divididas em cores, as bandeiras indicam quanto está custando para o SIN gerar a energia usada nas residências, em estabelecimentos comerciais e nas indústri",
+      "imageUrl": "https://imagens.ebc.com.br/PmsaDRjh7S0nRxtFoy5wjc-7cd4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/966340-03072015-dsc_9562.jpg?itok=ONypQdKl",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-24T00:56:00.000Z",
+      "firstSeenAt": "2026-12-24T06:58:29.792Z",
+      "lastSeenAt": "2026-12-24T06:58:29.792Z"
+    },
+    {
+      "id": "event-44eebf40",
+      "category": "brasil",
+      "title": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
+      "description": "O Congresso Nacional promulgou, nesta quarta-feira (23), Decreto Legislativo que suspende resolução do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda) sobre o atendimento de crianças e adolescentes vítimas de violência sexual. Na prática, a medida torna-se um obstáculo para meninas possa fazer um aborto em caso de gravidez resultante de estupro. A resolução garantia, entre outros pontos, o atendimento humanizado a essas vítimas e a orientação para realização do aborto legal, caso fosse a decisão da vítima, após receber todas as informações referentes à gestação em crianças e adolescentes. Notícias relacionadas: Câmara do DF aprova em 1º turno estatal para socorrer BRB. Wellington Dias deixará ministério para ser líder do governo no Senado. Lula assina indulto de Natal que exclui crimes contra a democracia. A interrupção legal da gestação é um direito de crianças e adolescentes vítimas de estupro e o Decreto Legislativo não muda isso . Ele tira, no entanto, a garantia de acolhimento e acesso a todas as informações e orientações de profissionais de saúde que possam",
+      "imageUrl": "https://imagens.ebc.com.br/RwkCxg5kyPyd4TJfvhzPlnjqIgE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/palacio_do_congresso_nacional_250620213592.jpg?itok=cKlnSdt5",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-24T00:38:00.000Z",
+      "firstSeenAt": "2026-12-24T06:58:29.792Z",
+      "lastSeenAt": "2026-12-24T06:58:29.792Z"
+    },
     {
       "id": "event-739502ec",
       "category": "brasil",
@@ -18,7 +102,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-24T00:09:00.000Z",
       "firstSeenAt": "2026-12-24T00:53:17.883Z",
-      "lastSeenAt": "2026-12-24T00:53:17.883Z"
+      "lastSeenAt": "2026-12-24T06:58:29.792Z"
     },
     {
       "id": "event-a525ae4a",
@@ -90,7 +174,7 @@
       "source": "Defesa Civil - SC",
       "publishedAt": "2026-12-23T21:32:57.000Z",
       "firstSeenAt": "2026-12-24T00:53:17.883Z",
-      "lastSeenAt": "2026-12-24T00:53:17.883Z"
+      "lastSeenAt": "2026-12-24T06:58:29.792Z"
     },
     {
       "id": "event-4c8f1fb6",
@@ -114,7 +198,7 @@
       "source": "OCP News",
       "publishedAt": "2026-12-23T20:23:41.000Z",
       "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-24T00:53:17.883Z"
+      "lastSeenAt": "2026-12-24T06:58:29.792Z"
     },
     {
       "id": "event-e3eaadbc",
@@ -198,7 +282,7 @@
       "source": "Defesa Civil - SC",
       "publishedAt": "2026-12-23T19:24:23.000Z",
       "firstSeenAt": "2026-12-24T00:53:17.883Z",
-      "lastSeenAt": "2026-12-24T00:53:17.883Z"
+      "lastSeenAt": "2026-12-24T06:58:29.792Z"
     },
     {
       "id": "event-6ac37b05",
@@ -210,7 +294,7 @@
       "source": "Notícias Agrícolas",
       "publishedAt": "2026-12-23T18:40:05.000Z",
       "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-24T00:53:17.883Z"
+      "lastSeenAt": "2026-12-24T06:58:29.792Z"
     },
     {
       "id": "event-d730756b",
@@ -222,7 +306,7 @@
       "source": "Notícias Agrícolas",
       "publishedAt": "2026-12-23T18:16:15.000Z",
       "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-24T00:53:17.883Z"
+      "lastSeenAt": "2026-12-24T06:58:29.792Z"
     },
     {
       "id": "event-d1dc5b2d",
@@ -415,60 +499,9 @@
       "publishedAt": "2026-12-23T07:00:00.000Z",
       "firstSeenAt": "2026-12-23T07:34:04.770Z",
       "lastSeenAt": "2026-12-23T07:34:04.770Z"
-    },
-    {
-      "id": "event-6b2f56f6",
-      "category": "brasil",
-      "title": "Exposições da King Eventos percorrem shoppings do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWVFJVWtsWlFmbmdKaFBaY1d2WWd5a0VabE1Ec2N2U0k2ajdON2RTQllfLWNsN2Y3UzM2MFhIRUd0ZGNmWGdpcy11WW9RbjFiaEJSdlBNSUdOT3ZrVmtqV05TNDlRZ2ZBVGlMQUdVS1l0a3dLV1o2S0lCRDM4eWV1MkI5S2lsYTNUV2J1VTFHNnFCdw",
-      "description": "Exposições da King Eventos percorrem shoppings do Brasil &nbsp;&nbsp; realnews.com.br",
-      "imageUrl": null,
-      "source": "realnews.com.br",
-      "publishedAt": "2026-12-23T06:29:49.000Z",
-      "firstSeenAt": "2026-12-23T07:34:04.770Z",
-      "lastSeenAt": "2026-12-23T07:34:04.770Z"
-    },
-    {
-      "id": "event-842d6b71",
-      "category": "brasil",
-      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 23-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEJRN0pPRndQZkEtT3FxRmEwWTB1QkVXRURLRHNLQ0R4UXdHWDFkRVlwWWFheGo1Q0Y0bzdyenliSnp2emo4YTl3RjQ0SjBpNEg5UG5wWWhOSzlEaXB5dmo5QVhvRDNOdWFkbUVvOTZOdFNyQldyRWstQ2R1T3l3Yk9KUXJZbmVQTVZKTzdVellLZENhWW1HTXJEdF9Fc3FfNElSMmZ6TF9Mc3kzTGFjVg",
-      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 23-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-23T03:04:00.000Z",
-      "firstSeenAt": "2026-12-23T07:34:04.770Z",
-      "lastSeenAt": "2026-12-23T07:34:04.770Z"
-    },
-    {
-      "id": "event-c8d8fd03",
-      "category": "brasil",
-      "title": "Você esteve atento às notícias de 2026? Responda ao quiz e teste seus conhecimentos sobre o que aconteceu no Brasil e fora dele",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPX2lKMHcxOWNURnI2bDBrQTlycFU1ZV9ZeEtOYllqTWVtdTRIb19sWEFSNklGdzRzbVV5T0FkcUdBbHRGTU9pS2lBM25Qa2QwZ1VfTUk0eWlnLURlbmoyX3NtYXpBQW1TOTlNdUlQcmticDJCZXhKZTBtT0hPRTNjT3JLR2NNS0QyeGJGTm5xdEltMTgwelRrSVAtaVBYc3hudUhsWjB2eWFiNGxaZFh2MHRMVDJGcS1rTU41X3BXWFB0dGVHQ2kxa2ZqN0ZXYmotdDh2UU5aNnA5Vm1CdkNlVF95WHo3Qms3S29fRTlGTzdqaHZzLTM5Y0VYS3h5d0xYcE1JNXRPdE1vMno4T3h4TtIBnwJBVV95cUxOdVQ1R2FxcWRlN3FSU2duUDJYTWhoLUhfV3FMakxsR2NYLXNCWjR5LUNDcU1CVGdWV3JsZnZOLUgzWmFtbzdOYXM4U0RHSFI2V1FQOExCR1kzU3ZxaDcwQUVYSkNDMlYtU1IyTEsxT0RxNlFmTXN1bGNaYWZkR0JZRFNhQ3lXWV9laUdHX3hQWW45VjZ6WVEwdk0xZm1vbXN0RWxhaEhvbm1LYk5WUmRDMkhfMEYzXzFuVDZWSW54S0hON1NKd2Z0bkp3WnZvQTd5WDA0LXVteHpsY2pQdmQ0MUF2VnNtUEcxd1B4OWIxdkNHcHkxUGxfaWZXVEtldDFVZS1UUGY0MHlLSE81dllGR0c5Yk5XYW1MRVlsdExkRQ",
-      "description": "Você esteve atento às notícias de 2026? Responda ao quiz e teste seus conhecimentos sobre o que aconteceu no Brasil e fora dele &nbsp;&nbsp; O GLOBO",
-      "imageUrl": null,
-      "source": "O GLOBO",
-      "publishedAt": "2026-12-23T03:00:00.000Z",
-      "firstSeenAt": "2026-12-23T07:34:04.770Z",
-      "lastSeenAt": "2026-12-23T07:34:04.770Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-23T01:21:49.500Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 8,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-23T07:34:04.770Z",
       "ok": true,
@@ -528,14 +561,29 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-24T06:58:29.792Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 7,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-24T00:53:17.883Z",
+  "lastSuccessfulAt": "2026-12-24T06:58:29.792Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-24T00:53:17.883Z",
+      "checkedAt": "2026-12-24T06:58:29.792Z",
       "warnings": [
         {
           "id": "56826",
@@ -624,7 +672,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-24T00:53:17.883Z",
+      "checkedAt": "2026-12-24T06:58:29.792Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
