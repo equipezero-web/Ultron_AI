@@ -4,10 +4,142 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-24T14:42:25.666Z",
-  "oldestEventAt": "2026-12-23T14:48:00.000Z",
-  "windowStartAt": "2026-12-23T14:42:25.666Z",
+  "updatedAt": "2026-12-24T20:16:51.954Z",
+  "oldestEventAt": "2026-12-23T20:17:54.000Z",
+  "windowStartAt": "2026-12-23T20:16:51.954Z",
   "events": [
+    {
+      "id": "event-268574b6",
+      "category": "santa-catarina",
+      "title": "Onda de calor mantém temperaturas acima dos 40°C em SC",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOFptRkpYbUNXUEFQWGptY0RRM1R4WjRlT29TdXRoZndjcGtuWlB3azFBR2dDd25TdHAwdGhIcE9aUk9lTjFOOU0ycHE2azJsS3lOSFRucjJCN0tIdlc2QXY1TXp6cldadzFlUGdSVlUtNUprSGxBckF2bXB4TmJMLVZibUJJdUt0T3ZKc2F1Yk82SnJKdkItbm50eF9RcVJ5UEhSWG5nMDFEVUpRNF8zUEsyMEg0N3hi",
+      "description": "Onda de calor mantém temperaturas acima dos 40°C em SC &nbsp;&nbsp; Diário do Iguaçu",
+      "imageUrl": null,
+      "source": "Diário do Iguaçu",
+      "publishedAt": "2026-12-24T19:46:00.000Z",
+      "firstSeenAt": "2026-12-24T20:16:51.954Z",
+      "lastSeenAt": "2026-12-24T20:16:51.954Z"
+    },
+    {
+      "id": "event-dd0d5f07",
+      "category": "brasil",
+      "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
+      "description": "Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24). Em uma das esquinas do centro da cidade, ele improvisa uma lona para ter sombra ao lado da barraquinha na qual vende alguns alimentos e bebidas. Notícias relacionadas: Rio registra 41°C e aciona nível Calor 5 pela 1ª vez. Onda de calor predomina em grande parte do país neste Natal . Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio. “Debaixo dessa lona, o calor dobra. Evita o sol, mas fica muito abafado. Vem um calor do asfalto, e o ar não circula muito”, descreve ele à Agência Brasil . Outro sofrimento, conta, é ter que percorrer a pé mais de meia hora para buscar e levar a mercadoria até o depósito. Vendedor ambulante, Selmir Siqueira diz que sente no corpo a onda de calor extremo que atinge a cidade - Foto Fernando Frazão/Agência Brasil Para ele, o calor extremo não é licença para ter um dia de folga. “Mesmo com o calor, tenho que levar o pão de cada dia para casa”, diz. Se Selmir consegui",
+      "imageUrl": "https://imagens.ebc.com.br/-wWqSimuuxjRlfXHeNgMhxh1tuY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017563_0.jpg?itok=GLoUSKiI",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-24T19:16:00.000Z",
+      "firstSeenAt": "2026-12-24T20:16:51.954Z",
+      "lastSeenAt": "2026-12-24T20:16:51.954Z"
+    },
+    {
+      "id": "event-9084190c",
+      "category": "brasil",
+      "title": "Brasil registra maior número de primeiras habilitações desde 1998 com CNH do Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ3NMVjlWb3F1NEVTcmxnODR6eXROUXBVc0NkQ3Nnb1hpYTl0cWk4R0hvSV9QRktESjE0ZlI5akJiRDBhdm9vT3JDa1ZTMVhLUWEwWEJHNjk3NFFON2lXXzBKVnJlR05udG9RQWNMMXRjaXV1S2dtNzFWUzdwZ0dyWVdYSDBUS0JTNWhCOVBJTVROVHRBV2FRWU84R0picm0xT01YRXFFOUpnY1B2cVlQVjhybm5nSXJ0ZjhlNXpoamphVE5uRHc",
+      "description": "Brasil registra maior número de primeiras habilitações desde 1998 com CNH do Brasil &nbsp;&nbsp; JD1 Notícias",
+      "imageUrl": null,
+      "source": "JD1 Notícias",
+      "publishedAt": "2026-12-24T18:54:00.000Z",
+      "firstSeenAt": "2026-12-24T20:16:51.954Z",
+      "lastSeenAt": "2026-12-24T20:16:51.954Z"
+    },
+    {
+      "id": "event-6a96eb33",
+      "category": "brasil",
+      "title": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo",
+      "description": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou já distribuídos para venda. Motivadas por irregularidades sanitárias e de rotulagem, as medidas preventivas constam de três resoluções da Gerência-Geral de Inspeção e Fiscalização Sanitária, publicadas no Diário Oficial da União desta quinta-feira (24). Persódio Bella Donna Notícias relacionadas: Anvisa proíbe venda de incensos, cosméticos e produto médico. Anvisa proíbe venda de produto antimofo, sem registro sanitário. Anvisa proíbe importação de insumos para canetas emagrecedoras. Na Resolução-RE nº 4.998 , a Anvisa proíbe a fabricação, a distribuição, a comercialização, a propaganda e o uso de todos os lotes do saneante Persódio Bella Donna, da empresa Royal Marck Ltda. (CNPJ 01.487.054/0001-96), além de determinar o recolhimento do produto. Segundo a agência, o alvejante, um percarbonato de sódio usado para tirar manchas de roupas e tecidos em geral, vinha sendo fabricado e comercializado sem registro jun",
+      "imageUrl": "https://imagens.ebc.com.br/uO9eJaMe5PBo7fSYtnqHT73SWoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/09/0d7a5833.jpg?itok=ry8qeRZ_",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-24T18:32:00.000Z",
+      "firstSeenAt": "2026-12-24T20:16:51.954Z",
+      "lastSeenAt": "2026-12-24T20:16:51.954Z"
+    },
+    {
+      "id": "event-22328b3b",
+      "category": "mundo",
+      "title": "10 acontecimentos que marcaram a cultura pop em 2026",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNlhjdUFFUXUyS3VxMmdBTF9VTkpoVXVUb2FUdEc2T21lc3RGRUFkM3dLNHZBcktwdWlJZTdTNnZrb0lmZi1ORXl0N0pmTmE1QTVMd21uekw3U2dfYkNnaGp5R0ZabFFyN2dlcERra3VvZ1U1Szg2Y3E5Yk9EdGV4c3hDdi0xX19lQ0JNM19fVF8zcE1MX1dmZDdyVHc5bXV0b0VUREdZVXljOGNfeHhUYlVjRG1oMzd2NGt0Smp4azl0SzZSbUUxbUhlZENsRkRNOElzdGRRVV96ZUtXT2JZSDNR",
+      "description": "10 acontecimentos que marcaram a cultura pop em 2026 &nbsp;&nbsp; Rede Atlântida",
+      "imageUrl": null,
+      "source": "Rede Atlântida",
+      "publishedAt": "2026-12-24T18:18:52.000Z",
+      "firstSeenAt": "2026-12-24T20:16:51.954Z",
+      "lastSeenAt": "2026-12-24T20:16:51.954Z"
+    },
+    {
+      "id": "event-b12d990b",
+      "category": "mundo",
+      "title": "Diretor diz que filmes da Marvel são infantis e defende 'Doutor Destino'",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWJWb2xfbGNQMl9LQXZwSWpySGloZVJPV1ZDTnRJa1JsX3Q3ajdodTBqWUhaVzQ0N2h5S0QxZldpcldlb3RQRHZYbU5SUG5QU3c4ek5IT25IMzBvMHAtTWRhT1VRTFd6Z2hSV292ZWEyWWUzT0t0RnotWGNKUE5MUlAzcExZUGJzQzhCeWIzZXp4aHpuRzJrbzZ4YUZuZy1acGtISGVOX2JHWXJhbHJWTHdRYw",
+      "description": "Diretor diz que filmes da Marvel são infantis e defende 'Doutor Destino' &nbsp;&nbsp; SBT News",
+      "imageUrl": null,
+      "source": "SBT News",
+      "publishedAt": "2026-12-24T18:06:36.000Z",
+      "firstSeenAt": "2026-12-24T20:16:51.954Z",
+      "lastSeenAt": "2026-12-24T20:16:51.954Z"
+    },
+    {
+      "id": "event-dd0d6c18",
+      "category": "brasil",
+      "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
+      "description": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos de idade não receberam nenhuma dose do imunizante. Segundo a pasta, esses são alguns dos públicos vulneráveis para o agravamento da doença. A autoridade sanitária alerta que as festas de fim de ano e as viagens de férias geram encontros e aglomerações, o que favoreceria a disseminação do coronavírus Sars-Cov-2, que provoca a doença. Notícias relacionadas: Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz. Quatro estados estão em nível de alerta para alta de covid-19. São Paulo registra 1.871 casos de covid-19 desde o início do ano. Na semana de 13 a 19 de dezembro, houve uma tendência de aumento dos casos de síndrome gripal por covid-19 em 23 unidades da federação. Somente neste ano, foram 412,3 mil casos. Entre os casos mais graves, que evoluem para Síndrome Respiratória Aguda Grave (SRAG), lideram os estados do Espírito Santo, de Mato Grosso do Sul, Minas Gerais, do Paraná, de",
+      "imageUrl": "https://imagens.ebc.com.br/gK-3Up6ArdYV9yWSeWUYTk9VFcA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vacinacao_drive_thru_universidade_estadual_do_rio_de_janeiro_uerj_tnrgo_abr_2502214601_0.jpg?itok=yYha-OqU",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-24T17:51:00.000Z",
+      "firstSeenAt": "2026-12-24T20:16:51.954Z",
+      "lastSeenAt": "2026-12-24T20:16:51.954Z"
+    },
+    {
+      "id": "event-895d4708",
+      "category": "santa-catarina",
+      "title": "Granizo pode cair durante ceia de Natal em Santa Catarina em meio à maior onda de calor do ano",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWTl6NXNUaVFKN3BQdGJPTkRjNXQxX2pFaU9JUmtodlBRMV9fQmppNnhWaWxHY2FNa0JqMndjcXR5TGhnM2toVUpRODhtUzRfTEpVNklNQlZVZkRlOWZfUlBqeGtMV2dOM0RocWpMQjBXeExwaXB0TnlzZWVQMWxEa0VLazRIendUSW0ycHV5MnRVeXpPRHdEZVhTVUFTRHZ6ZXhwdDdWeWM1eWxlX3lQcFZZalpSd3dxN0lReG5TWS1fVFZob204",
+      "description": "Granizo pode cair durante ceia de Natal em Santa Catarina em meio à maior onda de calor do ano &nbsp;&nbsp; NSC Total",
+      "imageUrl": null,
+      "source": "NSC Total",
+      "publishedAt": "2026-12-24T17:47:26.000Z",
+      "firstSeenAt": "2026-12-24T20:16:51.954Z",
+      "lastSeenAt": "2026-12-24T20:16:51.954Z"
+    },
+    {
+      "id": "event-cfe84f59",
+      "category": "clima",
+      "title": "Verão começa hoje no dia mais longo do ano; Minas pode ter calor e mais de 200 mm de chuva acima da média",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVG1idkZWOE1JaGkzMUJDdFN1NjJEeDRVbU0wSjA1VV9HZmJ5YnlkdzBjaWhiWVZubEZPX1IwX1FXRnlZZm55ZWpNUXE5NVJ0UXJGa2Y2c1FTaHFtRnRiTmdxUl94OG9RU3Z2ekdkamdNRmxsSkVfNWkzcEVsbkNlVUcwRlJHLVllcEY1NEdtYVJ6QmZTR1Q2bV9GbV9aYUZQU0Z4VTAzWmVHdmtyX2ppbUpMd2d3cnVPUm12Yml1YXoydjBBOFBOMV9wcnZaV1lBVU40",
+      "description": "Verão começa hoje no dia mais longo do ano; Minas pode ter calor e mais de 200 mm de chuva acima da média &nbsp;&nbsp; radioeducadoramg.com.br",
+      "imageUrl": null,
+      "source": "radioeducadoramg.com.br",
+      "publishedAt": "2026-12-24T16:52:47.000Z",
+      "firstSeenAt": "2026-12-24T20:16:51.954Z",
+      "lastSeenAt": "2026-12-24T20:16:51.954Z"
+    },
+    {
+      "id": "event-fb81d046",
+      "category": "santa-catarina",
+      "title": "Calor pode chegar a 43 °C em SC no sábado; Natal passa dos 40 °C",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON3Jyam5uclJGX0Vacjh1QWtIVmd1MzVKTHE1N1JTY0VIUVZGNHhCdkMxd1hwZWQtZHBJelFUUWVWQ09ieDVWTThsS1pOMXhkaXdoV0djazVzb0gzMXUxaHl3a21FZXlRdllOWWF4QzFRbXp4V1JUVU90V2dFem9UV29qSXN6LThQRlBDMFlFRFRTRUhKQzNQRnp6U2hJdWxad3dqZFNtQXhYZw",
+      "description": "Calor pode chegar a 43 °C em SC no sábado; Natal passa dos 40 °C &nbsp;&nbsp; TopElegance",
+      "imageUrl": null,
+      "source": "TopElegance",
+      "publishedAt": "2026-12-24T15:55:33.000Z",
+      "firstSeenAt": "2026-12-24T20:16:51.954Z",
+      "lastSeenAt": "2026-12-24T20:16:51.954Z"
+    },
+    {
+      "id": "event-a697153c",
+      "category": "mundo",
+      "title": "Governo brasileiro repudia declarações dos EUA contra Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
+      "description": "O governo brasileiro repudiou as recentes ameaças dos Estados Unidos contra Cuba. Em nota divulgada na noite desta quarta-feira (23), o Ministério das Relações Exteriores critica a realização de exercícios militares pelos EUA, próximo ao território cubano. “O governo brasileiro, tendo em vista os princípios constitucionais da não intervenção e da autodeterminação, repudia as recentes declarações de autoridades estadunidenses alusivas ao uso da força contra Cuba”, afirma o Itamaraty. Notícias relacionadas: Marco Rubio diz que mudança política em Cuba vai demorar. Em Cuba, Padilha discute proposta de vacina contra o câncer. Para o Brasil, os exercícios militares estadunidenses se somam ao bloqueio econômico “imposto ilegalmente” à ilha e representam mais uma ameaça à paz e à segurança na América Latina e no Caribe. “O governo brasileiro entende que toda e qualquer ação militar contra Cuba, ao arrepio do Direito Internacional, agravaria a tragédia humanitária provocada pelas medidas coercitivas unilaterais impostas ao país e que afligem o povo cubano”, acrescenta. “A escalada da situaçã",
+      "imageUrl": "https://imagens.ebc.com.br/YcCciXMN9oMVJDlPufordK1HzuM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb1932.jpg?itok=9YXhuKhU",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-24T15:17:00.000Z",
+      "firstSeenAt": "2026-12-24T20:16:51.954Z",
+      "lastSeenAt": "2026-12-24T20:16:51.954Z"
+    },
     {
       "id": "event-9539ac48",
       "category": "clima",
@@ -18,7 +150,7 @@
       "source": "Portal Tempo Novo",
       "publishedAt": "2026-12-24T14:21:00.000Z",
       "firstSeenAt": "2026-12-24T14:42:25.666Z",
-      "lastSeenAt": "2026-12-24T14:42:25.666Z"
+      "lastSeenAt": "2026-12-24T20:16:51.954Z"
     },
     {
       "id": "event-9f75cda6",
@@ -198,7 +330,7 @@
       "source": "PIRANOT",
       "publishedAt": "2026-12-24T01:00:12.000Z",
       "firstSeenAt": "2026-12-24T06:58:29.792Z",
-      "lastSeenAt": "2026-12-24T14:42:25.666Z"
+      "lastSeenAt": "2026-12-24T20:16:51.954Z"
     },
     {
       "id": "event-804bde79",
@@ -343,180 +475,9 @@
       "publishedAt": "2026-12-23T20:17:54.000Z",
       "firstSeenAt": "2026-12-23T20:43:05.229Z",
       "lastSeenAt": "2026-12-23T20:43:05.229Z"
-    },
-    {
-      "id": "event-e2d0f9ab",
-      "category": "mundo",
-      "title": "FIFA escolhe Rabat, no Marrocos, para sediar partidas decisivas da repescagem da Copa 2027",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV0pCUGFDclV5dzFlRm8tbVpSUjhCbUt6MHM5MmJGb1BsbVJaTTlYdXZELXhwNHVZME84SFY0b0lBRmpSRTVuT2dpSEx3MVdxallMNW9VYkM5REdfd3FESFY0cHJzQlB5OXlyTDI5eHBVc3BMYmpoQzhiZXBHVmR4UjVlRjdnc3B1TmRxd1pic19OR1lmOTRUUDl0cFFCOVo2Z0dwSk1YVkJkS0pkYmt4RGhvQzU0TXlvcWNtRTR0ZnVTdw",
-      "description": "FIFA escolhe Rabat, no Marrocos, para sediar partidas decisivas da repescagem da Copa 2027 &nbsp;&nbsp; Surto Olímpico",
-      "imageUrl": null,
-      "source": "Surto Olímpico",
-      "publishedAt": "2026-12-23T20:02:42.000Z",
-      "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-23T20:43:05.229Z"
-    },
-    {
-      "id": "event-4d620328",
-      "category": "brasil",
-      "title": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus",
-      "description": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender aproximadamente 10 mil pacientes que tratam cinco tipos de câncer. A estimativa foi anunciada, nesta quarta-feira (23), pelo ministro da Saúde, Alexandre Padilha. Notícias relacionadas: Saúde abre consulta pública sobre inclusão de remédio contra câncer. Ele fez o anúncio ao encerrar a primeira rodada do Comitê de Negociação de Preços do ministério. Atualmente, a prescrição dessa medicação já é aprovada pela Comissão Nacional de Incorporação de Tecnologias (Conitec) para o câncer do tipo melanoma. Os pacientes, no entanto, são atendidos principalmente a partir de ações judiciais. Agora, caso aprovado, conforme o ministério defende, a incorporação vai beneficiar também quem trata o câncer de mama, o de colo de útero, o de pulmão e o de esôfago. A projeção de alcançar 10 mil novos pacientes e o cronograma de chegada às unidades no primeiro semestre do ano que vem ainda não estão garantidos e dependem da deliberaç",
-      "imageUrl": "https://imagens.ebc.com.br/F95GDvyYmeX-AcmVWtzl8ImaSqc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc8182_2.jpg?itok=HQrvFG9I",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-23T19:55:00.000Z",
-      "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-23T20:43:05.229Z"
-    },
-    {
-      "id": "event-8e610238",
-      "category": "brasil",
-      "title": "Governo e Justiça reconhecem erro na prisão de chineses na ditadura",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura",
-      "description": "Apenas três dias depois do Brasil mergulhar nas trevas que durariam mais de 20 anos, nove cidadãos chineses sentiram a mão pesada da ditadura militar instaurada no país. Eram comerciantes, jornalistas e economistas, todos vivendo regularmente no Brasil. Mas isso não impediu o governo recém imposto de prendê-los e julgá-los sem respeitar o processo legal. Wang Weizhen, Ju Qingdong, Hou Fazeng, Wang Zhi, Su Ziping, Zhang Baosheng, Wang Yaoting, Ma Yaozeng e Song Guibao foram arrancados das próprias casas no Rio de Janeiro, sem ordem judicial, em abril de 1964. Notícias relacionadas: Funai vai usar tecnologia para comprovar presença ancestral indígena. Crimes contra mulheres tem aumento no estado de São Paulo. Natal no RJ: Plantão Judiciário atenderá mulheres vítimas de violência. Foram acusados de espionagem e “atividades subversivas”. Em janeiro de 1965, foram condenados a dez anos de reclusão. Meses depois, em abril, foram expulsos do Brasil antes mesmo do julgamento do recurso apresentado pela defesa. E agora, 62 anos depois da prisão, a Justiça Militar e o Ministério da Justiça ped",
-      "imageUrl": "https://imagens.ebc.com.br/a-XpO0H4NKhiK5pdsASmXj-WkGQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/design_sem_nome_4.jpg?itok=e8DfzIZA",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-23T19:50:00.000Z",
-      "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-23T20:43:05.229Z"
-    },
-    {
-      "id": "event-e4421ad5",
-      "category": "brasil",
-      "title": "Radialista Mara Régia entra para galeria do Museu da Imagem e do Som",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som",
-      "description": "A jornalista e radialista da Empresa Brasil de Comunicação (EBC) Mara Régia vai integrar a galeria do tradicional projeto “Depoimentos para a Posteridade”, promovido pela Fundação Museu da Imagem e do Som do Rio de Janeiro (MIS-RJ). A honraria marca um momento simbólico na carreira da comunicadora, coincidindo com a celebração dos 45 anos do programa Viva Maria , apresentado por Mara Régia na Rádio Nacional. Criada com o objetivo de preservar a memória cultural do Brasil, a série “Depoimentos para a Posteridade” reúne relatos de personalidades dos mais diversos campos da cultura. Desde 1966, o projeto pioneiro do MIS eterniza histórias que contribuem para construir a identidade do país. Notícias relacionadas: Programa Viva Maria, da Nacional, faz 33 anos e é homenageado na Argentina. “Este reconhecimento me toca ainda mais neste ano em que o programa Viva Maria completa 45 anos no ar. O contato chegou como uma oportunidade de revisitar minha trajetória, recordar os caminhos que me levaram aos microfones da Rádio Nacional de Brasília e compartilhar lembranças de uma história construíd",
-      "imageUrl": "https://imagens.ebc.com.br/bTKTlb18bVcs2EOGhmawdniJ58w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/radio-nacional-mara-regia-credito-fabio-rodrigues-pozzebom-agencia-brasil-1-.jpg?itok=01gkj5bz",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-23T19:33:00.000Z",
-      "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-23T20:43:05.229Z"
-    },
-    {
-      "id": "event-3934d710",
-      "category": "brasil",
-      "title": "Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio",
-      "description": "O alerta sonoro da Defesa Civil municipal do Rio de Janeiro sobre o calor extremo, enviado pelo sistema Cell Broadcast na tarde de terça-feira (22), foi o primeiro já utilizado pela cidade para chamar a atenção para os cuidados com a alta temperatura. O envio ocorreu às 13h30, informando que a cidade havia entrado no nível Calor 4 , que se caracteriza quando há registro de temperaturas muito elevadas, entre 40 graus Celsius (°C) e 44°C, com previsão de continuidade ou aumento por, pelo menos, três dias seguidos. Notícias relacionadas: Onda de calor: DF e 15 estados devem esquentar 5ºC acima da média. Governo do Rio alerta municípios para cuidados com calor extremo. Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos. O único registro anterior de Calor 4 na cidade foi em 17 de fevereiro de 2025, mas os avisos de alerta naquele dia foram feitos por meio de SMS e WhatsApp. A escala com níveis de calor foi criada em 2024. A tecnologia de envio de alertas em massa é resultado de uma determinação da Agência Nacional de Telecomunicações (Anatel), encaminhada às operadoras",
-      "imageUrl": "https://imagens.ebc.com.br/wWPzdMubkhPoqB8KCJVBC9daPL0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/20/calorff_3.jpg?itok=xDiPQkp2",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-23T19:25:00.000Z",
-      "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-23T20:43:05.229Z"
-    },
-    {
-      "id": "event-60b1fba3",
-      "category": "santa-catarina",
-      "title": "Temporal com raios, rajadas de vento e alagamentos nas próximas 2 horas - Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVE9UQ1JaLTVEWENJUGlsbTBYY29kOUFmSWp0M2IwMTRUUi1iOTVkdXJ3VzF0bERnSkd4SUZwcWZNcE5uaVFXVlZid0hzM3dFNDYxVUNqV2FPcTVGRjlfQkNTYmNUaktmN3lucmRGUXM0eE9uWEI5dVdZYXYtbU5FWWhTWUpkYzVNZnh0dHplSkFvaVBZbE9kYXFxXzY3MHpfeWdSRjdB",
-      "description": "Temporal com raios, rajadas de vento e alagamentos nas próximas 2 horas &nbsp;&nbsp; Defesa Civil - SC",
-      "imageUrl": null,
-      "source": "Defesa Civil - SC",
-      "publishedAt": "2026-12-23T19:24:23.000Z",
-      "firstSeenAt": "2026-12-24T00:53:17.883Z",
-      "lastSeenAt": "2026-12-24T06:58:29.792Z"
-    },
-    {
-      "id": "event-6ac37b05",
-      "category": "clima",
-      "title": "Norte e parte do Nordeste têm previsão de chuvas durante o Natal",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZG9iQzZybjJMbzZQemNGVHpwWVZraHBwN0ppcDAySURVd2NURkl1MHozR19jd09zb3RXd1I4QnlSWnZtYmJwZXhyaUZIX3doNThwaGFnd3VIZlItVzlJTnZ2aWZaYTZyWXd5SUxfd2NheW9MRmk5WC1rdnJyaHhDb18zNXI1WUVtUHNGbXFtb3NsYkFKbmdIbl9jUWZiS3lIanhYZUxpOUVsMmpsa1Q3bWR0VW41M3hFdTIxSHhhbGhYMnVIWXFLWXQybm92UzZ6VnfSAdcBQVVfeXFMUDJGZGFHN2kyRDQzLXRmRUhhZmxhRVlYbTh0RE9IS0F6NWN4TDlWY1RHTnlta0VTUXB1SUw3VTlhbzhtUGRscDhZbkNWMFYwSmlvSVh3Y1dKaUd1ZTBOOW9zcDlDZ092NjY0YmJ6ck9kbUh2LTNmdFgzR0RGT1VSeXozT2M5LUxIQ2Zmcl96b3NmdzBYZExHSnhpRm9SeWVpNjNHaTdaWkhSSzRpb0p2bkJfYkhodmFmODZlT0FUenFhQnpnbUxsUUpSM045SllObzlwcC1oQVU",
-      "description": "Norte e parte do Nordeste têm previsão de chuvas durante o Natal &nbsp;&nbsp; Notícias Agrícolas",
-      "imageUrl": null,
-      "source": "Notícias Agrícolas",
-      "publishedAt": "2026-12-23T18:40:05.000Z",
-      "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-24T14:42:25.666Z"
-    },
-    {
-      "id": "event-d730756b",
-      "category": "clima",
-      "title": "Inmet: Semana do Natal deve ter calor acima da média em grande parte do Brasil, chuva no RS e no Norte e tempo seco no interior do Nordeste",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQT0NkUk9HWnpwZW81RHl3MEIzc294UDQ3QzZKbFRlVFFvTnhRbXFYNTM1NDJUaVNQSUxTa1pnc3ZlSnRETVl3VFF4Z1VBRWE4Z2MzQXF5RW0zbFdYN0ZUcXVHei1ONzRCN0hIYUF4bHdZck42M2RVeHdPWVFVVzE2LVNkR1F2UmFuSXRpTWZWdFlIRUlTY3hReGltYXdmTHl0SHBwLTN4ZjQxdXJFWDJtZDY4eUpZWUdPY1hfRkZ6S21TNm5QTkl4X3B2OWJLZ3BheVhMM19rMWtjYnRYUUJfUl9JQkkwaWdIVDZBcHFNYVRCU0xJWW51OWcxbU5Hd0pJWFM4cVBNdzlWM3JEU25TT0lGaGJNcDJNeGZKd3ZUQldlbFFXNGlObmc5RjZaV253dWFv0gG4AkFVX3lxTFA1ZUlreXUzRmFqUzNncVJHRDlIakVrbm94aTVGUEFqcGZ4Zmw1RENfQ25EQ2tfMGdoRFU3V2o5bkM4b3kwZ0VsXzRiOXNFTjd4dkpNb3pDRFJJLTgxUTgtbDd3N0pZOG9VX3Qzck9zM1dvcmxoNmVhUzhxbkQxUUEwZTJfSnhTNnlSaHVsWjhBOUlJaHhWaS1FN01ZemtSVEo5YzRzbmtCMGgxUXFCbHMtSWE0WWxldTRqR1pUNzBKVGVzRjJBVUZCMVIxSmFERHlOM1FBLXktb1pTYm1KeDJ3cG52QWFpSlo4SWtucmRrYXk4a3F4Xzl4QWs1SHZZWkltUXZ5WmhZZlNGR1E4aVI5N3o3Zjg3RGdHZkhDTGg3Q25neTduYXRPVEp2OGM2MDQ1V29FbHQ1Tg",
-      "description": "Inmet: Semana do Natal deve ter calor acima da média em grande parte do Brasil, chuva no RS e no Norte e tempo seco no interior do Nordeste &nbsp;&nbsp; Notícias Agrícolas",
-      "imageUrl": null,
-      "source": "Notícias Agrícolas",
-      "publishedAt": "2026-12-23T18:16:15.000Z",
-      "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-24T06:58:29.792Z"
-    },
-    {
-      "id": "event-d1dc5b2d",
-      "category": "mundo",
-      "title": "Reveja os principais acontecimentos do mundo das celebridades na Retrospectiva dos Famosos 2026",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSzR3RjZOS1NXZ2UyWHNvV2tTUjlmR2cyanBsN1pDQm1WMklzNl9RcUtJVHZ3WWprdnFrVjAtX2s0YXRFWVM5em14UTJWQkszOVJ5V1l1SzJidVpfS2piWEV0QjNveVJLWGpHT2JQQl9oSzdXMWd5OUtaaEZfT2N1dUFMZW9wUDA2WktqUVZUajU5OTlxbFBLc3JrcGFhVDBrY0dwNWt0X2VuVlhvdDktYi1pckNXQmR5RXVDS2c5U0RLX2J0NkZWWVdNNUhwcGZNcFRoeVN2d3VrTEM3dkJRS1hjOEVJRHpmLTkzVk5odmVZaFdEZ0ZR",
-      "description": "Reveja os principais acontecimentos do mundo das celebridades na Retrospectiva dos Famosos 2026 &nbsp;&nbsp; R7",
-      "imageUrl": null,
-      "source": "R7",
-      "publishedAt": "2026-12-23T16:11:42.000Z",
-      "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-23T20:43:05.229Z"
-    },
-    {
-      "id": "event-dcfa22e5",
-      "category": "santa-catarina",
-      "title": "Calor se intensifica e SC pode passar dos 42 °C entre a véspera de Natal e sábado",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSC1Gd0JnaklTUU1CLW8tU19tUk85Sl9BZ1dQUkxjTUpkZFlDMnhBYmdBQ2JuVTZFNk16UUhnMGtyWGdCaVc4dHh6cVJPU0F1U2dRdlpxR3Q2ZHFNX21xbmNEN05iMWh1Vlppck9keFU1Znh1NFFtbzJpM1hHTVYzUVlQS1BJeUdpbHp1QjJwQ1RJM1FSbTRyZjhNNy1PUVM2VTJiZ0syek5Ka2d2MFprY0hqaGJnb2pq",
-      "description": "Calor se intensifica e SC pode passar dos 42 °C entre a véspera de Natal e sábado &nbsp;&nbsp; TopElegance",
-      "imageUrl": null,
-      "source": "TopElegance",
-      "publishedAt": "2026-12-23T15:53:00.000Z",
-      "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-23T20:43:05.229Z"
-    },
-    {
-      "id": "event-ee02b96b",
-      "category": "santa-catarina",
-      "title": "De olho no termômetro: calor pode passar dos 40°C em SC durante o Natal",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdVhzZ0hjLUI3SXJPdXRoNC04d1ZFNVczdU4xRUVvbWlrd1lCeW5HbjIyampGODFCcWtjNTNqUFVvcklIUWpsT0tXb1dqcW5yN3VRODJIZnE5RDNlV0RIRmRwM09VbURwcEFQZ3p6OHQ4YlhBa2N3M3daYnhMRzd0WEVLSGh1UThvcmQzSWFiTmlkQ19qSkI5Y0lvYUhoekFoZUJRSDB3OW4yXzE0S0E",
-      "description": "De olho no termômetro: calor pode passar dos 40°C em SC durante o Natal &nbsp;&nbsp; 4oito",
-      "imageUrl": null,
-      "source": "4oito",
-      "publishedAt": "2026-12-23T15:42:00.000Z",
-      "firstSeenAt": "2026-12-23T20:43:05.229Z",
-      "lastSeenAt": "2026-12-23T20:43:05.229Z"
-    },
-    {
-      "id": "event-50046e41",
-      "category": "mundo",
-      "title": "Nelson de Sá: Brasil e China, agora sem intermediários também nos livros",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbll1bGMzS2hvY3lPVTFaYzdBekt5MDNJQWMxdjY4akM0U2V1NXBJSDF3azJJbnY2TlF4YkRWdW5QSnBfRmROZTctSUprdDg4anJMaTQ4ZmI1dWRzakIwTVkzcWVmb1ROOW1WZWZaT1pnRG1fMGlEUmFoX0s4RUZMa09tWWRqWlQtMlR4NG51dXoxdG91eTd1X1dfSFBHSG9iaDIxZy1md0QwNXFFVFp5VlJ3NHpxSmlxMWpDaXNB",
-      "description": "Nelson de Sá: Brasil e China, agora sem intermediários também nos livros &nbsp;&nbsp; UOL Notícias",
-      "imageUrl": null,
-      "source": "UOL Notícias",
-      "publishedAt": "2026-12-23T14:58:02.000Z",
-      "firstSeenAt": "2026-12-23T15:13:02.340Z",
-      "lastSeenAt": "2026-12-23T15:13:02.340Z"
-    },
-    {
-      "id": "event-b10d26fe",
-      "category": "mundo",
-      "title": "Paraguai declara catástrofe climática em todo o país",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
-      "description": "O presidente do Paraguai, Pedro Alliana, declarou nesta quarta-feira (23) uma catástrofe climática em todo o país. A medida que, segundo ele, permitirá ao governo mobilizar as Forças Armadas para auxiliar nos trabalhos de retirada e resgate em meio a inundações generalizadas. O El Niño mais intenso já registrado está provocando fortes chuvas em grande parte da América do Sul e causou graves inundações no Paraguai. Notícias relacionadas: Verão sob efeito do El Niño terá calor excessivo e chuvas extremas. Segundo o relatório atualizado da Administração Nacional de Navegação e Portos, o rio Paraguai voltou a ter seu nível elevado em aproximadamente 15 centímetros, nas estações de medição localizadas nas principais cidades ao longo de sua margem. Concepción registrou uma alta de 15 centímetros, atingindo 9,65 metros. Assunção, por sua vez, apresentou uma subida de 15 centímetros nas últimas 24 horas, alcançando um nível de 8,82 metros. Alberdi foi um dos pontos que registrou a maior elevação, de 22 centímetros, chegando a uma altura de 9,56 metros, enquanto Pilar atingiu 8,81 metros, com",
-      "imageUrl": "https://imagens.ebc.com.br/FyQuV2G7kIwXEGVDVpgKNd7UFS0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/2026-12-23t142316z_1_lynxmpembm12y_rtroptp_4_paraguay-weather.jpg?itok=VJg03akc",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-23T14:48:00.000Z",
-      "firstSeenAt": "2026-12-23T15:13:02.340Z",
-      "lastSeenAt": "2026-12-23T15:13:02.340Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-23T15:13:02.340Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 11,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-23T20:43:05.229Z",
       "ok": true,
@@ -576,14 +537,29 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-24T20:16:51.954Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 11,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-24T14:42:25.666Z",
+  "lastSuccessfulAt": "2026-12-24T20:16:51.954Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-24T14:42:25.666Z",
+      "checkedAt": "2026-12-24T20:16:51.954Z",
       "warnings": [
         {
           "id": "56826",
@@ -667,7 +643,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-24T14:42:25.666Z",
+      "checkedAt": "2026-12-24T20:16:51.954Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
