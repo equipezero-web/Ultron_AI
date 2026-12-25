@@ -4,21 +4,105 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-25T00:30:01.782Z",
-  "oldestEventAt": "2026-12-24T00:38:00.000Z",
-  "windowStartAt": "2026-12-24T00:30:01.782Z",
+  "updatedAt": "2026-12-25T06:51:33.212Z",
+  "oldestEventAt": "2026-12-24T11:55:00.000Z",
+  "windowStartAt": "2026-12-24T06:51:33.212Z",
   "events": [
+    {
+      "id": "event-9fcd1d1f",
+      "category": "mundo",
+      "title": "Abertura da Copa e Knicks encerram jejum na NBA: como foi junho de 2026",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcVBpakszVUVLVTVUUnRVZmtRRjR0a294VG10TlZsYlZTbnRyWmRDNDloVHlzaGxGQnlOdVJDLU9qdURaQVd4N01YSGJaWGZQUThiYUVSUUZzQjRoWU1LZWRIOWJDSFF4LWt6Q2lQb29OeG0xNmpQczdHRTdaRFAzYkxVUVFDVl9wRkN2RUE3RDhQcDMzcHJsVEpRMFk3NWo5d1FnWjZmMDdydw",
+      "description": "Abertura da Copa e Knicks encerram jejum na NBA: como foi junho de 2026 &nbsp;&nbsp; Metrópoles",
+      "imageUrl": null,
+      "source": "Metrópoles",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "firstSeenAt": "2026-12-25T06:51:33.212Z",
+      "lastSeenAt": "2026-12-25T06:51:33.212Z"
+    },
+    {
+      "id": "event-599bd6d5",
+      "category": "brasil",
+      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 25-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeUMxLXBUMjVYMi1jZ09QMzNEN2w4VmlWZ0t6Q2tuRm1LOTkyRUl6aUNFOGtaZ001VkpaNFFoRGh5cnhTSUV0ZXlTRkxxOHJUNUR1OTZQSmlwWnJuVE5WZXhRQWtvZHBxY3N4SVFPd3BMNnF2MVdSQ1hkdE5QdWdYTUoyQjg3dXB0eDhiVlB2ZkREbjdpX0NMUHNWRzRWRWFhbS05MzBQaGJsWWRUcGhSbQ",
+      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 25-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-25T03:04:04.000Z",
+      "firstSeenAt": "2026-12-25T06:51:33.212Z",
+      "lastSeenAt": "2026-12-25T06:51:33.212Z"
+    },
+    {
+      "id": "event-d56bd44",
+      "category": "mundo",
+      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 25-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVXFhTkp5a29ZY1dQM3UwN0ZzTjJPR0pFZk1NRDRxN2x3WFl4bkV0alFOSVI0ODg5R0dQMzVjNloyWVdYMFNQMmd3TjAxeDgxWVpQVGZyNVhJUF9heWtlSE9TTWN6RG9aVENlRTl3TFNoNkx1TUxBaE15NGtIZHo2Ulh3a2hIRTQ1VmNSTHREOC1uZlhjYjVjU3VWUEpNZnBXZkktSFkzUF9UQmFxV295elBzSVBiRkEtYVlPY0prWkt1TjQ",
+      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 25-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-25T03:04:00.000Z",
+      "firstSeenAt": "2026-12-25T06:51:33.212Z",
+      "lastSeenAt": "2026-12-25T06:51:33.212Z"
+    },
+    {
+      "id": "event-3a49a703",
+      "category": "santa-catarina",
+      "title": "Frente fria traz temporais com granizo a SC no sábado e encerra onda de calor",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN3FWX214dk5zYTlOQXZFV1o2TkVqWUdzTm5EV2NZS1ZsN2x4Y2MzbEtoZks2VFNweGVXQWpXWDNjMnd0Y3hNSDZ1cVg4cnB4VGRONENSYUtPSU5PM2dkU3kxSUpYWTlRRjFuRzFGVXdyRng2TjBzbkEtQ2dJczVzYlRtNWQ2N3NfVVFFVjkzbGpsbDB3SmFEQTl3X3MteFFNYVVqVTI3WmhsaVNDbFNnWThNV04",
+      "description": "Frente fria traz temporais com granizo a SC no sábado e encerra onda de calor &nbsp;&nbsp; TopElegance",
+      "imageUrl": null,
+      "source": "TopElegance",
+      "publishedAt": "2026-12-25T01:58:00.000Z",
+      "firstSeenAt": "2026-12-25T06:51:33.212Z",
+      "lastSeenAt": "2026-12-25T06:51:33.212Z"
+    },
+    {
+      "id": "event-343fcef3",
+      "category": "brasil",
+      "title": "Marinha do Brasil: história, atribuições e Amazônia Azul",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1idlFtcHdwR25SYVVpcDJPMm1tQjdBbUdrZWhIYXFxNHFWejJQOUdZY0xzOGhMNVRNM2pwSHFISHFiX0FMaVJ3OFIxaFk5WHJPRlVwX1RTc3l5aW5JRUdHREJMYXl5eUJlWkV6Z3ltWEZJXzZlT1hB",
+      "description": "Marinha do Brasil: história, atribuições e Amazônia Azul &nbsp;&nbsp; Envanter Medya",
+      "imageUrl": null,
+      "source": "Envanter Medya",
+      "publishedAt": "2026-12-25T01:30:00.000Z",
+      "firstSeenAt": "2026-12-25T06:51:33.212Z",
+      "lastSeenAt": "2026-12-25T06:51:33.212Z"
+    },
+    {
+      "id": "event-d58dc38a",
+      "category": "brasil",
+      "title": "Do interior paulista para o Brasil inteiro: Grupo Portal de Notícias explode em audiência e consolida a força do jornalismo independente",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUzBMNFc5RDUtT1lfOFpWZTNiVEhwUk92MEdHeVBaMkYwSWJ3WFN4S3F0eVdVRTBhd01CVnU4bXhkNU5KTXRGLUxpV182VzE2dHMxWktxT2txTkkwOGxZYXk2NHpyT1JJUmczeWExV29xLXMzbkc4dFNPVUFqRXdmT3UyaHBiNTJNQ1NrWDlWTzFPcUg2MHNRcVdEb3I1ZWVsTXRXdU9BYjgyRE9LTWk2VFN1NzZfekFkcS1tNmh3SzYwUlRJOHpEUGc0bzFhS0t0cGpEelVBMWw2S25EZExXZEZIQUx5OG44MWoyd0JORDZGclJtTlBGeDdyT3FsMTJzMHI0",
+      "description": "Do interior paulista para o Brasil inteiro: Grupo Portal de Notícias explode em audiência e consolida a força do jornalismo independente &nbsp;&nbsp; Grupo Portal de Notícias",
+      "imageUrl": null,
+      "source": "Grupo Portal de Notícias",
+      "publishedAt": "2026-12-25T00:41:25.000Z",
+      "firstSeenAt": "2026-12-25T06:51:33.212Z",
+      "lastSeenAt": "2026-12-25T06:51:33.212Z"
+    },
+    {
+      "id": "event-a05bc17b",
+      "category": "brasil",
+      "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+      "description": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo brasileiro pela honra de presidir o país pela quarta vez. No discurso, o presidente destacou que o governo enfrentou crises internacionais, guerras e tarifaços, mas conseguiu manter o país de pé. Entre as conquistas históricas de 2026, Lula ressaltou o fim da jornada de 6 dias de trabalho e 1 de descanso e a proibição das apostas on-line (bets), afirmando que o Brasil foi o primeiro país do mundo a adotar a medida. Notícias relacionadas: Lula assina indulto de Natal que exclui crimes contra a democracia. Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros. Planalto afirma que segurança para a posse de Lula está garantida. \"Este ano que chega ao fim será lembrado por uma conquista histórica: o fim da desumana jornada seis por um. Impossível não se emocionar ao ver as imagens de trabalhadoras e trabalhadores nas ruas comemorando a apro",
+      "imageUrl": "https://imagens.ebc.com.br/6ebtL1Wdl0kscWj-OMGd2bwqpgI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/lulapronunciamento.jpg?itok=HmatpT1r",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-25T00:25:00.000Z",
+      "firstSeenAt": "2026-12-25T06:51:33.212Z",
+      "lastSeenAt": "2026-12-25T06:51:33.212Z"
+    },
     {
       "id": "event-541bba6b",
       "category": "santa-catarina",
       "title": "Nuvem prateleira em Balneário Rincão",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeUZLSjFQRW5mV0pvNDlkYVdmUEE5RVNDaG1NMkM0bmhHc2VBWEJ6Q3A5bDZEM0FkN3J3bXoxRXpSODlsREFHNm8tRzNVem1nZG9zN0dmeDJyeHM4LW5RNFkyUzNfMDZSVE02Z29TV0VNZHBHWW9Sb3VkbkVPTTlfVWtJY000N2dYTDVNX1JVcVdzWmNxbkIyR1A4WkxnWWk4cDk0QjFBTFRsWGNZYjRma2lDcw",
-      "description": "Nuvem prateleira em Balneário Rincão &nbsp;&nbsp; ND Mais",
+      "description": "Nuvem assustadora surge em praia de SC e acende alerta antes da chegada de temporais: ‘Melhor buscar um lugar seguro’ &nbsp;&nbsp; ND Mais",
       "imageUrl": null,
       "source": "ND Mais",
       "publishedAt": "2026-12-25T00:00:27.000Z",
       "firstSeenAt": "2026-12-25T00:30:01.782Z",
-      "lastSeenAt": "2026-12-25T00:30:01.782Z"
+      "lastSeenAt": "2026-12-25T06:51:33.212Z"
     },
     {
       "id": "event-add70a00",
@@ -43,6 +127,18 @@
       "publishedAt": "2026-12-24T22:53:29.000Z",
       "firstSeenAt": "2026-12-25T00:30:01.782Z",
       "lastSeenAt": "2026-12-25T00:30:01.782Z"
+    },
+    {
+      "id": "event-b7454a6b",
+      "category": "santa-catarina",
+      "title": "Temporais com rajadas de vento e chuva pontualmente intensa no sábado (26) - Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmdIMllBNmJzanZ6Zll1V2VpN1pndF9aa3NKOEFwdlVqY2hTYzZFb1JURURLQ2lpZ2FCRVc1NnlHbnVGNTFDXy1LZHNxS3c0U3ctQkN4S1BfNlh0VzNzdGEzTkJvTllicm1kOVF5NHY4a2pIZmhINHVIc2ZMeUtQbWVxdmRibWVTcUpXT005WVF0MGlGR2ZudVU1cndlQ1NJMzFwS013",
+      "description": "Temporais com rajadas de vento e chuva pontualmente intensa no sábado (26) &nbsp;&nbsp; Defesa Civil - SC",
+      "imageUrl": null,
+      "source": "Defesa Civil - SC",
+      "publishedAt": "2026-12-24T22:35:43.000Z",
+      "firstSeenAt": "2026-12-25T06:51:33.212Z",
+      "lastSeenAt": "2026-12-25T06:51:33.212Z"
     },
     {
       "id": "event-b6f8c6c8",
@@ -210,7 +306,7 @@
       "source": "radioeducadoramg.com.br",
       "publishedAt": "2026-12-24T16:52:47.000Z",
       "firstSeenAt": "2026-12-24T20:16:51.954Z",
-      "lastSeenAt": "2026-12-25T00:30:01.782Z"
+      "lastSeenAt": "2026-12-25T06:51:33.212Z"
     },
     {
       "id": "event-721f7728",
@@ -222,7 +318,7 @@
       "source": "NOVO CANTU NOTÍCIAS",
       "publishedAt": "2026-12-24T15:58:06.000Z",
       "firstSeenAt": "2026-12-25T00:30:01.782Z",
-      "lastSeenAt": "2026-12-25T00:30:01.782Z"
+      "lastSeenAt": "2026-12-25T06:51:33.212Z"
     },
     {
       "id": "event-fb81d046",
@@ -258,7 +354,7 @@
       "source": "Portal Tempo Novo",
       "publishedAt": "2026-12-24T14:21:00.000Z",
       "firstSeenAt": "2026-12-24T14:42:25.666Z",
-      "lastSeenAt": "2026-12-25T00:30:01.782Z"
+      "lastSeenAt": "2026-12-25T06:51:33.212Z"
     },
     {
       "id": "event-9f75cda6",
@@ -379,108 +475,9 @@
       "publishedAt": "2026-12-24T11:55:00.000Z",
       "firstSeenAt": "2026-12-24T14:42:25.666Z",
       "lastSeenAt": "2026-12-24T14:42:25.666Z"
-    },
-    {
-      "id": "event-2653a0bf",
-      "category": "mundo",
-      "title": "Seleção Brasileira Feminina reúne mais de 160 mil torcedores em 2026 e intensifica preparação para a Copa do Mundo de 2027",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSExIaTdTMWRtUTJZT3FoQkhWb0lCcGd4S3ZPak50cUkwSFlIN0lfOGxzOGE0ZFBuNG80cDFkeVJCTUY2SHRraDBndjlBUTRTSGVfZk1kVG9hSGV1XzlSanpHR0NOalZoTDZPUHhhVEhHcXh2X01IclR4c1kyQVo4OG0ySFFBWkgxSzhCcFdXV3g3MHVFVFdvakMtZ0ZQUXVDWEJXSE5rdkdBd3hmQXRwUzFRaGJqLUhyVTZzaW1KczFORm1IRkM5OWNxclZjNndITVFLYnQ0UzUwNWFtSF82ZnpSV3FMWV85RjdoTjhnSXpfTG4wWUtr",
-      "description": "Seleção Brasileira Feminina reúne mais de 160 mil torcedores em 2026 e intensifica preparação para a Copa do Mundo de 2027 &nbsp;&nbsp; Jornal Grande Bahia",
-      "imageUrl": null,
-      "source": "Jornal Grande Bahia",
-      "publishedAt": "2026-12-24T05:00:17.000Z",
-      "firstSeenAt": "2026-12-24T06:58:29.792Z",
-      "lastSeenAt": "2026-12-24T06:58:29.792Z"
-    },
-    {
-      "id": "event-8897d0bb",
-      "category": "brasil",
-      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 24-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOamYxa2lvZ2d6NTg4VXk4ZHJHSGN6emVxQ0JMT3dtQWZsTG91dlNkRWdsNE9OcTJCeXNvLWxYUEtmaGF5ajdUdEtTQUxGZ09oQWtNbTY2c3Q1dkpyeE0tVi1EWUpieGI1bmFOWmdzTVlrNHR3RE9naUJvNjV2SDByMUZpTnRid3Vva1MzQmJXc0x6enhPclhwOVlLYjdJam1Bdkc1VFFWcjBvX0RTUkFJXw",
-      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 24-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-24T03:04:04.000Z",
-      "firstSeenAt": "2026-12-24T06:58:29.792Z",
-      "lastSeenAt": "2026-12-24T06:58:29.792Z"
-    },
-    {
-      "id": "event-c8424507",
-      "category": "mundo",
-      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 24-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZjc0WURFUjcwU3NodEJHTG5iNkJtMl9ra2hYVG9kQXFBWnZMM0k2aTkwNVRYVjRjSDVQbTNXR0g3THdqOFpLT01VZEt3RG9sWW4wVmhNOWU5SzU5VmptclBYaDBiQnBISUVvblRURXhlTG1rX2xpQk9aNlRwN0oyZTczMGQ1TzVhNlJfRnJHNWZHOXhzWUw2VElfcWNUdlB0VXhkWUNiN242UUpyenJJbElVa3RSSzBYMGh6Y25hbE9wS0E",
-      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 24-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-24T03:04:00.000Z",
-      "firstSeenAt": "2026-12-24T06:58:29.792Z",
-      "lastSeenAt": "2026-12-24T06:58:29.792Z"
-    },
-    {
-      "id": "event-6554ebb2",
-      "category": "mundo",
-      "title": "O mundo do esporte em 2026: Faça o quiz e mostre o quanto você lembra dos grandes acontecimentos do ano",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZGprZVBHdGxrWHB0cUdpYnRYUXJqX0lfdEN6S3VXVEZCZmVOazN1czE1VVh6Q1E0dUhJVWx3ZDlmMDM0QklSS0x6Rm84bFpuMkNmQ2Y0dzBKcFBpZ0hFUXpWd0lQVzM2OGpRRldXYVZXTy1Jbzk2NWdQQkRpdVpiQjlVNS1aeUJtR3hOX2stbTd0OTNfbHlUQnpVOVd0XzRDSGVEdHpEUXVxZjFiMmhfWTM2ODIzTWxlMHQxelVBckZEMkdOaDA3cXFwYmxJUnJ3XzhFM2FRaHhQTDVKeW9UYTRJOTVJYmpMcUlKZUxKeFlfSDjSAYICQVVfeXFMTnplY2RheUc2VWFXTlRQaFhaNFJfR0NQS05mbGJXZEJuazdyVVVsczZEQUM1M3JvOXdLUlVzdmN2MGhZN0ZkSlAyNUxMZVJRcDJ0STMycFd6ZWIxV2JWTWNPNHVvVzdEMDFnUEV2Mkg1WXRIYUdhRGZjMEVxdzZBbERJSXhvU2hLS3JPWjMwTEc4bEV3d0pZaldsRFp1NWVob1ZRczF2Vmw0d2NXcmtrc2x4NGthQ3QweGt2V1N1eU1HSF9xU043SWNndEg4Y0JhcGh6R28xUWNlbTBtN1NyWWhIUGF2RVJOVnRGbm5nNzNBQi1iOURGYkJpamVpRkRsMkFn",
-      "description": "O mundo do esporte em 2026: Faça o quiz e mostre o quanto você lembra dos grandes acontecimentos do ano &nbsp;&nbsp; O GLOBO",
-      "imageUrl": null,
-      "source": "O GLOBO",
-      "publishedAt": "2026-12-24T03:00:00.000Z",
-      "firstSeenAt": "2026-12-24T06:58:29.792Z",
-      "lastSeenAt": "2026-12-24T06:58:29.792Z"
-    },
-    {
-      "id": "event-b042d9c3",
-      "category": "clima",
-      "title": "Brasil bate recorde de consumo de energia e passa de 90 mil MW médios em dezembro",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaXV0Q0lIeFBGa0lnZ21PS2tmdE04OEFyMm42eElSeXR6emcxNjBmOWE0dlhBNHk0dHl5blNPaTA1YXhuaDMtSHJ1alBPdVpxT3llVjhJZ051VlM4c1lucGM5VFdZaGpHSmRSQUI5RFhMcUhDZFdGM2huc3dHQ1ZUOE9zaUZUYnliQ1RUUkVCbDNDWGFU",
-      "description": "Brasil bate recorde de consumo de energia e passa de 90 mil MW médios em dezembro &nbsp;&nbsp; PIRANOT",
-      "imageUrl": null,
-      "source": "PIRANOT",
-      "publishedAt": "2026-12-24T01:00:12.000Z",
-      "firstSeenAt": "2026-12-24T06:58:29.792Z",
-      "lastSeenAt": "2026-12-25T00:30:01.782Z"
-    },
-    {
-      "id": "event-804bde79",
-      "category": "brasil",
-      "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
-      "description": "O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo quarto mês seguido. Segundo a Aneel, a manutenção da bandeira verde reflete as condições favoráveis de geração de energia no país, que torna menos necessário a geração de energia termelétrica, mais cara. Notícias relacionadas: Dólar cai para R$ 5,64 após confirmação de equipe econômica. Receita apreende produtos com indícios de irregularidades no Rio. MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026. \"O volume atual de chuvas e os níveis dos reservatórios das usinas hidrelétricas do país permitem que a bandeira verde, que está em vigor desde outubro, permaneça acionada no mês de janeiro. \", explica a agência. Criado em 2015 pela Aneel, o sistema de bandeiras tarifárias reflete os custos variáveis da geração de energia elétrica. Divididas em cores, as bandeiras indicam quanto está custando para o SIN gerar a energia usada nas residências, em estabelecimentos comerciais e nas indústri",
-      "imageUrl": "https://imagens.ebc.com.br/PmsaDRjh7S0nRxtFoy5wjc-7cd4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/966340-03072015-dsc_9562.jpg?itok=ONypQdKl",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-24T00:56:00.000Z",
-      "firstSeenAt": "2026-12-24T06:58:29.792Z",
-      "lastSeenAt": "2026-12-24T06:58:29.792Z"
-    },
-    {
-      "id": "event-44eebf40",
-      "category": "brasil",
-      "title": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
-      "description": "O Congresso Nacional promulgou, nesta quarta-feira (23), Decreto Legislativo que suspende resolução do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda) sobre o atendimento de crianças e adolescentes vítimas de violência sexual. Na prática, a medida torna-se um obstáculo para meninas possa fazer um aborto em caso de gravidez resultante de estupro. A resolução garantia, entre outros pontos, o atendimento humanizado a essas vítimas e a orientação para realização do aborto legal, caso fosse a decisão da vítima, após receber todas as informações referentes à gestação em crianças e adolescentes. Notícias relacionadas: Câmara do DF aprova em 1º turno estatal para socorrer BRB. Wellington Dias deixará ministério para ser líder do governo no Senado. Lula assina indulto de Natal que exclui crimes contra a democracia. A interrupção legal da gestação é um direito de crianças e adolescentes vítimas de estupro e o Decreto Legislativo não muda isso . Ele tira, no entanto, a garantia de acolhimento e acesso a todas as informações e orientações de profissionais de saúde que possam",
-      "imageUrl": "https://imagens.ebc.com.br/RwkCxg5kyPyd4TJfvhzPlnjqIgE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/palacio_do_congresso_nacional_250620213592.jpg?itok=cKlnSdt5",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-24T00:38:00.000Z",
-      "firstSeenAt": "2026-12-24T06:58:29.792Z",
-      "lastSeenAt": "2026-12-24T06:58:29.792Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-24T00:53:17.883Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 10,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-24T06:58:29.792Z",
       "ok": true,
@@ -541,19 +538,114 @@
       ],
       "inmetChecked": false,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-25T06:51:33.212Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 8,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-25T00:30:01.782Z",
+  "lastSuccessfulAt": "2026-12-25T06:51:33.212Z",
   "latest": {
     "alerts": {
-      "checked": false,
-      "checkedAt": "2026-12-25T00:30:01.782Z",
-      "warnings": []
+      "checked": true,
+      "checkedAt": "2026-12-25T06:51:33.212Z",
+      "warnings": [
+        {
+          "id": "56826",
+          "title": "Onda de Calor",
+          "severity": "Grande Perigo",
+          "phase": "vigente",
+          "regions": [
+            "DO",
+            "DE",
+            "DO"
+          ],
+          "startsAt": "2026-12-23T00:00:00.000Z",
+          "endsAt": "2026-12-28T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56842",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-26T00:00:00.000Z",
+          "endsAt": "2026-12-26T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56851",
+          "title": "Baixa Umidade",
+          "severity": "Perigo Potencial",
+          "phase": "vigente",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-23T00:00:00.000Z",
+          "endsAt": "2026-12-28T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56843",
+          "title": "Chuvas Intensas",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [],
+          "startsAt": "2026-12-26T00:00:00.000Z",
+          "endsAt": "2026-12-26T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56847",
+          "title": "Chuvas Intensas",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [],
+          "startsAt": "2026-12-27T00:00:00.000Z",
+          "endsAt": "2026-12-27T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56845",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-27T00:00:00.000Z",
+          "endsAt": "2026-12-27T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        }
+      ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-25T00:30:01.782Z",
+      "checkedAt": "2026-12-25T06:51:33.212Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
