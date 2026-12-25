@@ -4,10 +4,106 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-25T20:01:40.700Z",
-  "oldestEventAt": "2026-12-24T20:15:30.000Z",
-  "windowStartAt": "2026-12-24T20:01:40.700Z",
+  "updatedAt": "2026-12-25T23:57:32.986Z",
+  "oldestEventAt": "2026-12-25T00:00:27.000Z",
+  "windowStartAt": "2026-12-24T23:57:32.986Z",
   "events": [
+    {
+      "id": "event-5d4a5ae3",
+      "category": "mundo",
+      "title": "Rafael Reis: Tem futebol no Natal? Saiba onde a bola não para nem nos dias 24 e 25",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUzlZbXNIdGhLVDU4dlRtZFNzcUNwLW5DUUNLVlpXcU1FQUw1SGVfbjEtdWgzMmtzODVicjVoLTJPa1pzNk8zcWlQYk9laHFFRzdqNERvMzlDa2ZKSVJhRGx3bUJNV3BpbGhjS1liVl91UkRYQXpoMFNQQjEyOUxoeG1xUE5fc0lQakJwa3RISTB0NVF5Snd0d0xPTUZMelZQRWJ4NHAyVkxoMldrS25XS01sUDRLTnllQnFCamdxUEo1WlhabTQtUWF3bG1semVfaUtXNmtscHI1UQ",
+      "description": "Rafael Reis: Tem futebol no Natal? Saiba onde a bola não para nem nos dias 24 e 25 &nbsp;&nbsp; UOL",
+      "imageUrl": null,
+      "source": "UOL",
+      "publishedAt": "2026-12-25T23:15:12.000Z",
+      "firstSeenAt": "2026-12-25T23:57:32.986Z",
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+    },
+    {
+      "id": "event-cfc1f953",
+      "category": "mundo",
+      "title": "Sobe para 74 o número de mortos após deslizamento de terra no Peru",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkUyWnNsM1JveGZxc0gwX2tJQ2VLVy1vQ2hlUnctNmlqQTZKRk5weVNTdGczVjRXUy1lVnZlZTBtaUJ2SGVJQ2Q4Tnd5OXd2ZjNwTWcwZmo5Qk1jN21OOEFGRVB6SGNSVTFIbkhERkowNEFqaXZQcTM4SHgwVXZKcXhKMlFqdkc1Z05DWG0yZ1VFNnFnU2dCdjdSX19kOEljdFRCOTdEMS1jcEE",
+      "description": "Sobe para 74 o número de mortos após deslizamento de terra no Peru &nbsp;&nbsp; SBT News",
+      "imageUrl": null,
+      "source": "SBT News",
+      "publishedAt": "2026-12-25T21:20:53.000Z",
+      "firstSeenAt": "2026-12-25T23:57:32.986Z",
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+    },
+    {
+      "id": "event-9b789a15",
+      "category": "brasil",
+      "title": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTGc2V3BFWldmaXpqQ0s3UXdYLUxYXy1MaE81RGx0YWpCYzBURG1yOHVXUXhpWTFDTllJM2NYT1Y1V21UZEpzelhuSlFMbU5zcWNhdW5lTHcwLXBOa2tlMTRsTHhtY3pKMUxzNWFHdmVOUGN1cVpKT2RJTGZVVXNJY1c4a0hUcmVycEFLM0k3NkdXcUJweTRUZXRTaWtMcWRXZmhJMmo0Y0E1ZHZ0QVBBNFo3VlFyaXFkblFXOTh2UQ",
+      "description": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão &nbsp;&nbsp; Agência Brasil",
+      "imageUrl": null,
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-25T20:24:00.000Z",
+      "firstSeenAt": "2026-12-25T23:57:32.986Z",
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+    },
+    {
+      "id": "event-298fb240",
+      "category": "brasil",
+      "title": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+      "description": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes , segundo a Procuradoria-Geral da Fazenda Nacional (PGFN). Notícias relacionadas: Microempreendedoras vítimas de violência terão crédito especial. Perdão das dívidas de MEIs é medida fiscal “necessária”, diz ministro. Perdão de dívidas e novo teto do MEI: entenda o que muda. Serão zerados os débitos federais do empreendedor com o Instituto Nacional do Seguro Social (INSS) vencidos até 13 de outubro de 2026. Tanto os inscritos na Dívida Ativa da União quanto os não inscritos e administrados pela Receita Federal estão incluídos no cancelamento. Juros e multas também serão abatidos. Dívida Ativa da União No caso dos débitos inscritos na Dívida Ativa da União, basta acessar a página Regularize e verificar se o código de receita 1573 consta no extrato detalhado. A PGFN recomenda que o contribuinte aguarde até 10 de janeiro para consultar",
+      "imageUrl": "https://imagens.ebc.com.br/dScLhhebyhqZIGFct58IhSF9y4c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/17/_raf2066-21_1.jpg?itok=T0ab_ihW",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-25T20:05:00.000Z",
+      "firstSeenAt": "2026-12-25T23:57:32.986Z",
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+    },
+    {
+      "id": "event-31de10bd",
+      "category": "santa-catarina",
+      "title": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 2 horas - Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWkdjZTNNZ2MxcDd4SkdCRkxJNDc2aGI4eGpINWpsZl9Wc1cwLUxoZmpsbFAwOVhQZkpZQ05OWS1tSEd2Tk5ERkJBakFqUlRtQjBzWnhnRUNFWXZDR2JZVm1RWHNYaWFLZTlOcnRkSlVNZ3lTekN0cWlTRzZSSEdjb2JaOW1LdFUxcm1zMUIwQUNLdmRjRXZqaHJENUJPQm9wTF9ycTJqa1dhNjdmNUtpQ19R",
+      "description": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 2 horas &nbsp;&nbsp; Defesa Civil - SC",
+      "imageUrl": null,
+      "source": "Defesa Civil - SC",
+      "publishedAt": "2026-12-25T19:36:23.000Z",
+      "firstSeenAt": "2026-12-25T23:57:32.986Z",
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+    },
+    {
+      "id": "event-cb81b2cc",
+      "category": "brasil",
+      "title": "São Paulo tem Natal mais quente da história; temperatura chega a 36,6°C",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTRYdDNpZ3pNTHo2RHpLWWRlc1ljTm5Qd0tjR2s0bXF6bVlyLUpHVHZCT3dCNVFOeWZpMFFLU0JsdWNrV0JQNlhPZTNDWDRSM2hVZ3B3Tm95QkIzc3ZTY2tSTmtDZTdOckVxek9haWNwU3UwbkJtSXdaUTJfRDZDMDZnTk11WWlFT0xEQWNvaFRtUkVtVFd5clY3OUpyNzN1M3JvTno1SDdqYUJxODUyNGhlSEhBX3Z0c1E",
+      "description": "São Paulo tem Natal mais quente da história; temperatura chega a 36,6°C &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-25T19:33:39.000Z",
+      "firstSeenAt": "2026-12-25T23:57:32.986Z",
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+    },
+    {
+      "id": "event-7c8e35d2",
+      "category": "brasil",
+      "title": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc",
+      "description": "Nesta quarta-feira (24), o Rio de Janeiro entrou, pela primeira vez na história, no nível 5 de calor, o estágio mais elevado do protocolo da prefeitura da capital. Mas o impacto não é igual para todo mundo. Uma análise da organização de pesquisa WRI Brasil, feita em mais de 60 cidades pelo mundo, mostra que muitas áreas que poderiam receber plantio estão subaproveitadas, principalmente ao longo das ruas. Notícias relacionadas: Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas. Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC. Santarém volta a registrar fumaça e baixa qualidade do ar. O estudo revela também que bairros com alta cobertura de copas já provam que é possível resfriar o ambiente e diminuir bastante a exposição da população. Segundo os dados, as árvores podem melhorar o conforto térmico de 2°C até 8°C, com a sombra e a evapotranspiração, uma espécie de ar-condicionado natural. Um dos efeitos das altas temperaturas são as chamadas ilhas de calor, formadas pelo asfalto, pelo concreto e pela falta de sombras. O gestor público e idealizador do pr",
+      "imageUrl": "https://imagens.ebc.com.br/YaWcQCHa2XtX6W-YjQIl3jREZPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017599_0.jpg?itok=-nNGqgXZ",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-25T19:31:00.000Z",
+      "firstSeenAt": "2026-12-25T23:57:32.986Z",
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+    },
+    {
+      "id": "event-3f4afe03",
+      "category": "mundo",
+      "title": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kRTFTYzA3ZmlxY0pmZVpxaHBMQTdIQ1BUUXhiRFVBaGhWNzhkYm92UEhtT1Q3WVQ3THFxMUpVX0RYSkM0TDNDRGpHeVFibUhoZjZQeWVjSEhvdm9NeUMwWjQtb9IBaEFVX3lxTE9JSXZ4VGtNT0pfZlNUcjE1YloyNDJVS0l1eU1yT0dNNnFsMXVZN2R3NXpTN25wYW1ESDRQSUxDbVQ0d3Jjal9lOFJCeGVtUUN6TG94VEtqZlZ6RU5vU1ZGV2xZaGxaZVRG",
+      "description": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips &nbsp;&nbsp; BBC",
+      "imageUrl": null,
+      "source": "BBC",
+      "publishedAt": "2026-12-25T19:08:05.000Z",
+      "firstSeenAt": "2026-12-25T23:57:32.986Z",
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+    },
     {
       "id": "event-86da13d3",
       "category": "brasil",
@@ -19,6 +115,18 @@
       "publishedAt": "2026-12-25T19:02:00.000Z",
       "firstSeenAt": "2026-12-25T20:01:40.700Z",
       "lastSeenAt": "2026-12-25T20:01:40.700Z"
+    },
+    {
+      "id": "event-7e006127",
+      "category": "clima",
+      "title": "Calor e temporais no verão: veja como se proteger e o que esperar em cada região do Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNalpISm12RklaUE1yZzFaQU5lX1I2UXZMQmRKczE5WElBdzhKZWpJVXkyeGY5ZTVrVHBudXRoRHd3MFI4Ums2T0M1ckxISW1SOVJUOHI5M0xWdEk2UHp4N0NRYXkzS2tqUkFTcXFCODJyMGJPcm9qLTdsZGd1bHM5UUJMS252QWNJZGRhNnZtRmFOZlA0SWx2UlJPWlVuNzNtX09JaXVqVnZYZTBpYkppUExWMW1WNGwtS0xvczFQbGs2VmpQRU1DNEc2MA",
+      "description": "Calor e temporais no verão: veja como se proteger e o que esperar em cada região do Brasil &nbsp;&nbsp; MT HOJE",
+      "imageUrl": null,
+      "source": "MT HOJE",
+      "publishedAt": "2026-12-25T18:20:27.000Z",
+      "firstSeenAt": "2026-12-25T23:57:32.986Z",
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
     },
     {
       "id": "event-c33e7939",
@@ -42,7 +150,7 @@
       "source": "CLICSC",
       "publishedAt": "2026-12-25T18:13:14.000Z",
       "firstSeenAt": "2026-12-25T20:01:40.700Z",
-      "lastSeenAt": "2026-12-25T20:01:40.700Z"
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
     },
     {
       "id": "event-c91fb059",
@@ -57,6 +165,18 @@
       "lastSeenAt": "2026-12-25T20:01:40.700Z"
     },
     {
+      "id": "event-d477d08a",
+      "category": "santa-catarina",
+      "title": "Natal tem alerta de temporais com granizo e vento forte em regiões de SC",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR3d4bkltQ2l5cGhtTmdvMTNSN0ZmaGFfLVAtUGpwa1Ita2lRc2VKZWszSVBCSWVyalFWQ0ZSYkNqZWttT2ZMR2VwdzBGRGNJNUJCQVRUcmdwV0VySVFQVkU4OE5NVzRkUmRxZVJBRG51aDNUa19yVC1uOWpTaGRhaHh0ay1WdzEzdko0N1VDbUsySWluNU1fdWs5VDlRSkZtSXZjRUlEellJSEhNT1E2Uw",
+      "description": "Natal tem alerta de temporais com granizo e vento forte em regiões de SC &nbsp;&nbsp; 4oito",
+      "imageUrl": null,
+      "source": "4oito",
+      "publishedAt": "2026-12-25T17:45:00.000Z",
+      "firstSeenAt": "2026-12-25T23:57:32.986Z",
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+    },
+    {
       "id": "event-cbf762e2",
       "category": "brasil",
       "title": "Síndrome Respiratória Aguda Grave mantém aumento no país",
@@ -67,6 +187,18 @@
       "publishedAt": "2026-12-25T17:44:00.000Z",
       "firstSeenAt": "2026-12-25T20:01:40.700Z",
       "lastSeenAt": "2026-12-25T20:01:40.700Z"
+    },
+    {
+      "id": "event-15bf19aa",
+      "category": "clima",
+      "title": "Defesa Civil Nacional divulga orientações para enfrentar calor e chuvas do El Niño",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdTJ4WU5falZtQkRxUk1ieEhSbWhSR3ZsdFBiRDkxb05zdDVMaEFLQXNsVmtucUtXRG5hMHVxVkFKWTJHYWZpTTFTU19DVkMyT25IUFl0Q19rSmRfQkdKSEMtU09WYk5QRnUxTDcxWVFLd0RMVmFvbmJmYXVOTE8zMDQ1ckhvN2JBUVVHUTVySG52eEpSTkgtekhVTVpNUVg1SlJoYWdVaDhxNGpZbXRSdlBQb2h2MkxNaTRUeF9BQ2k",
+      "description": "Defesa Civil Nacional divulga orientações para enfrentar calor e chuvas do El Niño &nbsp;&nbsp; Paraná Urgente",
+      "imageUrl": null,
+      "source": "Paraná Urgente",
+      "publishedAt": "2026-12-25T17:38:00.000Z",
+      "firstSeenAt": "2026-12-25T23:57:32.986Z",
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
     },
     {
       "id": "event-e7475b55",
@@ -237,6 +369,18 @@
       "lastSeenAt": "2026-12-25T06:51:33.212Z"
     },
     {
+      "id": "event-cfe84f59",
+      "category": "clima",
+      "title": "Verão começa hoje no dia mais longo do ano; Minas pode ter calor e mais de 200 mm de chuva acima da média",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVG1idkZWOE1JaGkzMUJDdFN1NjJEeDRVbU0wSjA1VV9HZmJ5YnlkdzBjaWhiWVZubEZPX1IwX1FXRnlZZm55ZWpNUXE5NVJ0UXJGa2Y2c1FTaHFtRnRiTmdxUl94OG9RU3Z2ekdkamdNRmxsSkVfNWkzcEVsbkNlVUcwRlJHLVllcEY1NEdtYVJ6QmZTR1Q2bV9GbV9aYUZQU0Z4VTAzWmVHdmtyX2ppbUpMd2d3cnVPUm12Yml1YXoydjBBOFBOMV9wcnZaV1lBVU40",
+      "description": "Verão começa hoje no dia mais longo do ano; Minas pode ter calor e mais de 200 mm de chuva acima da média &nbsp;&nbsp; radioeducadoramg.com.br",
+      "imageUrl": null,
+      "source": "radioeducadoramg.com.br",
+      "publishedAt": "2026-12-25T04:58:00.000Z",
+      "firstSeenAt": "2026-12-25T23:57:32.986Z",
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+    },
+    {
       "id": "event-599bd6d5",
       "category": "brasil",
       "title": "Bora Brasil: Assista às principais notícias e análises do dia - 25-12-2026",
@@ -294,7 +438,7 @@
       "source": "Portal Chapada Grande",
       "publishedAt": "2026-12-25T01:03:06.000Z",
       "firstSeenAt": "2026-12-25T14:28:31.171Z",
-      "lastSeenAt": "2026-12-25T20:01:40.700Z"
+      "lastSeenAt": "2026-12-25T23:57:32.986Z"
     },
     {
       "id": "event-d58dc38a",
@@ -331,132 +475,9 @@
       "publishedAt": "2026-12-25T00:00:27.000Z",
       "firstSeenAt": "2026-12-25T00:30:01.782Z",
       "lastSeenAt": "2026-12-25T06:51:33.212Z"
-    },
-    {
-      "id": "event-add70a00",
-      "category": "mundo",
-      "title": "‘Que a paz de Natal cresça e se espalhe por todo o mundo’, pede Papa Leão XIV",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JcnJtVDFCa21feV83YjV6LWtmNDF0STc1TW5PSm45aDRkZU4tRDdXN0ItamVHY3RXZkVnekhEdXpFTGhHQW5xU0NNUmhVVUFSWmk1bEtUVGR0Z0phQWhnd1VkX2g3Z1Y0MHVtbmJ0cUVxcGc",
-      "description": "‘Que a paz de Natal cresça e se espalhe por todo o mundo’, pede Papa Leão XIV &nbsp;&nbsp; Jornal da Orla",
-      "imageUrl": null,
-      "source": "Jornal da Orla",
-      "publishedAt": "2026-12-24T23:00:00.000Z",
-      "firstSeenAt": "2026-12-25T00:30:01.782Z",
-      "lastSeenAt": "2026-12-25T00:30:01.782Z"
-    },
-    {
-      "id": "event-b98d894e",
-      "category": "brasil",
-      "title": "Como Alagoas entrou na rota dos grandes eventos de verão do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQzdzQkE4RHNhVU94dDR2bW9LWG40YTBIaFZzY0hHN09XaTV4NV8xc1R6ZHlZQW9qNWU0Wk9ub3JfcEh0Wldyck1oa19yeXpEUk1uaXZQZGd3XzZFdjdLWVNFbFJwMi1MaHJCeXJWX0o2M0JZSkM0TmpZa1BYNVUyRlNMSW5pU01rTXBENjVGSDNJRml2R1ZzeTlTQjcyRWR5c0FMNmVHU3FnRGFldnZvRjFyWmh2LWV3ZElBS9IBxAFBVV95cUxNSmtfdkViY1JNUXVNc2h5aVBhdGVvVUxSc3otTWxMRzVPcVRGQ0lvQkM5SmNoZk1CZXhEY2hmUzEyUEtFYUd4SHFRVUEweS1wcS1qTjIzTUJROVhrVDBTMGNTRU1ORFNQMW5qalQ5ODl4dERSbG54SHlUb1NJV0NWdVFWNVFoazY4b1dfLThscmx2eXBuaERRVC1hQWtQdFRhd0V0elJINTJBWFE0MWs0czdVR1d2YWMtTmdRX1IwRkJ1U09r",
-      "description": "Como Alagoas entrou na rota dos grandes eventos de verão do Brasil &nbsp;&nbsp; GazetaWeb",
-      "imageUrl": null,
-      "source": "GazetaWeb",
-      "publishedAt": "2026-12-24T22:53:29.000Z",
-      "firstSeenAt": "2026-12-25T00:30:01.782Z",
-      "lastSeenAt": "2026-12-25T00:30:01.782Z"
-    },
-    {
-      "id": "event-b7454a6b",
-      "category": "santa-catarina",
-      "title": "Temporais com rajadas de vento e chuva pontualmente intensa no sábado (26) - Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmdIMllBNmJzanZ6Zll1V2VpN1pndF9aa3NKOEFwdlVqY2hTYzZFb1JURURLQ2lpZ2FCRVc1NnlHbnVGNTFDXy1LZHNxS3c0U3ctQkN4S1BfNlh0VzNzdGEzTkJvTllicm1kOVF5NHY4a2pIZmhINHVIc2ZMeUtQbWVxdmRibWVTcUpXT005WVF0MGlGR2ZudVU1cndlQ1NJMzFwS013",
-      "description": "Temporais com rajadas de vento e chuva pontualmente intensa no sábado (26) &nbsp;&nbsp; Defesa Civil - SC",
-      "imageUrl": null,
-      "source": "Defesa Civil - SC",
-      "publishedAt": "2026-12-24T22:35:43.000Z",
-      "firstSeenAt": "2026-12-25T06:51:33.212Z",
-      "lastSeenAt": "2026-12-25T06:51:33.212Z"
-    },
-    {
-      "id": "event-48880cc2",
-      "category": "america-latina",
-      "title": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC - iMaranhense",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeEdNMGZjelkyQzh0d05oSWNGMzdCM3RnN3k2UXFMdUFJNGttX2Q3V183bkN3bEE2M0NrTHk1cXB2b3JPdlBKMHppdTZzeEtQeU5Ua1JoeU1BRUtlaWM3eWJTQXc4eE54OGI1VFBiRGpsS0FKWDM4RHJtdWNDempvWGVhRHBpR3RQeS1Yb0FRZUZBclAwV1pIZkk5UTAteHBxZmc",
-      "description": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC &nbsp;&nbsp; iMaranhense",
-      "imageUrl": null,
-      "source": "iMaranhense",
-      "publishedAt": "2026-12-24T22:19:05.000Z",
-      "firstSeenAt": "2026-12-25T14:28:31.171Z",
-      "lastSeenAt": "2026-12-25T20:01:40.700Z"
-    },
-    {
-      "id": "event-b6f8c6c8",
-      "category": "santa-catarina",
-      "title": "Nuvens carregadas anunciam possibilidade de temporal na véspera de Natal em SC; veja o alerta da Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWWtlclBVdkt3SFFFNU5YN1pJcWZDaVVLLVlCNjNRMTFwcWYzNGJvalRCWFVENUhnLVVnNzFrLXFXSDdmMkFfUjdHVkt1SWhuNGwyN0NXZkU3X2kwMGtlZ3VfalRiTW4zbDFRckxPakVYY1ZIZU5WRmtCQnBXNGs1OS1QZW4yUXJTZkE",
-      "description": "Nuvens carregadas anunciam possibilidade de temporal na véspera de Natal em SC; veja o alerta da Defesa Civil &nbsp;&nbsp; SCC10",
-      "imageUrl": null,
-      "source": "SCC10",
-      "publishedAt": "2026-12-24T21:09:20.000Z",
-      "firstSeenAt": "2026-12-25T00:30:01.782Z",
-      "lastSeenAt": "2026-12-25T00:30:01.782Z"
-    },
-    {
-      "id": "event-d99ec8e9",
-      "category": "brasil",
-      "title": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos",
-      "description": "O cancelamento de voos na noite dessa quarta-feira (23) causou impactos no Aeroporto Internacional de Guarulhos, em São Paulo. Vídeos publicados nas redes sociais mostram filas e reclamações de passageiros no terminal aeroportuário. A Gol e a Latam, as duas companhias aéreas com maior número de voos no aeroporto, informaram, em nota, que os cancelamentos foram provocados por condições meteorológicas adversas. Notícias relacionadas: Anac amplia presença de fiscais em 19 aeroportos do país. Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1. A Latam disse que razões técnicas e operacionais, incluindo meteorologia adversa, cancelaram voos entre quarta e quinta-feira (24). Considerou que foram fatos \"alheios ao controle da companhia\". \"A companhia informa que realocou os passageiros em outros voos e ofereceu as assistências previstas na Resolução nº 400 da Agência Nacional de Aviação Civil (Anac). A empresa reforça ainda que segue rigorosamente os mais elevados padrões técnicos e operacionais e que tem a segurança dos passageiros e tripulantes como valor inegociável\". A",
-      "imageUrl": "https://imagens.ebc.com.br/4HWYVYjLMcUa6GhWEtA2HfCdLU0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/21/aeroporto_guarulhos_05.jpg?itok=0U10uJ9u",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-24T21:05:00.000Z",
-      "firstSeenAt": "2026-12-25T00:30:01.782Z",
-      "lastSeenAt": "2026-12-25T00:30:01.782Z"
-    },
-    {
-      "id": "event-cff23960",
-      "category": "brasil",
-      "title": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c",
-      "description": "A cidade de São Paulo registrou nesta quinta-feira (24) a temperatura mais alta do ano: 36,9ᵒC. A informação foi divulgada pela Defesa Civil estadual. O registro foi feito pela estação meteorológica de Interlagos. Em Mirante do Santana, que também registrou recorde para este ano, o termômetro registrou 36ᵒC. Notícias relacionadas: Com 34,9°C, São Paulo tem recorde de calor do ano nesta terça-feira. Defesa Civil de São Paulo alerta para temporais em partes do estado. Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas. Mirante do Santana, aliás, tinha registrado a temperatura mais alta de 2025: 37,2ᵒC, em 28 de dezembro daquele ano. Em diferentes regiões paulistas, a previsão é de chuvas no fim desta quinta devido à combinação do aquecimento ao longo do dia com a elevada umidade na atmosfera.",
-      "imageUrl": "https://imagens.ebc.com.br/yPa08CkY69mStY0Wv_8pLk2qsxQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/27/pint9944.jpg?itok=35hEi19S",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-24T20:57:00.000Z",
-      "firstSeenAt": "2026-12-25T00:30:01.782Z",
-      "lastSeenAt": "2026-12-25T00:30:01.782Z"
-    },
-    {
-      "id": "event-416c2a40",
-      "category": "brasil",
-      "title": "PGR pede que Fachin reassuma relatoria do caso Master",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
-      "description": "O procurador-geral da República, Paulo Gonet, pediu ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, que reassuma a supervisão de todas as investigações relacionadas ao caso Master. Gonet apresentou a solicitação a Fachin nesta quinta-feira (24), em caráter cautelar, por receio de que eventuais decisões individuais (monocráticas) expedidas durante o recesso do Poder Judiciário (que só retornará aos trabalhos regulares em fevereiro de 2027) comprometam a validade de toda a investigação. Notícias relacionadas: Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda. Fachin devolve a André Mendonça relatoria do Caso Master no STF. Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda. “Sabidamente, mesmo durante as férias forenses do tribunal, decisões monocráticas podem ser expedidas. O procedimento de investigação do caso Master pode, desse modo, ter curso, com novas decisões, durante o período de recesso”, afirma Gonet na petição. Em seu pedido, o chefe do Ministério Público Federal argumenta que a medida urgente é necessária para",
-      "imageUrl": "https://imagens.ebc.com.br/l610bzbYOeJw0_H8LndxFre0Lik=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/09/54973808259_d312564208_o.jpg?itok=txt0VMqf",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-24T20:50:00.000Z",
-      "firstSeenAt": "2026-12-25T00:30:01.782Z",
-      "lastSeenAt": "2026-12-25T00:30:01.782Z"
-    },
-    {
-      "id": "event-567f5191",
-      "category": "santa-catarina",
-      "title": "\"Tempestade de areia\" chega de surpresa com ventos de 80 km/h e outdoor cai sobre carro no Sul de SC",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQklUcmNDQ3lVNVJIekRQb1ZsT1pnOXh5YjdkSTVhTVpLbmYxaDBoSHZ2Y0xHd2J5SEVPM3RQSC13WFg5OFFKVWcxUTNSZ19aQ3FTWkx5TF9zMEl5VjhNMmhfYkg1QkFoNV82Y21mclVrYVJtYmJzYjg4cGdLQy0xeFZ0eFZsWW80NTByazYwU2FJbHBYNXR5RTdaUTVYelJudk9FTTZoSlA5WWNzR0d6dUMxa1NWS0ZFT1VvVzFqSEt3MmV5bmR1Rml0T00",
-      "description": "\"Tempestade de areia\" chega de surpresa com ventos de 80 km/h e outdoor cai sobre carro no Sul de SC &nbsp;&nbsp; NSC Total",
-      "imageUrl": null,
-      "source": "NSC Total",
-      "publishedAt": "2026-12-24T20:15:30.000Z",
-      "firstSeenAt": "2026-12-25T00:30:01.782Z",
-      "lastSeenAt": "2026-12-25T00:30:01.782Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-24T20:16:51.954Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 11,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-25T00:30:01.782Z",
       "ok": true,
@@ -519,19 +540,110 @@
       ],
       "inmetChecked": false,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-25T23:57:32.986Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 12,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-25T20:01:40.700Z",
+  "lastSuccessfulAt": "2026-12-25T23:57:32.986Z",
   "latest": {
     "alerts": {
-      "checked": false,
-      "checkedAt": "2026-12-25T20:01:40.700Z",
-      "warnings": []
+      "checked": true,
+      "checkedAt": "2026-12-25T23:57:32.986Z",
+      "warnings": [
+        {
+          "id": "56826",
+          "title": "Onda de Calor",
+          "severity": "Grande Perigo",
+          "phase": "vigente",
+          "regions": [
+            "DO",
+            "DE",
+            "DO"
+          ],
+          "startsAt": "2026-12-23T00:00:00.000Z",
+          "endsAt": "2026-12-28T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56842",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-26T00:00:00.000Z",
+          "endsAt": "2026-12-26T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56851",
+          "title": "Baixa Umidade",
+          "severity": "Perigo Potencial",
+          "phase": "vigente",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-23T00:00:00.000Z",
+          "endsAt": "2026-12-28T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56843",
+          "title": "Chuvas Intensas",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [],
+          "startsAt": "2026-12-26T00:00:00.000Z",
+          "endsAt": "2026-12-26T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56847",
+          "title": "Chuvas Intensas",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [],
+          "startsAt": "2026-12-27T00:00:00.000Z",
+          "endsAt": "2026-12-27T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56849",
+          "title": "Chuvas Intensas",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [],
+          "startsAt": "2026-12-28T00:00:00.000Z",
+          "endsAt": "2026-12-28T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        }
+      ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-25T20:01:40.700Z",
+      "checkedAt": "2026-12-25T23:57:32.986Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
