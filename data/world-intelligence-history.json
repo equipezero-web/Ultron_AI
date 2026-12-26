@@ -4,10 +4,106 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-26T04:52:55.385Z",
-  "oldestEventAt": "2026-12-25T04:58:00.000Z",
-  "windowStartAt": "2026-12-25T04:52:55.385Z",
+  "updatedAt": "2026-12-26T11:24:26.812Z",
+  "oldestEventAt": "2026-12-25T12:04:49.000Z",
+  "windowStartAt": "2026-12-25T11:24:26.812Z",
   "events": [
+    {
+      "id": "event-656f567e",
+      "category": "mundo",
+      "title": "Da Santa Sé a Aparecida, Jornal da Padroeira revisita 2026",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2p2NTNTRVVpV0p1QmwyTnVmeFdMcU9RbzVwbElvVjlkaVlCRDhUbjZFcVlnVmFWSU1USkN4YW95R1M3OGRobTdQLVZRZ3NqOTJxZ1NfOXpVNndBci1NSXlwRHpQOVBBNjF2Q29waGZtdXg3SmUtejNlUWNJV243WVp5U0F3MFo3aERwdVhpRi1IUXFaZXJBZ1FJNEk",
+      "description": "Da Santa Sé a Aparecida, Jornal da Padroeira revisita 2026 &nbsp;&nbsp; Portal A12",
+      "imageUrl": null,
+      "source": "Portal A12",
+      "publishedAt": "2026-12-26T10:04:32.000Z",
+      "firstSeenAt": "2026-12-26T11:24:26.812Z",
+      "lastSeenAt": "2026-12-26T11:24:26.812Z"
+    },
+    {
+      "id": "event-6b24eacd",
+      "category": "mundo",
+      "title": "Copa do Mundo de 2026: Brasil fracassa e agora encara a maior fila da história",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObHlodVlselBKakh3aUZRVDZvQW11cEIydkRJWkpSRGJTc25mc2hyQzlmdkNfQlBFa3ZCaGRPTGxUTzdDNU1sbjBDOHloak9iQ3I2QlFkTzJuQ3pDTEhMaWpMMjJLMHY1RENobExJWWZWVEhQOEpUellBbFU3MW5aX1pscUx0czE5SnBvS2pmMUM5cmtrNEEzcWtzZ1g5ZnVnUHZjaE40WmxYc09yTzZVanJNcWpaRnVpX0N1UERB",
+      "description": "Copa do Mundo de 2026: Brasil fracassa e agora encara a maior fila da história &nbsp;&nbsp; LANCE!",
+      "imageUrl": null,
+      "source": "LANCE!",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "firstSeenAt": "2026-12-26T11:24:26.812Z",
+      "lastSeenAt": "2026-12-26T11:24:26.812Z"
+    },
+    {
+      "id": "event-9fa9fbdd",
+      "category": "santa-catarina",
+      "title": "SC pode ter 40 °C no Natal e temporais no litoral",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQlVQY0xXQnlZUExrRlNDbDRKZ1JCMkI4ZldSeW8ycFB6dldidTJURGx6X21VeHZ4X3pnQ0J2UDFBckNWMEU5NWhQRkp6V1FmT0t4QTgtdTRWdXB5SGk1eExBLTFxTkFDLTAxdzdNcVBPUmg4enVXTEJFclNkbWJGN0NtTVdzSjA2TkswclJ5aEFfd3pjOTdjVlV4SV8xQUwwby1Lc081T3FKZ1NJTGVKeg",
+      "description": "SC pode ter 40 °C no Natal e temporais no litoral &nbsp;&nbsp; Real News",
+      "imageUrl": null,
+      "source": "Real News",
+      "publishedAt": "2026-12-26T09:45:40.000Z",
+      "firstSeenAt": "2026-12-26T11:24:26.812Z",
+      "lastSeenAt": "2026-12-26T11:24:26.812Z"
+    },
+    {
+      "id": "event-bf5e0044",
+      "category": "brasil",
+      "title": "F1: Relembre dez momentos inesquecíveis do Brasil na Fórmula 1",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbkltTFRqRkY0ajB1RFd4UVlmNG9zWkRfVEhGOWVwazBCUlExWDdtY3dIemZTTFk4ZTNnTWFaaWpwdDlUMU9hYmFSai1OX1l0d0lNOVN3aDlGVkFTa2pDWW1zQWNYWkZOc0kxa1FtaHVTck1OWmZWOTlwMVdMblFaTjhNdU90R3haZVluNHBLVXVCbGc",
+      "description": "F1: Relembre dez momentos inesquecíveis do Brasil na Fórmula 1 &nbsp;&nbsp; F1Mania.net",
+      "imageUrl": null,
+      "source": "F1Mania.net",
+      "publishedAt": "2026-12-26T09:28:45.000Z",
+      "firstSeenAt": "2026-12-26T11:24:26.812Z",
+      "lastSeenAt": "2026-12-26T11:24:26.812Z"
+    },
+    {
+      "id": "event-cfe84f59",
+      "category": "clima",
+      "title": "Verão começa hoje no dia mais longo do ano; Minas pode ter calor e mais de 200 mm de chuva acima da média",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVG1idkZWOE1JaGkzMUJDdFN1NjJEeDRVbU0wSjA1VV9HZmJ5YnlkdzBjaWhiWVZubEZPX1IwX1FXRnlZZm55ZWpNUXE5NVJ0UXJGa2Y2c1FTaHFtRnRiTmdxUl94OG9RU3Z2ekdkamdNRmxsSkVfNWkzcEVsbkNlVUcwRlJHLVllcEY1NEdtYVJ6QmZTR1Q2bV9GbV9aYUZQU0Z4VTAzWmVHdmtyX2ppbUpMd2d3cnVPUm12Yml1YXoydjBBOFBOMV9wcnZaV1lBVU40",
+      "description": "Verão começa hoje no dia mais longo do ano; Minas pode ter calor e mais de 200 mm de chuva acima da média &nbsp;&nbsp; radioeducadoramg.com.br",
+      "imageUrl": null,
+      "source": "radioeducadoramg.com.br",
+      "publishedAt": "2026-12-26T08:45:55.000Z",
+      "firstSeenAt": "2026-12-26T11:24:26.812Z",
+      "lastSeenAt": "2026-12-26T11:24:26.812Z"
+    },
+    {
+      "id": "event-b0af0469",
+      "category": "brasil",
+      "title": "Calor extremo no Brasil: relembre 10 eventos esportivos afetados",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSUpRNEgxWllscHNXNll4YnV3Q2xNLVhOZ2EzVXgwTU9aM0ZpQVFid0twX1o1Z2NleUZ3d3JoZmsxMXlEcG1TSlE1TDNyMVZ0S0trOGN2a0RzVGljLVBEWGtRc0xCYVptcEhQNkI5NDU0YlQ4YW1ReHZGN191NEpyRGhDZmV4cl85SmcyZnpkZjd2TzhGZXppa3JmOUNJdzJfYjRVOGJhSzUyem1mUkdnUVBVaWNLaU90cFVtaTVCb3FFMzhJSFVZelJRYXI4SEIzc3Z0MXR1NGhMUnhL",
+      "description": "Calor extremo no Brasil: relembre 10 eventos esportivos afetados &nbsp;&nbsp; UOL",
+      "imageUrl": null,
+      "source": "UOL",
+      "publishedAt": "2026-12-26T08:30:00.000Z",
+      "firstSeenAt": "2026-12-26T11:24:26.812Z",
+      "lastSeenAt": "2026-12-26T11:24:26.812Z"
+    },
+    {
+      "id": "event-b5d4e538",
+      "category": "mundo",
+      "title": "Prisão de Maduro, Copa, vitória de Lula, fuga de Flávio e fim da escala 6x1: relembre os principais acontecimentos de 2026",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOTkF3Q3lyaGE1aGlhU1hUYWRIZUduTU9mQjNWMTluQnd1TnV2NUFGbHpLdEVmczFWN3o0em5jT2ROSnVBVWIyYUx1c284dzB2enMyejcyM2phQ0lob3FxWnZibDN0OVQyTDk0LV9icFllemlJNlI4WXkxYi1mRFh5TnpBNXl1QV8tSldpU29VM015d2NKR1BVSk04R0dLNjRNcXZKMVN1WmcyN2dLeUMwZWV5bTBpWER0VGREbGhISVdWRmpLSVhpQkZzRzhGYm5iRTZMSS0zN2RZMmtuODRXaTA0Y3l0UDY2TFRKemtjYWxyOVZPN24xRFpTdlYtbjI3dUV5cHU3ZlBjZVNnejFHd3BHZEhQSXdnNXBPQzNIMU1fSTZo",
+      "description": "Prisão de Maduro, Copa, vitória de Lula, fuga de Flávio e fim da escala 6x1: relembre os principais acontecimentos de 2026 &nbsp;&nbsp; Terra",
+      "imageUrl": null,
+      "source": "Terra",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "firstSeenAt": "2026-12-26T11:24:26.812Z",
+      "lastSeenAt": "2026-12-26T11:24:26.812Z"
+    },
+    {
+      "id": "event-514878b4",
+      "category": "brasil",
+      "title": "Eventos climáticos extremos: Brasil amplia monitoramento e população pode receber alertas gratuitos pelo celular",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdVdueTVyXzZkRDBfQVZJQ3N0YWJyZlYtdzFMU2NHYkVMcEc4aFNZZGpZOHBBTEJhRkE3eEZmMC1mb2pTUnMySzF6UXQ5eThLZmJ5MlJlVlFndXJtY2NCRzNQTEtMbGt1cm02YlVTd083MEhpR3BqdlNLNS12MERZa0lKUVNJbmRwbGM4UTlJNWR3R09jcmlpMzAtTTBCQUJiUk9DZGRLc0V2OHZpbHZTYVVZczVmdkxOUmQ1OTRmNmJvb1ZYMllHM3lMNzdWQ01zdXZZazZSc2JOcGZQaTM00gHkAUFVX3lxTE5vTG4weUJWNVlZVzVJb2I3SzJlOS0wdmRRZHdhUUNBT2lqUVlFeHFqcF9sQWxTVXNoTC1QS0p5V0RUOU5TRmtQS29NRHBoSUJkOHJnYTJHMmFhNThhckVuVmNzNVhMdnlxUTJXODdnZDliMk1kWXJJWkhkTGp5S2gyS2RpLW1WNnFqSmFWNjNkWHFaNFNNcVVWUk5yT29TU0VRSm1OVkZxSHJBZlF6T3NjbF9iRVdwRVFDZXczd3VZNTFYYlVVdU9QVW8yVXd4M2RiNUFCZWliUzYwUkN1Z3NTMW5kcQ",
+      "description": "Eventos climáticos extremos: Brasil amplia monitoramento e população pode receber alertas gratuitos pelo celular &nbsp;&nbsp; Brasil 61",
+      "imageUrl": null,
+      "source": "Brasil 61",
+      "publishedAt": "2026-12-26T07:00:00.000Z",
+      "firstSeenAt": "2026-12-26T11:24:26.812Z",
+      "lastSeenAt": "2026-12-26T11:24:26.812Z"
+    },
     {
       "id": "event-3eda0498",
       "category": "clima",
@@ -18,7 +114,7 @@
       "source": "PIRANOT",
       "publishedAt": "2026-12-26T04:24:09.000Z",
       "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-26T04:52:55.385Z"
+      "lastSeenAt": "2026-12-26T11:24:26.812Z"
     },
     {
       "id": "event-66b9c9d3",
@@ -42,7 +138,7 @@
       "source": "Band",
       "publishedAt": "2026-12-26T03:05:08.000Z",
       "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-26T04:52:55.385Z"
+      "lastSeenAt": "2026-12-26T11:24:26.812Z"
     },
     {
       "id": "event-af6482d5",
@@ -114,7 +210,7 @@
       "source": "Defesa Civil - SC",
       "publishedAt": "2026-12-25T23:09:06.000Z",
       "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-26T04:52:55.385Z"
+      "lastSeenAt": "2026-12-26T11:24:26.812Z"
     },
     {
       "id": "event-cfc1f953",
@@ -222,7 +318,7 @@
       "source": "MT HOJE",
       "publishedAt": "2026-12-25T18:20:27.000Z",
       "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-26T04:52:55.385Z"
+      "lastSeenAt": "2026-12-26T11:24:26.812Z"
     },
     {
       "id": "event-c33e7939",
@@ -246,7 +342,7 @@
       "source": "CLICSC",
       "publishedAt": "2026-12-25T18:13:14.000Z",
       "firstSeenAt": "2026-12-25T20:01:40.700Z",
-      "lastSeenAt": "2026-12-26T04:52:55.385Z"
+      "lastSeenAt": "2026-12-26T11:24:26.812Z"
     },
     {
       "id": "event-c91fb059",
@@ -439,61 +535,9 @@
       "publishedAt": "2026-12-25T12:04:49.000Z",
       "firstSeenAt": "2026-12-25T14:28:31.171Z",
       "lastSeenAt": "2026-12-25T14:28:31.171Z"
-    },
-    {
-      "id": "event-902bb8a8",
-      "category": "santa-catarina",
-      "title": "Calor de até 35°C marca o Natal em Santa Catarina",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYllrUUlfSk00NkNFRVNsZl9MTzROV0VSUVdGSlZXUTgwd1lMaFd2SDhndFRsUHFac0JSTHN4ZEFNeVpQeUdzNTJraHZyVDJsV3BhRFdSOG9pZEtjalQ3UEZJWWhsUHpmVnU5SjBMY0JBUHE4STVQX3V4c2EwTmRxbWptRQ",
-      "description": "Calor de até 35°C marca o Natal em Santa Catarina &nbsp;&nbsp; Correio SC",
-      "imageUrl": null,
-      "source": "Correio SC",
-      "publishedAt": "2026-12-25T10:10:37.000Z",
-      "firstSeenAt": "2026-12-25T14:28:31.171Z",
-      "lastSeenAt": "2026-12-25T14:28:31.171Z"
-    },
-    {
-      "id": "event-9fcd1d1f",
-      "category": "mundo",
-      "title": "Abertura da Copa e Knicks encerram jejum na NBA: como foi junho de 2026",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcVBpakszVUVLVTVUUnRVZmtRRjR0a294VG10TlZsYlZTbnRyWmRDNDloVHlzaGxGQnlOdVJDLU9qdURaQVd4N01YSGJaWGZQUThiYUVSUUZzQjRoWU1LZWRIOWJDSFF4LWt6Q2lQb29OeG0xNmpQczdHRTdaRFAzYkxVUVFDVl9wRkN2RUE3RDhQcDMzcHJsVEpRMFk3NWo5d1FnWjZmMDdydw",
-      "description": "Abertura da Copa e Knicks encerram jejum na NBA: como foi junho de 2026 &nbsp;&nbsp; Metrópoles",
-      "imageUrl": null,
-      "source": "Metrópoles",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "firstSeenAt": "2026-12-25T06:51:33.212Z",
-      "lastSeenAt": "2026-12-25T06:51:33.212Z"
-    },
-    {
-      "id": "event-cfe84f59",
-      "category": "clima",
-      "title": "Verão começa hoje no dia mais longo do ano; Minas pode ter calor e mais de 200 mm de chuva acima da média",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVG1idkZWOE1JaGkzMUJDdFN1NjJEeDRVbU0wSjA1VV9HZmJ5YnlkdzBjaWhiWVZubEZPX1IwX1FXRnlZZm55ZWpNUXE5NVJ0UXJGa2Y2c1FTaHFtRnRiTmdxUl94OG9RU3Z2ekdkamdNRmxsSkVfNWkzcEVsbkNlVUcwRlJHLVllcEY1NEdtYVJ6QmZTR1Q2bV9GbV9aYUZQU0Z4VTAzWmVHdmtyX2ppbUpMd2d3cnVPUm12Yml1YXoydjBBOFBOMV9wcnZaV1lBVU40",
-      "description": "Verão começa hoje no dia mais longo do ano; Minas pode ter calor e mais de 200 mm de chuva acima da média &nbsp;&nbsp; radioeducadoramg.com.br",
-      "imageUrl": null,
-      "source": "radioeducadoramg.com.br",
-      "publishedAt": "2026-12-25T04:58:00.000Z",
-      "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-25T06:51:33.212Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 8,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-25T14:28:31.171Z",
       "ok": true,
@@ -556,14 +600,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-26T11:24:26.812Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 8,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-26T04:52:55.385Z",
+  "lastSuccessfulAt": "2026-12-26T11:24:26.812Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-26T04:52:55.385Z",
+      "checkedAt": "2026-12-26T11:24:26.812Z",
       "warnings": [
         {
           "id": "56826",
@@ -577,6 +637,20 @@
           ],
           "startsAt": "2026-12-23T00:00:00.000Z",
           "endsAt": "2026-12-28T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56870",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO"
+          ],
+          "startsAt": "2026-12-27T00:00:00.000Z",
+          "endsAt": "2026-12-27T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
@@ -628,23 +702,12 @@
           "endsAt": "2026-12-28T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56846",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2026-12-27T00:00:00.000Z",
-          "endsAt": "2026-12-27T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-26T04:52:55.385Z",
+      "checkedAt": "2026-12-26T11:24:26.812Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
