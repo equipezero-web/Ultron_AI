@@ -4,10 +4,118 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-26T16:55:59.989Z",
-  "oldestEventAt": "2026-12-25T17:04:58.000Z",
-  "windowStartAt": "2026-12-25T16:55:59.989Z",
+  "updatedAt": "2026-12-26T20:37:54.912Z",
+  "oldestEventAt": "2026-12-25T21:20:53.000Z",
+  "windowStartAt": "2026-12-25T20:37:54.912Z",
   "events": [
+    {
+      "id": "event-97b9217a",
+      "category": "santa-catarina",
+      "title": "Temporal severo coloca 17 cidades de SC na rota de estragos com risco de alagamentos, enxurradas, granizo e ventos violentos neste sábado",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSTJ5QXRoV2RMQVd3MkZ0cFRyRVdHbjFEeVVTYmNEOTNmazBqcm5FcDhSTUctM3BSTmZBN0JLaUV5Rl9oV2tOUjJwZ0o1Z3ZWdnBXUk9kamtxUXYyeEhyRzh3dDhRQWtleTdvbTVjeDFYOUZPQzM1b3lhOXdUUjNkZ2FnaWpNQWJmdl9qV1BVejVnemVFRGRHZ3VsVkQ4UkdESVliT1R3",
+      "description": "Temporal severo coloca 17 cidades de SC na rota de estragos com risco de alagamentos, enxurradas, granizo e ventos violentos neste sábado &nbsp;&nbsp; ND Mais",
+      "imageUrl": null,
+      "source": "ND Mais",
+      "publishedAt": "2026-12-26T19:33:48.000Z",
+      "firstSeenAt": "2026-12-26T20:37:54.912Z",
+      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+    },
+    {
+      "id": "event-9c6990d8",
+      "category": "mundo",
+      "title": "Retrospectiva 2026 Judô Brasil: Seleção Sênior fecha temporada entre as três maiores potências do Circuito Mundial IJF",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa0FmQ0R1OGhxcm1NSG52eGhHSXVXZzZUd051OXNYam1oTlJsZEFkN1cwTG9mLXJJMVFkNjdNU2V1YnREM0FKUkJDV01LbHBEdEhfLXBWR2xWcGpyUEotakluck9CS0Y0YXh1NkZtdXVzeEFJbG9oeEM0S2RPcVFjaUN5OVJkenZNMnRYbmVXNU1YZ0VscUt0V1pCRGZvTkJMRTJWM0JBZlB2QmJ1VGxVWXM2R3dabldVMXhDenVQTjE4SlNOa2t1VW5qYlA3Z09mMEl3QlJDLUxIV2hJOXcxclZoTQ",
+      "description": "Retrospectiva 2026 Judô Brasil: Seleção Sênior fecha temporada entre as três maiores potências do Circuito Mundial IJF &nbsp;&nbsp; CBJ | Confederação Brasileira de Judô",
+      "imageUrl": null,
+      "source": "CBJ | Confederação Brasileira de Judô",
+      "publishedAt": "2026-12-26T19:17:00.000Z",
+      "firstSeenAt": "2026-12-26T20:37:54.912Z",
+      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+    },
+    {
+      "id": "event-1ef971d4",
+      "category": "brasil",
+      "title": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
+      "description": "Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026 . A premiação é uma realização do jornal El País , do Uruguai. Os atletas do time paulista disputam a honraria com os argentinos Lionel Messi, do Inter Miami, e Leandro Paredes, do Boca Juniors. O vencedor será conhecido no dia 31 de dezembro. O último ganhador brasileiro foi Luiz Henrique, destaque do Botafogo em 2024. O uruguaio Arrascaeta, pelo Flamengo, ficou em segundo em 2022 e em terceiro em 2019, além de levar o título em 2025. Melhor técnico Abel Ferreira, do Palmeiras, campeão da Copa do Brasil e da Libertadores com o Palmeiras, é um dos finalistas ao prêmio de melhor técnico da América em 2026. Joaquín Papa, treinador do Flamengo para o começo da temporada de 2027, é um dos concorrentes ao título pelo trabalho no Independiente Del Valle, do Equador. Foram três títulos em 2026: Liga Equatoriana, Taça do Equador e Supertaça Equatoriana. Além deles, o treinador Lionel Scaloni, vice-campeão mundial com a Argentin",
+      "imageUrl": "https://imagens.ebc.com.br/0wZnjhWlyp0XqMfdeLGqbCL4dFA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53117579548_15ba75de02_o.jpg?itok=J1Rma7FQ",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-26T19:04:00.000Z",
+      "firstSeenAt": "2026-12-26T20:37:54.912Z",
+      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+    },
+    {
+      "id": "event-931e9d1b",
+      "category": "brasil",
+      "title": "Eleições, economia e escândalos: os fatos que marcaram o Brasil em 2026",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUUpaa0JhUXlQbGZjR3dwVnBZckRsZ3c1MTVuUnRXajZ2V3pHNFQyTGc5Tk14cE9nQ3NHeUt2WW9kSnBRMk9Hd3BSeDNyejJERzNGaUZ0ZnB5S2dXNGlLLUlGa2draktsd2h6b0RSbllOZTRqY3c4MTVYdWxfYUFvMHk0bWVWZEN6MUNkOGZaTG1kQk5sWHNidU1lWVBpaUx5M1lqajFsMlplMmw5bWFr",
+      "description": "Eleições, economia e escândalos: os fatos que marcaram o Brasil em 2026 &nbsp;&nbsp; Infoverus",
+      "imageUrl": null,
+      "source": "Infoverus",
+      "publishedAt": "2026-12-26T19:01:00.000Z",
+      "firstSeenAt": "2026-12-26T20:37:54.912Z",
+      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+    },
+    {
+      "id": "event-1d85d71d",
+      "category": "mundo",
+      "title": "Principais notícias internacionais da tarde (26)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEZvaG1UYmttQ0p5aTNpamR3cVYwM3dKQWN5YkdxRURHbTVvMGxiXzJwblZZb3B3UFFLUHlHUjJMeldfQV96c3hQblhwT1BOcEgwNEFEUDFQclZ6NlJzUW40XzlvdnluYXQ5LWtUbEZVNUd6eHY1Q054YjZXbGRqbGl0TVRMNjZDdWNLalBISENnckp3bzFxUUl6TlFsbkpyalFqdg",
+      "description": "Principais notícias internacionais da tarde (26) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-26T18:42:59.000Z",
+      "firstSeenAt": "2026-12-26T20:37:54.912Z",
+      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+    },
+    {
+      "id": "event-9016c821",
+      "category": "brasil",
+      "title": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+      "description": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido da Procuradoria-Geral da República (PGR) para afastá-lo da relatoria do caso Master. >>Confira decisão do STF Notícias relacionadas: PGR pede que Fachin reassuma relatoria do caso Master. Mais 57 condenados pelos atos golpistas têm pena reduzida. Na decisão, Fachin determinou que seja dada ciência oficial ao colega sobre a solicitação, \"facultando-lhe, querendo, manifestar-se\" dentro do período fixado A solicitação foi protocolada pela PGR na véspera de Natal (24). No documento, a procuradoria pede o \"afastamento imediato\" de Mendonça e a troca definitiva do responsável pelo processo. A sugestão é que a relatoria passe diretamente para a Presidência do STF ou, como segunda opção, seja feita \"a redistribuição dos feitos mediante sorteio, com a exclusão de outros ministros\". Relatoria Mesmo com o pedido da PGR, Fachin avaliou que é necessário ouvir And",
+      "imageUrl": "https://imagens.ebc.com.br/XfuQnwfXqYlkKvgtzxAK7UY-alI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/21/55603645624_ea872fc2f4_o.jpg?itok=AXSGO_dE",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-26T18:24:00.000Z",
+      "firstSeenAt": "2026-12-26T20:37:54.912Z",
+      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+    },
+    {
+      "id": "event-e2d857bd",
+      "category": "mundo",
+      "title": "Federica Brignone confirma que se despedirá da carreira na etapa de Cortina d'Ampezzo da Copa do Mundo de Esqui Alpino",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNS040SUFZWVJlXzg2TTdCQVBDVHhpREhNb194Z0hKLTY0WWRVVndLTnNocnNvUENsNDNwUDFKVGRSU2V1RFZuX3UtVEo5WU5qTkhTeDVMenV0SDZQUTAwU0trYURyc0JfZkR0cGZhOW1DRUs0SG1oWVlISHFraGVfTm4tN240dFZJNkxkX003ckpTS2k4N1ptb0ZfZktvaVh6RnJMbDVqRGdldE83Ukg3QkxNU3RkdEpyZmJUTTRDek8tQVFtMWkzR1JWMlRwTXpkdFZnUlFNWDhUYnEyV0F4Ukwxdl9ra3BIcFE",
+      "description": "Federica Brignone confirma que se despedirá da carreira na etapa de Cortina d'Ampezzo da Copa do Mundo de Esqui Alpino &nbsp;&nbsp; Surto Olímpico",
+      "imageUrl": null,
+      "source": "Surto Olímpico",
+      "publishedAt": "2026-12-26T18:00:00.000Z",
+      "firstSeenAt": "2026-12-26T20:37:54.912Z",
+      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+    },
+    {
+      "id": "event-aef1ef46",
+      "category": "brasil",
+      "title": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
+      "description": "O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante live nas redes sociais, mais dois nomes que vão compor sua equipe de ministros a partir de 2027. Um deles é o presidente nacional do PSD, Gilberto Kassab, ex-prefeito de São Paulo, que ocupará o Ministério das Cidades. O outro é Fátima Bezerra (PT), governadora do Rio Grande Norte em fim de mandato, indicada para o Ministério das Mulheres. Notícias relacionadas: Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros. Com mais esses dois nomes, até o momento, já estão confirmadas 20 indicações para o primeiro escalão do quarto mandato de Lula, que começa no dia 5 de janeiro. Durante a live apresentada ao lado do deputado federal André Janones (Rede-MG), o presidente destacou que está com quase todos os nomes definidos para assumir os ministérios, mas que deixará os próximos anúncios para o dia 30 de dezembro, às vésperas o Ano Novo, em uma provável nova live . \"Eu não posso começar o ano novo com notícia velha\", brincou. Embora o número final de pastas não esteja oficialmente definido, elas podem ch",
+      "imageUrl": "https://imagens.ebc.com.br/L2kxCoiUe9d13IkFxkfFA-UKmSg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/fatimakassab.jpg?itok=pN0KkBsZ",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-26T17:51:00.000Z",
+      "firstSeenAt": "2026-12-26T20:37:54.912Z",
+      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+    },
+    {
+      "id": "event-b872bf8",
+      "category": "santa-catarina",
+      "title": "Defesa Civil alerta para temporais com ventos fortes e chuva intensa em Santa Catarina neste fim de semana",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMzVza1cwWVFvc2JKRUVvZGRxS2hWc1c2T2VZMHVVOHhrcU9YRWN1cXV4dnpnOHdMWUU3SW52amtxdXcwSGN2ZWNhSnI3UzVmc25ES3ZmY1VteFdYejZzMFRrUFBNUElocjVnd3h0YU52MDJPd2RoYlZXMEowc2hCbW8wajBIbzBPVVJPdVRkQ1hoRDhLU202Q2xEQW9yX1hCUFFlM0F0UXpUaHVPemdHTndmZ3dVZEZ4Y1FjbzR5ZHBCQko1ZWsxS0szT1RDSWp4dHo2WU9xb3RTb1FmY1k2NXBJNENWR2hpZXctckxBSQ",
+      "description": "Defesa Civil alerta para temporais com ventos fortes e chuva intensa em Santa Catarina neste fim de semana &nbsp;&nbsp; Santa Catarina em Pauta",
+      "imageUrl": null,
+      "source": "Santa Catarina em Pauta",
+      "publishedAt": "2026-12-26T17:15:00.000Z",
+      "firstSeenAt": "2026-12-26T20:37:54.912Z",
+      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+    },
     {
       "id": "event-5a9e8816",
       "category": "mundo",
@@ -78,7 +186,7 @@
       "source": "HC Notícias",
       "publishedAt": "2026-12-26T14:49:01.000Z",
       "firstSeenAt": "2026-12-26T16:55:59.989Z",
-      "lastSeenAt": "2026-12-26T16:55:59.989Z"
+      "lastSeenAt": "2026-12-26T20:37:54.912Z"
     },
     {
       "id": "event-2e1e1af1",
@@ -186,7 +294,7 @@
       "source": "radioeducadoramg.com.br",
       "publishedAt": "2026-12-26T08:45:55.000Z",
       "firstSeenAt": "2026-12-26T11:24:26.812Z",
-      "lastSeenAt": "2026-12-26T16:55:59.989Z"
+      "lastSeenAt": "2026-12-26T20:37:54.912Z"
     },
     {
       "id": "event-b0af0469",
@@ -234,7 +342,7 @@
       "source": "PIRANOT",
       "publishedAt": "2026-12-26T04:24:09.000Z",
       "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-26T16:55:59.989Z"
+      "lastSeenAt": "2026-12-26T20:37:54.912Z"
     },
     {
       "id": "event-66b9c9d3",
@@ -343,216 +451,9 @@
       "publishedAt": "2026-12-25T21:20:53.000Z",
       "firstSeenAt": "2026-12-25T23:57:32.986Z",
       "lastSeenAt": "2026-12-25T23:57:32.986Z"
-    },
-    {
-      "id": "event-9b789a15",
-      "category": "brasil",
-      "title": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTGc2V3BFWldmaXpqQ0s3UXdYLUxYXy1MaE81RGx0YWpCYzBURG1yOHVXUXhpWTFDTllJM2NYT1Y1V21UZEpzelhuSlFMbU5zcWNhdW5lTHcwLXBOa2tlMTRsTHhtY3pKMUxzNWFHdmVOUGN1cVpKT2RJTGZVVXNJY1c4a0hUcmVycEFLM0k3NkdXcUJweTRUZXRTaWtMcWRXZmhJMmo0Y0E1ZHZ0QVBBNFo3VlFyaXFkblFXOTh2UQ",
-      "description": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão &nbsp;&nbsp; Agência Brasil",
-      "imageUrl": null,
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-25T20:24:00.000Z",
-      "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-26T04:52:55.385Z"
-    },
-    {
-      "id": "event-298fb240",
-      "category": "brasil",
-      "title": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-      "description": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes , segundo a Procuradoria-Geral da Fazenda Nacional (PGFN). Notícias relacionadas: Microempreendedoras vítimas de violência terão crédito especial. Perdão das dívidas de MEIs é medida fiscal “necessária”, diz ministro. Perdão de dívidas e novo teto do MEI: entenda o que muda. Serão zerados os débitos federais do empreendedor com o Instituto Nacional do Seguro Social (INSS) vencidos até 13 de outubro de 2026. Tanto os inscritos na Dívida Ativa da União quanto os não inscritos e administrados pela Receita Federal estão incluídos no cancelamento. Juros e multas também serão abatidos. Dívida Ativa da União No caso dos débitos inscritos na Dívida Ativa da União, basta acessar a página Regularize e verificar se o código de receita 1573 consta no extrato detalhado. A PGFN recomenda que o contribuinte aguarde até 10 de janeiro para consultar",
-      "imageUrl": "https://imagens.ebc.com.br/dScLhhebyhqZIGFct58IhSF9y4c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/17/_raf2066-21_1.jpg?itok=T0ab_ihW",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-25T20:05:00.000Z",
-      "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
-    },
-    {
-      "id": "event-31de10bd",
-      "category": "santa-catarina",
-      "title": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 2 horas - Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWkdjZTNNZ2MxcDd4SkdCRkxJNDc2aGI4eGpINWpsZl9Wc1cwLUxoZmpsbFAwOVhQZkpZQ05OWS1tSEd2Tk5ERkJBakFqUlRtQjBzWnhnRUNFWXZDR2JZVm1RWHNYaWFLZTlOcnRkSlVNZ3lTekN0cWlTRzZSSEdjb2JaOW1LdFUxcm1zMUIwQUNLdmRjRXZqaHJENUJPQm9wTF9ycTJqa1dhNjdmNUtpQ19R",
-      "description": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 2 horas &nbsp;&nbsp; Defesa Civil - SC",
-      "imageUrl": null,
-      "source": "Defesa Civil - SC",
-      "publishedAt": "2026-12-25T19:36:23.000Z",
-      "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
-    },
-    {
-      "id": "event-cb81b2cc",
-      "category": "brasil",
-      "title": "São Paulo tem Natal mais quente da história; temperatura chega a 36,6°C",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTRYdDNpZ3pNTHo2RHpLWWRlc1ljTm5Qd0tjR2s0bXF6bVlyLUpHVHZCT3dCNVFOeWZpMFFLU0JsdWNrV0JQNlhPZTNDWDRSM2hVZ3B3Tm95QkIzc3ZTY2tSTmtDZTdOckVxek9haWNwU3UwbkJtSXdaUTJfRDZDMDZnTk11WWlFT0xEQWNvaFRtUkVtVFd5clY3OUpyNzN1M3JvTno1SDdqYUJxODUyNGhlSEhBX3Z0c1E",
-      "description": "São Paulo tem Natal mais quente da história; temperatura chega a 36,6°C &nbsp;&nbsp; CNN Brasil",
-      "imageUrl": null,
-      "source": "CNN Brasil",
-      "publishedAt": "2026-12-25T19:33:39.000Z",
-      "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
-    },
-    {
-      "id": "event-7c8e35d2",
-      "category": "brasil",
-      "title": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc",
-      "description": "Nesta quarta-feira (24), o Rio de Janeiro entrou, pela primeira vez na história, no nível 5 de calor, o estágio mais elevado do protocolo da prefeitura da capital. Mas o impacto não é igual para todo mundo. Uma análise da organização de pesquisa WRI Brasil, feita em mais de 60 cidades pelo mundo, mostra que muitas áreas que poderiam receber plantio estão subaproveitadas, principalmente ao longo das ruas. Notícias relacionadas: Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas. Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC. Santarém volta a registrar fumaça e baixa qualidade do ar. O estudo revela também que bairros com alta cobertura de copas já provam que é possível resfriar o ambiente e diminuir bastante a exposição da população. Segundo os dados, as árvores podem melhorar o conforto térmico de 2°C até 8°C, com a sombra e a evapotranspiração, uma espécie de ar-condicionado natural. Um dos efeitos das altas temperaturas são as chamadas ilhas de calor, formadas pelo asfalto, pelo concreto e pela falta de sombras. O gestor público e idealizador do pr",
-      "imageUrl": "https://imagens.ebc.com.br/YaWcQCHa2XtX6W-YjQIl3jREZPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017599_0.jpg?itok=-nNGqgXZ",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-25T19:31:00.000Z",
-      "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
-    },
-    {
-      "id": "event-3f4afe03",
-      "category": "mundo",
-      "title": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kRTFTYzA3ZmlxY0pmZVpxaHBMQTdIQ1BUUXhiRFVBaGhWNzhkYm92UEhtT1Q3WVQ3THFxMUpVX0RYSkM0TDNDRGpHeVFibUhoZjZQeWVjSEhvdm9NeUMwWjQtb9IBaEFVX3lxTE9JSXZ4VGtNT0pfZlNUcjE1YloyNDJVS0l1eU1yT0dNNnFsMXVZN2R3NXpTN25wYW1ESDRQSUxDbVQ0d3Jjal9lOFJCeGVtUUN6TG94VEtqZlZ6RU5vU1ZGV2xZaGxaZVRG",
-      "description": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips &nbsp;&nbsp; BBC",
-      "imageUrl": null,
-      "source": "BBC",
-      "publishedAt": "2026-12-25T19:08:05.000Z",
-      "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
-    },
-    {
-      "id": "event-86da13d3",
-      "category": "brasil",
-      "title": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo",
-      "description": "O Banco do Brasil (BB) passou a oferecer o eSIM Correios Celular no Shopping BB, marketplace integrado ao aplicativo da instituição. A novidade permite contratar linhas móveis pré-pagas diretamente pelo App BB, sem a necessidade de adquirir um chip físico. A funcionalidade utiliza a estrutura tecnológica já empregada na comercialização de gift cards (cartões de presente). Segundo o banco, o modelo facilita a inclusão de novos serviços e pode ser ampliado para outras ofertas e parceiros. Planos e contratação Notícias relacionadas: Onda de calor predomina em grande parte do país neste Natal . Brincar com as crianças pode ser o melhor presente, diz pesquisadora . Os planos disponíveis custam entre R$ 30 e R$ 75, com franquias de internet de 10 gigabytes (GB) a 35 GB. O eSIM tem custo inicial de R$ 5. Para contratar o serviço, o cliente deve consultar os planos no aplicativo, verificar se o smartphone é compatível com a tecnologia e concluir o pagamento. Após a confirmação, recebe um Código QR e um código para instalar o eSIM no aparelho. A ativação da linha exige a realização de uma lig",
-      "imageUrl": "https://imagens.ebc.com.br/ctXUWyiFYC7TlyaGDYUdJWIxRLo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb3518.jpg?itok=4OzGWTKy",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-25T19:02:00.000Z",
-      "firstSeenAt": "2026-12-25T20:01:40.700Z",
-      "lastSeenAt": "2026-12-25T20:01:40.700Z"
-    },
-    {
-      "id": "event-7e006127",
-      "category": "clima",
-      "title": "Calor e temporais no verão: veja como se proteger e o que esperar em cada região do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNalpISm12RklaUE1yZzFaQU5lX1I2UXZMQmRKczE5WElBdzhKZWpJVXkyeGY5ZTVrVHBudXRoRHd3MFI4Ums2T0M1ckxISW1SOVJUOHI5M0xWdEk2UHp4N0NRYXkzS2tqUkFTcXFCODJyMGJPcm9qLTdsZGd1bHM5UUJMS252QWNJZGRhNnZtRmFOZlA0SWx2UlJPWlVuNzNtX09JaXVqVnZYZTBpYkppUExWMW1WNGwtS0xvczFQbGs2VmpQRU1DNEc2MA",
-      "description": "Calor e temporais no verão: veja como se proteger e o que esperar em cada região do Brasil &nbsp;&nbsp; MT HOJE",
-      "imageUrl": null,
-      "source": "MT HOJE",
-      "publishedAt": "2026-12-25T18:20:27.000Z",
-      "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-26T16:55:59.989Z"
-    },
-    {
-      "id": "event-c33e7939",
-      "category": "brasil",
-      "title": "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas",
-      "description": "O El Niño tem mexido com o clima em todo o país. Se em alguns estados o sol forte e o calor intenso têm predominado, como no Rio de Janeiro, Minas Gerais e Bahia, no Mato Grosso do Sul o cenário é diferente. O estado passa o Natal debaixo d’água, com inundações em pelo menos 63 dos 79 municípios. Duas mortes foram confirmadas, ambas na cidade de Fátima do Sul. “Esse é o mais grave: a perda de vidas, a perda de pessoas. Isso não tem como reconstituir. Temos um profundo pesar por essas pessoas que perderam a vida e por aquelas que perderam suas casas e agora estão sendo amparadas pelos municípios e pelo Estado”, disse o governador Eduardo Riedel. Notícias relacionadas: Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC. Santarém volta a registrar fumaça e baixa qualidade do ar. Ondas de calor são desastres silenciosos, alerta pesquisadora. Mais da metade das cidades sul-mato-grossenses estão sob decreto de situação de emergência ou calamidade pública. Entre os municípios mais atingidos, estão, além de Fátima do Sul, Bela Vista, Ponta Porã e Porto Murtinho. Aldeias indígena",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-25T18:14:00.000Z",
-      "firstSeenAt": "2026-12-25T20:01:40.700Z",
-      "lastSeenAt": "2026-12-25T20:01:40.700Z"
-    },
-    {
-      "id": "event-21b381c0",
-      "category": "santa-catarina",
-      "title": "SC tem alerta de temporais até domingo; vento preocupa no Litoral até sábado e chuva forte deve chegar ao Planalto e ao Vale",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJDbVpDcnlxZDNUMTNPMDdBNUZpMkx3R1I0QjFySERIa0VQRE9JdFdhQ0NtRE1sOHBmNWZ4S2R0ak8yLVF2cEpUYjFjb2gtcnNwR0pwS0o3Z1lteWtMNUlJdVFubHoySDBGc1RHQkIxdVk4cFFXSU9EWEU5b3kzN3VFai1rd2tudURMdEd3RUxZZTNZQnIwVnhFbw",
-      "description": "SC tem alerta de temporais até domingo; vento preocupa no Litoral até sábado e chuva forte deve chegar ao Planalto e ao Vale &nbsp;&nbsp; CLICSC",
-      "imageUrl": null,
-      "source": "CLICSC",
-      "publishedAt": "2026-12-25T18:13:14.000Z",
-      "firstSeenAt": "2026-12-25T20:01:40.700Z",
-      "lastSeenAt": "2026-12-26T11:24:26.812Z"
-    },
-    {
-      "id": "event-c91fb059",
-      "category": "santa-catarina",
-      "title": "Temporais isolados com raios, rajadas de vento, granizo e alagamentos pontuais nas próximas 4 horas - Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSXI0QUF5QWtMenoxY3paVTZ5eHFfQjhLdHFPbUNTZWZlMTIwVW82S3RKV01lWjhWZmRZU01UUTR4QzA4NjVfRXBfVXNSXzNZblFJU1ZzcV9ZLTJSdU96XzhGTGJabWVkWS0xSU1OSkFqSUsyVGtSRkt1ZkRoOVFoWXAyUGZaSHlKZXV2QjlhbjluRU1JUWFHVjBOQ2ZLRlhab0JxclBrRGZGMURWQ19FZml5blFBbkQ2ck5qbzVBU0gxQmVDWnRwUlRB",
-      "description": "Temporais isolados com raios, rajadas de vento, granizo e alagamentos pontuais nas próximas 4 horas &nbsp;&nbsp; Defesa Civil - SC",
-      "imageUrl": null,
-      "source": "Defesa Civil - SC",
-      "publishedAt": "2026-12-25T17:49:18.000Z",
-      "firstSeenAt": "2026-12-25T20:01:40.700Z",
-      "lastSeenAt": "2026-12-25T20:01:40.700Z"
-    },
-    {
-      "id": "event-d477d08a",
-      "category": "santa-catarina",
-      "title": "Natal tem alerta de temporais com granizo e vento forte em regiões de SC",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR3d4bkltQ2l5cGhtTmdvMTNSN0ZmaGFfLVAtUGpwa1Ita2lRc2VKZWszSVBCSWVyalFWQ0ZSYkNqZWttT2ZMR2VwdzBGRGNJNUJCQVRUcmdwV0VySVFQVkU4OE5NVzRkUmRxZVJBRG51aDNUa19yVC1uOWpTaGRhaHh0ay1WdzEzdko0N1VDbUsySWluNU1fdWs5VDlRSkZtSXZjRUlEellJSEhNT1E2Uw",
-      "description": "Natal tem alerta de temporais com granizo e vento forte em regiões de SC &nbsp;&nbsp; 4oito",
-      "imageUrl": null,
-      "source": "4oito",
-      "publishedAt": "2026-12-25T17:45:00.000Z",
-      "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
-    },
-    {
-      "id": "event-cbf762e2",
-      "category": "brasil",
-      "title": "Síndrome Respiratória Aguda Grave mantém aumento no país",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
-      "description": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta qunta-feira (24), o levantamento mostra que seis de 27 estados apresentam incidência de SRAG em nível alerta, risco ou alto risco, com tendência de crescimento no longo prazo. São eles: Pará, Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Santa Catarina. Notícias relacionadas: Covid-19: nova variante já se espalhou para todas as regiões do Brasil. Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo. Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada. Conforme divulgou a Agência Fiocruz de Notícias, o aumento de SRAG no Mato Grosso do Sul, Minas Gerais e Rio de Janeiro continua sendo impulsionado pela covid-19. No Rio de Janeiro e no Pará, a influenza A também contribui para o incremento de SRAG. A análise é referente à Semana Epidemiológica (SE) 50 (13 a 19/12). Segundo o boletim, oito das 27 capitais brasileiras apresentam nível de atividade de SRAG em alerta, r",
-      "imageUrl": "https://imagens.ebc.com.br/W6l42QD9y_Eco1pOQrHVnlrHXK8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/faixa_de_pedestre_no_df_completa_20_anos_-_arquivo_agencia_brasil.jpg?itok=7Adk_l91",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-25T17:44:00.000Z",
-      "firstSeenAt": "2026-12-25T20:01:40.700Z",
-      "lastSeenAt": "2026-12-25T20:01:40.700Z"
-    },
-    {
-      "id": "event-15bf19aa",
-      "category": "clima",
-      "title": "Defesa Civil Nacional divulga orientações para enfrentar calor e chuvas do El Niño",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdTJ4WU5falZtQkRxUk1ieEhSbWhSR3ZsdFBiRDkxb05zdDVMaEFLQXNsVmtucUtXRG5hMHVxVkFKWTJHYWZpTTFTU19DVkMyT25IUFl0Q19rSmRfQkdKSEMtU09WYk5QRnUxTDcxWVFLd0RMVmFvbmJmYXVOTE8zMDQ1ckhvN2JBUVVHUTVySG52eEpSTkgtekhVTVpNUVg1SlJoYWdVaDhxNGpZbXRSdlBQb2h2MkxNaTRUeF9BQ2k",
-      "description": "Defesa Civil Nacional divulga orientações para enfrentar calor e chuvas do El Niño &nbsp;&nbsp; Paraná Urgente",
-      "imageUrl": null,
-      "source": "Paraná Urgente",
-      "publishedAt": "2026-12-25T17:38:00.000Z",
-      "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-26T04:52:55.385Z"
-    },
-    {
-      "id": "event-e7475b55",
-      "category": "brasil",
-      "title": "Tríplice fronteira recebe unidade da Casa da Mulher Brasileira",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira",
-      "description": "O Brasil ganhou a primeira Casa da Mulher Brasileira (CMB) de Fronteira do país. Conforme o Ministério das Mulheres (Mmulheres), a unidade, que foi inaugurada em Foz do Iguaçu, no Paraná, vai reunir em um único espaço, “serviços de acolhimento e triagem, atendimento psicossocial, alojamento de passagem e promoção da autonomia econômica. Além disso, terá Delegacia Especializada de Atendimento à Mulher (DEAM), Patrulha Maria da Penha, Núcleo de Violência Doméstica e Familiar do Tribunal de Justiça, Defensoria Pública, promotoria especializada, brinquedoteca e central de transporte. Os serviços serão implantados gradativamente. Notícias relacionadas: Brincar com as crianças pode ser o melhor presente, diz pesquisadora . Governo publica decreto que regulamenta salário-paternidade . Governo e Justiça reconhecem erro na prisão de chineses na ditadura. Os serviços vão fortalecer a rede de proteção, calculada pelo ministério em aproximadamente 154 mil mulheres e meninas. “Com a entrega da 14ª Casa da Mulher Brasileira, avançamos na ampliação da rede de proteção e reafirmamos o compromisso de",
-      "imageUrl": "https://imagens.ebc.com.br/zzDyXdHejfjo5UjuwWYsLDXoAxQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/whatsapp-image-2026-12-22-at-15.47.42.jpeg?itok=xl8bN7AQ",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-25T17:25:00.000Z",
-      "firstSeenAt": "2026-12-25T20:01:40.700Z",
-      "lastSeenAt": "2026-12-25T20:01:40.700Z"
-    },
-    {
-      "id": "event-4d094d5a",
-      "category": "santa-catarina",
-      "title": "RS enfrenta cinco dias de temporais com casas destruídas, pessoas sem luz, feridos e milhares de afetados",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUIxV0xxaDFXZE83VlNEVDZUcjVQTV9lT1J5MjBObU5aSFg2ckVzUkwtMzRGYUVDS3lvZWVUaDlLNXI5U05jWnF0OHNGa0YxNGduOVU5RUw2bEN1NkFvZkpFODNacUU1TWpJWUUwNGZuYWU3cUtyLTd1ZWR0SDJWQ0dzTHFzRFNFakE",
-      "description": "RS enfrenta cinco dias de temporais com casas destruídas, pessoas sem luz, feridos e milhares de afetados &nbsp;&nbsp; SCC10",
-      "imageUrl": null,
-      "source": "SCC10",
-      "publishedAt": "2026-12-25T17:04:58.000Z",
-      "firstSeenAt": "2026-12-25T20:01:40.700Z",
-      "lastSeenAt": "2026-12-25T20:01:40.700Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-25T20:01:40.700Z",
-      "ok": true,
-      "partial": true,
-      "observedArticles": 10,
-      "newArticles": 8,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "mundo",
-        "america-latina"
-      ],
-      "inmetChecked": false,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-25T23:57:32.986Z",
       "ok": true,
@@ -616,19 +517,114 @@
       ],
       "inmetChecked": false,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-26T20:37:54.912Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 12,
+      "newArticles": 9,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-26T16:55:59.989Z",
+  "lastSuccessfulAt": "2026-12-26T20:37:54.912Z",
   "latest": {
     "alerts": {
-      "checked": false,
-      "checkedAt": "2026-12-26T16:55:59.989Z",
-      "warnings": []
+      "checked": true,
+      "checkedAt": "2026-12-26T20:37:54.912Z",
+      "warnings": [
+        {
+          "id": "56826",
+          "title": "Onda de Calor",
+          "severity": "Grande Perigo",
+          "phase": "vigente",
+          "regions": [
+            "DO",
+            "DE",
+            "DO"
+          ],
+          "startsAt": "2026-12-23T00:00:00.000Z",
+          "endsAt": "2026-12-28T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56870",
+          "title": "Tempestade",
+          "severity": "Perigo",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO"
+          ],
+          "startsAt": "2026-12-27T00:00:00.000Z",
+          "endsAt": "2026-12-27T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56851",
+          "title": "Baixa Umidade",
+          "severity": "Perigo Potencial",
+          "phase": "vigente",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-23T00:00:00.000Z",
+          "endsAt": "2026-12-28T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56847",
+          "title": "Chuvas Intensas",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [],
+          "startsAt": "2026-12-27T00:00:00.000Z",
+          "endsAt": "2026-12-27T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56849",
+          "title": "Chuvas Intensas",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [],
+          "startsAt": "2026-12-28T00:00:00.000Z",
+          "endsAt": "2026-12-28T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56850",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO"
+          ],
+          "startsAt": "2026-12-28T00:00:00.000Z",
+          "endsAt": "2026-12-28T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        }
+      ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-26T16:55:59.989Z",
+      "checkedAt": "2026-12-26T20:37:54.912Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
