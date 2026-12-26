@@ -4,10 +4,130 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-26T11:24:26.812Z",
-  "oldestEventAt": "2026-12-25T12:04:49.000Z",
-  "windowStartAt": "2026-12-25T11:24:26.812Z",
+  "updatedAt": "2026-12-26T16:55:59.989Z",
+  "oldestEventAt": "2026-12-25T17:04:58.000Z",
+  "windowStartAt": "2026-12-25T16:55:59.989Z",
   "events": [
+    {
+      "id": "event-5a9e8816",
+      "category": "mundo",
+      "title": "Raicca Ventura e Luigi Cini exaltam Los Angeles: 'Paraíso do skate'",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbVRwcHhkbDRybnVCaW5fRWxiRnIyRVE5RlJLVXhTNmNIdWxXZEVTXzdISW5sNFpscHE1WkoteS04T1NjcFdOSF9pRW9EOXkxenc3T3hMTlcwS3JENjh2cnB1Zy0xdzVkd0FCdGpxRkNIdUZOU3hwamltazVMVU94SEFDcnVsQ1l5M0ZIZ2gyN21CaVhZUnlOQlJuYmc",
+      "description": "Raicca Ventura e Luigi Cini exaltam Los Angeles: 'Paraíso do skate' &nbsp;&nbsp; Olympics",
+      "imageUrl": null,
+      "source": "Olympics",
+      "publishedAt": "2026-12-26T16:05:00.000Z",
+      "firstSeenAt": "2026-12-26T16:55:59.989Z",
+      "lastSeenAt": "2026-12-26T16:55:59.989Z"
+    },
+    {
+      "id": "event-ed0b1e4b",
+      "category": "brasil",
+      "title": "5 fatos sobre o Assalto ao Banco Central, o maior roubo da história do Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOURrTmQyQXlaU0xmbEFFWWpydE5SV0NnN2RibE9hcmloTldJaDk3akVLRF9wSzMtTl8xVXk3anRhMTZWTmtGaXNsamU5LTVUaHI3Z1E5NFZvX1dTT0Z1Ym1CbmNERURpblFFTHlWX212dFQ2Y01wZjNma0R4N0FiSFZIMmludzJpX3g2dU15NDhZc0x2aEVQZ3hVbG1IMkFFczlpdTdHYzh5LXo2U2NmX3RDN0N0cVU2UWNuX0JDeFZqZkpRUW9RT2xkX05XLUZNNmNTaFd0TU1sUQ",
+      "description": "5 fatos sobre o Assalto ao Banco Central, o maior roubo da história do Brasil &nbsp;&nbsp; Aventuras na História",
+      "imageUrl": null,
+      "source": "Aventuras na História",
+      "publishedAt": "2026-12-26T16:00:02.000Z",
+      "firstSeenAt": "2026-12-26T16:55:59.989Z",
+      "lastSeenAt": "2026-12-26T16:55:59.989Z"
+    },
+    {
+      "id": "event-8f50f4c6",
+      "category": "brasil",
+      "title": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
+      "description": "O presidente Luiz Inácio Lula da Silva se manifestou nesse sábado (26) sobre o trágico incêndio em um lar de idosos no município de Porto Belo (SC), que deixou 14 mortos e outros sete feridos. A tragédia ocorreu na noite de sexta-feira (25) na casa de repouso Lírio do Campo. Notícias relacionadas: Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura. Vizinho de casa de repouso salvou cinco idosos em Porto Belo. Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) . Ao prestar solidariedade às vítimas e familiares, o presidente informou ter pedido ao ministro da Saúde, Alexandre Padilha, que oferecesse o apoio necessário à secretaria municipal de Saúde de Porto Belo. Uma equipe da Força Nacional do Sistema Único de Saúde deverá ser deslocada ao local, segundo Lula. \"Nós vamos fazer aquilo que a Secretaria Municipal [de Saúde] entender que a gente possa ajudar, mas parece que eles estão dando conta do trabalho lá\", disse o presidente no início da live com o deputado federal André Janones (Rede-MG), transmitido pelas redes sociais. Lula aproveitou para menciona",
+      "imageUrl": "https://imagens.ebc.com.br/K-EuorsZAA4F3LTVn-ET03Qr_CQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/captura_de_tela_2026-12-20_113744_copy.jpg?itok=VYoQU3ox",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-26T15:44:00.000Z",
+      "firstSeenAt": "2026-12-26T16:55:59.989Z",
+      "lastSeenAt": "2026-12-26T16:55:59.989Z"
+    },
+    {
+      "id": "event-5f7d2e0a",
+      "category": "brasil",
+      "title": "Mobilidade urbana é questão de desigualdade social, diz especialista",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista",
+      "description": "A mobilidade urbana é questão de desigualdade social. A conclusão é da diretora-executiva do Instituto de Políticas de Transporte e Desenvolvimento (ITDP Brasil), arquiteta Clarisse Cunha Linke. A distribuição de empregos, serviços e infraestrutura de transporte pelo território tem impacto no acesso desigual da população à cidade, com prejuízo principalmente para quem vive nas periferias. São pessoas que enfrentam longos deslocamentos, altos custos pelo preço das tarifas e condições que contribuem para exposição à violência e a riscos no trânsito. Notícias relacionadas: Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) . Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos. “A mobilidade urbana é uma política que decide quem chega e quem não chega às oportunidades das cidades”, diz Clarisse. A diretora executiva do ITDP Brasil menciona que, em São Paulo, 76% da população vive a mais de 15 minutos de caminhada de uma estação de transporte de média e alta capacidade; na região metropolitana, o índice chega a 81%. Para além da questão da desigualdade, a espe",
+      "imageUrl": "https://imagens.ebc.com.br/k38oq_fs1AOHYd63cvfyKcSiSt0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/23/0g0a2583.jpg?itok=fj3MKHbq",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-26T15:38:00.000Z",
+      "firstSeenAt": "2026-12-26T16:55:59.989Z",
+      "lastSeenAt": "2026-12-26T16:55:59.989Z"
+    },
+    {
+      "id": "event-6ef601e4",
+      "category": "brasil",
+      "title": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
+      "description": "Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio). Este patamar se caracteriza por índices extremos de calor acima de 44 graus Celsius (°C) por, pelo menos, duas horas por dia; além de previsão ou registro de mais de dois dias com índice de calor maior que 40°C, por quatro horas por dia. Notícias relacionadas: Rio registra 41°C e aciona nível Calor 5 pela 1ª vez. Justiça manda restabelecer energia a consumidores no Rio. As temperaturas elevadas continuam e provocam estresse térmico. Segundo o Sistema Alerta Rio, neste sábado (26), a máxima prevista é de 41°C. Os ventos estarão fracos a moderados. Ontem (25), a cidade atingiu índice de calor máximo de 44,8°C às 13h. De acordo com o COR.Rio, no geral, foram 11 horas de estresse térmico até a medição das 17h, sendo dessas, três acima de 44°C. Orientações Diante deste panorama, a Prefeitura do Rio recomenda redobrar a atenção com idosos, crianças e pets, aumentar a ingestão de água e sucos de frutas naturais, sem adição de",
+      "imageUrl": "https://imagens.ebc.com.br/WLN140PS0wUSyorO9pEQlLqqjDY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017611_0.jpg?itok=l_FDDerC",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-26T14:55:00.000Z",
+      "firstSeenAt": "2026-12-26T16:55:59.989Z",
+      "lastSeenAt": "2026-12-26T16:55:59.989Z"
+    },
+    {
+      "id": "event-5b36f1d",
+      "category": "santa-catarina",
+      "title": "Sul de Santa Catarina fervendo: termômetros alcançam 40ºC na manhã deste sábado",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmRDVDNHQTllUVZtRUE5bHZWeDJ2ZVR5a042eG8xcDZzSWhjbXJ4QkY0aV9ldmpEdG5GVkRwaUpCeXhkS2lPS2NrTzA2clg0eW5LU3hXUGJkNnFaYm9LVGJxZkpLNF9EaXpwM0tXT3lZSXBtODJrWUxfZjZsdUJDYWRZR3g4SnRjRjYtOVJEVFNrYTdycHdIdlhCbXhibU15d0JZS2pSd1p5SDFfSzZldllTMzZfRnQw",
+      "description": "Sul de Santa Catarina fervendo: termômetros alcançam 40ºC na manhã deste sábado &nbsp;&nbsp; HC Notícias",
+      "imageUrl": null,
+      "source": "HC Notícias",
+      "publishedAt": "2026-12-26T14:49:01.000Z",
+      "firstSeenAt": "2026-12-26T16:55:59.989Z",
+      "lastSeenAt": "2026-12-26T16:55:59.989Z"
+    },
+    {
+      "id": "event-2e1e1af1",
+      "category": "santa-catarina",
+      "title": "Defesa Civil alerta para risco alto de temporais no Litoral Norte neste sábado",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTkJYTUNmWm1HUXczQ0ZKMlRyeVlOTk5ncFlOR0NlMzkzazNReXZOR1BrUFgwcTZzQnBXSkNTckdqUEk0SXYwVHowZ3Y2WktMSTJKcy1QdmozM1l4MjBvb0g5dFN3ZnpUcWhGakRMYm5QVDJ0eEdMdzdoWnpJM0l5b3pyNG5ibG9rY3E1TkJOOHQ1MHAxWDNDeUprOXBua0tUWVZlVUd5d3A3cWJoRnQ5ZWFKOTA",
+      "description": "Defesa Civil alerta para risco alto de temporais no Litoral Norte neste sábado &nbsp;&nbsp; Jornal do Comércio",
+      "imageUrl": null,
+      "source": "Jornal do Comércio",
+      "publishedAt": "2026-12-26T13:56:46.000Z",
+      "firstSeenAt": "2026-12-26T16:55:59.989Z",
+      "lastSeenAt": "2026-12-26T16:55:59.989Z"
+    },
+    {
+      "id": "event-3719dc6d",
+      "category": "santa-catarina",
+      "title": "Atualização: Temporais com fortes rajadas de vento no sábado (26) e chuva pontualmente intensa no domingo (27) - Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNHM2RE80RTNBdnhVcU1sMUJ3V09Vd2ZsYWhiWXExbVdDUUxzWlJBZFYwbTJVS2hmc0FETGp2MDFnOUt6S3M0Z3BSTS10Y205TkxrS2NyeGNvRkJBLUcyRGNpZkJjLVdJVEVxRGFVeFRPbEIzZkNERWJCNlBQeEU5U09HUnI3RWcydUNDalV6elZNSlB5RVlCZFllUnFoMHBILUVKNktOVC1yX3NiNENlTmVMNWdkN2R4S0lCZHlZUWNEWTUtV1RmajJyVVc5R0FRenc",
+      "description": "Atualização: Temporais com fortes rajadas de vento no sábado (26) e chuva pontualmente intensa no domingo (27) &nbsp;&nbsp; Defesa Civil - SC",
+      "imageUrl": null,
+      "source": "Defesa Civil - SC",
+      "publishedAt": "2026-12-26T13:48:40.000Z",
+      "firstSeenAt": "2026-12-26T16:55:59.989Z",
+      "lastSeenAt": "2026-12-26T16:55:59.989Z"
+    },
+    {
+      "id": "event-da77764b",
+      "category": "mundo",
+      "title": "Sérvia escolhe presidente após tragédia em fábrica, buscando equilíbrio entre Moscou e Bruxelas",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQby1NcDFIdU5ZZGNyN2RMbVhScFc3NW1qczk5OFA5N05mTVBKLVROSUl3NW0yaF9DV0otQTljM0psaHRCTGxGTmY5SDg1UWhPNUYxQ0VZQXp6cVNYZXk0SWZWNnhTRXozN3dqb3VqeEVhc0R2WXN2bnFhQjVNUkZUaUtMX0JnVlN2RlJKdF9ZZjR6Vm1JM0lWbWxyUEU1VjBTUkJleGFNckE2S1RnSjBZU214dG1xN05lZ0F5bng3em8zQkVUdWdBeGVRdEZibnhkU1VScG5qSG1icUhK",
+      "description": "Sérvia escolhe presidente após tragédia em fábrica, buscando equilíbrio entre Moscou e Bruxelas &nbsp;&nbsp; Folha de S.Paulo",
+      "imageUrl": null,
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-26T13:15:00.000Z",
+      "firstSeenAt": "2026-12-26T16:55:59.989Z",
+      "lastSeenAt": "2026-12-26T16:55:59.989Z"
+    },
+    {
+      "id": "event-c490639d",
+      "category": "mundo",
+      "title": "Retrospectiva 2026: sonho do Hexa adiado... fim das Bets... relembre os fatos do esporte",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMmtHbU5ybEFkVkxaRXpIbWJiT19pLUgzRHh0SEctV1ZEc19HYVNubVdPaDdoVUlTYU16NHlJVDI0aWNzY3Ruc2pLcEprLUkwWnJkUUttTFJsQ0Q0ZEh0WW9zX0JMMlp4cDREanlDQzdkSy01WUhobDB4TWlVM3FjNFdQZjBTUDFZYmdzVWtZYlIzYmwxNnlfNGxMc3F6TGUwa3hCc1BfMDk2VURlSWRWT1pFd2hvWjBUcTVhTEhqa1NNd1F1d3ZqZmpGUFBWdw",
+      "description": "Retrospectiva 2026: sonho do Hexa adiado... fim das Bets... relembre os fatos do esporte &nbsp;&nbsp; Portal O Dia",
+      "imageUrl": null,
+      "source": "Portal O Dia",
+      "publishedAt": "2026-12-26T12:00:00.000Z",
+      "firstSeenAt": "2026-12-26T16:55:59.989Z",
+      "lastSeenAt": "2026-12-26T16:55:59.989Z"
+    },
     {
       "id": "event-656f567e",
       "category": "mundo",
@@ -66,7 +186,7 @@
       "source": "radioeducadoramg.com.br",
       "publishedAt": "2026-12-26T08:45:55.000Z",
       "firstSeenAt": "2026-12-26T11:24:26.812Z",
-      "lastSeenAt": "2026-12-26T11:24:26.812Z"
+      "lastSeenAt": "2026-12-26T16:55:59.989Z"
     },
     {
       "id": "event-b0af0469",
@@ -114,7 +234,7 @@
       "source": "PIRANOT",
       "publishedAt": "2026-12-26T04:24:09.000Z",
       "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-26T11:24:26.812Z"
+      "lastSeenAt": "2026-12-26T16:55:59.989Z"
     },
     {
       "id": "event-66b9c9d3",
@@ -318,7 +438,7 @@
       "source": "MT HOJE",
       "publishedAt": "2026-12-25T18:20:27.000Z",
       "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-26T11:24:26.812Z"
+      "lastSeenAt": "2026-12-26T16:55:59.989Z"
     },
     {
       "id": "event-c33e7939",
@@ -415,145 +535,9 @@
       "publishedAt": "2026-12-25T17:04:58.000Z",
       "firstSeenAt": "2026-12-25T20:01:40.700Z",
       "lastSeenAt": "2026-12-25T20:01:40.700Z"
-    },
-    {
-      "id": "event-72c6525a",
-      "category": "mundo",
-      "title": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
-      "description": "Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma multidão se reuniu após a divulgação de informações falsas sobre uma distribuição de arroz no Natal. O porta-voz da polícia do estado de Cross River, Sunday Akata, disse que os policiais visitaram hospitais para verificar o número de mortos, que incluiu 15 mulheres e quatro homens, sendo um deles menor de idade. Notícias relacionadas: EUA e China estendem trégua comercial por seis meses. Cuba fica em alerta em meio a rumores de ação militar dos EUA. Governo brasileiro repudia declarações dos EUA contra Cuba. A polícia informou que moradores relataram que havia circulado a informação sobre distribuição de arroz, o que levou um grande número de pessoas a se reunir na expectativa de receber alimentos. Mas Sunday Akata afirmou que não havia nenhuma distribuição de arroz ocorrendo, e que a polícia ainda não havia determinado o que provocou a confusão. O porta-voz informou que um senador que havia organizado distribuições semelhantes no dia de N",
-      "imageUrl": "https://imagens.ebc.com.br/zBwngvFuJGc7kywK81uNpqArUuI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/25/2026-12-21t060013z_1087659088_rc2bsmayyqvx_rtrmadp_3_nigeria-economy-election.jpg?itok=0qVWagz7",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-25T15:26:00.000Z",
-      "firstSeenAt": "2026-12-25T20:01:40.700Z",
-      "lastSeenAt": "2026-12-25T20:01:40.700Z"
-    },
-    {
-      "id": "event-912d427e",
-      "category": "mundo",
-      "title": "Repescagem da Copa do Mundo Feminina define última seleção que jogará em Salvador",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX3ZvYjViTFJhSmx4TEZEcEhGTkh1VUdTU0dnYjE1ZFZiUU53QlpGSk9rOV9LT19CYzh4bnVJdDU4dzhHeXZJejRxSEtQM3U0NE50UEdXUk5SdDN2bm9KcGNjOTJkVlJYb0VtTXQxTWRpUGJZWWozcDF4akg5aVFZZ2N1THIxcWFhcEdiNklabFNaQzFmaTdkUFAxVjVhSmhqcE02VDFRWmo1OXhDS2ppZjZKS0tWT0lSUGRnOHI5WWQyOXlzV2pLN3dfVEQ0UkIzZHBJ",
-      "description": "Repescagem da Copa do Mundo Feminina define última seleção que jogará em Salvador &nbsp;&nbsp; Bahia Notícias",
-      "imageUrl": null,
-      "source": "Bahia Notícias",
-      "publishedAt": "2026-12-25T14:00:00.000Z",
-      "firstSeenAt": "2026-12-25T14:28:31.171Z",
-      "lastSeenAt": "2026-12-25T14:28:31.171Z"
-    },
-    {
-      "id": "event-de4cc592",
-      "category": "brasil",
-      "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
-      "description": "O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de Defesa do Consumidor (CDC), que variam conforme o motivo da devolução e o local da compra. O consumidor também deve guardar a nota fiscal, recibos, termos de garantia e manter a etiqueta do produto intacta. Produtos com defeito Notícias relacionadas: Maioria dos consumidores deixa compras de Natal para a última semana. Compras de Natal de última hora exigem atenção contra golpes online. Em casos de defeitos aparentes, as regras são as mesmas para vendas online e em lojas físicas. Nas compras de bens duráveis, como eletrodomésticos, o consumidor tem o prazo de 90 dias para comunicar a falha ao vendedor. Para bens não duráveis, como cosméticos, o prazo é de 30 dias. Caso o problema não seja solucionado dentro de 30 dias após a reclamação, o consumidor tem direito à troca, à devolução do valor ou ao abatimento do preço. Para produtos considerados essenciais, é possível exigir troca, devoluçã",
-      "imageUrl": "https://imagens.ebc.com.br/xcT3wpiOvi7X1hVUQSHi-ind3YY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/comercioe_rj_ffraz_05072110194.jpg?itok=ZznVsLTd",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-25T13:19:00.000Z",
-      "firstSeenAt": "2026-12-25T14:28:31.171Z",
-      "lastSeenAt": "2026-12-25T14:28:31.171Z"
-    },
-    {
-      "id": "event-ca235d00",
-      "category": "brasil",
-      "title": "Brasil vence maior hackathon cripto da história na Solana e garante US$ 750 mil para startups",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY2I2elJoLWNPbWp6TWtlcmx6QV9zd09aX0ZHRVJXY25FRk95WGlpUU5jYV94SThrZ2VLbmlBVTNOUFBMN05kTGtzVFhUUk5CTFRIbkxoc2szZkhGb216bThPV2hfSTU0TFNOcjVCcGhvZWZtUFZxWENkWEZwaHhRT2VneEZpZHYydlFTcHg4QWVnRGNxRVpLYXNUemQtbHpGdmhnU2lGN25LcXlxZ3hHNjJJTzloNVNpcEHSAb8BQVVfeXFMTmFuTUNrZ0VXYks3RDY3c1pBTVlCa2hwYnhWOEhaVTNsODhFRDFRMTFLdHFvYTZtdGROYU5NVXBrczFPVmVvLWYtZGdPZm9ncXNYY3lhMXVVZ1kwWTExUFFKVTFncWZXdDY0d2oyczdBbEwtVVNuMDk5Q181M1V1R2ZTS2VuNXpYWC1qV1dFamRRa3FkZ2oxS1RqY1JXWTM0SnNFRUZOU2xVQ0R0S1hXdUhZVk5TUjhxajIxcFpsd1U",
-      "description": "Brasil vence maior hackathon cripto da história na Solana e garante US$ 750 mil para startups &nbsp;&nbsp; Livecoins",
-      "imageUrl": null,
-      "source": "Livecoins",
-      "publishedAt": "2026-12-25T13:17:03.000Z",
-      "firstSeenAt": "2026-12-25T14:28:31.171Z",
-      "lastSeenAt": "2026-12-25T14:28:31.171Z"
-    },
-    {
-      "id": "event-87c5c4fb",
-      "category": "santa-catarina",
-      "title": "Temporais com fortes rajadas de vento e chuva pontualmente intensa entre a sexta-feira (25) e domingo (27) - Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeXlhOXctb0x3TTl2VHUtdTdYdmpnbGhmUGNrSXB3MGt3Z1I5b2Y2Y25KcVN5b2NPY1FWZzJicmFjMjV3LXVqS2R4bUh0a3VmNXM3UmZCV1BPLXNKYVZEWXBNelFtZkZ5UkdrRThGUTM1Vm9pVnl0aF9rbkhiX3lNUnFFNmp1eHdhZ3ZDWFF1R0o2dldoMW9GM2U4SFJBZzM5QU41UllIeDl5RnVDM2xPTGlmVExsdGZzaGMxcm5zcjA1QXpueVlfcWJ5aU0zQQ",
-      "description": "Temporais com fortes rajadas de vento e chuva pontualmente intensa entre a sexta-feira (25) e domingo (27) &nbsp;&nbsp; Defesa Civil - SC",
-      "imageUrl": null,
-      "source": "Defesa Civil - SC",
-      "publishedAt": "2026-12-25T13:11:16.000Z",
-      "firstSeenAt": "2026-12-25T14:28:31.171Z",
-      "lastSeenAt": "2026-12-25T14:28:31.171Z"
-    },
-    {
-      "id": "event-4836f86e",
-      "category": "santa-catarina",
-      "title": "Onda de calor pode atingir pico de 43°C em SC antes da chegada de frente fria",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM3FlOHhFc1FKbFR2YTVURnNLRGtjRlpVNV9mWmFBb2RwOTZ3VGE0SFppWk9GTHFwUVVOcmczSXFyczVHLXpGcWk5VGRYRUV5TTB6cng4MXlwUWV5b1FRUXpsbW80YXlMc2l0SVdrYWltNFBkS25jbW5ZN2NHRUhnTDZtVHRDSVBISk83Zy10MlkwUDZwRTVaa01KOENSb2dTbm41VkNpZi1NM0d2VGFucGVWTEhyVUE",
-      "description": "Onda de calor pode atingir pico de 43°C em SC antes da chegada de frente fria &nbsp;&nbsp; 4oito",
-      "imageUrl": null,
-      "source": "4oito",
-      "publishedAt": "2026-12-25T12:35:00.000Z",
-      "firstSeenAt": "2026-12-25T14:28:31.171Z",
-      "lastSeenAt": "2026-12-25T14:28:31.171Z"
-    },
-    {
-      "id": "event-2c4f923e",
-      "category": "brasil",
-      "title": "5 fatos que marcaram a mobilidade urbana no Brasil em 2026",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLTBtVDdzbkFVd2ZqbUFrT3JMRS1TWGpVZ1NGd1FHanhfNG1XRjB5bUFkWFliZmY2dXliMGEzY2RfZ3pROHdndzBkZFhCR1hBajRhcXR0TmxVUXV2dUF3OVhsdC1HMm9jZ3NDZ3pmYlExYXVYcV9PRnBsLUpTMmVncUVVQU5ZbENKTWdTLWd1V1VjdW54MTh3QWxR",
-      "description": "5 fatos que marcaram a mobilidade urbana no Brasil em 2026 &nbsp;&nbsp; Jornal O candeeiro",
-      "imageUrl": null,
-      "source": "Jornal O candeeiro",
-      "publishedAt": "2026-12-25T12:31:10.000Z",
-      "firstSeenAt": "2026-12-25T14:28:31.171Z",
-      "lastSeenAt": "2026-12-25T14:28:31.171Z"
-    },
-    {
-      "id": "event-26a8c342",
-      "category": "mundo",
-      "title": "Papa Leão XIV pede fim da 'escuridão' em Gaza, Sudão e Ucrânia",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZmQ5TnE3VklwNXFha2w3OFh4Z1RrQktxZDRXbF9BM0dYZFNHTlBOMXc1RU0tUTg2anJwSFNaLVAzVVpYS0VzN2IwQUVvVm9FTzZZTWkxR1ZVRVZfQXU5d1NnalM4UHktTmVJbmxlSWhmYTJ3NnpYbkdxYkpPZnZNb3p5R2hrcmRjcHFLeGFQMHJQYzY5ZlAtUjJjTkNqaXp6NkZhTUdqME9XNnhESmVQZWZieWZpZnNnUHZHeVg2bDVUaldCWkpSLTZETm85UFk",
-      "description": "Papa Leão XIV pede fim da 'escuridão' em Gaza, Sudão e Ucrânia &nbsp;&nbsp; UOL Notícias",
-      "imageUrl": null,
-      "source": "UOL Notícias",
-      "publishedAt": "2026-12-25T12:13:04.000Z",
-      "firstSeenAt": "2026-12-25T14:28:31.171Z",
-      "lastSeenAt": "2026-12-25T14:28:31.171Z"
-    },
-    {
-      "id": "event-de585041",
-      "category": "mundo",
-      "title": "Rei Charles, William e Kate participam de missa de Natal; Camilla se recupera de gripe",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSGhHR1FQaDZQSHJKX2czbEM4N1BKVUg0SV82Qk15d2dGMEwwYWJiVFZ1c0pBekxoamhqN1FRcTdYakp1cTNYQnRGckpDOEdMMy05eXF1cXVvQzdLM1NsY1l3dk1VZU4xVFRpckNmb2RPNnJXakNkaU5nMjFNeWdLUtIBjwFBVV95cUxNS3h2M2xyTkVoNDRNUzduZGlkQl9WMlhGQjIwZHNhTWNqakdMLWNXT19uYzlRbi1RU04yWUdGMUhlVzZLaGVVc0hybk15TkVPSWtkcnR1ZXNZSDFOUWcwaXhqZWxTbWludlJaWVpsZWNJTTZIc01VaFBWZGdpNjVFNDRFaXpqUWVvbGtDeUowQQ",
-      "description": "Rei Charles, William e Kate participam de missa de Natal; Camilla se recupera de gripe &nbsp;&nbsp; G1",
-      "imageUrl": null,
-      "source": "G1",
-      "publishedAt": "2026-12-25T12:09:53.000Z",
-      "firstSeenAt": "2026-12-25T14:28:31.171Z",
-      "lastSeenAt": "2026-12-25T14:28:31.171Z"
-    },
-    {
-      "id": "event-fcbc4208",
-      "category": "brasil",
-      "title": "Brasil tem Natal de calor extremo e temporais; Rio pode ter sensação de 44°C no fim de semana",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51VXNZTkFxVi1tR1FPbUZaQmZIenJZQ2lhRUdpemRJVTZCMzVxMHZ1MC1mSXI5QW9paGtRVnA4clpXZm1ZMnI4YWFBdFFGOVZoaThBSnhreVc4ejdxa0dzRWw3bEtHdDJsWTZUUEt3",
-      "description": "Brasil tem Natal de calor extremo e temporais; Rio pode ter sensação de 44°C no fim de semana &nbsp;&nbsp; ICL Notícias",
-      "imageUrl": null,
-      "source": "ICL Notícias",
-      "publishedAt": "2026-12-25T12:04:49.000Z",
-      "firstSeenAt": "2026-12-25T14:28:31.171Z",
-      "lastSeenAt": "2026-12-25T14:28:31.171Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-25T14:28:31.171Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 12,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-25T20:01:40.700Z",
       "ok": true,
@@ -616,98 +600,35 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-26T16:55:59.989Z",
+      "ok": true,
+      "partial": true,
+      "observedArticles": 13,
+      "newArticles": 10,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina"
+      ],
+      "inmetChecked": false,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-26T11:24:26.812Z",
+  "lastSuccessfulAt": "2026-12-26T16:55:59.989Z",
   "latest": {
     "alerts": {
-      "checked": true,
-      "checkedAt": "2026-12-26T11:24:26.812Z",
-      "warnings": [
-        {
-          "id": "56826",
-          "title": "Onda de Calor",
-          "severity": "Grande Perigo",
-          "phase": "vigente",
-          "regions": [
-            "DO",
-            "DE",
-            "DO"
-          ],
-          "startsAt": "2026-12-23T00:00:00.000Z",
-          "endsAt": "2026-12-28T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56870",
-          "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO"
-          ],
-          "startsAt": "2026-12-27T00:00:00.000Z",
-          "endsAt": "2026-12-27T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56851",
-          "title": "Baixa Umidade",
-          "severity": "Perigo Potencial",
-          "phase": "vigente",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-23T00:00:00.000Z",
-          "endsAt": "2026-12-28T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56847",
-          "title": "Chuvas Intensas",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2026-12-27T00:00:00.000Z",
-          "endsAt": "2026-12-27T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56849",
-          "title": "Chuvas Intensas",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2026-12-28T00:00:00.000Z",
-          "endsAt": "2026-12-28T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56850",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO"
-          ],
-          "startsAt": "2026-12-28T00:00:00.000Z",
-          "endsAt": "2026-12-28T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        }
-      ]
+      "checked": false,
+      "checkedAt": "2026-12-26T16:55:59.989Z",
+      "warnings": []
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-26T11:24:26.812Z",
+      "checkedAt": "2026-12-26T16:55:59.989Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
