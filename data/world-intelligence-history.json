@@ -4,10 +4,94 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-25T23:57:32.986Z",
-  "oldestEventAt": "2026-12-25T00:00:27.000Z",
-  "windowStartAt": "2026-12-24T23:57:32.986Z",
+  "updatedAt": "2026-12-26T04:52:55.385Z",
+  "oldestEventAt": "2026-12-25T04:58:00.000Z",
+  "windowStartAt": "2026-12-25T04:52:55.385Z",
   "events": [
+    {
+      "id": "event-3eda0498",
+      "category": "clima",
+      "title": "Motoristas relatam granizo de cerca de 3 cm na Bandeirantes, em São Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmVYcGhZSjlYYU9hendXNjVxTWlXdnZOaWtlLUlSNmpVbFlBcnFaN05SOHg3TlZOYmhNeGQ3LV9rVTd1NDRBQXVMSEkySFdzOENvcmNHQWF2X0JQREV4eW1NRzVqaTVnb3ZTNHZmdjM5ajh2UC1DMS14Rkdqb09yZEJkOThzV2FBQ1E",
+      "description": "Motoristas relatam granizo de cerca de 3 cm na Bandeirantes, em São Paulo &nbsp;&nbsp; PIRANOT",
+      "imageUrl": null,
+      "source": "PIRANOT",
+      "publishedAt": "2026-12-26T04:24:09.000Z",
+      "firstSeenAt": "2026-12-26T04:52:55.385Z",
+      "lastSeenAt": "2026-12-26T04:52:55.385Z"
+    },
+    {
+      "id": "event-66b9c9d3",
+      "category": "mundo",
+      "title": "Agro em perspectiva: os desafios de hoje e as oportunidades de amanhã",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeGQ1TEVvb0FfMW1TclNtZDhNbkZYeERyUU80WDJucGNjd1NxRXlkOFlmMjU4NlFmcy1MdkRITmJRcE5hbUxGUndzclJ6bHdiTHVMSXU2WU5jajlhQVRmS2RXWUZDYnZnMzc3bUVmMWdzdFk4cGkwRzk4ckJjM2dhRk1yZ1B0b2JsMmZPSHdGRXdqMXFtekhranBTb0M2YW14MUs3QUM3eVV6VEgyZ20tNmhuWDNETFZMTWh6Xw",
+      "description": "Agro em perspectiva: os desafios de hoje e as oportunidades de amanhã &nbsp;&nbsp; R7",
+      "imageUrl": null,
+      "source": "R7",
+      "publishedAt": "2026-12-26T04:04:11.000Z",
+      "firstSeenAt": "2026-12-26T04:52:55.385Z",
+      "lastSeenAt": "2026-12-26T04:52:55.385Z"
+    },
+    {
+      "id": "event-917a324d",
+      "category": "brasil",
+      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 26-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaHBldGNIOFI4UHNKZ3dkSlpNWW1QV01PS2FrR25oV09yZVlhWVF1R1B3LTFOOHpUVFF1Vldjb0M0cFFMOHQtMUJBbl9yQUt0SHY3RllHcnlOazRoSlBkTFhnSDdNTDVvMG5iNHZrMk8takJZWXN2X3JYcThNSXAta2pRc3FCdURIMzkxbzl5c0prTWJDUnpEVVdNSmpZLXU2bW5WYWZrYkZkTWFhWG1PbThSRFMxZHR1dUt4WGZlWlkwNGs",
+      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 26-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-26T03:05:08.000Z",
+      "firstSeenAt": "2026-12-26T04:52:55.385Z",
+      "lastSeenAt": "2026-12-26T04:52:55.385Z"
+    },
+    {
+      "id": "event-af6482d5",
+      "category": "mundo",
+      "title": "Perspectivas 2027: Ameaça a Cuba ainda aponta rumos da América Latina sob a sombra de Trump",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcmx2bmJWSlhoN3FJSXdjWnIwaWkyS0wxb2oyY1JyQUNWNVZJdEtPWnM1VHlIeV9NYzFzQ1ZfYXR5Smo0VmdERlU2bWpJYWs0SWcwX1FNZGh3TVpNV2tkcWgzN2tPRHRBMVY0b2IzOGFtYXpQOWJQQnFyZ2VoOEZVQVVCZFUtUDdnUXJaekNsM2FYak8wTERENWc2RC15VHF4dUM5SmRucGlaR2NoRXFKRkMxamZCZ1liMnQzajNaT3VqSHIzQlZCR0lIN3doR1FtNHM0S0FlMVVCUGstbnBv0gHuAUFVX3lxTFB5MkMwUzNwWXZhcVo4ZGg3a2d2OU9CMkZRcUpPUjRZRF8taklaNElzR1VBX21Xb00wVktnaDBRRUxPQVlyTmlCZmdPbUphendYclpQRjNaOVkxZHhkVjh2am9uSTBWSHQwdjlsek5fRjB2dE1KX0VOQjlOdGVDYS1lakpPbFkyVWs2QkFnX05JRzViY3QxZXFKWUFYREx1bWZCaTdkaFVDN0dmWE54R2pkN1pZNVQ2WTd5ZFdRLWtjLUszckVuaUxnRFdYcjg4a29Gc3E4cDlTNi1qdGNCemtQTlJWSVpEOFlXYXlxLVE",
+      "description": "Perspectivas 2027: Ameaça a Cuba ainda aponta rumos da América Latina sob a sombra de Trump &nbsp;&nbsp; O GLOBO",
+      "imageUrl": null,
+      "source": "O GLOBO",
+      "publishedAt": "2026-12-26T03:00:00.000Z",
+      "firstSeenAt": "2026-12-26T04:52:55.385Z",
+      "lastSeenAt": "2026-12-26T04:52:55.385Z"
+    },
+    {
+      "id": "event-491cbd4f",
+      "category": "brasil",
+      "title": "Tudo sobre Avenida Brasil 2: Estreia, elenco, história e os mistérios da trama da Globo",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdlF3Y0ZGUkFyMTBrNFNRbU1NX2dleENuMElXSjJuNW5qWjFMN0o2eHFJSUFYWnV5N1dkWUpUN1ZxWHlZa0xuc1JFNEdCQTVrS3RBTmc2WjF5SWdLRlZyODhiQjhuOWtqTUFNU3YzNXQ4WDJrQkg0dUdTNGpRcUtyVHNobkYwb2EyeGpBNkVWZUZmOXZEb09nSS1xU0JKem93aENVVUpzTG5MX0RGeFFhR0UzTzdkNVdTWjlWVnBkYlBrb2s3eEtaaFA4MC1tSXlONHV2T2w1TQ",
+      "description": "Tudo sobre Avenida Brasil 2: Estreia, elenco, história e os mistérios da trama da Globo &nbsp;&nbsp; Observatório da TV",
+      "imageUrl": null,
+      "source": "Observatório da TV",
+      "publishedAt": "2026-12-25T23:56:33.000Z",
+      "firstSeenAt": "2026-12-26T04:52:55.385Z",
+      "lastSeenAt": "2026-12-26T04:52:55.385Z"
+    },
+    {
+      "id": "event-16d1dd57",
+      "category": "santa-catarina",
+      "title": "Tsunami meteorológico provoca avanço repentino do mar e assusta banhistas em praias de SC; veja imagens",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNN24zalNnZUVUNms0clVUbC1lZVI1TWhpdDZIQmViSllOdWNqRk92MmFvR3VLUUJqWlJVWXdZTnJEZDRhNFdyLUpUemljZ2JJcDhFRlpjTlJvSl9BMDJFTW9CT3NsZld2Nnp2aVlVUEpVSk5ycU5yd0paeVRTa3ljZWJ6X3JUc0xaSk1CbXU3T01pbTZRR2MwbjB5aGZhVWF4OE53WUQ3Rk93N2RDSEhBWVltUm9UMThpLWw3WVZyc05zd0JRa3d1X3VNS1NoTVh6eVNBcjFPZUhrYlBKWXJkWGNsaVFMUEVNampUX3M0OTA0VDNfUmtFUEtJSmc4dzFGcmdPbHpxZGZQNEV3VHBibzhhZ0psU1hCY0E",
+      "description": "Tsunami meteorológico provoca avanço repentino do mar e assusta banhistas em praias de SC; veja imagens &nbsp;&nbsp; GZH",
+      "imageUrl": null,
+      "source": "GZH",
+      "publishedAt": "2026-12-25T23:46:41.000Z",
+      "firstSeenAt": "2026-12-26T04:52:55.385Z",
+      "lastSeenAt": "2026-12-26T04:52:55.385Z"
+    },
+    {
+      "id": "event-74ecd24",
+      "category": "brasil",
+      "title": "Cidade de São Paulo registra Natal mais quente da história",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcFBTLWNUcF82elplQ09XeWRYeWt2ZjdYT0Vhd2o4dHd3b2Q3SnZoQVk1Snk2QzNDdkNzZlkxVjZyOWlITnRIM0tsbjBxMGNLZDVOTnFSaW9fZWxhMVJuTVJSNnhPOGtuSHA0ZkZnVEM5c0RWTFk0b0NwQ1VzeFRuT3NhQXN3WE5BVE9CaUoxNS0zVks3OEZRSw",
+      "description": "Cidade de São Paulo registra Natal mais quente da história &nbsp;&nbsp; Times Brasil | CNBC",
+      "imageUrl": null,
+      "source": "Times Brasil | CNBC",
+      "publishedAt": "2026-12-25T23:19:00.000Z",
+      "firstSeenAt": "2026-12-26T04:52:55.385Z",
+      "lastSeenAt": "2026-12-26T04:52:55.385Z"
+    },
     {
       "id": "event-5d4a5ae3",
       "category": "mundo",
@@ -19,6 +103,18 @@
       "publishedAt": "2026-12-25T23:15:12.000Z",
       "firstSeenAt": "2026-12-25T23:57:32.986Z",
       "lastSeenAt": "2026-12-25T23:57:32.986Z"
+    },
+    {
+      "id": "event-387b75c0",
+      "category": "santa-catarina",
+      "title": "Monitoramento Meteorológico DC/SC 25/12 19:40 - Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeTdsNkR3ak56SjYtbXJWQlF1QjBacmdmX21wREVPbmx5SGcwdFlSb1Nnb0FEbU9tNjRyNEdoV3FnTnFYNWxjUVI4VzRuWjlTRENjODhnS292THF5UkFVY29QUE9BMXoyNlZOVDJBdGMwYm1pMnB2MjFlMTdkUXhxNHRoZWd2QmpDUEN1Vg",
+      "description": "Monitoramento Meteorológico DC/SC 25/12 19:40 &nbsp;&nbsp; Defesa Civil - SC",
+      "imageUrl": null,
+      "source": "Defesa Civil - SC",
+      "publishedAt": "2026-12-25T23:09:06.000Z",
+      "firstSeenAt": "2026-12-26T04:52:55.385Z",
+      "lastSeenAt": "2026-12-26T04:52:55.385Z"
     },
     {
       "id": "event-cfc1f953",
@@ -42,7 +138,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-25T20:24:00.000Z",
       "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+      "lastSeenAt": "2026-12-26T04:52:55.385Z"
     },
     {
       "id": "event-298fb240",
@@ -126,7 +222,7 @@
       "source": "MT HOJE",
       "publishedAt": "2026-12-25T18:20:27.000Z",
       "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+      "lastSeenAt": "2026-12-26T04:52:55.385Z"
     },
     {
       "id": "event-c33e7939",
@@ -150,7 +246,7 @@
       "source": "CLICSC",
       "publishedAt": "2026-12-25T18:13:14.000Z",
       "firstSeenAt": "2026-12-25T20:01:40.700Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+      "lastSeenAt": "2026-12-26T04:52:55.385Z"
     },
     {
       "id": "event-c91fb059",
@@ -198,7 +294,7 @@
       "source": "Paraná Urgente",
       "publishedAt": "2026-12-25T17:38:00.000Z",
       "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
+      "lastSeenAt": "2026-12-26T04:52:55.385Z"
     },
     {
       "id": "event-e7475b55",
@@ -379,121 +475,9 @@
       "publishedAt": "2026-12-25T04:58:00.000Z",
       "firstSeenAt": "2026-12-25T23:57:32.986Z",
       "lastSeenAt": "2026-12-25T23:57:32.986Z"
-    },
-    {
-      "id": "event-599bd6d5",
-      "category": "brasil",
-      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 25-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeUMxLXBUMjVYMi1jZ09QMzNEN2w4VmlWZ0t6Q2tuRm1LOTkyRUl6aUNFOGtaZ001VkpaNFFoRGh5cnhTSUV0ZXlTRkxxOHJUNUR1OTZQSmlwWnJuVE5WZXhRQWtvZHBxY3N4SVFPd3BMNnF2MVdSQ1hkdE5QdWdYTUoyQjg3dXB0eDhiVlB2ZkREbjdpX0NMUHNWRzRWRWFhbS05MzBQaGJsWWRUcGhSbQ",
-      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 25-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-25T03:04:04.000Z",
-      "firstSeenAt": "2026-12-25T06:51:33.212Z",
-      "lastSeenAt": "2026-12-25T06:51:33.212Z"
-    },
-    {
-      "id": "event-d56bd44",
-      "category": "mundo",
-      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 25-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVXFhTkp5a29ZY1dQM3UwN0ZzTjJPR0pFZk1NRDRxN2x3WFl4bkV0alFOSVI0ODg5R0dQMzVjNloyWVdYMFNQMmd3TjAxeDgxWVpQVGZyNVhJUF9heWtlSE9TTWN6RG9aVENlRTl3TFNoNkx1TUxBaE15NGtIZHo2Ulh3a2hIRTQ1VmNSTHREOC1uZlhjYjVjU3VWUEpNZnBXZkktSFkzUF9UQmFxV295elBzSVBiRkEtYVlPY0prWkt1TjQ",
-      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 25-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-25T03:04:00.000Z",
-      "firstSeenAt": "2026-12-25T06:51:33.212Z",
-      "lastSeenAt": "2026-12-25T06:51:33.212Z"
-    },
-    {
-      "id": "event-3a49a703",
-      "category": "santa-catarina",
-      "title": "Frente fria traz temporais com granizo a SC no sábado e encerra onda de calor",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN3FWX214dk5zYTlOQXZFV1o2TkVqWUdzTm5EV2NZS1ZsN2x4Y2MzbEtoZks2VFNweGVXQWpXWDNjMnd0Y3hNSDZ1cVg4cnB4VGRONENSYUtPSU5PM2dkU3kxSUpYWTlRRjFuRzFGVXdyRng2TjBzbkEtQ2dJczVzYlRtNWQ2N3NfVVFFVjkzbGpsbDB3SmFEQTl3X3MteFFNYVVqVTI3WmhsaVNDbFNnWThNV04",
-      "description": "Frente fria traz temporais com granizo a SC no sábado e encerra onda de calor &nbsp;&nbsp; TopElegance",
-      "imageUrl": null,
-      "source": "TopElegance",
-      "publishedAt": "2026-12-25T01:58:00.000Z",
-      "firstSeenAt": "2026-12-25T06:51:33.212Z",
-      "lastSeenAt": "2026-12-25T06:51:33.212Z"
-    },
-    {
-      "id": "event-343fcef3",
-      "category": "brasil",
-      "title": "Marinha do Brasil: história, atribuições e Amazônia Azul",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1idlFtcHdwR25SYVVpcDJPMm1tQjdBbUdrZWhIYXFxNHFWejJQOUdZY0xzOGhMNVRNM2pwSHFISHFiX0FMaVJ3OFIxaFk5WHJPRlVwX1RTc3l5aW5JRUdHREJMYXl5eUJlWkV6Z3ltWEZJXzZlT1hB",
-      "description": "Marinha do Brasil: história, atribuições e Amazônia Azul &nbsp;&nbsp; Envanter Medya",
-      "imageUrl": null,
-      "source": "Envanter Medya",
-      "publishedAt": "2026-12-25T01:30:00.000Z",
-      "firstSeenAt": "2026-12-25T06:51:33.212Z",
-      "lastSeenAt": "2026-12-25T06:51:33.212Z"
-    },
-    {
-      "id": "event-e3417b71",
-      "category": "america-latina",
-      "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora - Portal Chapada Grande",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWlVhcDN4UFdwNXVsWENuUHRyYnhCcllwM2tuQ0MzRVcxZTlvUF9jRW1VVDh6el95UklGbC1BVjJxQmhoUUVmb05mc19qQnFnekZ1WkE5ai1fWEYyeWxxSURxWVYxTzRDeFpaeldfOTNJWjg5cnVOZmFjMVJaMU9saW1yaV9KRjdjM2ZSSW5CUFJMS0ZrMXZnZFYwbGNKMEtZSk1vb0J1UVE",
-      "description": "Ondas de calor são desastres silenciosos, alerta pesquisadora &nbsp;&nbsp; Portal Chapada Grande",
-      "imageUrl": null,
-      "source": "Portal Chapada Grande",
-      "publishedAt": "2026-12-25T01:03:06.000Z",
-      "firstSeenAt": "2026-12-25T14:28:31.171Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
-    },
-    {
-      "id": "event-d58dc38a",
-      "category": "brasil",
-      "title": "Do interior paulista para o Brasil inteiro: Grupo Portal de Notícias explode em audiência e consolida a força do jornalismo independente",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUzBMNFc5RDUtT1lfOFpWZTNiVEhwUk92MEdHeVBaMkYwSWJ3WFN4S3F0eVdVRTBhd01CVnU4bXhkNU5KTXRGLUxpV182VzE2dHMxWktxT2txTkkwOGxZYXk2NHpyT1JJUmczeWExV29xLXMzbkc4dFNPVUFqRXdmT3UyaHBiNTJNQ1NrWDlWTzFPcUg2MHNRcVdEb3I1ZWVsTXRXdU9BYjgyRE9LTWk2VFN1NzZfekFkcS1tNmh3SzYwUlRJOHpEUGc0bzFhS0t0cGpEelVBMWw2S25EZExXZEZIQUx5OG44MWoyd0JORDZGclJtTlBGeDdyT3FsMTJzMHI0",
-      "description": "Do interior paulista para o Brasil inteiro: Grupo Portal de Notícias explode em audiência e consolida a força do jornalismo independente &nbsp;&nbsp; Grupo Portal de Notícias",
-      "imageUrl": null,
-      "source": "Grupo Portal de Notícias",
-      "publishedAt": "2026-12-25T00:41:25.000Z",
-      "firstSeenAt": "2026-12-25T06:51:33.212Z",
-      "lastSeenAt": "2026-12-25T06:51:33.212Z"
-    },
-    {
-      "id": "event-a05bc17b",
-      "category": "brasil",
-      "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
-      "description": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo brasileiro pela honra de presidir o país pela quarta vez. No discurso, o presidente destacou que o governo enfrentou crises internacionais, guerras e tarifaços, mas conseguiu manter o país de pé. Entre as conquistas históricas de 2026, Lula ressaltou o fim da jornada de 6 dias de trabalho e 1 de descanso e a proibição das apostas on-line (bets), afirmando que o Brasil foi o primeiro país do mundo a adotar a medida. Notícias relacionadas: Lula assina indulto de Natal que exclui crimes contra a democracia. Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros. Planalto afirma que segurança para a posse de Lula está garantida. \"Este ano que chega ao fim será lembrado por uma conquista histórica: o fim da desumana jornada seis por um. Impossível não se emocionar ao ver as imagens de trabalhadoras e trabalhadores nas ruas comemorando a apro",
-      "imageUrl": "https://imagens.ebc.com.br/6ebtL1Wdl0kscWj-OMGd2bwqpgI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/lulapronunciamento.jpg?itok=HmatpT1r",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-25T00:25:00.000Z",
-      "firstSeenAt": "2026-12-25T06:51:33.212Z",
-      "lastSeenAt": "2026-12-25T06:51:33.212Z"
-    },
-    {
-      "id": "event-541bba6b",
-      "category": "santa-catarina",
-      "title": "Nuvem prateleira em Balneário Rincão",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeUZLSjFQRW5mV0pvNDlkYVdmUEE5RVNDaG1NMkM0bmhHc2VBWEJ6Q3A5bDZEM0FkN3J3bXoxRXpSODlsREFHNm8tRzNVem1nZG9zN0dmeDJyeHM4LW5RNFkyUzNfMDZSVE02Z29TV0VNZHBHWW9Sb3VkbkVPTTlfVWtJY000N2dYTDVNX1JVcVdzWmNxbkIyR1A4WkxnWWk4cDk0QjFBTFRsWGNZYjRma2lDcw",
-      "description": "Nuvem assustadora surge em praia de SC e acende alerta antes da chegada de temporais: ‘Melhor buscar um lugar seguro’ &nbsp;&nbsp; ND Mais",
-      "imageUrl": null,
-      "source": "ND Mais",
-      "publishedAt": "2026-12-25T00:00:27.000Z",
-      "firstSeenAt": "2026-12-25T00:30:01.782Z",
-      "lastSeenAt": "2026-12-25T06:51:33.212Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-25T00:30:01.782Z",
-      "ok": true,
-      "partial": true,
-      "observedArticles": 14,
-      "newArticles": 9,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina"
-      ],
-      "inmetChecked": false,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-25T06:51:33.212Z",
       "ok": true,
@@ -556,14 +540,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-26T04:52:55.385Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 8,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-25T23:57:32.986Z",
+  "lastSuccessfulAt": "2026-12-26T04:52:55.385Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-25T23:57:32.986Z",
+      "checkedAt": "2026-12-26T04:52:55.385Z",
       "warnings": [
         {
           "id": "56826",
@@ -581,19 +581,6 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56842",
-          "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-26T00:00:00.000Z",
-          "endsAt": "2026-12-26T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
           "id": "56851",
           "title": "Baixa Umidade",
           "severity": "Perigo Potencial",
@@ -603,17 +590,6 @@
           ],
           "startsAt": "2026-12-23T00:00:00.000Z",
           "endsAt": "2026-12-28T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56843",
-          "title": "Chuvas Intensas",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2026-12-26T00:00:00.000Z",
-          "endsAt": "2026-12-26T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
@@ -638,12 +614,37 @@
           "endsAt": "2026-12-28T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56850",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO"
+          ],
+          "startsAt": "2026-12-28T00:00:00.000Z",
+          "endsAt": "2026-12-28T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56846",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [],
+          "startsAt": "2026-12-27T00:00:00.000Z",
+          "endsAt": "2026-12-27T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-25T23:57:32.986Z",
+      "checkedAt": "2026-12-26T04:52:55.385Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
