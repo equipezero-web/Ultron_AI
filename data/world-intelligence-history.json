@@ -4,10 +4,82 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-27T00:03:44.762Z",
-  "oldestEventAt": "2026-12-26T03:00:00.000Z",
-  "windowStartAt": "2026-12-26T00:03:44.762Z",
+  "updatedAt": "2026-12-27T05:39:26.461Z",
+  "oldestEventAt": "2026-12-26T07:00:00.000Z",
+  "windowStartAt": "2026-12-26T05:39:26.461Z",
   "events": [
+    {
+      "id": "event-36e7b6c7",
+      "category": "mundo",
+      "title": "Retrospectiva 2026: O ano da América Latina em imagens",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcG5oTk1UQ2pBcWU5eU1obDR4cmdpZDFFZkNNZmhOVi1ZMEJyak9relRjZVNRV2hLQVNoRFYtbWFhWWZ6RlhuV1RUWUFFZGpWVkVzNW92SjF3anRTd0FNeFZjLVY0dXZwTUxUdmNmMmRWSmlMYmlBTzV5S1Zmd25GbTFZbTJqLXBiYm83UHJ5UUFHT2JXcnpEQURUaVdrNkUyRnBNZE5zSXhERXdIYkHSAbwBQVVfeXFMTm5abXJjTDFxWXBKZWFMTFgzXzZlc25VQXQ1OThmVUVuTWVaMHg4Nk5TSlM0cHhPYzFXRUt4cXNqX1FYZGhKZWFoUzR6MGNiWlBOZzFJUlhpSGE3aE9FajRKTWRSVk50djNHV2l5V3NtcXNKSTBKZWE5MnZPVUVmNGt0eTJwQnR5Zm9xQlBidWZJOHQ1OXFJNWplOE9qRmJaazgtazRnQ2FxOVhEalZsdmJLbkNmUkM4cFVKcU0",
+      "description": "Retrospectiva 2026: O ano da América Latina em imagens &nbsp;&nbsp; O GLOBO",
+      "imageUrl": null,
+      "source": "O GLOBO",
+      "publishedAt": "2026-12-27T03:00:00.000Z",
+      "firstSeenAt": "2026-12-27T05:39:26.461Z",
+      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+    },
+    {
+      "id": "event-8c88950f",
+      "category": "santa-catarina",
+      "title": "Defesa Civil confirma novo tsunami meteorológico em Laguna, em Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbE1BbUlZY2lEdU1xVi1KX3lCcmhIM01BMzVqWFBlVm9IWVFHY1ZnNFhlbGIxSzd5dWpoQ3lSbV9hUndibDA2YzRTdERsOEZrZHIzMU9UWTVQRmsydFpJWm9YVHFycWp0X3k0bDBLRkJBV2JyY1NxR1pyR1VpNXk1bVEtZ3Q2ZWhCOFAxbTA1RWdIVnFWcWlZMDZSeF9ubVBucktmOEIzOURQXzB2M25kdW5xQ2pwNm56ME1Xb1NlRDh0LXFPcXFKeXpCRnEzUmM4QzVEZA",
+      "description": "Defesa Civil confirma novo tsunami meteorológico em Laguna, em Santa Catarina &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-27T01:04:00.000Z",
+      "firstSeenAt": "2026-12-27T05:39:26.461Z",
+      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+    },
+    {
+      "id": "event-e824d7aa",
+      "category": "clima",
+      "title": "Calor no Brasil supera temperaturas de áreas do Saara na véspera de Natal",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMDNvWmk1d25FcEFqbkVuT2x0bnZUMFlJb2ZBYVlzdUM1aU53VHVvamk2aE84VVlZMGliSG51dnEyekhJWXdLZmRpZ3BjMFA5dlFMS1NaMmlNRHgwcGpiRmUyanhkaFo1WXU3bmFQcmx3cy1kaFFYSlhTUTVESzFzQTc1RG1ETndZTHZxWXI3b1lYbkpZc3RLVy1tdmdyVGlsX1RMdnp1cTNOTkg4S2lsQ3BqN3MxVTVLcDNpY25nbVRIcm0wX010U1N4TzVYb1k",
+      "description": "Calor no Brasil supera temperaturas de áreas do Saara na véspera de Natal &nbsp;&nbsp; Tribuna do Agreste",
+      "imageUrl": null,
+      "source": "Tribuna do Agreste",
+      "publishedAt": "2026-12-27T00:16:00.000Z",
+      "firstSeenAt": "2026-12-27T05:39:26.461Z",
+      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+    },
+    {
+      "id": "event-d83ceb75",
+      "category": "clima",
+      "title": "Brasil registra, na véspera de Natal, temperaturas superiores às do Saara",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM21qSEpwcmpaY0ZMdEtqRk42XzdEa29wWFBvY1BUdVZ5QmJPNzB4cnMwNTlyOFRlbjNxaTN0VEROYmRaOGQ1SzJUb1NKTjNNVmQ0cDNkNTlucWdUTVdlZU1sZkdHYldtU3Z5Ym1NSmt6Q0ZxT2pDeHVKOTVBZVdxdHRMUWZsSW13RzdhZTFEdHEzcUhEM19qY2ZEd0Y1U3FTaFBQcjJjZENMMGl2RjN3cDFZeGlTZWxFNG5uZF84LTdRUVNBRkdHYjRBWQ",
+      "description": "Brasil registra, na véspera de Natal, temperaturas superiores às do Saara &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-27T00:16:00.000Z",
+      "firstSeenAt": "2026-12-27T05:39:26.461Z",
+      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+    },
+    {
+      "id": "event-1368c89e",
+      "category": "clima",
+      "title": "Na véspera do Natal, Brasil registra temperaturas mais altas que as do deserto do Saara",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObkdFTnlIalYwUG9QNWxHQnd5WFBrNmU1WGM3NEgtQTVIWlVSamdfRDZ1bUNlR1NQSTB5V2ZzdVB2TDJRU3F2Snh0RG9lajJqZ0xENHJnUzh1UFVZTVVYY3lRYVpUcDZPN29KS0NkMXc1UmRiRUd1bEJ4V2pTZjlrekYyWEJSVW01c1RaUHlXa2NndmhSWUN0OUdZeElHb1VMS2NzN3JtWlBUY2E1amZZMW5JLUxRcnB6ZXFoR3RR0gHDAUFVX3lxTE1hQ052dDR2cE1GTDNLOEdHLWpqTDNVTTNyTUxvcHJBVFZ1U2kyNlE3UXIzQmNEM3ZCZlAtVHoxa2dTZDhneG9UaDIzdHpMSW5hcTRpMzRoU195RkhyN3hGLTNPSnRsak9oY3JjU3pXNVJNTUlndWhQQWhwLTBvdm1XMExKVm1fR21YMnZyTS1FTmd3OHhsczNQU3dETlhiS2NrSGRzSUpWV25McmFROUo2aTBRdUpiTEZDWmsyczZqVEdGZw",
+      "description": "Na véspera do Natal, Brasil registra temperaturas mais altas que as do deserto do Saara &nbsp;&nbsp; Estadão",
+      "imageUrl": null,
+      "source": "Estadão",
+      "publishedAt": "2026-12-27T00:04:34.000Z",
+      "firstSeenAt": "2026-12-27T05:39:26.461Z",
+      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+    },
+    {
+      "id": "event-25c8a9bb",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na noite de hoje (26)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU3Q2T0drTFJSVU56UGtZcEVJQXlHT1BBZnN5TnZ6TUx6R1pCWHBhb0ZkdFZJemtWQzBxakhUc1ZFZ0VtYjVvWnlSYXpkeVZQbUFPbFdkYUpPek1aOXczYm9ERlk2SVJkYzMzQXZ1TS1Bc0hiZkFSUVFLNk1ET0FnYWJpNmVfQy1BQXNLZmtHMTdDel9zWHhuTHZJZFdQOVBKNlJTTHRGWVh3aWJf",
+      "description": "Principais notícias do mundo na noite de hoje (26) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-26T23:43:00.000Z",
+      "firstSeenAt": "2026-12-27T05:39:26.461Z",
+      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+    },
     {
       "id": "event-f92fb2f4",
       "category": "brasil",
@@ -18,7 +90,43 @@
       "source": "CNN Brasil",
       "publishedAt": "2026-12-26T22:38:47.000Z",
       "firstSeenAt": "2026-12-27T00:03:44.762Z",
-      "lastSeenAt": "2026-12-27T00:03:44.762Z"
+      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+    },
+    {
+      "id": "event-d2e91e47",
+      "category": "santa-catarina",
+      "title": "Temporal faz Itapema cancelar atividades da Vila de Natal na noite deste sábado",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnT1ZWZDhqc1dUTWhCM0kxazBLb2VuZXkyb3BCMmVpaG1sYUFrcTNvbmYwakVlNW5HRU9yTmUzSVB3Vy15MGF4R3BFbG92NEFpeWhEZVpfSkdxVDhwZU9IOEhiR2lpeURVd3kyMThKaDd6bkEzM1NjSA",
+      "description": "Temporal faz Itapema cancelar atividades da Vila de Natal na noite deste sábado &nbsp;&nbsp; CLICSC",
+      "imageUrl": null,
+      "source": "CLICSC",
+      "publishedAt": "2026-12-26T22:34:32.000Z",
+      "firstSeenAt": "2026-12-27T05:39:26.461Z",
+      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+    },
+    {
+      "id": "event-f0ef1c36",
+      "category": "mundo",
+      "title": "Mercado: Danilo quer Palmeiras, avanço por Lucas e ex-Fla perto de seleção",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRi1UbG92Tk5fOEF3bl9HWlBybHhxY0VJNmpxNmhyeDRJVGc0ZHMxdTdnMGFWSDhMd3EzNDg1YUpSYkpEbjY5bk1sTkU2WFhGZDZqampwWXktZFBBVWRBOXZQLVA1QVNfSVdvdmxkbUtWcXN6SXA0dFBlSUdOSmtWWkVhUUM4ZEJIOWVoNVpsWjluLXc3eHlCeGxSZjV6UDdYU3RSYWRlRnhMNkRTWjFZRUlKd2lteUFJTWJFRHRWTm8yaUU",
+      "description": "Mercado: Danilo quer Palmeiras, avanço por Lucas e ex-Fla perto de seleção &nbsp;&nbsp; UOL",
+      "imageUrl": null,
+      "source": "UOL",
+      "publishedAt": "2026-12-26T22:34:21.000Z",
+      "firstSeenAt": "2026-12-27T05:39:26.461Z",
+      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+    },
+    {
+      "id": "event-e0b4b368",
+      "category": "brasil",
+      "title": "Megainvestidor, Luiz Barsi manifesta confiança na recuperação do Banco do Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFlLZC0zSmFRQV92Z1ZkT25KUHFzY3YzcWhIMklYaXFPaXJxcnhzaVZ0RTRLbkJkUjhNTmpNV2R4N3hNd0FSR2VIZDhVYlpoMS1uZkZsLTczR2JMOXpDUDFubGRodG5EbHQ4ZFFFM1ZReTNNWVJNU3VrcHBXeEVUeVlMenE1RENfNS1RQW1DOXg2YmxfR0J4VFV2REYtMHF3cEFEWUtNaHZ5WGdRclFyQlBzNUE",
+      "description": "Megainvestidor, Luiz Barsi manifesta confiança na recuperação do Banco do Brasil &nbsp;&nbsp; Vero Notícias",
+      "imageUrl": null,
+      "source": "Vero Notícias",
+      "publishedAt": "2026-12-26T22:15:00.000Z",
+      "firstSeenAt": "2026-12-27T05:39:26.461Z",
+      "lastSeenAt": "2026-12-27T05:39:26.461Z"
     },
     {
       "id": "event-be9c4c40",
@@ -30,7 +138,7 @@
       "source": "TopElegance",
       "publishedAt": "2026-12-26T21:58:00.000Z",
       "firstSeenAt": "2026-12-27T00:03:44.762Z",
-      "lastSeenAt": "2026-12-27T00:03:44.762Z"
+      "lastSeenAt": "2026-12-27T05:39:26.461Z"
     },
     {
       "id": "event-49bdf929",
@@ -42,7 +150,7 @@
       "source": "Band",
       "publishedAt": "2026-12-26T21:31:13.000Z",
       "firstSeenAt": "2026-12-27T00:03:44.762Z",
-      "lastSeenAt": "2026-12-27T00:03:44.762Z"
+      "lastSeenAt": "2026-12-27T05:39:26.461Z"
     },
     {
       "id": "event-4c3f1e58",
@@ -55,6 +163,18 @@
       "publishedAt": "2026-12-26T21:17:00.000Z",
       "firstSeenAt": "2026-12-27T00:03:44.762Z",
       "lastSeenAt": "2026-12-27T00:03:44.762Z"
+    },
+    {
+      "id": "event-20abc5a0",
+      "category": "brasil",
+      "title": "Brasil registra novos recordes de temperatura em meio à onda de calor extremo",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqZC1ack9oemxWY0pNTjlNbm8tNDZUckZNSUtmcEMtTTlOUHl4NXpvQVFqdFRUWDRFaVlGUnNaTjFOek9vRldFQ0ZvcnpvNmJLZkFzM1Y4dnIwV0hxZmZYRzk4NGNfaXZFbW5yb0tHamlXblE",
+      "description": "Brasil registra novos recordes de temperatura em meio à onda de calor extremo &nbsp;&nbsp; ICL Notícias",
+      "imageUrl": null,
+      "source": "ICL Notícias",
+      "publishedAt": "2026-12-26T21:03:56.000Z",
+      "firstSeenAt": "2026-12-27T05:39:26.461Z",
+      "lastSeenAt": "2026-12-27T05:39:26.461Z"
     },
     {
       "id": "event-97b9217a",
@@ -415,73 +535,9 @@
       "publishedAt": "2026-12-26T07:00:00.000Z",
       "firstSeenAt": "2026-12-26T11:24:26.812Z",
       "lastSeenAt": "2026-12-26T11:24:26.812Z"
-    },
-    {
-      "id": "event-3eda0498",
-      "category": "clima",
-      "title": "Motoristas relatam granizo de cerca de 3 cm na Bandeirantes, em São Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmVYcGhZSjlYYU9hendXNjVxTWlXdnZOaWtlLUlSNmpVbFlBcnFaN05SOHg3TlZOYmhNeGQ3LV9rVTd1NDRBQXVMSEkySFdzOENvcmNHQWF2X0JQREV4eW1NRzVqaTVnb3ZTNHZmdjM5ajh2UC1DMS14Rkdqb09yZEJkOThzV2FBQ1E",
-      "description": "Motoristas relatam granizo de cerca de 3 cm na Bandeirantes, em São Paulo &nbsp;&nbsp; PIRANOT",
-      "imageUrl": null,
-      "source": "PIRANOT",
-      "publishedAt": "2026-12-26T04:24:09.000Z",
-      "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-27T00:03:44.762Z"
-    },
-    {
-      "id": "event-66b9c9d3",
-      "category": "mundo",
-      "title": "Agro em perspectiva: os desafios de hoje e as oportunidades de amanhã",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeGQ1TEVvb0FfMW1TclNtZDhNbkZYeERyUU80WDJucGNjd1NxRXlkOFlmMjU4NlFmcy1MdkRITmJRcE5hbUxGUndzclJ6bHdiTHVMSXU2WU5jajlhQVRmS2RXWUZDYnZnMzc3bUVmMWdzdFk4cGkwRzk4ckJjM2dhRk1yZ1B0b2JsMmZPSHdGRXdqMXFtekhranBTb0M2YW14MUs3QUM3eVV6VEgyZ20tNmhuWDNETFZMTWh6Xw",
-      "description": "Agro em perspectiva: os desafios de hoje e as oportunidades de amanhã &nbsp;&nbsp; R7",
-      "imageUrl": null,
-      "source": "R7",
-      "publishedAt": "2026-12-26T04:04:11.000Z",
-      "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-26T04:52:55.385Z"
-    },
-    {
-      "id": "event-917a324d",
-      "category": "brasil",
-      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 26-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaHBldGNIOFI4UHNKZ3dkSlpNWW1QV01PS2FrR25oV09yZVlhWVF1R1B3LTFOOHpUVFF1Vldjb0M0cFFMOHQtMUJBbl9yQUt0SHY3RllHcnlOazRoSlBkTFhnSDdNTDVvMG5iNHZrMk8takJZWXN2X3JYcThNSXAta2pRc3FCdURIMzkxbzl5c0prTWJDUnpEVVdNSmpZLXU2bW5WYWZrYkZkTWFhWG1PbThSRFMxZHR1dUt4WGZlWlkwNGs",
-      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 26-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-26T03:05:08.000Z",
-      "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-26T11:24:26.812Z"
-    },
-    {
-      "id": "event-af6482d5",
-      "category": "mundo",
-      "title": "Perspectivas 2027: Ameaça a Cuba ainda aponta rumos da América Latina sob a sombra de Trump",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcmx2bmJWSlhoN3FJSXdjWnIwaWkyS0wxb2oyY1JyQUNWNVZJdEtPWnM1VHlIeV9NYzFzQ1ZfYXR5Smo0VmdERlU2bWpJYWs0SWcwX1FNZGh3TVpNV2tkcWgzN2tPRHRBMVY0b2IzOGFtYXpQOWJQQnFyZ2VoOEZVQVVCZFUtUDdnUXJaekNsM2FYak8wTERENWc2RC15VHF4dUM5SmRucGlaR2NoRXFKRkMxamZCZ1liMnQzajNaT3VqSHIzQlZCR0lIN3doR1FtNHM0S0FlMVVCUGstbnBv0gHuAUFVX3lxTFB5MkMwUzNwWXZhcVo4ZGg3a2d2OU9CMkZRcUpPUjRZRF8taklaNElzR1VBX21Xb00wVktnaDBRRUxPQVlyTmlCZmdPbUphendYclpQRjNaOVkxZHhkVjh2am9uSTBWSHQwdjlsek5fRjB2dE1KX0VOQjlOdGVDYS1lakpPbFkyVWs2QkFnX05JRzViY3QxZXFKWUFYREx1bWZCaTdkaFVDN0dmWE54R2pkN1pZNVQ2WTd5ZFdRLWtjLUszckVuaUxnRFdYcjg4a29Gc3E4cDlTNi1qdGNCemtQTlJWSVpEOFlXYXlxLVE",
-      "description": "Perspectivas 2027: Ameaça a Cuba ainda aponta rumos da América Latina sob a sombra de Trump &nbsp;&nbsp; O GLOBO",
-      "imageUrl": null,
-      "source": "O GLOBO",
-      "publishedAt": "2026-12-26T03:00:00.000Z",
-      "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-26T04:52:55.385Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-26T04:52:55.385Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 8,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-26T11:24:26.812Z",
       "ok": true,
@@ -545,14 +601,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-27T05:39:26.461Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 10,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-27T00:03:44.762Z",
+  "lastSuccessfulAt": "2026-12-27T05:39:26.461Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-27T00:03:44.762Z",
+      "checkedAt": "2026-12-27T05:39:26.461Z",
       "warnings": [
         {
           "id": "56826",
@@ -636,7 +708,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-27T00:03:44.762Z",
+      "checkedAt": "2026-12-27T05:39:26.461Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
