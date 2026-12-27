@@ -4,10 +4,82 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-27T05:39:26.461Z",
-  "oldestEventAt": "2026-12-26T07:00:00.000Z",
-  "windowStartAt": "2026-12-26T05:39:26.461Z",
+  "updatedAt": "2026-12-27T12:06:37.778Z",
+  "oldestEventAt": "2026-12-26T13:15:00.000Z",
+  "windowStartAt": "2026-12-26T12:06:37.778Z",
   "events": [
+    {
+      "id": "event-a9f1fda8",
+      "category": "brasil",
+      "title": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKX1Y2bUtOLS1TQ1NFWGdUSVFhVzNrZ3R0N2JoNGJiUUU0MkJwRF95WFBBaEEtZEw0S0Jfc2RkU3lpOFM0RlJDWkg1SmkyMGxZRFRUMWhEdXp2RTdaM0pjODdHNNIBaEFVX3lxTFBhOV9PcjFtUU9lS3lxcHRrQkxqcmx2MW8xQ3Fxbm9zQmlNVUI1V2RpUFZUcHJGMkNNZGNYMENoeFRPX0N3TmlzQ3JIRzNXS0lMeG1Nc1ZlTUJsRGQ5NkQ2Mms2bFBFdFNJ",
+      "description": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina &nbsp;&nbsp; BBC",
+      "imageUrl": null,
+      "source": "BBC",
+      "publishedAt": "2026-12-27T10:46:15.000Z",
+      "firstSeenAt": "2026-12-27T12:06:37.778Z",
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
+    },
+    {
+      "id": "event-b2f75d45",
+      "category": "mundo",
+      "title": "Quem é o senegalês de 17 anos que o Palmeiras quer contratar? Verdão disputa promessa com gigantes",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYcHhTcHktdzRjWTdLZ2VHdVV5bHFfNERUTXNjSDF3NHA3cTVjYThxMjNQU0ZHbHE2NWVacXhmQVZFLW5zbkNlUWFHam91QmJlRXYxZjRuaHhFX1JzYTJBc2ZJTXdnb1ZzLWNlOTFiRVRMaGVvZ1NMSVRLVDY0RU0",
+      "description": "Quem é o senegalês de 17 anos que o Palmeiras quer contratar? Verdão disputa promessa com gigantes &nbsp;&nbsp; Portal ABC do ABC",
+      "imageUrl": null,
+      "source": "Portal ABC do ABC",
+      "publishedAt": "2026-12-27T10:22:18.000Z",
+      "firstSeenAt": "2026-12-27T12:06:37.778Z",
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
+    },
+    {
+      "id": "event-ffcdd9bb",
+      "category": "mundo",
+      "title": "Norte Run Eventos completa dois anos organizando corridas na capital",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQVmFubHlaRkxub1dTV0xCemVXOTNmMkRiWmoyWFZLOHh5cUpjUGVhVy1iYUVOYURrbXJWSm1FaVUxTGNRZlFzOEx5bVFjb1JqemZleGlwQTRNQi1Cbl9hTHJsbEh5eWJHQmwwMmlhVlloNWJvZHJLeVdUdlRxRHBhTkdTWXdZd3ZaTGZ6ZFM4UlpSVEhjOTdmeXVrVFN5RFEzbVQ1VC1yRTNOZWpfdFBROUYwRTZ5cl9lZER4Yk5nUUtiajBmc1VOc1EtQWViNjgwWTJWOTZ4MklyTkVNUkRoVlctczkwZENMeFlkOVEyeWxENmJ4VjY1N3YzLWRmandzVmRzXzlSSDhxOXk1LUpiMHZNQjYxWnhuRF84dg",
+      "description": "Norte Run Eventos completa dois anos organizando corridas na capital &nbsp;&nbsp; Roraima na Rede",
+      "imageUrl": null,
+      "source": "Roraima na Rede",
+      "publishedAt": "2026-12-27T10:04:00.000Z",
+      "firstSeenAt": "2026-12-27T12:06:37.778Z",
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
+    },
+    {
+      "id": "event-e0f76f5d",
+      "category": "santa-catarina",
+      "title": "Previsão do tempo em SC: domingo tem temporais à tarde, e frente fria deve trazer chuva na véspera do Réveillon",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVlURXdnYWliQy1hS084ZENhVTg3bmdwa2FkdWNPR21LZF9UQ193SDJDZVpkeC1Lb2FSNUVkN2dJU01fVEg1cUlKRjJhUlNRMHdXNGluaTRiNDlzQTNPbk90RHZxSnBiSS1raE1pUTVkTFpJbk40S0NIWm5QYjFKeTBpcVIwbnAyUDNPZU5QREdfNzFN",
+      "description": "Previsão do tempo em SC: domingo tem temporais à tarde, e frente fria deve trazer chuva na véspera do Réveillon &nbsp;&nbsp; CLICSC",
+      "imageUrl": null,
+      "source": "CLICSC",
+      "publishedAt": "2026-12-27T08:50:51.000Z",
+      "firstSeenAt": "2026-12-27T12:06:37.778Z",
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
+    },
+    {
+      "id": "event-56f940f",
+      "category": "mundo",
+      "title": "África em 2026: título da Copa Africana à espera de um campeão e campanha decepcionante na Copa do Mundo",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOXJkd0lEYnlZNUk0UWh3ZlBLNVRIUzhzNlk0ZE9WVm1XVEZBRnQ2N2NlaEdUdm9wQWVRR051M0xnNzJCU1IwZ1hEeGNic20tVi1URVVqcDRLdUZfb2ZyUTUwWTNJSnJ4djZCMGNUZGZ2RTd1OE0wVmIwRzI2S3gtbmxfeThjcUJrckdzbXNfeGx4bFpVY2x2YmFSTGpiQy1RQjhwVVE2UkdNSG1wTFJSZV9QNzZfb2ZUamlVdW0zN21Mc2NoTk1aQXQtSTdfdUppQnFTSVNkbFNCaGYwcl9JaHYzeVppcEhadTE4Nzl2U0llcXc",
+      "description": "África em 2026: título da Copa Africana à espera de um campeão e campanha decepcionante na Copa do Mundo &nbsp;&nbsp; Goal.com",
+      "imageUrl": null,
+      "source": "Goal.com",
+      "publishedAt": "2026-12-27T07:37:38.000Z",
+      "firstSeenAt": "2026-12-27T12:06:37.778Z",
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
+    },
+    {
+      "id": "event-647af5a0",
+      "category": "oceania",
+      "title": "Phillips faz pegada de uma mão e Nova Zelândia elimina Austrália por 228 no MCG - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DZV9OdFpGbUp0RWU2VXpnY3JXdzJrM29UYzZSWnh5ZkpFVGFhOHRqNGlWWFA2a0xUNHZMVExCTUdSUEpZYzV4ZDFNR0phdms",
+      "description": "Phillips faz pegada de uma mão e Nova Zelândia elimina Austrália por 228 no MCG &nbsp;&nbsp; 懂球帝",
+      "imageUrl": null,
+      "source": "懂球帝",
+      "publishedAt": "2026-12-27T07:30:16.000Z",
+      "firstSeenAt": "2026-12-27T12:06:37.778Z",
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
+    },
     {
       "id": "event-36e7b6c7",
       "category": "mundo",
@@ -19,6 +91,18 @@
       "publishedAt": "2026-12-27T03:00:00.000Z",
       "firstSeenAt": "2026-12-27T05:39:26.461Z",
       "lastSeenAt": "2026-12-27T05:39:26.461Z"
+    },
+    {
+      "id": "event-6ba2d0e0",
+      "category": "santa-catarina",
+      "title": "Defesa Civil confirma dois tsunamis meteorológicos em dois dias no Litoral Sul de SC",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5adFNQaV9uR1ZXYndyYjBuTGhzQUI4WFBuRnVEQl9NNjNvakx2R21vUEZhRHhEY2I2cWthUGticzFXS1VySWUtU3BZWTdEcWY4LWpkQnhkNVpycmtMX2V6SExwVHR6c2E4ZTVVSDl2LVM3MFNG",
+      "description": "Defesa Civil confirma dois tsunamis meteorológicos em dois dias no Litoral Sul de SC &nbsp;&nbsp; Espaço do Povo",
+      "imageUrl": null,
+      "source": "Espaço do Povo",
+      "publishedAt": "2026-12-27T02:07:47.000Z",
+      "firstSeenAt": "2026-12-27T12:06:37.778Z",
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
     },
     {
       "id": "event-8c88950f",
@@ -42,7 +126,7 @@
       "source": "Tribuna do Agreste",
       "publishedAt": "2026-12-27T00:16:00.000Z",
       "firstSeenAt": "2026-12-27T05:39:26.461Z",
-      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
     },
     {
       "id": "event-d83ceb75",
@@ -54,7 +138,7 @@
       "source": "Tribuna do Sertão",
       "publishedAt": "2026-12-27T00:16:00.000Z",
       "firstSeenAt": "2026-12-27T05:39:26.461Z",
-      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
     },
     {
       "id": "event-1368c89e",
@@ -66,7 +150,7 @@
       "source": "Estadão",
       "publishedAt": "2026-12-27T00:04:34.000Z",
       "firstSeenAt": "2026-12-27T05:39:26.461Z",
-      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
     },
     {
       "id": "event-25c8a9bb",
@@ -126,7 +210,19 @@
       "source": "Vero Notícias",
       "publishedAt": "2026-12-26T22:15:00.000Z",
       "firstSeenAt": "2026-12-27T05:39:26.461Z",
-      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
+    },
+    {
+      "id": "event-4e4fbcdb",
+      "category": "europa",
+      "title": "China, Filipinas e Europa: os obstáculos das carnes brasileiras em 2027 - Canal Rural",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ0VHcEtlU3BqUkJURng5Mm14TUhaMlJLZ2RCS0Y2XzZzS2VPRURYNGEwSlJtX0hjeDdyTjNBSFFQeENyZU1SOFkxMmszX1hSV2I2czFCZjF2YkJESzdYVkU0eG1aUXFWb2doWFhJRE0zVUpxZFQ5MGJfNVdLdm9WUUJQanFUVUhCY2NvSzFodU9xSU96djEtYUp1czBRSTVZcm1fcVVsX21yUGdkdEE",
+      "description": "China, Filipinas e Europa: os obstáculos das carnes brasileiras em 2027 &nbsp;&nbsp; Canal Rural",
+      "imageUrl": null,
+      "source": "Canal Rural",
+      "publishedAt": "2026-12-26T22:02:00.000Z",
+      "firstSeenAt": "2026-12-27T12:06:37.778Z",
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
     },
     {
       "id": "event-be9c4c40",
@@ -138,7 +234,7 @@
       "source": "TopElegance",
       "publishedAt": "2026-12-26T21:58:00.000Z",
       "firstSeenAt": "2026-12-27T00:03:44.762Z",
-      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
     },
     {
       "id": "event-49bdf929",
@@ -150,7 +246,19 @@
       "source": "Band",
       "publishedAt": "2026-12-26T21:31:13.000Z",
       "firstSeenAt": "2026-12-27T00:03:44.762Z",
-      "lastSeenAt": "2026-12-27T05:39:26.461Z"
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
+    },
+    {
+      "id": "event-9274feff",
+      "category": "brasil",
+      "title": "Brasil mobiliza 38 bombeiros para socorrer vítimas das enchentes no Paraguai",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3A0NzVIcFJ6QlFmSzBpeFUyeENRQXFyUE5GbkdCbHk5NnNLb1BKVG5HNHUyQ3pTcVVTQjJTYS1SbGw4ZllvOTJyWlBveVh2ZmJTY2ZrVnBoclNsM2Y4RWVmbGZKMEMtM1o3b1AzRXE5NkU3eGhYY0wyb1gyZlhTdzNhcEZmUFVHSHRJU2pRc1V6Z2VCUVJueDlvdXBTM2Z4WXhMRjBDeXR4WWx0bEU3NnJqUFdjZ2N1UTU5WXJYVU9uNExL",
+      "description": "Brasil mobiliza 38 bombeiros para socorrer vítimas das enchentes no Paraguai &nbsp;&nbsp; Fatos de Mato Grosso",
+      "imageUrl": null,
+      "source": "Fatos de Mato Grosso",
+      "publishedAt": "2026-12-26T21:28:00.000Z",
+      "firstSeenAt": "2026-12-27T12:06:37.778Z",
+      "lastSeenAt": "2026-12-27T12:06:37.778Z"
     },
     {
       "id": "event-4c3f1e58",
@@ -427,133 +535,9 @@
       "publishedAt": "2026-12-26T13:15:00.000Z",
       "firstSeenAt": "2026-12-26T16:55:59.989Z",
       "lastSeenAt": "2026-12-26T16:55:59.989Z"
-    },
-    {
-      "id": "event-c490639d",
-      "category": "mundo",
-      "title": "Retrospectiva 2026: sonho do Hexa adiado... fim das Bets... relembre os fatos do esporte",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMmtHbU5ybEFkVkxaRXpIbWJiT19pLUgzRHh0SEctV1ZEc19HYVNubVdPaDdoVUlTYU16NHlJVDI0aWNzY3Ruc2pLcEprLUkwWnJkUUttTFJsQ0Q0ZEh0WW9zX0JMMlp4cDREanlDQzdkSy01WUhobDB4TWlVM3FjNFdQZjBTUDFZYmdzVWtZYlIzYmwxNnlfNGxMc3F6TGUwa3hCc1BfMDk2VURlSWRWT1pFd2hvWjBUcTVhTEhqa1NNd1F1d3ZqZmpGUFBWdw",
-      "description": "Retrospectiva 2026: sonho do Hexa adiado... fim das Bets... relembre os fatos do esporte &nbsp;&nbsp; Portal O Dia",
-      "imageUrl": null,
-      "source": "Portal O Dia",
-      "publishedAt": "2026-12-26T12:00:00.000Z",
-      "firstSeenAt": "2026-12-26T16:55:59.989Z",
-      "lastSeenAt": "2026-12-26T16:55:59.989Z"
-    },
-    {
-      "id": "event-656f567e",
-      "category": "mundo",
-      "title": "Da Santa Sé a Aparecida, Jornal da Padroeira revisita 2026",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2p2NTNTRVVpV0p1QmwyTnVmeFdMcU9RbzVwbElvVjlkaVlCRDhUbjZFcVlnVmFWSU1USkN4YW95R1M3OGRobTdQLVZRZ3NqOTJxZ1NfOXpVNndBci1NSXlwRHpQOVBBNjF2Q29waGZtdXg3SmUtejNlUWNJV243WVp5U0F3MFo3aERwdVhpRi1IUXFaZXJBZ1FJNEk",
-      "description": "Da Santa Sé a Aparecida, Jornal da Padroeira revisita 2026 &nbsp;&nbsp; Portal A12",
-      "imageUrl": null,
-      "source": "Portal A12",
-      "publishedAt": "2026-12-26T10:04:32.000Z",
-      "firstSeenAt": "2026-12-26T11:24:26.812Z",
-      "lastSeenAt": "2026-12-26T11:24:26.812Z"
-    },
-    {
-      "id": "event-6b24eacd",
-      "category": "mundo",
-      "title": "Copa do Mundo de 2026: Brasil fracassa e agora encara a maior fila da história",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObHlodVlselBKakh3aUZRVDZvQW11cEIydkRJWkpSRGJTc25mc2hyQzlmdkNfQlBFa3ZCaGRPTGxUTzdDNU1sbjBDOHloak9iQ3I2QlFkTzJuQ3pDTEhMaWpMMjJLMHY1RENobExJWWZWVEhQOEpUellBbFU3MW5aX1pscUx0czE5SnBvS2pmMUM5cmtrNEEzcWtzZ1g5ZnVnUHZjaE40WmxYc09yTzZVanJNcWpaRnVpX0N1UERB",
-      "description": "Copa do Mundo de 2026: Brasil fracassa e agora encara a maior fila da história &nbsp;&nbsp; LANCE!",
-      "imageUrl": null,
-      "source": "LANCE!",
-      "publishedAt": "2026-12-26T10:00:00.000Z",
-      "firstSeenAt": "2026-12-26T11:24:26.812Z",
-      "lastSeenAt": "2026-12-26T11:24:26.812Z"
-    },
-    {
-      "id": "event-9fa9fbdd",
-      "category": "santa-catarina",
-      "title": "SC pode ter 40 °C no Natal e temporais no litoral",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQlVQY0xXQnlZUExrRlNDbDRKZ1JCMkI4ZldSeW8ycFB6dldidTJURGx6X21VeHZ4X3pnQ0J2UDFBckNWMEU5NWhQRkp6V1FmT0t4QTgtdTRWdXB5SGk1eExBLTFxTkFDLTAxdzdNcVBPUmg4enVXTEJFclNkbWJGN0NtTVdzSjA2TkswclJ5aEFfd3pjOTdjVlV4SV8xQUwwby1Lc081T3FKZ1NJTGVKeg",
-      "description": "SC pode ter 40 °C no Natal e temporais no litoral &nbsp;&nbsp; Real News",
-      "imageUrl": null,
-      "source": "Real News",
-      "publishedAt": "2026-12-26T09:45:40.000Z",
-      "firstSeenAt": "2026-12-26T11:24:26.812Z",
-      "lastSeenAt": "2026-12-26T11:24:26.812Z"
-    },
-    {
-      "id": "event-bf5e0044",
-      "category": "brasil",
-      "title": "F1: Relembre dez momentos inesquecíveis do Brasil na Fórmula 1",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbkltTFRqRkY0ajB1RFd4UVlmNG9zWkRfVEhGOWVwazBCUlExWDdtY3dIemZTTFk4ZTNnTWFaaWpwdDlUMU9hYmFSai1OX1l0d0lNOVN3aDlGVkFTa2pDWW1zQWNYWkZOc0kxa1FtaHVTck1OWmZWOTlwMVdMblFaTjhNdU90R3haZVluNHBLVXVCbGc",
-      "description": "F1: Relembre dez momentos inesquecíveis do Brasil na Fórmula 1 &nbsp;&nbsp; F1Mania.net",
-      "imageUrl": null,
-      "source": "F1Mania.net",
-      "publishedAt": "2026-12-26T09:28:45.000Z",
-      "firstSeenAt": "2026-12-26T11:24:26.812Z",
-      "lastSeenAt": "2026-12-26T11:24:26.812Z"
-    },
-    {
-      "id": "event-cfe84f59",
-      "category": "clima",
-      "title": "Verão começa hoje no dia mais longo do ano; Minas pode ter calor e mais de 200 mm de chuva acima da média",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVG1idkZWOE1JaGkzMUJDdFN1NjJEeDRVbU0wSjA1VV9HZmJ5YnlkdzBjaWhiWVZubEZPX1IwX1FXRnlZZm55ZWpNUXE5NVJ0UXJGa2Y2c1FTaHFtRnRiTmdxUl94OG9RU3Z2ekdkamdNRmxsSkVfNWkzcEVsbkNlVUcwRlJHLVllcEY1NEdtYVJ6QmZTR1Q2bV9GbV9aYUZQU0Z4VTAzWmVHdmtyX2ppbUpMd2d3cnVPUm12Yml1YXoydjBBOFBOMV9wcnZaV1lBVU40",
-      "description": "Verão começa hoje no dia mais longo do ano; Minas pode ter calor e mais de 200 mm de chuva acima da média &nbsp;&nbsp; radioeducadoramg.com.br",
-      "imageUrl": null,
-      "source": "radioeducadoramg.com.br",
-      "publishedAt": "2026-12-26T08:45:55.000Z",
-      "firstSeenAt": "2026-12-26T11:24:26.812Z",
-      "lastSeenAt": "2026-12-27T00:03:44.762Z"
-    },
-    {
-      "id": "event-b0af0469",
-      "category": "brasil",
-      "title": "Calor extremo no Brasil: relembre 10 eventos esportivos afetados",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSUpRNEgxWllscHNXNll4YnV3Q2xNLVhOZ2EzVXgwTU9aM0ZpQVFid0twX1o1Z2NleUZ3d3JoZmsxMXlEcG1TSlE1TDNyMVZ0S0trOGN2a0RzVGljLVBEWGtRc0xCYVptcEhQNkI5NDU0YlQ4YW1ReHZGN191NEpyRGhDZmV4cl85SmcyZnpkZjd2TzhGZXppa3JmOUNJdzJfYjRVOGJhSzUyem1mUkdnUVBVaWNLaU90cFVtaTVCb3FFMzhJSFVZelJRYXI4SEIzc3Z0MXR1NGhMUnhL",
-      "description": "Calor extremo no Brasil: relembre 10 eventos esportivos afetados &nbsp;&nbsp; UOL",
-      "imageUrl": null,
-      "source": "UOL",
-      "publishedAt": "2026-12-26T08:30:00.000Z",
-      "firstSeenAt": "2026-12-26T11:24:26.812Z",
-      "lastSeenAt": "2026-12-26T11:24:26.812Z"
-    },
-    {
-      "id": "event-b5d4e538",
-      "category": "mundo",
-      "title": "Prisão de Maduro, Copa, vitória de Lula, fuga de Flávio e fim da escala 6x1: relembre os principais acontecimentos de 2026",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOTkF3Q3lyaGE1aGlhU1hUYWRIZUduTU9mQjNWMTluQnd1TnV2NUFGbHpLdEVmczFWN3o0em5jT2ROSnVBVWIyYUx1c284dzB2enMyejcyM2phQ0lob3FxWnZibDN0OVQyTDk0LV9icFllemlJNlI4WXkxYi1mRFh5TnpBNXl1QV8tSldpU29VM015d2NKR1BVSk04R0dLNjRNcXZKMVN1WmcyN2dLeUMwZWV5bTBpWER0VGREbGhISVdWRmpLSVhpQkZzRzhGYm5iRTZMSS0zN2RZMmtuODRXaTA0Y3l0UDY2TFRKemtjYWxyOVZPN24xRFpTdlYtbjI3dUV5cHU3ZlBjZVNnejFHd3BHZEhQSXdnNXBPQzNIMU1fSTZo",
-      "description": "Prisão de Maduro, Copa, vitória de Lula, fuga de Flávio e fim da escala 6x1: relembre os principais acontecimentos de 2026 &nbsp;&nbsp; Terra",
-      "imageUrl": null,
-      "source": "Terra",
-      "publishedAt": "2026-12-26T08:00:00.000Z",
-      "firstSeenAt": "2026-12-26T11:24:26.812Z",
-      "lastSeenAt": "2026-12-26T11:24:26.812Z"
-    },
-    {
-      "id": "event-514878b4",
-      "category": "brasil",
-      "title": "Eventos climáticos extremos: Brasil amplia monitoramento e população pode receber alertas gratuitos pelo celular",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdVdueTVyXzZkRDBfQVZJQ3N0YWJyZlYtdzFMU2NHYkVMcEc4aFNZZGpZOHBBTEJhRkE3eEZmMC1mb2pTUnMySzF6UXQ5eThLZmJ5MlJlVlFndXJtY2NCRzNQTEtMbGt1cm02YlVTd083MEhpR3BqdlNLNS12MERZa0lKUVNJbmRwbGM4UTlJNWR3R09jcmlpMzAtTTBCQUJiUk9DZGRLc0V2OHZpbHZTYVVZczVmdkxOUmQ1OTRmNmJvb1ZYMllHM3lMNzdWQ01zdXZZazZSc2JOcGZQaTM00gHkAUFVX3lxTE5vTG4weUJWNVlZVzVJb2I3SzJlOS0wdmRRZHdhUUNBT2lqUVlFeHFqcF9sQWxTVXNoTC1QS0p5V0RUOU5TRmtQS29NRHBoSUJkOHJnYTJHMmFhNThhckVuVmNzNVhMdnlxUTJXODdnZDliMk1kWXJJWkhkTGp5S2gyS2RpLW1WNnFqSmFWNjNkWHFaNFNNcVVWUk5yT29TU0VRSm1OVkZxSHJBZlF6T3NjbF9iRVdwRVFDZXczd3VZNTFYYlVVdU9QVW8yVXd4M2RiNUFCZWliUzYwUkN1Z3NTMW5kcQ",
-      "description": "Eventos climáticos extremos: Brasil amplia monitoramento e população pode receber alertas gratuitos pelo celular &nbsp;&nbsp; Brasil 61",
-      "imageUrl": null,
-      "source": "Brasil 61",
-      "publishedAt": "2026-12-26T07:00:00.000Z",
-      "firstSeenAt": "2026-12-26T11:24:26.812Z",
-      "lastSeenAt": "2026-12-26T11:24:26.812Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-26T11:24:26.812Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 8,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-26T16:55:59.989Z",
       "ok": true,
@@ -617,98 +601,37 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-27T12:06:37.778Z",
+      "ok": true,
+      "partial": true,
+      "observedArticles": 15,
+      "newArticles": 9,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina",
+        "europa",
+        "oceania"
+      ],
+      "inmetChecked": false,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-27T05:39:26.461Z",
+  "lastSuccessfulAt": "2026-12-27T12:06:37.778Z",
   "latest": {
     "alerts": {
-      "checked": true,
-      "checkedAt": "2026-12-27T05:39:26.461Z",
-      "warnings": [
-        {
-          "id": "56826",
-          "title": "Onda de Calor",
-          "severity": "Grande Perigo",
-          "phase": "vigente",
-          "regions": [
-            "DO",
-            "DE",
-            "DO"
-          ],
-          "startsAt": "2026-12-23T00:00:00.000Z",
-          "endsAt": "2026-12-28T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56851",
-          "title": "Baixa Umidade",
-          "severity": "Perigo Potencial",
-          "phase": "vigente",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-23T00:00:00.000Z",
-          "endsAt": "2026-12-28T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56849",
-          "title": "Chuvas Intensas",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2026-12-28T00:00:00.000Z",
-          "endsAt": "2026-12-28T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56850",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO"
-          ],
-          "startsAt": "2026-12-28T00:00:00.000Z",
-          "endsAt": "2026-12-28T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56848",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2026-12-28T00:00:00.000Z",
-          "endsAt": "2026-12-28T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56865",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO"
-          ],
-          "startsAt": "2026-12-29T00:00:00.000Z",
-          "endsAt": "2026-12-29T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        }
-      ]
+      "checked": false,
+      "checkedAt": "2026-12-27T12:06:37.778Z",
+      "warnings": []
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-27T05:39:26.461Z",
+      "checkedAt": "2026-12-27T12:06:37.778Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
