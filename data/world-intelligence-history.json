@@ -4,10 +4,58 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-26T20:37:54.912Z",
-  "oldestEventAt": "2026-12-25T21:20:53.000Z",
-  "windowStartAt": "2026-12-25T20:37:54.912Z",
+  "updatedAt": "2026-12-27T00:03:44.762Z",
+  "oldestEventAt": "2026-12-26T03:00:00.000Z",
+  "windowStartAt": "2026-12-26T00:03:44.762Z",
   "events": [
+    {
+      "id": "event-f92fb2f4",
+      "category": "brasil",
+      "title": "Bitcoin caminha para queda inédita em sua história",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdzlpcVhIcmF6NVJjRnEtcmRCdVJRMktfbkozbHkzV0ZPTndnNXB0a1h5aVZZbDJUVmFTZ1piV3FYbzItS3oxQnczQXpqNDZDZnF0dGRvWk9uSHRvM2w4djB6NHZVUjRjZU9UMlV1LWRqeTNuelZwakhjelJpQlRoc1NsTGQ2clpwV0gzdTR6aWVrTE5DV0tTcmV1TmZYczVkcEtKajFUYVNSc0ZoRTZ3RjMyVU9CV20zQ0I3V1VyLThsYTZuVXRzSA",
+      "description": "Bitcoin caminha para queda inédita em sua história &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-26T22:38:47.000Z",
+      "firstSeenAt": "2026-12-27T00:03:44.762Z",
+      "lastSeenAt": "2026-12-27T00:03:44.762Z"
+    },
+    {
+      "id": "event-be9c4c40",
+      "category": "santa-catarina",
+      "title": "Alerta de temporal com raios e rajadas atinge Vale do Tijucas e Grande Florianópolis",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSFI0TVZLMHQ2ZU1yZHlQcmRSNE1ySHNLc2JJT2Rwam9kNkZKbGdwNllTek9Qa3Q1MjFtdTdmWXpKUXdHZHZpNlREaGlyZlpyUHJJTHQ5aWZDRk52QnpLSnZOcndDNDJnbzB2ZVViVU1Jb3Rqd05QcjFteUlJX3RVQXYzclg1VmpBYTA4QlNxaU9hcmFkTGhGVEdCclV6elFKcElaVlBGdzAyYnQtQkw2TmREZ05fcW5DNS0taWVR",
+      "description": "Alerta de temporal com raios e rajadas atinge Vale do Tijucas e Grande Florianópolis &nbsp;&nbsp; TopElegance",
+      "imageUrl": null,
+      "source": "TopElegance",
+      "publishedAt": "2026-12-26T21:58:00.000Z",
+      "firstSeenAt": "2026-12-27T00:03:44.762Z",
+      "lastSeenAt": "2026-12-27T00:03:44.762Z"
+    },
+    {
+      "id": "event-49bdf929",
+      "category": "brasil",
+      "title": "Veja shows que fizeram história no Brasil em 2026",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORFFlbkY5c3UxQU16OTd4QUxDQW54Y1V1dmp2SmFjSnNoTXE2b0U2d3JNd2djdklMSnljOFlad3I3Q3dZS08xMC04dUoxYUpuVEx5Und6ck5yMkNnbzVoV2JxNHM3OVdnQW90Rnhyc1NXYURrNG9FN3JwT1hUbG04T0g5eHlvdGVTTmswbklpNjRTY01leHpOckpjUQ",
+      "description": "Veja shows que fizeram história no Brasil em 2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-26T21:31:13.000Z",
+      "firstSeenAt": "2026-12-27T00:03:44.762Z",
+      "lastSeenAt": "2026-12-27T00:03:44.762Z"
+    },
+    {
+      "id": "event-4c3f1e58",
+      "category": "brasil",
+      "title": "A história do Chester, a ave criada no Brasil para disputar a ceia com o peru",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2xZQ2dyWHpIS1dBR2RiQlhNVFNHTjJXR3E0YTNTR0FoOHF4dUNUcmJGQUZPVV9UVFNCLVFlOG5VREdwMkdSZ2hfdUpmLTdJTzczX0lJcmxGN09pRGtleHdMWDhHREZlcnhxVTZ1M2c4Z1VzSlpWTzR5X0JYeXVCM2RBbkhsaTAyUmpvdmVZM0ZmSTZFY2tOSE9yMHpfbWFPd1lJRkRUc1dZMVRzZHZ4b29zbTBQZF8xMHZlLQ",
+      "description": "A história do Chester, a ave criada no Brasil para disputar a ceia com o peru &nbsp;&nbsp; diariodenoticias.com.br",
+      "imageUrl": null,
+      "source": "diariodenoticias.com.br",
+      "publishedAt": "2026-12-26T21:17:00.000Z",
+      "firstSeenAt": "2026-12-27T00:03:44.762Z",
+      "lastSeenAt": "2026-12-27T00:03:44.762Z"
+    },
     {
       "id": "event-97b9217a",
       "category": "santa-catarina",
@@ -18,7 +66,19 @@
       "source": "ND Mais",
       "publishedAt": "2026-12-26T19:33:48.000Z",
       "firstSeenAt": "2026-12-26T20:37:54.912Z",
-      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+      "lastSeenAt": "2026-12-27T00:03:44.762Z"
+    },
+    {
+      "id": "event-ac7a2077",
+      "category": "mundo",
+      "title": "Em meio a pressão, Cuba pede diálogo: 'Governo dos EUA está interessado?'",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUUpaaXIzU0FHaTRNdDBRMkpTakZoenVlVW5LbzNvQklPWGJPVzlsQndzVDBIN3BpQUpzUWN2QWlocGJJUVY3aVZGZGxrZk1kS2x6TEdSa3RhT3c2TXZkRnE4MmRaR1RmSTRxV0p4WkZMY3JZQlEzS2Z5aVZPaG1LQnVxbEprdXc1by05T1VlLTZJRzU4cDJfRU9BUU9PQ0RGMVlXbFloMjJlbW1ici1oRkN4UnpWODlyY3ByLUZuMFlVOVRJOXhwSGtyT1o0T20xcDlPcGNB",
+      "description": "Em meio a pressão, Cuba pede diálogo: 'Governo dos EUA está interessado?' &nbsp;&nbsp; UOL Notícias",
+      "imageUrl": null,
+      "source": "UOL Notícias",
+      "publishedAt": "2026-12-26T19:21:05.000Z",
+      "firstSeenAt": "2026-12-27T00:03:44.762Z",
+      "lastSeenAt": "2026-12-27T00:03:44.762Z"
     },
     {
       "id": "event-9c6990d8",
@@ -30,7 +90,19 @@
       "source": "CBJ | Confederação Brasileira de Judô",
       "publishedAt": "2026-12-26T19:17:00.000Z",
       "firstSeenAt": "2026-12-26T20:37:54.912Z",
-      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+      "lastSeenAt": "2026-12-27T00:03:44.762Z"
+    },
+    {
+      "id": "event-28d13294",
+      "category": "brasil",
+      "title": "Qual a temperatura mais alta já registrada no Brasil?",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMnFZNDhqdWtNNEJlRkhGd1JCQlgyd0ExOWpfR0h2d085UEoyQnVmMUtDWjVmS19GOEVzVjM5cmFwc2ozT1hXQWpSV01oVGNrNmFZeHBqRnFkVkNkWVVMZmpGOXNGWUNaYnU4ZkFGVlU5MUJ1cDZfNEp6QXJpR2F6ZUxfcEdWNHhhbEZ2NDlaR3FtWE96NnY0Qk8taGpyNy1Yb3BnT3RPZmhlRlNVM2ZMSmtFZS1xbUE5Z2FVSEcwei1xT2ItQ0lIUtIB1wFBVV95cUxNd0RNY2RjQ2hDNnljTS0xZmVDU1ZRNVBmWVp0ZmltTGFoUDd4blZidk94YldJVEZUaUVFVFBKTHVuQWdmZE9MT2NBQ2V2UjB4MUNjMzFxLWoxcjRHcTdadUdpcTV4eHgwWThiZUpPVmJYWmlvNjZUTkJKblNEck1Da3lMVVV3U3p0d1NHLWlOcXJLTXR4XzNaR29ZdGk3TjZnejBCY09JRHNmcHdCaGY4TUhwa0lpbmNEUUw4ZGhjeGJmM293TmtaLWhMUFZaUUp6dG9RZkl1MA",
+      "description": "Qual a temperatura mais alta já registrada no Brasil? &nbsp;&nbsp; Globo",
+      "imageUrl": null,
+      "source": "Globo",
+      "publishedAt": "2026-12-26T19:08:20.000Z",
+      "firstSeenAt": "2026-12-27T00:03:44.762Z",
+      "lastSeenAt": "2026-12-27T00:03:44.762Z"
     },
     {
       "id": "event-1ef971d4",
@@ -67,6 +139,18 @@
       "publishedAt": "2026-12-26T18:42:59.000Z",
       "firstSeenAt": "2026-12-26T20:37:54.912Z",
       "lastSeenAt": "2026-12-26T20:37:54.912Z"
+    },
+    {
+      "id": "event-60f0c6c0",
+      "category": "mundo",
+      "title": "Principais notícias internacionais da tarde (26)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjh1aTJDRTVmVEtlcDdRLTNMdTJ6cVhGOW5iQWxNSW5uMkZLbTRteUR0bk5zYk9BdGxvTWZ5bEdPQlBTVGVmZEc1Nnc1QmZ2TkJRMXJNdHU2UmtoNzBtd3pQVzlvd0lCM2QxQzhZSy1mNkJIWDFjdUxZZUFEQ2pyR3E1NFA4cWN4X2xGU3NfMGVnVDhhbTNzU2NKRE9IbkFMUUl1Q21DajhLdw",
+      "description": "Principais notícias internacionais da tarde (26) &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-26T18:42:59.000Z",
+      "firstSeenAt": "2026-12-27T00:03:44.762Z",
+      "lastSeenAt": "2026-12-27T00:03:44.762Z"
     },
     {
       "id": "event-9016c821",
@@ -114,7 +198,7 @@
       "source": "Santa Catarina em Pauta",
       "publishedAt": "2026-12-26T17:15:00.000Z",
       "firstSeenAt": "2026-12-26T20:37:54.912Z",
-      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+      "lastSeenAt": "2026-12-27T00:03:44.762Z"
     },
     {
       "id": "event-5a9e8816",
@@ -294,7 +378,7 @@
       "source": "radioeducadoramg.com.br",
       "publishedAt": "2026-12-26T08:45:55.000Z",
       "firstSeenAt": "2026-12-26T11:24:26.812Z",
-      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+      "lastSeenAt": "2026-12-27T00:03:44.762Z"
     },
     {
       "id": "event-b0af0469",
@@ -342,7 +426,7 @@
       "source": "PIRANOT",
       "publishedAt": "2026-12-26T04:24:09.000Z",
       "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-26T20:37:54.912Z"
+      "lastSeenAt": "2026-12-27T00:03:44.762Z"
     },
     {
       "id": "event-66b9c9d3",
@@ -379,97 +463,9 @@
       "publishedAt": "2026-12-26T03:00:00.000Z",
       "firstSeenAt": "2026-12-26T04:52:55.385Z",
       "lastSeenAt": "2026-12-26T04:52:55.385Z"
-    },
-    {
-      "id": "event-491cbd4f",
-      "category": "brasil",
-      "title": "Tudo sobre Avenida Brasil 2: Estreia, elenco, história e os mistérios da trama da Globo",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdlF3Y0ZGUkFyMTBrNFNRbU1NX2dleENuMElXSjJuNW5qWjFMN0o2eHFJSUFYWnV5N1dkWUpUN1ZxWHlZa0xuc1JFNEdCQTVrS3RBTmc2WjF5SWdLRlZyODhiQjhuOWtqTUFNU3YzNXQ4WDJrQkg0dUdTNGpRcUtyVHNobkYwb2EyeGpBNkVWZUZmOXZEb09nSS1xU0JKem93aENVVUpzTG5MX0RGeFFhR0UzTzdkNVdTWjlWVnBkYlBrb2s3eEtaaFA4MC1tSXlONHV2T2w1TQ",
-      "description": "Tudo sobre Avenida Brasil 2: Estreia, elenco, história e os mistérios da trama da Globo &nbsp;&nbsp; Observatório da TV",
-      "imageUrl": null,
-      "source": "Observatório da TV",
-      "publishedAt": "2026-12-25T23:56:33.000Z",
-      "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-26T04:52:55.385Z"
-    },
-    {
-      "id": "event-16d1dd57",
-      "category": "santa-catarina",
-      "title": "Tsunami meteorológico provoca avanço repentino do mar e assusta banhistas em praias de SC; veja imagens",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNN24zalNnZUVUNms0clVUbC1lZVI1TWhpdDZIQmViSllOdWNqRk92MmFvR3VLUUJqWlJVWXdZTnJEZDRhNFdyLUpUemljZ2JJcDhFRlpjTlJvSl9BMDJFTW9CT3NsZld2Nnp2aVlVUEpVSk5ycU5yd0paeVRTa3ljZWJ6X3JUc0xaSk1CbXU3T01pbTZRR2MwbjB5aGZhVWF4OE53WUQ3Rk93N2RDSEhBWVltUm9UMThpLWw3WVZyc05zd0JRa3d1X3VNS1NoTVh6eVNBcjFPZUhrYlBKWXJkWGNsaVFMUEVNampUX3M0OTA0VDNfUmtFUEtJSmc4dzFGcmdPbHpxZGZQNEV3VHBibzhhZ0psU1hCY0E",
-      "description": "Tsunami meteorológico provoca avanço repentino do mar e assusta banhistas em praias de SC; veja imagens &nbsp;&nbsp; GZH",
-      "imageUrl": null,
-      "source": "GZH",
-      "publishedAt": "2026-12-25T23:46:41.000Z",
-      "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-26T04:52:55.385Z"
-    },
-    {
-      "id": "event-74ecd24",
-      "category": "brasil",
-      "title": "Cidade de São Paulo registra Natal mais quente da história",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcFBTLWNUcF82elplQ09XeWRYeWt2ZjdYT0Vhd2o4dHd3b2Q3SnZoQVk1Snk2QzNDdkNzZlkxVjZyOWlITnRIM0tsbjBxMGNLZDVOTnFSaW9fZWxhMVJuTVJSNnhPOGtuSHA0ZkZnVEM5c0RWTFk0b0NwQ1VzeFRuT3NhQXN3WE5BVE9CaUoxNS0zVks3OEZRSw",
-      "description": "Cidade de São Paulo registra Natal mais quente da história &nbsp;&nbsp; Times Brasil | CNBC",
-      "imageUrl": null,
-      "source": "Times Brasil | CNBC",
-      "publishedAt": "2026-12-25T23:19:00.000Z",
-      "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-26T04:52:55.385Z"
-    },
-    {
-      "id": "event-5d4a5ae3",
-      "category": "mundo",
-      "title": "Rafael Reis: Tem futebol no Natal? Saiba onde a bola não para nem nos dias 24 e 25",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUzlZbXNIdGhLVDU4dlRtZFNzcUNwLW5DUUNLVlpXcU1FQUw1SGVfbjEtdWgzMmtzODVicjVoLTJPa1pzNk8zcWlQYk9laHFFRzdqNERvMzlDa2ZKSVJhRGx3bUJNV3BpbGhjS1liVl91UkRYQXpoMFNQQjEyOUxoeG1xUE5fc0lQakJwa3RISTB0NVF5Snd0d0xPTUZMelZQRWJ4NHAyVkxoMldrS25XS01sUDRLTnllQnFCamdxUEo1WlhabTQtUWF3bG1semVfaUtXNmtscHI1UQ",
-      "description": "Rafael Reis: Tem futebol no Natal? Saiba onde a bola não para nem nos dias 24 e 25 &nbsp;&nbsp; UOL",
-      "imageUrl": null,
-      "source": "UOL",
-      "publishedAt": "2026-12-25T23:15:12.000Z",
-      "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
-    },
-    {
-      "id": "event-387b75c0",
-      "category": "santa-catarina",
-      "title": "Monitoramento Meteorológico DC/SC 25/12 19:40 - Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeTdsNkR3ak56SjYtbXJWQlF1QjBacmdmX21wREVPbmx5SGcwdFlSb1Nnb0FEbU9tNjRyNEdoV3FnTnFYNWxjUVI4VzRuWjlTRENjODhnS292THF5UkFVY29QUE9BMXoyNlZOVDJBdGMwYm1pMnB2MjFlMTdkUXhxNHRoZWd2QmpDUEN1Vg",
-      "description": "Monitoramento Meteorológico DC/SC 25/12 19:40 &nbsp;&nbsp; Defesa Civil - SC",
-      "imageUrl": null,
-      "source": "Defesa Civil - SC",
-      "publishedAt": "2026-12-25T23:09:06.000Z",
-      "firstSeenAt": "2026-12-26T04:52:55.385Z",
-      "lastSeenAt": "2026-12-26T11:24:26.812Z"
-    },
-    {
-      "id": "event-cfc1f953",
-      "category": "mundo",
-      "title": "Sobe para 74 o número de mortos após deslizamento de terra no Peru",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkUyWnNsM1JveGZxc0gwX2tJQ2VLVy1vQ2hlUnctNmlqQTZKRk5weVNTdGczVjRXUy1lVnZlZTBtaUJ2SGVJQ2Q4Tnd5OXd2ZjNwTWcwZmo5Qk1jN21OOEFGRVB6SGNSVTFIbkhERkowNEFqaXZQcTM4SHgwVXZKcXhKMlFqdkc1Z05DWG0yZ1VFNnFnU2dCdjdSX19kOEljdFRCOTdEMS1jcEE",
-      "description": "Sobe para 74 o número de mortos após deslizamento de terra no Peru &nbsp;&nbsp; SBT News",
-      "imageUrl": null,
-      "source": "SBT News",
-      "publishedAt": "2026-12-25T21:20:53.000Z",
-      "firstSeenAt": "2026-12-25T23:57:32.986Z",
-      "lastSeenAt": "2026-12-25T23:57:32.986Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-25T23:57:32.986Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 14,
-      "newArticles": 12,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-26T04:52:55.385Z",
       "ok": true,
@@ -533,14 +529,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-27T00:03:44.762Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 12,
+      "newArticles": 7,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-26T20:37:54.912Z",
+  "lastSuccessfulAt": "2026-12-27T00:03:44.762Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-26T20:37:54.912Z",
+      "checkedAt": "2026-12-27T00:03:44.762Z",
       "warnings": [
         {
           "id": "56826",
@@ -558,20 +570,6 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56870",
-          "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO"
-          ],
-          "startsAt": "2026-12-27T00:00:00.000Z",
-          "endsAt": "2026-12-27T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
           "id": "56851",
           "title": "Baixa Umidade",
           "severity": "Perigo Potencial",
@@ -581,17 +579,6 @@
           ],
           "startsAt": "2026-12-23T00:00:00.000Z",
           "endsAt": "2026-12-28T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56847",
-          "title": "Chuvas Intensas",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2026-12-27T00:00:00.000Z",
-          "endsAt": "2026-12-27T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
@@ -619,12 +606,37 @@
           "endsAt": "2026-12-28T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56848",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [],
+          "startsAt": "2026-12-28T00:00:00.000Z",
+          "endsAt": "2026-12-28T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56865",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO"
+          ],
+          "startsAt": "2026-12-29T00:00:00.000Z",
+          "endsAt": "2026-12-29T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-26T20:37:54.912Z",
+      "checkedAt": "2026-12-27T00:03:44.762Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
