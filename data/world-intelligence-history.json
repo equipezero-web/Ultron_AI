@@ -4,10 +4,130 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-27T12:06:37.778Z",
-  "oldestEventAt": "2026-12-26T13:15:00.000Z",
-  "windowStartAt": "2026-12-26T12:06:37.778Z",
+  "updatedAt": "2026-12-27T18:02:08.219Z",
+  "oldestEventAt": "2026-12-26T18:24:00.000Z",
+  "windowStartAt": "2026-12-26T18:02:08.219Z",
   "events": [
+    {
+      "id": "event-98935f5c",
+      "category": "santa-catarina",
+      "title": "Defesa Civil alerta para temporal com raios e rajadas de vento em 19 cidades do Norte de SC até as 17h27",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcS1EakVWdnFPaHJlaXRjLUg0aV94X0RHcG1zOWJkRmdNbkJhaEt2bHVNY1ZxLUhnMUN1QmFPTHh6b2E2alVzVDdubnlBd1YwcTdzMTBONjg3a3NLMW9xUDl0TnZhNm1naU96NlJSS1ZJdTlEYjlwcV9xZWk4MWRtU3hzTU9hV3VEbXFxRnc0X3lxdGo2YjZDNWJXTGxEaUc2TmlRQlBR",
+      "description": "Defesa Civil alerta para temporal com raios e rajadas de vento em 19 cidades do Norte de SC até as 17h27 &nbsp;&nbsp; CLICSC",
+      "imageUrl": null,
+      "source": "CLICSC",
+      "publishedAt": "2026-12-27T17:52:38.000Z",
+      "firstSeenAt": "2026-12-27T18:02:08.219Z",
+      "lastSeenAt": "2026-12-27T18:02:08.219Z"
+    },
+    {
+      "id": "event-6220beab",
+      "category": "brasil",
+      "title": "Giro de Notícias pelo Brasil neste domingo (27)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQTNYM3pIM0lGeDlxeFExUFFtVEc4bEZOdndYOUlKOWt3ZGE5YmJnY1pBNWRlaFVEbDN1MFdFSkdYZGJfbzQ4ek1PT21vYnJzVkQ1dnlEa2QxdVhsNURKcExIOFVCSUZlR1B5ZFNqTzZreVlILXoxdlFYcHlYdkVHYk5UbGliVk1uUVI5UFJ4VGoxcnc1NXJlYUtnVmRpaFk",
+      "description": "Giro de Notícias pelo Brasil neste domingo (27) &nbsp;&nbsp; São Joaquim Online",
+      "imageUrl": null,
+      "source": "São Joaquim Online",
+      "publishedAt": "2026-12-27T17:34:59.000Z",
+      "firstSeenAt": "2026-12-27T18:02:08.219Z",
+      "lastSeenAt": "2026-12-27T18:02:08.219Z"
+    },
+    {
+      "id": "event-118ccef1",
+      "category": "santa-catarina",
+      "title": "Alerta de tempestade coloca cidades de SC em perigo neste domingo (27)",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNkdVSUltZUZIWlluWGtscS05VEpUY25ZMjIzakIxOVl1eEFRdE9fc3Vqd25ybWw3QWlYUXhXb3dKSGFNaXE3YXlGNncyVkh3d0czQThNd0g0Z0JablpoMm1rUnpja2oxUnMtbV9PQVVIN294dlpkcUZuYnJPX21xbDBDNlA",
+      "description": "Alerta de tempestade coloca cidades de SC em perigo neste domingo (27) &nbsp;&nbsp; SCC10",
+      "imageUrl": null,
+      "source": "SCC10",
+      "publishedAt": "2026-12-27T17:33:16.000Z",
+      "firstSeenAt": "2026-12-27T18:02:08.219Z",
+      "lastSeenAt": "2026-12-27T18:02:08.219Z"
+    },
+    {
+      "id": "event-7050d060",
+      "category": "mundo",
+      "title": "A economia brasileira e o que a Folha escolhe ignorar",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdHlSYnBIaE1YamxaaUJ0blY5U1lDMEJRajZDUFBVaTdNVFV0QjZ1b3l2VzVWVE1FQWJqOU1HWk1pb2tOUkZVb3c4cUFXT3RkZzZFUlZSSnB1cGg0QW9HSEdDRzRpQVdhU2s5Q2NTcmFCeUE3ajhnbnlhY3VyNmJ5VC01blp0dmxr",
+      "description": "A economia brasileira e o que a Folha escolhe ignorar &nbsp;&nbsp; ICL Notícias",
+      "imageUrl": null,
+      "source": "ICL Notícias",
+      "publishedAt": "2026-12-27T17:28:22.000Z",
+      "firstSeenAt": "2026-12-27T18:02:08.219Z",
+      "lastSeenAt": "2026-12-27T18:02:08.219Z"
+    },
+    {
+      "id": "event-dbb7d6ff",
+      "category": "brasil",
+      "title": "EBC esclarece atuação na cobertura da posse",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-esclarece-atuacao-na-cobertura-da-posse",
+      "description": "A Empresa Brasil de Comunicação ( EBC ) esclareceu, neste domingo (27), que sua responsabilidade pela geração e distribuição do sinal da posse do presidente Luiz Inácio Lula da Silva, marcada para 5 de janeiro de 2027, está restrita à cerimônia oficial. A empresa não é responsável pela geração do sinal dos shows que integram a programação do festival cultural. A EBC informou que receberá o sinal do festival e avalia a possibilidade de sua exibição na TV Brasil , assim como faz regularmente com outros eventos de relevância artística e cultural em diferentes regiões do país. Notícias relacionadas: EBC adota medidas para implantar escala 5x2 para todos os empregados. EBC e Ancine lançam edital para produções audiovisuais independentes. EBC aprova política de diversidade e inclusão . Em nota, a empresa reafirmou que “a valorização e a difusão da cultura integram a missão institucional da comunicação pública”. Cultura e comunicação pública A promoção da diversidade cultural brasileira e a ampliação do acesso da população às manifestações artísticas estão entre os compromissos da comunicaç",
+      "imageUrl": "https://imagens.ebc.com.br/8bOnulw-XkEULe9k0bXqaZNGQGw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/04/26/imagem_do_whatsapp_de_2024-04-26_as_18.18.58_275d5766.jpg?itok=h0lkWLbo",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-27T17:19:00.000Z",
+      "firstSeenAt": "2026-12-27T18:02:08.219Z",
+      "lastSeenAt": "2026-12-27T18:02:08.219Z"
+    },
+    {
+      "id": "event-899d02e2",
+      "category": "brasil",
+      "title": "Fitch vê difícil retorno do Brasil ao grau de investimento",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUlhHWTJNX2ZpZk9vTzduSERzcmZFRUJnYWxoWlMwQ0pRSElmRUtidXZjQTBjNWxHOGlSbk5NRndaQ3pKaHd0VjZ0S3p1NlBfcXBDVEE4WXEtR191WVl1RE1PMkFpVVY0WHlqbC1sQ1dUM3dzdWplQWlGdDN0cUtQRTFGeTNKRE5uODU5TmxjaUFpMU1hWTZxZA",
+      "description": "Fitch vê difícil retorno do Brasil ao grau de investimento &nbsp;&nbsp; Vero Notícias",
+      "imageUrl": null,
+      "source": "Vero Notícias",
+      "publishedAt": "2026-12-27T16:30:00.000Z",
+      "firstSeenAt": "2026-12-27T18:02:08.219Z",
+      "lastSeenAt": "2026-12-27T18:02:08.219Z"
+    },
+    {
+      "id": "event-2a2990ae",
+      "category": "santa-catarina",
+      "title": "Após sábado de 41°C e vendaval, temperaturas despencam e SC tem risco de novos temporais",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSlZHUkV3d3BucldkSjMySTE4LWlhRzctZDZmaXkzVTd6M2V2bXFKWlZfRlJFYWs3OGFzVUJYaUFXMUlCMVVkOHhSR2tCZVJBMm94dlBPX2I5bjNFa2M1OThsbjV4TUo3b2xjY3F1d1haTm1kZUtiSi1aNV9OVHpwaE1WVFJCUnQ3ODRLa19GVkprNnVScVhZbTJUOVE4a2kxS0tyUFFZU2Q1RkNLVm14UkNwSGRoZUJXMTRDTmhDSDFwRUZp",
+      "description": "Após sábado de 41°C e vendaval, temperaturas despencam e SC tem risco de novos temporais &nbsp;&nbsp; 4oito",
+      "imageUrl": null,
+      "source": "4oito",
+      "publishedAt": "2026-12-27T16:02:00.000Z",
+      "firstSeenAt": "2026-12-27T18:02:08.219Z",
+      "lastSeenAt": "2026-12-27T18:02:08.219Z"
+    },
+    {
+      "id": "event-85636816",
+      "category": "mundo",
+      "title": "Brasileirão perde público pelo 2º ano seguido e vira 9º no mundo",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3ZqWXlQdWExUHVqQi1RZGFHa3BiRnF2dDQyUEFJbHBZdWpZWk9NUHRUUC1yLWNPS3hKcDctMUtNa0RoWnEzMFRzbVVBMU1HYWhMWlF6QXM0VC16NkV3dHloMUN6c2JvdGlUSjhXenVsdUc5TWR0TU1UTDRyeXlBZ2p2OUs3WjBqaVZwLTZqb2puOFRfR0N2QnJCWVpXTm5GXzBSNFFkNjI5dVY4MmFPRnluMmM",
+      "description": "Brasileirão perde público pelo 2º ano seguido e vira 9º no mundo &nbsp;&nbsp; TV Sim Brasil",
+      "imageUrl": null,
+      "source": "TV Sim Brasil",
+      "publishedAt": "2026-12-27T15:37:37.000Z",
+      "firstSeenAt": "2026-12-27T18:02:08.219Z",
+      "lastSeenAt": "2026-12-27T18:02:08.219Z"
+    },
+    {
+      "id": "event-fa568845",
+      "category": "brasil",
+      "title": "Inmet faz novos alertas: calor intenso, tempestade e baixa umidade",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade",
+      "description": "Um novo aviso de onda de calor foi emitido neste domingo (27) pelo Instituto Nacional de Meteorologia (Inmet). O alerta, de grande perigo, vai até as 23h59 de terça-feira (29) e afeta dez estados e o Distrito Federal. São esperadas temperaturas 5 graus Celsius (ºC) acima da média na Bahia, em Goiás, em Minas Gerais, no Rio de Janeiro, em Mato Grosso do Sul e em São Paulo, além de em pequenas partes de Mato Grosso, do Paraná, do Piauí e do Tocantins . Notícias relacionadas: Milhares de cariocas sofrem quinto dia de calor extremo sem energia. Arborização ajuda a reduzir calor extremo nas cidades em até 8°C. Ondas de calor são desastres silenciosos, alerta pesquisadora. A maior parte desses locais já atravessa uma onda de calor desde antes do Natal . Tempo seco O Inmet emitiu ainda um alerta de baixa umidade, entre 30% e 20%, até as 18h de terça-feira (29). Há baixo risco para incêndios florestais e prejuízos à saúde . Nesse caso, devem ser afetados o Distrito Federal e os estados de Alagoas, Bahia, Ceará, Goiás, Maranhão, Minas Gerais, Rio Grande do Norte, Paraíba, Pernambuco, Sergipe,",
+      "imageUrl": "https://imagens.ebc.com.br/80sDjc4qlPuzjgMqfpgBJAUD0jE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017618_0.jpg?itok=0ANTkHQB",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-27T15:37:00.000Z",
+      "firstSeenAt": "2026-12-27T18:02:08.219Z",
+      "lastSeenAt": "2026-12-27T18:02:08.219Z"
+    },
+    {
+      "id": "event-19f14832",
+      "category": "mundo",
+      "title": "Opinião - João Miragaya: Quando morte aos terroristas se transforma em morte aos árabes",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFB3YmtLZjhtZ1FzUGhUY0NDZFRVV2Y3ajMzWVFQdWlGMmhZV2xkNkkyUXlzR19JZ2MwN1JtdTR6ZjFycFNLU09kVm9XZG5Fc0l4UU5nZWZwakFLR2Q4OWxMcFRoQ0IwMGpCNzVmcFVmZHVJNF8tWHctVjNBbDM4WVJUOU9xTDU2TzZfRDdWY3hPLWdSZmdrVmhaaEZXZjRYV3dlVVhoM0FsNnFFUm82OS1R",
+      "description": "Opinião - João Miragaya: Quando morte aos terroristas se transforma em morte aos árabes &nbsp;&nbsp; Folha de S.Paulo",
+      "imageUrl": null,
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-27T15:34:00.000Z",
+      "firstSeenAt": "2026-12-27T18:02:08.219Z",
+      "lastSeenAt": "2026-12-27T18:02:08.219Z"
+    },
     {
       "id": "event-a9f1fda8",
       "category": "brasil",
@@ -78,7 +198,7 @@
       "source": "懂球帝",
       "publishedAt": "2026-12-27T07:30:16.000Z",
       "firstSeenAt": "2026-12-27T12:06:37.778Z",
-      "lastSeenAt": "2026-12-27T12:06:37.778Z"
+      "lastSeenAt": "2026-12-27T18:02:08.219Z"
     },
     {
       "id": "event-36e7b6c7",
@@ -391,169 +511,9 @@
       "publishedAt": "2026-12-26T18:24:00.000Z",
       "firstSeenAt": "2026-12-26T20:37:54.912Z",
       "lastSeenAt": "2026-12-26T20:37:54.912Z"
-    },
-    {
-      "id": "event-e2d857bd",
-      "category": "mundo",
-      "title": "Federica Brignone confirma que se despedirá da carreira na etapa de Cortina d'Ampezzo da Copa do Mundo de Esqui Alpino",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNS040SUFZWVJlXzg2TTdCQVBDVHhpREhNb194Z0hKLTY0WWRVVndLTnNocnNvUENsNDNwUDFKVGRSU2V1RFZuX3UtVEo5WU5qTkhTeDVMenV0SDZQUTAwU0trYURyc0JfZkR0cGZhOW1DRUs0SG1oWVlISHFraGVfTm4tN240dFZJNkxkX003ckpTS2k4N1ptb0ZfZktvaVh6RnJMbDVqRGdldE83Ukg3QkxNU3RkdEpyZmJUTTRDek8tQVFtMWkzR1JWMlRwTXpkdFZnUlFNWDhUYnEyV0F4Ukwxdl9ra3BIcFE",
-      "description": "Federica Brignone confirma que se despedirá da carreira na etapa de Cortina d'Ampezzo da Copa do Mundo de Esqui Alpino &nbsp;&nbsp; Surto Olímpico",
-      "imageUrl": null,
-      "source": "Surto Olímpico",
-      "publishedAt": "2026-12-26T18:00:00.000Z",
-      "firstSeenAt": "2026-12-26T20:37:54.912Z",
-      "lastSeenAt": "2026-12-26T20:37:54.912Z"
-    },
-    {
-      "id": "event-aef1ef46",
-      "category": "brasil",
-      "title": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
-      "description": "O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante live nas redes sociais, mais dois nomes que vão compor sua equipe de ministros a partir de 2027. Um deles é o presidente nacional do PSD, Gilberto Kassab, ex-prefeito de São Paulo, que ocupará o Ministério das Cidades. O outro é Fátima Bezerra (PT), governadora do Rio Grande Norte em fim de mandato, indicada para o Ministério das Mulheres. Notícias relacionadas: Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros. Com mais esses dois nomes, até o momento, já estão confirmadas 20 indicações para o primeiro escalão do quarto mandato de Lula, que começa no dia 5 de janeiro. Durante a live apresentada ao lado do deputado federal André Janones (Rede-MG), o presidente destacou que está com quase todos os nomes definidos para assumir os ministérios, mas que deixará os próximos anúncios para o dia 30 de dezembro, às vésperas o Ano Novo, em uma provável nova live . \"Eu não posso começar o ano novo com notícia velha\", brincou. Embora o número final de pastas não esteja oficialmente definido, elas podem ch",
-      "imageUrl": "https://imagens.ebc.com.br/L2kxCoiUe9d13IkFxkfFA-UKmSg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/fatimakassab.jpg?itok=pN0KkBsZ",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-26T17:51:00.000Z",
-      "firstSeenAt": "2026-12-26T20:37:54.912Z",
-      "lastSeenAt": "2026-12-26T20:37:54.912Z"
-    },
-    {
-      "id": "event-b872bf8",
-      "category": "santa-catarina",
-      "title": "Defesa Civil alerta para temporais com ventos fortes e chuva intensa em Santa Catarina neste fim de semana",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMzVza1cwWVFvc2JKRUVvZGRxS2hWc1c2T2VZMHVVOHhrcU9YRWN1cXV4dnpnOHdMWUU3SW52amtxdXcwSGN2ZWNhSnI3UzVmc25ES3ZmY1VteFdYejZzMFRrUFBNUElocjVnd3h0YU52MDJPd2RoYlZXMEowc2hCbW8wajBIbzBPVVJPdVRkQ1hoRDhLU202Q2xEQW9yX1hCUFFlM0F0UXpUaHVPemdHTndmZ3dVZEZ4Y1FjbzR5ZHBCQko1ZWsxS0szT1RDSWp4dHo2WU9xb3RTb1FmY1k2NXBJNENWR2hpZXctckxBSQ",
-      "description": "Defesa Civil alerta para temporais com ventos fortes e chuva intensa em Santa Catarina neste fim de semana &nbsp;&nbsp; Santa Catarina em Pauta",
-      "imageUrl": null,
-      "source": "Santa Catarina em Pauta",
-      "publishedAt": "2026-12-26T17:15:00.000Z",
-      "firstSeenAt": "2026-12-26T20:37:54.912Z",
-      "lastSeenAt": "2026-12-27T00:03:44.762Z"
-    },
-    {
-      "id": "event-5a9e8816",
-      "category": "mundo",
-      "title": "Raicca Ventura e Luigi Cini exaltam Los Angeles: 'Paraíso do skate'",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbVRwcHhkbDRybnVCaW5fRWxiRnIyRVE5RlJLVXhTNmNIdWxXZEVTXzdISW5sNFpscHE1WkoteS04T1NjcFdOSF9pRW9EOXkxenc3T3hMTlcwS3JENjh2cnB1Zy0xdzVkd0FCdGpxRkNIdUZOU3hwamltazVMVU94SEFDcnVsQ1l5M0ZIZ2gyN21CaVhZUnlOQlJuYmc",
-      "description": "Raicca Ventura e Luigi Cini exaltam Los Angeles: 'Paraíso do skate' &nbsp;&nbsp; Olympics",
-      "imageUrl": null,
-      "source": "Olympics",
-      "publishedAt": "2026-12-26T16:05:00.000Z",
-      "firstSeenAt": "2026-12-26T16:55:59.989Z",
-      "lastSeenAt": "2026-12-26T16:55:59.989Z"
-    },
-    {
-      "id": "event-ed0b1e4b",
-      "category": "brasil",
-      "title": "5 fatos sobre o Assalto ao Banco Central, o maior roubo da história do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOURrTmQyQXlaU0xmbEFFWWpydE5SV0NnN2RibE9hcmloTldJaDk3akVLRF9wSzMtTl8xVXk3anRhMTZWTmtGaXNsamU5LTVUaHI3Z1E5NFZvX1dTT0Z1Ym1CbmNERURpblFFTHlWX212dFQ2Y01wZjNma0R4N0FiSFZIMmludzJpX3g2dU15NDhZc0x2aEVQZ3hVbG1IMkFFczlpdTdHYzh5LXo2U2NmX3RDN0N0cVU2UWNuX0JDeFZqZkpRUW9RT2xkX05XLUZNNmNTaFd0TU1sUQ",
-      "description": "5 fatos sobre o Assalto ao Banco Central, o maior roubo da história do Brasil &nbsp;&nbsp; Aventuras na História",
-      "imageUrl": null,
-      "source": "Aventuras na História",
-      "publishedAt": "2026-12-26T16:00:02.000Z",
-      "firstSeenAt": "2026-12-26T16:55:59.989Z",
-      "lastSeenAt": "2026-12-26T16:55:59.989Z"
-    },
-    {
-      "id": "event-8f50f4c6",
-      "category": "brasil",
-      "title": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
-      "description": "O presidente Luiz Inácio Lula da Silva se manifestou nesse sábado (26) sobre o trágico incêndio em um lar de idosos no município de Porto Belo (SC), que deixou 14 mortos e outros sete feridos. A tragédia ocorreu na noite de sexta-feira (25) na casa de repouso Lírio do Campo. Notícias relacionadas: Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura. Vizinho de casa de repouso salvou cinco idosos em Porto Belo. Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) . Ao prestar solidariedade às vítimas e familiares, o presidente informou ter pedido ao ministro da Saúde, Alexandre Padilha, que oferecesse o apoio necessário à secretaria municipal de Saúde de Porto Belo. Uma equipe da Força Nacional do Sistema Único de Saúde deverá ser deslocada ao local, segundo Lula. \"Nós vamos fazer aquilo que a Secretaria Municipal [de Saúde] entender que a gente possa ajudar, mas parece que eles estão dando conta do trabalho lá\", disse o presidente no início da live com o deputado federal André Janones (Rede-MG), transmitido pelas redes sociais. Lula aproveitou para menciona",
-      "imageUrl": "https://imagens.ebc.com.br/K-EuorsZAA4F3LTVn-ET03Qr_CQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/captura_de_tela_2026-12-20_113744_copy.jpg?itok=VYoQU3ox",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-26T15:44:00.000Z",
-      "firstSeenAt": "2026-12-26T16:55:59.989Z",
-      "lastSeenAt": "2026-12-26T16:55:59.989Z"
-    },
-    {
-      "id": "event-5f7d2e0a",
-      "category": "brasil",
-      "title": "Mobilidade urbana é questão de desigualdade social, diz especialista",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista",
-      "description": "A mobilidade urbana é questão de desigualdade social. A conclusão é da diretora-executiva do Instituto de Políticas de Transporte e Desenvolvimento (ITDP Brasil), arquiteta Clarisse Cunha Linke. A distribuição de empregos, serviços e infraestrutura de transporte pelo território tem impacto no acesso desigual da população à cidade, com prejuízo principalmente para quem vive nas periferias. São pessoas que enfrentam longos deslocamentos, altos custos pelo preço das tarifas e condições que contribuem para exposição à violência e a riscos no trânsito. Notícias relacionadas: Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) . Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos. “A mobilidade urbana é uma política que decide quem chega e quem não chega às oportunidades das cidades”, diz Clarisse. A diretora executiva do ITDP Brasil menciona que, em São Paulo, 76% da população vive a mais de 15 minutos de caminhada de uma estação de transporte de média e alta capacidade; na região metropolitana, o índice chega a 81%. Para além da questão da desigualdade, a espe",
-      "imageUrl": "https://imagens.ebc.com.br/k38oq_fs1AOHYd63cvfyKcSiSt0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/23/0g0a2583.jpg?itok=fj3MKHbq",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-26T15:38:00.000Z",
-      "firstSeenAt": "2026-12-26T16:55:59.989Z",
-      "lastSeenAt": "2026-12-26T16:55:59.989Z"
-    },
-    {
-      "id": "event-6ef601e4",
-      "category": "brasil",
-      "title": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
-      "description": "Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio). Este patamar se caracteriza por índices extremos de calor acima de 44 graus Celsius (°C) por, pelo menos, duas horas por dia; além de previsão ou registro de mais de dois dias com índice de calor maior que 40°C, por quatro horas por dia. Notícias relacionadas: Rio registra 41°C e aciona nível Calor 5 pela 1ª vez. Justiça manda restabelecer energia a consumidores no Rio. As temperaturas elevadas continuam e provocam estresse térmico. Segundo o Sistema Alerta Rio, neste sábado (26), a máxima prevista é de 41°C. Os ventos estarão fracos a moderados. Ontem (25), a cidade atingiu índice de calor máximo de 44,8°C às 13h. De acordo com o COR.Rio, no geral, foram 11 horas de estresse térmico até a medição das 17h, sendo dessas, três acima de 44°C. Orientações Diante deste panorama, a Prefeitura do Rio recomenda redobrar a atenção com idosos, crianças e pets, aumentar a ingestão de água e sucos de frutas naturais, sem adição de",
-      "imageUrl": "https://imagens.ebc.com.br/WLN140PS0wUSyorO9pEQlLqqjDY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017611_0.jpg?itok=l_FDDerC",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-26T14:55:00.000Z",
-      "firstSeenAt": "2026-12-26T16:55:59.989Z",
-      "lastSeenAt": "2026-12-26T16:55:59.989Z"
-    },
-    {
-      "id": "event-5b36f1d",
-      "category": "santa-catarina",
-      "title": "Sul de Santa Catarina fervendo: termômetros alcançam 40ºC na manhã deste sábado",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmRDVDNHQTllUVZtRUE5bHZWeDJ2ZVR5a042eG8xcDZzSWhjbXJ4QkY0aV9ldmpEdG5GVkRwaUpCeXhkS2lPS2NrTzA2clg0eW5LU3hXUGJkNnFaYm9LVGJxZkpLNF9EaXpwM0tXT3lZSXBtODJrWUxfZjZsdUJDYWRZR3g4SnRjRjYtOVJEVFNrYTdycHdIdlhCbXhibU15d0JZS2pSd1p5SDFfSzZldllTMzZfRnQw",
-      "description": "Sul de Santa Catarina fervendo: termômetros alcançam 40ºC na manhã deste sábado &nbsp;&nbsp; HC Notícias",
-      "imageUrl": null,
-      "source": "HC Notícias",
-      "publishedAt": "2026-12-26T14:49:01.000Z",
-      "firstSeenAt": "2026-12-26T16:55:59.989Z",
-      "lastSeenAt": "2026-12-26T20:37:54.912Z"
-    },
-    {
-      "id": "event-2e1e1af1",
-      "category": "santa-catarina",
-      "title": "Defesa Civil alerta para risco alto de temporais no Litoral Norte neste sábado",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTkJYTUNmWm1HUXczQ0ZKMlRyeVlOTk5ncFlOR0NlMzkzazNReXZOR1BrUFgwcTZzQnBXSkNTckdqUEk0SXYwVHowZ3Y2WktMSTJKcy1QdmozM1l4MjBvb0g5dFN3ZnpUcWhGakRMYm5QVDJ0eEdMdzdoWnpJM0l5b3pyNG5ibG9rY3E1TkJOOHQ1MHAxWDNDeUprOXBua0tUWVZlVUd5d3A3cWJoRnQ5ZWFKOTA",
-      "description": "Defesa Civil alerta para risco alto de temporais no Litoral Norte neste sábado &nbsp;&nbsp; Jornal do Comércio",
-      "imageUrl": null,
-      "source": "Jornal do Comércio",
-      "publishedAt": "2026-12-26T13:56:46.000Z",
-      "firstSeenAt": "2026-12-26T16:55:59.989Z",
-      "lastSeenAt": "2026-12-26T16:55:59.989Z"
-    },
-    {
-      "id": "event-3719dc6d",
-      "category": "santa-catarina",
-      "title": "Atualização: Temporais com fortes rajadas de vento no sábado (26) e chuva pontualmente intensa no domingo (27) - Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNHM2RE80RTNBdnhVcU1sMUJ3V09Vd2ZsYWhiWXExbVdDUUxzWlJBZFYwbTJVS2hmc0FETGp2MDFnOUt6S3M0Z3BSTS10Y205TkxrS2NyeGNvRkJBLUcyRGNpZkJjLVdJVEVxRGFVeFRPbEIzZkNERWJCNlBQeEU5U09HUnI3RWcydUNDalV6elZNSlB5RVlCZFllUnFoMHBILUVKNktOVC1yX3NiNENlTmVMNWdkN2R4S0lCZHlZUWNEWTUtV1RmajJyVVc5R0FRenc",
-      "description": "Atualização: Temporais com fortes rajadas de vento no sábado (26) e chuva pontualmente intensa no domingo (27) &nbsp;&nbsp; Defesa Civil - SC",
-      "imageUrl": null,
-      "source": "Defesa Civil - SC",
-      "publishedAt": "2026-12-26T13:48:40.000Z",
-      "firstSeenAt": "2026-12-26T16:55:59.989Z",
-      "lastSeenAt": "2026-12-26T16:55:59.989Z"
-    },
-    {
-      "id": "event-da77764b",
-      "category": "mundo",
-      "title": "Sérvia escolhe presidente após tragédia em fábrica, buscando equilíbrio entre Moscou e Bruxelas",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQby1NcDFIdU5ZZGNyN2RMbVhScFc3NW1qczk5OFA5N05mTVBKLVROSUl3NW0yaF9DV0otQTljM0psaHRCTGxGTmY5SDg1UWhPNUYxQ0VZQXp6cVNYZXk0SWZWNnhTRXozN3dqb3VqeEVhc0R2WXN2bnFhQjVNUkZUaUtMX0JnVlN2RlJKdF9ZZjR6Vm1JM0lWbWxyUEU1VjBTUkJleGFNckE2S1RnSjBZU214dG1xN05lZ0F5bng3em8zQkVUdWdBeGVRdEZibnhkU1VScG5qSG1icUhK",
-      "description": "Sérvia escolhe presidente após tragédia em fábrica, buscando equilíbrio entre Moscou e Bruxelas &nbsp;&nbsp; Folha de S.Paulo",
-      "imageUrl": null,
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-26T13:15:00.000Z",
-      "firstSeenAt": "2026-12-26T16:55:59.989Z",
-      "lastSeenAt": "2026-12-26T16:55:59.989Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-26T16:55:59.989Z",
-      "ok": true,
-      "partial": true,
-      "observedArticles": 13,
-      "newArticles": 10,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina"
-      ],
-      "inmetChecked": false,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-26T20:37:54.912Z",
       "ok": true,
@@ -619,19 +579,35 @@
       ],
       "inmetChecked": false,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-27T18:02:08.219Z",
+      "ok": true,
+      "partial": true,
+      "observedArticles": 11,
+      "newArticles": 10,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "mundo",
+        "america-latina",
+        "oceania"
+      ],
+      "inmetChecked": false,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-27T12:06:37.778Z",
+  "lastSuccessfulAt": "2026-12-27T18:02:08.219Z",
   "latest": {
     "alerts": {
       "checked": false,
-      "checkedAt": "2026-12-27T12:06:37.778Z",
+      "checkedAt": "2026-12-27T18:02:08.219Z",
       "warnings": []
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-27T12:06:37.778Z",
+      "checkedAt": "2026-12-27T18:02:08.219Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
