@@ -4,10 +4,130 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-28T02:09:58.362Z",
-  "oldestEventAt": "2026-12-27T03:00:00.000Z",
-  "windowStartAt": "2026-12-27T02:09:58.362Z",
+  "updatedAt": "2026-12-28T09:45:25.121Z",
+  "oldestEventAt": "2026-12-27T10:04:00.000Z",
+  "windowStartAt": "2026-12-27T09:45:25.121Z",
   "events": [
+    {
+      "id": "event-9ced95ff",
+      "category": "santa-catarina",
+      "title": "Segunda-feira começa com sol entre nuvens e previsão de temporais em SC",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUNnb2JQV3BOMDBnNVZLYWszTU9OR2J0cHdIem5lS3ZNQldmRUljVUxINGpXTWg4YWYzTUNjUzd3WFFUZjJMdzhhYjF4UHhtR1lKZ0ZaMVZ6QWRJUnNJVmVQUlkzSlpTa3NnZFZHUmRSQ1FCcFZoYzl3LXozRk5EdmpMZVVITUoyV2taeVE5X00yWUNCeXNES3N4UmFRRl9VeGN0Y2pWYzBkWXB6",
+      "description": "Segunda-feira começa com sol entre nuvens e previsão de temporais em SC &nbsp;&nbsp; No Ponto SC",
+      "imageUrl": null,
+      "source": "No Ponto SC",
+      "publishedAt": "2026-12-28T09:26:08.000Z",
+      "firstSeenAt": "2026-12-28T09:45:25.121Z",
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
+    },
+    {
+      "id": "event-3405011e",
+      "category": "brasil",
+      "title": "Os acontecimentos que marcaram a cultura em 2026 na Bahia e no Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWHhYcjl1aGIxbENiMjg1VTBDNy1PRWk0OHE0NGhGQnRZTjRySElSZEhMTVJRdm1LdzAyS19SRC0xellPNWFBQlpJZkpBeVVjMmtkZnRWd2hhVkFHcnJLeC1PQ18yczhEWHczZ0R0R0d5WWlxZzdoVG1iQXF2YjIwbUZHNzRaQlJYZzU2SU5DMmVNLVpMdi01LV9EYXhFUGJ1YmgxSnRia2xWbkXSAbMBQVVfeXFMTjc3dWtlS1J2UVNiZl9ZZHNvTEhDZHV6Y3NTU1JjbzJSMjVHQlI4QllfdmoySTJRdlpJSk91X1gwWFpSVzZpYUxYZjJqRU1FU3lkSmt5SHBCMENfck5sX3BNVkRxMUx3eFhBb3hpZ1phSU03ckxySC1pOWVhcUdXbU42TE54WnJ0enJvMlZDdGQ0c2d1OGxNNzlzaW80eVJqd2R0ZG9DU0xleW50MlNsMWlOZ28",
+      "description": "Os acontecimentos que marcaram a cultura em 2026 na Bahia e no Brasil &nbsp;&nbsp; A TARDE",
+      "imageUrl": null,
+      "source": "A TARDE",
+      "publishedAt": "2026-12-28T09:10:24.000Z",
+      "firstSeenAt": "2026-12-28T09:45:25.121Z",
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
+    },
+    {
+      "id": "event-8870bb8c",
+      "category": "santa-catarina",
+      "title": "Temporais atingem cidades de SC, deixam desalojados e provocam danos em milhares de casas",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPci1DUGxGTFlDejhWUFIyckVzQnVtOW9GWFdKLVBubVRlYVNuX29mNUhlTk1vbVFNa0xOZXZaaWNTQ2ZYbWhxeElEQkU4UHZCSGNyUVNfeUtBZVhGY3ZrSDFpMXkxWGJYYTVvSlM2N3RhMThhSjdJOFd6cmpJQVBBeERoOGxSa3JJYW9tT2lDcHB5Vlp6QldlUjNBU0I0Y0NFYjJ1NjEyS3FxU1JyeWJRZWZEWkw1SUJabkdla3YxYw",
+      "description": "Temporais atingem cidades de SC, deixam desalojados e provocam danos em milhares de casas &nbsp;&nbsp; NSC Total",
+      "imageUrl": null,
+      "source": "NSC Total",
+      "publishedAt": "2026-12-28T09:00:00.000Z",
+      "firstSeenAt": "2026-12-28T09:45:25.121Z",
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
+    },
+    {
+      "id": "event-4347fc4",
+      "category": "mundo",
+      "title": "Das tarifas à destruição de instalações militares: veja cronologia de eventos que culminou no ataque de Trump contra Cuba",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQM3ZPa2pXVkp2eHc1NHl3ZTV2aHdYN1poUHM1MzV0bFNzeWNINzluZ3RFakdDb1piV3Faa1ZScDJKVHFCU1BQeUJjWElMLTk5eEtNXzhhR0hQV1JCNkI5SHJfb3dYMlV4bzhqOXUxOW1lY1VBUWtRS2RsaWkzWHQzbmR3cmNTdkNsSlBIRzhncGtKc0ZzMVIyTnctbFRteE1mOVdfZ3VhSXlEUUJSSDRzdG1HTHhWSTdoVXN5ZEdOc2xuUkxUYUoxLW16OHFJVEhhQktGOEo0czFEVjlTbjdzTzJLb2NiV0xMSUZTMzZVNXJRX0o1dVNDaElzX0s3UTdjeUhOc3daa9IBlgJBVV95cUxNdm5WbURaYzQwNXNHVVA0aGRaNXM0ckY3LWhqbGdwc3M0ckNLYWtYWHZlVU5PVXI3N0ZyS0VhcUhGakVpRkZzYndrWjRRS1lDSFc1dGdCVFpRb3M2UHpwM2p6TmNfWmEwUXF4am4xRDZUMjAySXlmYlRLcl9qaE9od2VxbXVDVmpXRURQbWwyT1lNLS1jMkI3Sk92WGp2NHFKUzRFLUFiQ2psbHVLZlZoYVp5Y0E5TjY4ZnlIWTUyV05Td3YzQlU0MFktRDdzRnZrWDhVRmlncW5vNVhFRDJ3cWJ3NEtPamNGZnhZSEdVNEc1b01YQ2ZOMVFCT0poRXdGUmtjc1M4MkMza0xBMVloOUhXT2xHdw",
+      "description": "Das tarifas à destruição de instalações militares: veja cronologia de eventos que culminou no ataque de Trump contra Cuba &nbsp;&nbsp; O GLOBO",
+      "imageUrl": null,
+      "source": "O GLOBO",
+      "publishedAt": "2026-12-28T08:46:40.000Z",
+      "firstSeenAt": "2026-12-28T09:45:25.121Z",
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
+    },
+    {
+      "id": "event-ad35e50f",
+      "category": "mundo",
+      "title": "Como uma das maiores superpotências da história desmoronou: 6 razões para o fim da União Soviética",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90UGozeERmRzUtYU9fVTNINjYwVk1Ic2lMRnplT2FXRlhiOFR6TlhwWkN6b3RYck94dGRQSENlNl9IWER6TThkNTAtbjJ5VE1DYlF3U3c3MzhzN0RfVFJTbWs2RQ",
+      "description": "Como uma das maiores superpotências da história desmoronou: 6 razões para o fim da União Soviética &nbsp;&nbsp; BBC",
+      "imageUrl": null,
+      "source": "BBC",
+      "publishedAt": "2026-12-28T08:37:30.000Z",
+      "firstSeenAt": "2026-12-28T09:45:25.121Z",
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
+    },
+    {
+      "id": "event-342e50ab",
+      "category": "mundo",
+      "title": "Os principais eventos esportivos de 2027: veja o calendário do ano",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUlyeDNjc0RPa0VVbDRNVi1qX2RTaDJIUkNhTVlRRmo5VXBNcWVBZnltSXNfZzRwTkRnWEdxU1JHZVdIOXFjekhsT05zUERDUUdiLUdXMldXUEt1X2QtNjlNQWNpNXMyb0VwUDBFeVl4NWZDLXNrZF90QXQ5VlAxQ2M0TTBiUVFrRGtsVWZaYUFTQ3oxRVhF",
+      "description": "Os principais eventos esportivos de 2027: veja o calendário do ano &nbsp;&nbsp; Exame",
+      "imageUrl": null,
+      "source": "Exame",
+      "publishedAt": "2026-12-28T08:21:55.000Z",
+      "firstSeenAt": "2026-12-28T09:45:25.121Z",
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
+    },
+    {
+      "id": "event-566ad0c8",
+      "category": "brasil",
+      "title": "Os 10 Fatos Que Marcaram a Moda em 2026",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT1BqQkZvcjZjdHFHRVVHa2h4a3N4SVFYRGM5bHZna2Jqb2FTRVdjd2NGYmhzLW9CekJVbGN0bFJMQnhCdXhTcmRUVEVfTHZkNkk3em5DdE1jTTA1TG9NWU42NjZPb0s1RXFSNXpjcGQzQlItQmltUTFGYnZ5bldENjJjY3dpejlyZkE",
+      "description": "Os 10 Fatos Que Marcaram a Moda em 2026 &nbsp;&nbsp; Forbes Brasil",
+      "imageUrl": null,
+      "source": "Forbes Brasil",
+      "publishedAt": "2026-12-28T08:08:00.000Z",
+      "firstSeenAt": "2026-12-28T09:45:25.121Z",
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
+    },
+    {
+      "id": "event-3366b7af",
+      "category": "brasil",
+      "title": "Viagem histórica à Lua, animais desconhecidos e problemas matemáticos centenários: os acontecimentos científicos que marcaram 2026",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUTlsX1o1UldBVElkSXF5b09acVh6WjNWaWJMZWdZR1dMbVpFcnFsNThBX0ZyMDhwUXY3Y0gyT00yMWRYdFluTmc5LUJTTXMzU2xNeWVnYklFUmVJMDdyNEtXZy1XODZ6alpZaWQzVkZfeFBNWWpQblFFNjFQanhjVVNrX09PX3BLei1vMVpMVnFyQ3NOaS1RSjJNNjg5S1NTSzRYWnBwTjRTSkVfVGNCYkdVcTYzSV9FTTRXX0traHVmSzBfNkNkbFdOdUU4ODlnRFlibTBERFNKcDNQREJDVjBaNzRJOHlDUTNkTDhOM0FTa29rWTBSUVhn",
+      "description": "Viagem histórica à Lua, animais desconhecidos e problemas matemáticos centenários: os acontecimentos científicos que marcaram 2026 &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-28T06:43:57.000Z",
+      "firstSeenAt": "2026-12-28T09:45:25.121Z",
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
+    },
+    {
+      "id": "event-abe487f7",
+      "category": "oceania",
+      "title": "Austrália segura Nova Zelândia em 5-174; Todd Murphy tira Rachin Ravindra por 34 no MCG - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNX242YTVDYnZNVUpYWVJJQ0FhVi1tYnVxdFJhS19uTlpoRk5BbzE2b3lPOUVONFdnMW1tTDV2dmFOLXRYbVByejVTWVRJaFU",
+      "description": "Austrália segura Nova Zelândia em 5-174; Todd Murphy tira Rachin Ravindra por 34 no MCG &nbsp;&nbsp; 懂球帝",
+      "imageUrl": null,
+      "source": "懂球帝",
+      "publishedAt": "2026-12-28T04:21:45.000Z",
+      "firstSeenAt": "2026-12-28T09:45:25.121Z",
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
+    },
+    {
+      "id": "event-b1dceb6",
+      "category": "brasil",
+      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 28-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXlPVnBPNUdLZmRlQll6M2Z2anNqQnJ1YWtpb2s2eEtPMFdtcGJnTkVlWmV3LWl4VHQtVnR1N3lDaFBJMzZ4ZDEyNjVmQ3d1ekJRcGxxSHQ5bmI3RFVPckVBMkRubW9za1FmVDd2WUJZWmZ1ZW1heGNfVFhEbFBkSnl2M1V4NDc4aWNEaW40bEljOTFYaGY5akRQM3ZwRTYtTUp4LVVGMnJLY1cycG5NWg",
+      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 28-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-28T03:05:22.000Z",
+      "firstSeenAt": "2026-12-28T09:45:25.121Z",
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
+    },
     {
       "id": "event-c963e38d",
       "category": "mundo",
@@ -54,7 +174,7 @@
       "source": "Hora Hiper",
       "publishedAt": "2026-12-27T21:00:00.000Z",
       "firstSeenAt": "2026-12-27T22:13:01.784Z",
-      "lastSeenAt": "2026-12-28T02:09:58.362Z"
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
     },
     {
       "id": "event-2c7e4ef0",
@@ -66,7 +186,7 @@
       "source": "Francês News",
       "publishedAt": "2026-12-27T21:00:00.000Z",
       "firstSeenAt": "2026-12-27T22:13:01.784Z",
-      "lastSeenAt": "2026-12-28T02:09:58.362Z"
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
     },
     {
       "id": "event-6581d238",
@@ -90,7 +210,7 @@
       "source": "Aliados Brasil",
       "publishedAt": "2026-12-27T20:23:00.000Z",
       "firstSeenAt": "2026-12-27T22:13:01.784Z",
-      "lastSeenAt": "2026-12-28T02:09:58.362Z"
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
     },
     {
       "id": "event-e8a69dc8",
@@ -114,7 +234,7 @@
       "source": "CNN Brasil",
       "publishedAt": "2026-12-27T20:02:37.000Z",
       "firstSeenAt": "2026-12-28T02:09:58.362Z",
-      "lastSeenAt": "2026-12-28T02:09:58.362Z"
+      "lastSeenAt": "2026-12-28T09:45:25.121Z"
     },
     {
       "id": "event-a73609d1",
@@ -379,73 +499,9 @@
       "publishedAt": "2026-12-27T10:04:00.000Z",
       "firstSeenAt": "2026-12-27T12:06:37.778Z",
       "lastSeenAt": "2026-12-27T12:06:37.778Z"
-    },
-    {
-      "id": "event-e0f76f5d",
-      "category": "santa-catarina",
-      "title": "Previsão do tempo em SC: domingo tem temporais à tarde, e frente fria deve trazer chuva na véspera do Réveillon",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVlURXdnYWliQy1hS084ZENhVTg3bmdwa2FkdWNPR21LZF9UQ193SDJDZVpkeC1Lb2FSNUVkN2dJU01fVEg1cUlKRjJhUlNRMHdXNGluaTRiNDlzQTNPbk90RHZxSnBiSS1raE1pUTVkTFpJbk40S0NIWm5QYjFKeTBpcVIwbnAyUDNPZU5QREdfNzFN",
-      "description": "Previsão do tempo em SC: domingo tem temporais à tarde, e frente fria deve trazer chuva na véspera do Réveillon &nbsp;&nbsp; CLICSC",
-      "imageUrl": null,
-      "source": "CLICSC",
-      "publishedAt": "2026-12-27T08:50:51.000Z",
-      "firstSeenAt": "2026-12-27T12:06:37.778Z",
-      "lastSeenAt": "2026-12-27T12:06:37.778Z"
-    },
-    {
-      "id": "event-56f940f",
-      "category": "mundo",
-      "title": "África em 2026: título da Copa Africana à espera de um campeão e campanha decepcionante na Copa do Mundo",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOXJkd0lEYnlZNUk0UWh3ZlBLNVRIUzhzNlk0ZE9WVm1XVEZBRnQ2N2NlaEdUdm9wQWVRR051M0xnNzJCU1IwZ1hEeGNic20tVi1URVVqcDRLdUZfb2ZyUTUwWTNJSnJ4djZCMGNUZGZ2RTd1OE0wVmIwRzI2S3gtbmxfeThjcUJrckdzbXNfeGx4bFpVY2x2YmFSTGpiQy1RQjhwVVE2UkdNSG1wTFJSZV9QNzZfb2ZUamlVdW0zN21Mc2NoTk1aQXQtSTdfdUppQnFTSVNkbFNCaGYwcl9JaHYzeVppcEhadTE4Nzl2U0llcXc",
-      "description": "África em 2026: título da Copa Africana à espera de um campeão e campanha decepcionante na Copa do Mundo &nbsp;&nbsp; Goal.com",
-      "imageUrl": null,
-      "source": "Goal.com",
-      "publishedAt": "2026-12-27T07:37:38.000Z",
-      "firstSeenAt": "2026-12-27T12:06:37.778Z",
-      "lastSeenAt": "2026-12-27T12:06:37.778Z"
-    },
-    {
-      "id": "event-647af5a0",
-      "category": "oceania",
-      "title": "Phillips faz pegada de uma mão e Nova Zelândia elimina Austrália por 228 no MCG - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DZV9OdFpGbUp0RWU2VXpnY3JXdzJrM29UYzZSWnh5ZkpFVGFhOHRqNGlWWFA2a0xUNHZMVExCTUdSUEpZYzV4ZDFNR0phdms",
-      "description": "Phillips faz pegada de uma mão e Nova Zelândia elimina Austrália por 228 no MCG &nbsp;&nbsp; 懂球帝",
-      "imageUrl": null,
-      "source": "懂球帝",
-      "publishedAt": "2026-12-27T07:30:16.000Z",
-      "firstSeenAt": "2026-12-27T12:06:37.778Z",
-      "lastSeenAt": "2026-12-27T22:13:01.784Z"
-    },
-    {
-      "id": "event-36e7b6c7",
-      "category": "mundo",
-      "title": "Retrospectiva 2026: O ano da América Latina em imagens",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcG5oTk1UQ2pBcWU5eU1obDR4cmdpZDFFZkNNZmhOVi1ZMEJyak9relRjZVNRV2hLQVNoRFYtbWFhWWZ6RlhuV1RUWUFFZGpWVkVzNW92SjF3anRTd0FNeFZjLVY0dXZwTUxUdmNmMmRWSmlMYmlBTzV5S1Zmd25GbTFZbTJqLXBiYm83UHJ5UUFHT2JXcnpEQURUaVdrNkUyRnBNZE5zSXhERXdIYkHSAbwBQVVfeXFMTm5abXJjTDFxWXBKZWFMTFgzXzZlc25VQXQ1OThmVUVuTWVaMHg4Nk5TSlM0cHhPYzFXRUt4cXNqX1FYZGhKZWFoUzR6MGNiWlBOZzFJUlhpSGE3aE9FajRKTWRSVk50djNHV2l5V3NtcXNKSTBKZWE5MnZPVUVmNGt0eTJwQnR5Zm9xQlBidWZJOHQ1OXFJNWplOE9qRmJaazgtazRnQ2FxOVhEalZsdmJLbkNmUkM4cFVKcU0",
-      "description": "Retrospectiva 2026: O ano da América Latina em imagens &nbsp;&nbsp; O GLOBO",
-      "imageUrl": null,
-      "source": "O GLOBO",
-      "publishedAt": "2026-12-27T03:00:00.000Z",
-      "firstSeenAt": "2026-12-27T05:39:26.461Z",
-      "lastSeenAt": "2026-12-27T05:39:26.461Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-27T05:39:26.461Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 10,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-27T12:06:37.778Z",
       "ok": true,
@@ -513,14 +569,31 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-28T09:45:25.121Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 10,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "europa",
+        "oceania"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-28T02:09:58.362Z",
+  "lastSuccessfulAt": "2026-12-28T09:45:25.121Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-28T02:09:58.362Z",
+      "checkedAt": "2026-12-28T09:45:25.121Z",
       "warnings": [
         {
           "id": "56876",
@@ -562,6 +635,20 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
+          "id": "56887",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "vigente",
+          "regions": [
+            "DO",
+            "DO"
+          ],
+          "startsAt": "2026-12-28T00:00:00.000Z",
+          "endsAt": "2026-12-29T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
           "id": "56871",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
@@ -584,23 +671,12 @@
           "endsAt": "2026-12-30T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56873",
-          "title": "Chuvas Intensas",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2026-12-30T00:00:00.000Z",
-          "endsAt": "2026-12-30T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-28T02:09:58.362Z",
+      "checkedAt": "2026-12-28T09:45:25.121Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
