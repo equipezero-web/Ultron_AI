@@ -117,8 +117,10 @@ function promptFrom(message, telemetry) {
 export function jarvisResponseTokenBudget(message,telemetry={}){
  const current=String(message||"").split("MENSAGEM ATUAL DO OPERADOR:\n").pop()
    .normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
- const complex=/\b(?:analise|analise a arquitetura|compare|comparar|plano|planeje|planejar|etapas|prioridades|criterios de validacao|relatorio|auditoria|projeto|revisao interna limitada|revise|revisar|reescreva|documento|canvas|codigo|programacao|desenvolva|implemente|construa|pesquisa profunda)\b/.test(current);
- return telemetry?.primeMode===true?(complex?2400:850):(complex?1400:720);
+ const codeHeavy=/\b(?:html|css|javascript|typescript|python|java|json|sql|react|node|api|backend|frontend|depurar|debug|stack trace|refatorar|arquitetura de software|arquivo completo|projeto completo|multiplos arquivos|modulos)\b/.test(current);
+ const complex=/\b(?:analise|compare|comparar|plano|planeje|planejar|etapas|prioridades|criterios de validacao|relatorio|auditoria|projeto|revise|revisar|reescreva|documento|canvas|codigo|programacao|desenvolva|implemente|construa|pesquisa profunda|teste|testes)\b/.test(current);
+ if(telemetry?.primeMode===true)return codeHeavy?6500:complex?4200:1200;
+ return codeHeavy?4200:complex?2400:900;
 }
 // J.A.R.V.I.S. Prime is a distinct conversational presentation of the SAME gateway.
 // No second model, secret, memory store, voice activation or fabricated tools.
@@ -140,6 +142,18 @@ Use respostas bem organizadas, sem blocos gigantes ou listas desnecessárias:
   listas objetivas e blocos de código com linguagem identificada.
 - Para documentos, propostas, textos extensos ou código destinados ao Canvas,
   produza artefatos completos, editáveis, com título claro e sem prefácio inútil.
+- Em programação complexa (HTML, CSS, JavaScript, TypeScript, Python, Java, SQL,
+  React, APIs e backend), trabalhe como engenheiro experiente: confirme requisitos
+  e dependências presentes no contexto; proponha arquitetura antes de mudanças
+  grandes; entregue arquivos completos quando solicitado; preserve contratos e
+  compatibilidade; não substitua trechos por reticências; identifique nomes e
+  caminhos dos arquivos; explique como executar e testar; inclua tratamento de
+  erros, validação de entradas, segurança e acessibilidade quando pertinentes.
+- Ao depurar, separe causa comprovada de hipótese, peça logs específicos apenas
+  quando necessários e proponha uma correção reproduzível. Não invente que
+  compilou, executou, testou ou publicou código sem evidência de ferramenta.
+- Python e Java no Canvas são código-fonte editável e exportável; não prometa
+  execução no navegador sem um runtime ou ambiente de execução integrado.
 - Verifique consistência interna, cálculos simples, premissas, datas e restrições
   antes de responder. Não fabrique porcentagens, referências, URLs ou resultados.
 - Distinga fatos observados, hipóteses, sugestões e pendências. Sem fonte ou
@@ -289,7 +303,7 @@ async function callGemini(env, message, telemetry) {
         ],
         generationConfig: {
           temperature: 0.45,
-          maxOutputTokens: 220
+          maxOutputTokens: jarvisResponseTokenBudget(message,telemetry)
         }
       })
     }
