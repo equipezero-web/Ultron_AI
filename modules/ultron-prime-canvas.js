@@ -2,12 +2,12 @@ import {renderMarkdown} from "./ultron-prime-markdown.js";
 
 const MAX_DOC=120000;
 const KEY="ultron-prime-canvas-v1";
-const TYPES=new Set(["document","html","css","javascript","text"]);
+const TYPES=new Set(["document","html","css","javascript","typescript","python","java","json","text"]);
 const $=id=>document.getElementById(id);
 const clean=v=>String(v||"").slice(0,MAX_DOC);
 const typeOf=language=>{
   const s=String(language||"").toLowerCase();
-  return s==="html"||s==="htm"?"html":s==="css"?"css":s==="javascript"||s==="js"?"javascript":s==="markdown"||s==="md"?"document":"text";
+  return s==="html"||s==="htm"?"html":s==="css"?"css":s==="javascript"||s==="js"?"javascript":s==="typescript"||s==="ts"?"typescript":s==="python"||s==="py"?"python":s==="java"?"java":s==="json"?"json":s==="markdown"||s==="md"?"document":"text";
 };
 function initial(){return {title:"Documento sem título",kind:"document",content:"",versions:[]};}
 function restore(id){
@@ -85,7 +85,7 @@ export function createPrimeCanvas({chatId,onAskAI}={}){
   function sync(){
     title.value=doc.title;kind.value=doc.kind;editor.value=doc.content;
     $("canvas-length").textContent=doc.content.length.toLocaleString("pt-BR")+" caracteres";
-    state.textContent=doc.content?"Documento de trabalho":"O Canvas está vazio.";
+    state.textContent=doc.content?(["python","java","typescript","json"].includes(doc.kind)?"Código-fonte · prévia não executável neste navegador":"Documento de trabalho"):"O Canvas está vazio.";
     updateHistory();updatePreview();
   }
   function open(){
@@ -136,9 +136,9 @@ export function createPrimeCanvas({chatId,onAskAI}={}){
     navigator.clipboard?.writeText(doc.content).then(()=>{status.textContent="Copiado";}).catch(()=>{status.textContent="Não foi possível copiar";});
   });
   $("canvas-download").addEventListener("click",()=>{
-    const ext={document:"md",html:"html",css:"css",javascript:"js",text:"txt"}[doc.kind]||"txt";
+    const ext={document:"md",html:"html",css:"css",javascript:"js",typescript:"ts",python:"py",java:"java",json:"json",text:"txt"}[doc.kind]||"txt";
     const filename=(doc.title.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^\w-]+/g,"-").replace(/^-+|-+$/g,"").slice(0,65)||"ultron-prime")+'.'+ext;
-    download(filename,doc.content,"text/plain;charset=utf-8");
+    download(filename,doc.content,doc.kind==="json"?"application/json;charset=utf-8":"text/plain;charset=utf-8");
   });
   $("canvas-ask-ai").addEventListener("click",()=>{
     const selection=editor.value.slice(editor.selectionStart,editor.selectionEnd).trim();
