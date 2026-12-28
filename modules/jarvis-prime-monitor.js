@@ -9,7 +9,7 @@ const extras=Object.freeze([
   {id:"usgs-kilauea-video",name:"Kīlauea · transmissão USGS",city:"Havaí",country:"Estados Unidos",publisher:"USGS",sourceUrl:"https://www.usgs.gov/volcanoes/kilauea/v1cam-kilauea-volcano-hawaii-west-halemaumau-crater",embedId:"tk0tfYDxrUA"},
   {id:"fuji-city-panorama",name:"Monte Fuji · panorâmica",city:"Fuji",country:"Japão",publisher:"愛犬セロ君",sourceUrl:"https://www.youtube.com/watch?v=ZzjVtXdSZxs",embedId:"ZzjVtXdSZxs"}
 ].map(Object.freeze));
-export const MAX_MONITOR_PLAYERS=4;
+export const MAX_MONITOR_PLAYERS=12;
 export function findMonitorSources(query=""){
   const aliases={usa:"estados unidos",eua:"estados unidos",japan:"japao"};
   const term=normalizeCameraText(query),q=aliases[term]||term;
@@ -20,9 +20,10 @@ export function monitorVideoUrl(camera,origin){
   const raw=extra?"https://www.youtube-nocookie.com/embed/"+extra.embedId:findPublicCameras().includes(camera)?publicCameraEmbed(camera):null;
   if(!raw)return null;
   const url=new URL(raw);
-  // Never autoplay, and never programmatically begin playback. Each player
-  // is started using its own native controls.
-  url.searchParams.set("autoplay","0");
+  // Playback begins muted only after the user explicitly starts the mosaic.
+  // Provider restrictions and browser autoplay policies can still block a feed.
+  url.searchParams.set("autoplay","1");
+  url.searchParams.set("mute","1");
   url.searchParams.set("enablejsapi","1");
   url.searchParams.set("playsinline","1");
   url.searchParams.set("origin",origin);
@@ -94,7 +95,7 @@ export function createPrimeMonitor({root=document,origin=location.origin,loadPla
   }
   function addVideo(camera){
     if(!opened||active.has(camera.id))return;
-    if(active.size>=MAX_MONITOR_PLAYERS){notice.textContent="Limite de quatro players simultâneos. Encerre um para adicionar outro.";return;}
+    if(active.size>=MAX_MONITOR_PLAYERS){notice.textContent="Limite de doze players simultâneos neste painel. Remova um player para adicionar outro.";return;}
     const url=monitorVideoUrl(camera,origin);if(!url)return;
     failures.delete(camera.id);
     const card=make("article","monitor-card monitor-video"),heading=make("header","monitor-card-head");
@@ -189,7 +190,7 @@ export function createPrimeMonitor({root=document,origin=location.origin,loadPla
     const preferred=["copacabana","paris-panorama","fuji-city-panorama","usgs-kilauea-video"];
     const ordered=search.value.trim()?candidates:[...preferred.map(id=>candidates.find(c=>c.id===id)).filter(Boolean),...candidates.filter(c=>!preferred.includes(c.id))];
     for(const c of ordered){if(active.size>=MAX_MONITOR_PLAYERS)break;if(!active.has(c.id))addVideo(c);}
-    notice.textContent=active.size?"Players preparados. Inicie cada vídeo no controle do provedor.":"Nenhuma fonte de vídeo incorporável nessa seleção.";
+    notice.textContent=active.size?"Mosaico iniciado: até "+MAX_MONITOR_PLAYERS+" players públicos incorporáveis. A reprodução começa sem áudio quando o provedor e o navegador permitem; use os controles de cada player para ativar o som.":"Nenhuma fonte de vídeo incorporável nessa seleção.";
   });
   search.addEventListener("input",renderCatalog);
   search.addEventListener("change",()=>{if(opened)windy?.open(search.value);});

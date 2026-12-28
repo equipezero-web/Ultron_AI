@@ -1,8 +1,8 @@
 import API_CONFIG from "../config.js";
 import {PRIME_NAME} from "../backend/prime-architecture.js";
-import {renderMarkdown} from "./ultron-prime-markdown.js";
-import {createPrimeCanvas} from "./ultron-prime-canvas.js";
-import {createPrimeWorld} from "./jarvis-prime-world.js?v=1.7.1";
+import {renderMarkdown} from "./ultron-prime-markdown.js?v=1.8.0";
+import {createPrimeCanvas} from "./ultron-prime-canvas.js?v=1.8.0";
+import {createPrimeWorld} from "./jarvis-prime-world.js?v=1.8.0";
 import {classifyPrimeAction,GATEWAY_DIAGNOSTIC_QUERY,formatGatewayDiagnostics} from "./jarvis-prime-actions.js?v=1.5.1";
 
 const $=id=>document.getElementById(id);
@@ -111,7 +111,7 @@ function renderList(){
   }
 }
 function renderPlainAnswer(parent,text){
-  renderMarkdown(parent,text,{onCode:(code,lang)=>canvas?.setDocument(code,{kind:({html:"html",css:"css",js:"javascript",javascript:"javascript",md:"document",markdown:"document"}[lang.toLowerCase()]||"text"),title:"Código da resposta"})});
+  renderMarkdown(parent,text,{onCode:(code,lang)=>canvas?.setDocument(code,{kind:({html:"html",css:"css",js:"javascript",javascript:"javascript",ts:"typescript",typescript:"typescript",py:"python",python:"python",java:"java",json:"json",md:"document",markdown:"document"}[lang.toLowerCase()]||"text"),title:"Código da resposta"})});
 }
 function renderMessage(parent,m,index){
   const item=document.createElement("article");item.className="message "+m.role;

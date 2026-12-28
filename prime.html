@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#071310">
 <meta name="description" content="J.A.R.V.I.S. Prime — conversas naturais, memória de contexto e inteligência multi-IA.">
 <title>J.A.R.V.I.S. Prime — Inteligência conversacional</title>
-<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.7.1">
+<link rel="stylesheet" href="./modules/ultron-prime.css?v=1.8.0">
 </head>
 <body>
 <div class="prime-shell" id="app">
@@ -65,7 +65,7 @@
       <label class="sr-only" for="canvas-title">Título do documento</label>
       <input id="canvas-title" type="text" maxlength="100" placeholder="Título do documento">
       <label class="sr-only" for="canvas-type">Tipo de documento</label>
-      <select id="canvas-type"><option value="document">Documento Markdown</option><option value="html">HTML</option><option value="css">CSS</option><option value="javascript">JavaScript</option><option value="text">Texto simples</option></select>
+      <select id="canvas-type"><option value="document">Documento Markdown</option><option value="html">HTML</option><option value="css">CSS</option><option value="javascript">JavaScript</option><option value="typescript">TypeScript</option><option value="python">Python</option><option value="java">Java</option><option value="json">JSON</option><option value="text">Texto simples</option></select>
     </div>
     <div class="canvas-tabs" role="tablist" aria-label="Visualização do Canvas">
       <button type="button" role="tab" id="canvas-editor-tab" aria-selected="true">Editar</button>
@@ -119,7 +119,7 @@
     <div id="world-cameras-view" class="world-cameras-view" hidden>
       <div class="monitor-header">
         <div><h3>Central de monitoramento</h3><p id="world-camera-summary" aria-live="polite" class="world-camera-summary"></p></div>
-        <div class="monitor-header-actions"><button id="world-camera-prepare" type="button" class="monitor-button">Preparar seleção</button><button id="world-camera-stop" type="button" class="monitor-button">Encerrar todos</button></div>
+        <div class="monitor-header-actions"><button id="world-camera-prepare" type="button" class="monitor-button">Iniciar mosaico</button><button id="world-camera-stop" type="button" class="monitor-button">Encerrar todos</button></div>
       </div>
       <p class="monitor-instruction">Adicione fontes e inicie cada vídeo no próprio player. Imagens atualizadas não são vídeo ao vivo. No celular, gire a tela para ver mais players lado a lado.</p>
       <div id="world-camera-notice" role="status" class="monitor-notice"></div>
@@ -152,7 +152,7 @@
     </div>
   </section>
 </div>
-<script type="module" src="./modules/ultron-prime.js?v=1.7.1"></script>
+<script type="module" src="./modules/ultron-prime.js?v=1.8.0"></script>
 </body>
 </html>
 

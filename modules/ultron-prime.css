@@ -217,3 +217,9 @@ button:disabled{cursor:not-allowed;opacity:.45}.sr-only{position:absolute;width:
 .windy-credit a{color:#b4f3d5;text-decoration:underline}
 @media(min-width:1100px){.windy-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:350px){.windy-grid{grid-template-columns:1fr}}
+
+/* Prime multicamera mosaic: simultaneous embedded public feeds. */
+@media(min-width:1400px){.monitor-videos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:800px) and (max-width:1399px){.monitor-videos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:799px) and (orientation:landscape){.monitor-videos{grid-template-columns:repeat(2,minmax(0,1fr))}.monitor-card iframe{min-height:150px}}
+@media(max-width:799px) and (orientation:portrait){.monitor-videos{grid-template-columns:1fr}.monitor-card iframe{min-height:190px}}
