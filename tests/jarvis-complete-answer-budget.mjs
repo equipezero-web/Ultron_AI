@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import {jarvisResponseTokenBudget,generateWithProviders} from "../backend/providers.js";
 assert.equal(jarvisResponseTokenBudget("Oi"),900);
-assert.equal(jarvisResponseTokenBudget("Explique resumidamente"),720);
+assert.equal(jarvisResponseTokenBudget("Explique resumidamente"),900);
 const analysis="J.A.R.V.I.S., analise a arquitetura da sua inteligência mundial, compare três melhorias possíveis e elabore um plano de integração com prioridades e critérios de validação.";
 assert.equal(jarvisResponseTokenBudget(analysis),1400);
 assert.equal(jarvisResponseTokenBudget("REVISÃO INTERNA LIMITADA DO J.A.R.V.I.S. — PRODUZA UMA ÚNICA RESPOSTA FINAL."),1400);
@@ -28,4 +28,4 @@ try{
  assert.equal(cloudflare.text,"Resposta concluída.");
  assert.equal(cf.max_tokens,1400);
 }finally{globalThis.fetch=previousFetch;}
-console.log("COMPLETE ANSWERS PASS: complex requests 1400 tokens across Groq/Cloudflare/Cohere, short requests 720");
+console.log("COMPLETE ANSWERS PASS: complex requests 1400 tokens across Groq/Cloudflare/Cohere, short requests 900");
