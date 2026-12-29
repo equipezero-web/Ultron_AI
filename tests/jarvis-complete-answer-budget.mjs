@@ -3,8 +3,8 @@ import {jarvisResponseTokenBudget,generateWithProviders} from "../backend/provid
 assert.equal(jarvisResponseTokenBudget("Oi"),900);
 assert.equal(jarvisResponseTokenBudget("Explique resumidamente"),900);
 const analysis="J.A.R.V.I.S., analise a arquitetura da sua inteligência mundial, compare três melhorias possíveis e elabore um plano de integração com prioridades e critérios de validação.";
-assert.equal(jarvisResponseTokenBudget(analysis),1400);
-assert.equal(jarvisResponseTokenBudget("REVISÃO INTERNA LIMITADA DO J.A.R.V.I.S. — PRODUZA UMA ÚNICA RESPOSTA FINAL."),1400);
+assert.equal(jarvisResponseTokenBudget(analysis),2400);
+assert.equal(jarvisResponseTokenBudget("REVISÃO INTERNA LIMITADA DO J.A.R.V.I.S. — PRODUZA UMA ÚNICA RESPOSTA FINAL."),900);
 const response={choices:[{message:{content:"Resposta concluída."}}]};
 const previousFetch=globalThis.fetch;
 const bodies={};
