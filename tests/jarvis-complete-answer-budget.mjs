@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import {jarvisResponseTokenBudget,generateWithProviders} from "../backend/providers.js";
-assert.equal(jarvisResponseTokenBudget("Oi"),720);
+assert.equal(jarvisResponseTokenBudget("Oi"),900);
 assert.equal(jarvisResponseTokenBudget("Explique resumidamente"),720);
 const analysis="J.A.R.V.I.S., analise a arquitetura da sua inteligência mundial, compare três melhorias possíveis e elabore um plano de integração com prioridades e critérios de validação.";
 assert.equal(jarvisResponseTokenBudget(analysis),1400);
