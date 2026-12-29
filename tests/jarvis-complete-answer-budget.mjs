@@ -18,14 +18,14 @@ globalThis.fetch=async(url,options)=>{
 try{
  const groq=await generateWithProviders({AI_PROVIDER_ORDER:"groq",AI_DISABLED_PROVIDERS:"cloudflare,cohere,gemini,openrouter,mistral,deepseek,cerebras",GROQ_API_KEY:"mock"},analysis);
  assert.equal(groq.text,"Resposta concluída.");
- assert.equal(bodies["api.groq.com"].max_completion_tokens,1400);
+ assert.equal(bodies["api.groq.com"].max_completion_tokens,2400);
  const cohere=await generateWithProviders({AI_PROVIDER_ORDER:"cohere",AI_DISABLED_PROVIDERS:"cloudflare,groq,gemini,openrouter,mistral,deepseek,cerebras",COHERE_API_KEY:"mock"},analysis);
  assert.equal(cohere.text,"Resposta concluída.");
- assert.equal(bodies["api.cohere.com"].max_tokens,1400);
+ assert.equal(bodies["api.cohere.com"].max_tokens,2400);
  let cf;
  const binding={run:async(model,input)=>{cf=input;return {response:"Resposta concluída."};}};
  const cloudflare=await generateWithProviders({AI_PROVIDER_ORDER:"cloudflare",AI_DISABLED_PROVIDERS:"cohere,groq,gemini,openrouter,mistral,deepseek,cerebras"},analysis,{}, {aiBinding:binding});
  assert.equal(cloudflare.text,"Resposta concluída.");
- assert.equal(cf.max_tokens,1400);
+ assert.equal(cf.max_tokens,2400);
 }finally{globalThis.fetch=previousFetch;}
-console.log("COMPLETE ANSWERS PASS: complex requests 1400 tokens across Groq/Cloudflare/Cohere, short requests 900");
+console.log("COMPLETE ANSWERS PASS: complex requests 2400 tokens across Groq/Cloudflare/Cohere, short requests 900");
