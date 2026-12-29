@@ -202,7 +202,7 @@ export function isCurrentIntent(message) {
 function parseSearchResultDate(value, now = Date.now()) {
   const raw = String(value || "").trim();
   if (!raw) return null;
-  const relative = raw.match(/(?:h[aá]\\s*)?(\\d+)\\s*(minutos?|mins?|horas?|hours?|dias?|days?|semanas?|weeks?|meses?|months?|anos?|years?)\\s*(?:atr[aá]s|ago)?/i);
+  const relative = raw.match(/(?:h[aá]\s*)?(\d+)\s*(minutos?|mins?|horas?|hours?|dias?|days?|semanas?|weeks?|meses?|months?|anos?|years?)\s*(?:atr[aá]s|ago)?/i);
   if (relative) {
     const amount = Number(relative[1]);
     const unit = relative[2].toLowerCase();
