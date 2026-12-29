@@ -4,10 +4,106 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-28T20:32:45.475Z",
-  "oldestEventAt": "2026-12-27T20:50:12.000Z",
-  "windowStartAt": "2026-12-27T20:32:45.475Z",
+  "updatedAt": "2026-12-29T03:12:58.646Z",
+  "oldestEventAt": "2026-12-28T04:21:45.000Z",
+  "windowStartAt": "2026-12-28T03:12:58.646Z",
   "events": [
+    {
+      "id": "event-64e5749b",
+      "category": "clima",
+      "title": "La Niña vem em 2027? O que mostram as previsões da NOAA e os possíveis efeitos no Brasil",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFZXRHBvVjhJZXpydTZqWE50d2twNXBISEJVUHI0dm1jdWpVQmZXTmRqSTVZLWlKY0dfLUVMamZWQlEtdjR4c3p0b3lIdGxfNFVqeFNHY3BGUjNjVHdDWlkzNHlmSF9sdXhjOVMycktoX3hUT2JrWHZkdUIxR0VNZEoydlJyZnlQaTJ5SE54OVl1X1FVblI3bGZpZG45UzVrUHJUTXYySHlzR3Z3eW52QndR",
+      "description": "La Niña vem em 2027? O que mostram as previsões da NOAA e os possíveis efeitos no Brasil &nbsp;&nbsp; Site GLP4",
+      "imageUrl": null,
+      "source": "Site GLP4",
+      "publishedAt": "2026-12-29T03:07:07.000Z",
+      "firstSeenAt": "2026-12-29T03:12:58.646Z",
+      "lastSeenAt": "2026-12-29T03:12:58.646Z"
+    },
+    {
+      "id": "event-15774236",
+      "category": "mundo",
+      "title": "O líder de Cuba, Miguel Díaz-Canel, afirmou nesta segunda-feira (28) que o governo dos Estados Unidos busca exterminar o país e que a liderança cubana não deixará de defendê-lo. Lo",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YX1VFSXlINXdTREtyM3lac01MUi0xSFBNYmo3VE05NmR2VmlfM2o0SWxfcXlwR1AyaUZYR3BtUm1nUDdlRkI2UG42WDZDa2hOVk5sdDBR",
+      "description": "O líder de Cuba, Miguel Díaz-Canel, afirmou nesta segunda-feira (28) que o governo dos Estados Unidos busca exterminar o país e que a liderança cubana não deixará de defendê-lo. Logo após o pronunciamento, Díaz-Canel participou de uma manifestaçã &nbsp;&nbsp; Instagram",
+      "imageUrl": null,
+      "source": "Instagram",
+      "publishedAt": "2026-12-29T00:39:18.000Z",
+      "firstSeenAt": "2026-12-29T03:12:58.646Z",
+      "lastSeenAt": "2026-12-29T03:12:58.646Z"
+    },
+    {
+      "id": "event-f79f4774",
+      "category": "mundo",
+      "title": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
+      "description": "O presidente Luiz Inácio Lula da Silva fez um apelo aos membros do Conselho de Segurança das Nações Unidas (ONU) para que intervenham na busca pela paz e pelo multilateralismo. A declaração ocorre após os ataques dos Estados Unidos contra Cuba na manhã desta segunda-feira (28). Em uma carta aberta endereçada aos membros permanentes do Conselho, Lula afirmou que “as ações militares dos Estados Unidos contra Cuba afrontam a preservação da América Latina e do Caribe como zona de paz e desafiam novamente o Conselho de Segurança da ONU”. >> Siga o canal da Agência Brasil no WhatsApp O presidente afirmou ainda que “o Conselho tem a obrigação de resgatar a força do multilateralismo e a credibilidade da ONU, citou o embargo contra a ilha e criticou o poder de veto dos países permanentes. Para ele, esse poder é usado de forma abusiva e “só beneficia aqueles que desejam dividir o mundo em zonas de influência”. Lula também pediu, na carta, que o Conselho se reúna urgentemente. Há uma reunião do Conselho marcada para esta terça-feira (29) às 10h no horário de Nova York, 12h no horário de Brasíli",
+      "imageUrl": "https://imagens.ebc.com.br/LkbXtY7pVDg0LOGliNmS9KKhS2c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/onu_0.jpg?itok=WhHFD2GU",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-29T00:23:00.000Z",
+      "firstSeenAt": "2026-12-29T03:12:58.646Z",
+      "lastSeenAt": "2026-12-29T03:12:58.646Z"
+    },
+    {
+      "id": "event-9cf2ae52",
+      "category": "brasil",
+      "title": "Arquivo A revisita os principais acontecimentos de 2026 no Brasil e no mundo",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQll1aVA0cEdCT2ZOalA5LUR2Q281U2VIb3BCcFNIY1VBQl92czR5XzZHQmJaTWE2VEtIcDZPLU5lX1c3Qkd5QXFWbWJQeXlFYVV5aHliQ3RrdTJGRE44UnJKOWNXdl8tQnZ1R1BYMVNVSGxjLVJWNnFhV0xfNEdTVjVaOHRCS1pmSF8yZHpzaG9STjNEdkkzZHE2cTFqNF9BRXJkR3pVVQ",
+      "description": "Arquivo A revisita os principais acontecimentos de 2026 no Brasil e no mundo &nbsp;&nbsp; Portal A12",
+      "imageUrl": null,
+      "source": "Portal A12",
+      "publishedAt": "2026-12-28T23:55:00.000Z",
+      "firstSeenAt": "2026-12-29T03:12:58.646Z",
+      "lastSeenAt": "2026-12-29T03:12:58.646Z"
+    },
+    {
+      "id": "event-e0ac0570",
+      "category": "brasil",
+      "title": "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-visita-de-silas-malafaia-bolsonaro-em-prisao-domiciliar",
+      "description": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), negou nesta segunda-feira (28) pedido do pastor Silas Malafaia (foto) para visitar o ex-presidente Jair Bolsonaro na prisão domiciliar. O ministro decidiu vetar a visita por entender que o encontro teria “finalidade política”. Notícias relacionadas: Moraes nega redução de pena ao ex-deputado Daniel Silveira. Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro. Fachin propõe mudar regimento para conter guerra de liminares no STF. Moraes explicou que Bolsonaro está com os direitos políticos suspensos em virtude da condenação definitiva na ação penal da trama golpista e não pode realizar atividade político-partidária. “Na presente hipótese, a defesa não apresentou fundamentos específicos para as visitas. Contudo, é fato notório que a reunião com Silas Malafaia envolve disputa no âmbito do espectro político vinculado ao sentenciado, conforme fartamente noticiado pela imprensa”, justificou. No ano passado, Bolsonaro foi condenado pelo Supremo a 27 anos e três meses de prisão pelos crimes de organização cr",
+      "imageUrl": "https://imagens.ebc.com.br/D4PL7cSVscJSEFteLJ19e5BEOmU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11042019-almoo-com-participantes-do-encontro-do-conselho-interdenominacional-de-ministros-evanglicos-do-brasil-cimeb_33710441328_o.jpg?itok=RxqYRnVi",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-28T23:32:00.000Z",
+      "firstSeenAt": "2026-12-29T03:12:58.646Z",
+      "lastSeenAt": "2026-12-29T03:12:58.646Z"
+    },
+    {
+      "id": "event-8e639f74",
+      "category": "brasil",
+      "title": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba",
+      "description": "Entidades de jornalismo e de comunicação brasileiras condenaram, nesta segunda-feira (28), o ataque feito pelos Estados Unidos à Cuba, na última noite. A Associação Brasileira de Imprensa (ABI) classificou a agressão como “ação covarde e injustificável”. Notícias relacionadas: Embaixador apela para países deterem guerra de Trump contra Cuba. Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba. Oposição quer restringir poder de guerra de Trump após agressão a Cuba. “Sob o pretexto de destruir drones e equipamentos militares cubanos, constitui flagrante violação do direito internacional, da Carta das Nações Unidas e da soberania do povo cubano. A ABI condena com veemência essa nova investida militar do governo Trump contra Cuba, que vem se somar ao bloqueio econômico, comercial e financeiro imposto unilateralmente pelos Estados Unidos”, disse a entidade, em nota. >> Siga o canal da Agência Brasil no WhatsApp A ABI ressaltou as severas restrições de acesso a combustíveis, alimentos e até mesmo medicamentos, causadas pelo bloqueio, levaram o povo cubano a uma grave crise h",
+      "imageUrl": "https://imagens.ebc.com.br/fzvaOFa_PamcTIg-F6q3wrib9Uk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/_int7762-8.jpg?itok=DwTI6aFf",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-28T23:30:00.000Z",
+      "firstSeenAt": "2026-12-29T03:12:58.646Z",
+      "lastSeenAt": "2026-12-29T03:12:58.646Z"
+    },
+    {
+      "id": "event-5a36c123",
+      "category": "brasil",
+      "title": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4dXNScXFnMV92ZTA1SVY3MzI5MW9NMU5Ba0RCWEZXOVpTNzN1YTIzb1dHdEpVeWdSY0lDR0VQeEM1WHpia1ZrU3hYc3dKdzdaQ1poTS1EUkhZU3dyczh3NG5xQdIBaEFVX3lxTE1remMxeF9PaTVKb3l3TUNscGVkMmNmRi1QM0JlRGdoWkZYZHptOXRuQnVaVHozSmctUWJsZ1FCcmo2VVJlTW83ajdlbFRUby00RXVmYzQ3ZVI5QkxGRGpCUzhrcXVSZzhB",
+      "description": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina &nbsp;&nbsp; BBC",
+      "imageUrl": null,
+      "source": "BBC",
+      "publishedAt": "2026-12-28T23:22:03.000Z",
+      "firstSeenAt": "2026-12-29T03:12:58.646Z",
+      "lastSeenAt": "2026-12-29T03:12:58.646Z"
+    },
+    {
+      "id": "event-3ce755a7",
+      "category": "santa-catarina",
+      "title": "Santa Catarina terá chuva isolada na virada do ano após passagem de frente fria",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZGU4ZkNoUTlDUHp3MEhHbElOMVpPX3I5OFoySklnZTYxbWFfLVRkc2ZqUmVCWFVSdWZMWEh2bklRenFDYkZqNEZJcVFONWFSeFZsUjFTVzRNVXFkVGh3SU5kakNMSmdWUUdDaFVjTW1uNTE5UURFbGxJQ0tFdUxBazV1OTNmOW1sQ3cyQndHR244LWdZRTFaVVp4bEE5azdBSWk2eDFvbVBGcjRWLVUwNGY3UTZjbzYzaDVSX0V2cUFvUmZGOEk1ZE00VQ",
+      "description": "Santa Catarina terá chuva isolada na virada do ano após passagem de frente fria &nbsp;&nbsp; Santa Catarina em Pauta",
+      "imageUrl": null,
+      "source": "Santa Catarina em Pauta",
+      "publishedAt": "2026-12-28T20:32:00.000Z",
+      "firstSeenAt": "2026-12-29T03:12:58.646Z",
+      "lastSeenAt": "2026-12-29T03:12:58.646Z"
+    },
     {
       "id": "event-dcf21847",
       "category": "brasil",
@@ -78,7 +174,7 @@
       "source": "Jornal SERRANOSSA",
       "publishedAt": "2026-12-28T19:38:17.000Z",
       "firstSeenAt": "2026-12-28T20:32:45.475Z",
-      "lastSeenAt": "2026-12-28T20:32:45.475Z"
+      "lastSeenAt": "2026-12-29T03:12:58.646Z"
     },
     {
       "id": "event-eced5786",
@@ -114,7 +210,7 @@
       "source": "Portal Tri Notícias",
       "publishedAt": "2026-12-28T18:42:06.000Z",
       "firstSeenAt": "2026-12-28T20:32:45.475Z",
-      "lastSeenAt": "2026-12-28T20:32:45.475Z"
+      "lastSeenAt": "2026-12-29T03:12:58.646Z"
     },
     {
       "id": "event-dded185e",
@@ -126,7 +222,7 @@
       "source": "CNN Brasil",
       "publishedAt": "2026-12-28T17:27:42.000Z",
       "firstSeenAt": "2026-12-28T20:32:45.475Z",
-      "lastSeenAt": "2026-12-28T20:32:45.475Z"
+      "lastSeenAt": "2026-12-29T03:12:58.646Z"
     },
     {
       "id": "event-e4e1ee4a",
@@ -138,7 +234,7 @@
       "source": "Santa Catarina",
       "publishedAt": "2026-12-28T17:15:00.000Z",
       "firstSeenAt": "2026-12-28T20:32:45.475Z",
-      "lastSeenAt": "2026-12-28T20:32:45.475Z"
+      "lastSeenAt": "2026-12-29T03:12:58.646Z"
     },
     {
       "id": "event-53f11296",
@@ -258,128 +354,10 @@
       "source": "懂球帝",
       "publishedAt": "2026-12-28T04:21:45.000Z",
       "firstSeenAt": "2026-12-28T09:45:25.121Z",
-      "lastSeenAt": "2026-12-28T20:32:45.475Z"
-    },
-    {
-      "id": "event-b1dceb6",
-      "category": "brasil",
-      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 28-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXlPVnBPNUdLZmRlQll6M2Z2anNqQnJ1YWtpb2s2eEtPMFdtcGJnTkVlWmV3LWl4VHQtVnR1N3lDaFBJMzZ4ZDEyNjVmQ3d1ekJRcGxxSHQ5bmI3RFVPckVBMkRubW9za1FmVDd2WUJZWmZ1ZW1heGNfVFhEbFBkSnl2M1V4NDc4aWNEaW40bEljOTFYaGY5akRQM3ZwRTYtTUp4LVVGMnJLY1cycG5NWg",
-      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 28-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-28T03:05:22.000Z",
-      "firstSeenAt": "2026-12-28T09:45:25.121Z",
-      "lastSeenAt": "2026-12-28T09:45:25.121Z"
-    },
-    {
-      "id": "event-c963e38d",
-      "category": "mundo",
-      "title": "Retrospectiva 2026: os 17 acontecimentos que marcaram a economia mundial",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN0c3QXFCRXpnX0MzTmF1Z0hXWElDZWNXbExmZjFEMTJMeGdRRTNtYWU2d3dKSFNMUnhtZUpYZlJqNGhYTTh2VFRheGJQQmlnZ1Q0WHYybWp6MzRzcmYwWGViSFJrRWhSdVZsTVRneWtHT3JJcWtSUEk1bWhRLUVabU8xSmx5WmJqcExZUENidWxGcExTdEhFbl83emFlQVJzS2FDUk0tZzdFM0Z4SUxiN2dOZHJnOWdTd1E",
-      "description": "Retrospectiva 2026: os 17 acontecimentos que marcaram a economia mundial &nbsp;&nbsp; brazileconomy.com.br",
-      "imageUrl": null,
-      "source": "brazileconomy.com.br",
-      "publishedAt": "2026-12-28T00:52:23.000Z",
-      "firstSeenAt": "2026-12-28T02:09:58.362Z",
-      "lastSeenAt": "2026-12-28T02:09:58.362Z"
-    },
-    {
-      "id": "event-6113f5",
-      "category": "mundo",
-      "title": "Torneio Four Hills: conheça a história, os feitos marcantes e o sistema de disputa de uma das mais tradicionais etapas da Copa do Mundo de salto de esqui",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRy1CLTJjSDNxcjNmU1M3STl3dXlsS3RKMmtQRndQMFE5Ul9LUTNxNXdOdERDS2t3MDN1TDBsREMzR3huTE1YamhQSVFLVnZyYS1lUG54WVltSkp3X3FxOUI2ajY3ZU9ZS1BuSndZbnNfaE5jamp3Q2lubFl3bVRVVEZXVzRRSnRMS0xVVEpnZjh3WWhuM3Z3YkZkZmhQdEYyTXRsMFh2LVVGaHdyRVRKbjAtWmQtOUktUGwyZGRzZ29Genh0bnhuUzdMMmIxWWN3c1BPTjF3WElEVzZ2REpwVWZRWVdhaXhDOGZVd3QzTmZHNVhXVGgybVdQXzFieHlDUnQ3OGpwX2h0cUNSSDdqLURiVzZvUQ",
-      "description": "Torneio Four Hills: conheça a história, os feitos marcantes e o sistema de disputa de uma das mais tradicionais etapas da Copa do Mundo de salto de esqui &nbsp;&nbsp; Surto Olímpico",
-      "imageUrl": null,
-      "source": "Surto Olímpico",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "firstSeenAt": "2026-12-28T02:09:58.362Z",
-      "lastSeenAt": "2026-12-28T02:09:58.362Z"
-    },
-    {
-      "id": "event-3e30b0c9",
-      "category": "brasil",
-      "title": "Atleta brasileira retorna ao Brasil após quase um ano e meio detida na Rússia",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3FHYVlMaU5IQ2VPZGpEUzhLZi1KWGVQTVhZTFNwQnp2RnhDVHhTY253WkEwMmJJSlM3ZTJGekMtNkdIaExCMVdDTG9MNjBreGF6TXl4a2E1LVpwWmhWSEsxRFFjbFV1VEdqZ2stM3E4VlBVTmVOaTBsaTJtUVVTbEktdy1WM19WNC1oV3l0SnBLdEpEUjB3cG53ZnJWdE02RGVYYVhlZzc",
-      "description": "Atleta brasileira retorna ao Brasil após quase um ano e meio detida na Rússia &nbsp;&nbsp; ICL Notícias",
-      "imageUrl": null,
-      "source": "ICL Notícias",
-      "publishedAt": "2026-12-27T21:25:40.000Z",
-      "firstSeenAt": "2026-12-27T22:13:01.784Z",
-      "lastSeenAt": "2026-12-27T22:13:01.784Z"
-    },
-    {
-      "id": "event-22bd41c9",
-      "category": "santa-catarina",
-      "title": "Defesa Civil de SC lança canal no WhatsApp com alertas de temporal e rajadas de vento",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTR2b3QybWVKd1h2NV9KRjJzVm5hQ3BLdERZTk00MzZVSy1qQS0xX2tmZHpMMnk4Y3R0NDItNXNIQ0VlZGdjb3NtQVo0UWdGemo0c1U3eDBVOHhqTEdrRkFKeTN4Nms1QzhqWGpIdG1INXR2X1NrS3pNVlBYbVhvYm9oU1daYW93ZW1qV2RCQUJ5YlI5Z1F5eHJ0VjJCenVGUGljOGpxWWY2UTlISE9yWDExdkhoY0hJbzBDLWhCaTJuU3k5RFE",
-      "description": "Defesa Civil de SC lança canal no WhatsApp com alertas de temporal e rajadas de vento &nbsp;&nbsp; Hora Hiper",
-      "imageUrl": null,
-      "source": "Hora Hiper",
-      "publishedAt": "2026-12-27T21:00:00.000Z",
-      "firstSeenAt": "2026-12-27T22:13:01.784Z",
-      "lastSeenAt": "2026-12-28T09:45:25.121Z"
-    },
-    {
-      "id": "event-2c7e4ef0",
-      "category": "clima",
-      "title": "Após Super El Niño, La Niña pode retornar em 2027 e alterar regime de chuvas no Nordeste",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTUt6X2p5ck1QTzVpYmNSWmpxTWlfM2FxVnFFeVN2S3lITjBsNmQ2SUtGWWJLQjY1ck5NMGJJUzcyeEZ2STdZaWR2VGlYdl9pNjBXclVHUmhDLXQ2WG9DalZ3dE5yc0dFbndfOV91Yk95clh2WHFXSHZ5U2FPZXg1aVRoUTJ4elRqTGR1Tm43NEM1a3NLc2VLSzBYdDJ5bzdUZTFjem9Cd2QxTWhYYUp0aEVrMjdnYmJMVHN2VlBReWJOX1hVb0hFS3NDblNaTHVNX2c",
-      "description": "Após Super El Niño, La Niña pode retornar em 2027 e alterar regime de chuvas no Nordeste &nbsp;&nbsp; Francês News",
-      "imageUrl": null,
-      "source": "Francês News",
-      "publishedAt": "2026-12-27T21:00:00.000Z",
-      "firstSeenAt": "2026-12-27T22:13:01.784Z",
-      "lastSeenAt": "2026-12-28T09:45:25.121Z"
-    },
-    {
-      "id": "event-6581d238",
-      "category": "santa-catarina",
-      "title": "Ruas viram ‘rios’ durante temporal em SC, chuva intensa toma conta da cidade e provoca alagamentos e queda de muros",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN182a3NyM2kwZkRWSGFXWXpFSmEwUzFENGgyQkEwelByUEszZUp3Z193Y0pSQTgxbzhrcm0zeC1yLXJaVkxlU3Vuel9vV0NCT21nTFRKQzhLSjd3YWpaQ0lIeHJyN25sU053dG1QSG1GQ0FCcDAyRzZpUV9xd3RaNTFNMC1oV1VBbGww",
-      "description": "Ruas viram ‘rios’ durante temporal em SC, chuva intensa toma conta da cidade e provoca alagamentos e queda de muros &nbsp;&nbsp; ND Mais",
-      "imageUrl": null,
-      "source": "ND Mais",
-      "publishedAt": "2026-12-27T20:50:12.000Z",
-      "firstSeenAt": "2026-12-28T02:09:58.362Z",
-      "lastSeenAt": "2026-12-28T02:09:58.362Z"
+      "lastSeenAt": "2026-12-29T03:12:58.646Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-27T22:13:01.784Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 14,
-      "newArticles": 12,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina",
-        "europa",
-        "oceania"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
-    {
-      "at": "2026-12-28T02:09:58.362Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 13,
-      "newArticles": 6,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "europa"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-28T09:45:25.121Z",
       "ok": true,
@@ -413,42 +391,32 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-29T03:12:58.646Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 8,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "europa",
+        "oceania"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
-  "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-28T20:32:45.475Z",
+  "checkCount": 3,
+  "lastSuccessfulAt": "2026-12-29T03:12:58.646Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-28T20:32:45.475Z",
+      "checkedAt": "2026-12-29T03:12:58.646Z",
       "warnings": [
-        {
-          "id": "56876",
-          "title": "Onda de Calor",
-          "severity": "Grande Perigo",
-          "phase": "vigente",
-          "regions": [
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-27T00:00:00.000Z",
-          "endsAt": "2026-12-29T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56896",
-          "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-29T00:00:00.000Z",
-          "endsAt": "2026-12-29T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
         {
           "id": "56902",
           "title": "Tempestade",
@@ -459,17 +427,6 @@
           ],
           "startsAt": "2026-12-30T00:00:00.000Z",
           "endsAt": "2026-12-30T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56893",
-          "title": "Chuvas Intensas",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2026-12-29T00:00:00.000Z",
-          "endsAt": "2026-12-29T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
@@ -494,12 +451,26 @@
           "endsAt": "2026-12-30T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56899",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO"
+          ],
+          "startsAt": "2026-12-30T00:00:00.000Z",
+          "endsAt": "2026-12-30T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-28T20:32:45.475Z",
+      "checkedAt": "2026-12-29T03:12:58.646Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
