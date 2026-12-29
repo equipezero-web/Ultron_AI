@@ -47,13 +47,13 @@ try {
   monitor.open("Brasil");
   for(let i=0;i<MAX_MONITOR_PLAYERS;i++)addFirst();
   await flush();
-  assert.equal(players.length,4);
-  addFirst();await flush();assert.equal(players.length,4);
+  assert.equal(players.length,MAX_MONITOR_PLAYERS);
+  addFirst();await flush();assert.equal(players.length,MAX_MONITOR_PLAYERS);
   players[0].events.onReady();players[0].events.onStateChange({data:1});
   players[1].events.onReady();players[1].events.onStateChange({data:1});
-  assert.equal(monitor.counts().playing,2);assert.equal(el("world-camera-grid").children.length,4);
+  assert.equal(monitor.counts().playing,2);assert.equal(el("world-camera-grid").children.length,MAX_MONITOR_PLAYERS);
   players[0].events.onError({data:150});
-  assert.equal(monitor.counts().playing,1);assert.equal(el("world-camera-grid").children.length,3);assert.ok(players[0].destroyed);
+  assert.equal(monitor.counts().playing,1);assert.equal(el("world-camera-grid").children.length,MAX_MONITOR_PLAYERS-1);assert.ok(players[0].destroyed);
   players[0].events.onStateChange({data:1});assert.equal(monitor.counts().playing,1);
   players[1].events.onStateChange({data:0});
   assert.equal(monitor.counts().playing,0);assert.equal(monitor.counts().failed,2);
