@@ -1,8 +1,8 @@
 import API_CONFIG from "../config.js";
 import {PRIME_NAME} from "../backend/prime-architecture.js";
-import {renderMarkdown} from "./ultron-prime-markdown.js?v=1.8.0";
-import {createPrimeCanvas} from "./ultron-prime-canvas.js?v=1.8.0";
-import {createPrimeWorld} from "./jarvis-prime-world.js?v=1.8.0";
+import {renderMarkdown} from "./ultron-prime-markdown.js?v=1.8.1";
+import {createPrimeCanvas} from "./ultron-prime-canvas.js?v=1.8.1";
+import {createPrimeWorld} from "./jarvis-prime-world.js?v=1.8.1";
 import {classifyPrimeAction,GATEWAY_DIAGNOSTIC_QUERY,formatGatewayDiagnostics} from "./jarvis-prime-actions.js?v=1.5.1";
 
 const $=id=>document.getElementById(id);
@@ -140,7 +140,9 @@ function renderMessage(parent,m,index){
   }
   item.append(meta);parent.append(item);
 }
-function render(){
+function render({focusLatestAssistant=false}={}){
+  const scroll=$("conversation-scroll");
+  const previousScrollTop=scroll.scrollTop;
   renderList();
   const wrap=$("messages");wrap.replaceChildren();
   const c=active();
@@ -162,7 +164,16 @@ function render(){
   }
   $("send").hidden=state.busy;$("stop").hidden=!state.busy;
   $("send").disabled=state.busy||!$("prompt").value.trim();
-  $("conversation-scroll").scrollTop=$("conversation-scroll").scrollHeight;
+  if(focusLatestAssistant){
+    requestAnimationFrame(()=>{
+      const latest=wrap.querySelector(".message.assistant:last-of-type");
+      if(!latest)return;
+      const targetTop=scroll.scrollTop+latest.getBoundingClientRect().top-scroll.getBoundingClientRect().top;
+      scroll.scrollTo({top:Math.max(0,targetTop-12),behavior:"auto"});
+    });
+  }else{
+    scroll.scrollTop=previousScrollTop;
+  }
 }
 function resizePrompt(){
   const el=$("prompt");el.style.height="auto";el.style.height=Math.min(220,el.scrollHeight)+"px";
@@ -229,7 +240,7 @@ async function sendMessage(){
       chat.updatedAt=now();persist();setConnection("Verifique a conexão",false);
     }
   }finally{
-    if(generation===state.generation){state.busy=false;state.controller=null;render();$("prompt").focus();}
+    if(generation===state.generation){state.busy=false;state.controller=null;render({focusLatestAssistant:true});$("prompt").focus();}
   }
 }
 function init(){
