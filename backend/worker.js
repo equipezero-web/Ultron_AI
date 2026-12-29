@@ -598,6 +598,8 @@ async function prepareResearch(env, body) {
     policy,
     query,
     newsIntent,
+    freshnessRequired,
+    freshnessVerified,
     operatorId,
     cache,
     research,
@@ -1154,7 +1156,8 @@ async function handleAi(request, env) {
 
   if (prepared.active) {
     const {
-      policy, query, newsIntent, operatorId: researchOperatorId, cache, research, fallbackVisual,
+      policy, query, newsIntent, freshnessRequired, freshnessVerified,
+      operatorId: researchOperatorId, cache, research, fallbackVisual,
       newsState, sources, fromCache, researchMs, researchContext
     } = prepared;
 
@@ -1170,13 +1173,15 @@ async function handleAi(request, env) {
         reason: policy.reason,
         provider: research?.providerLabel || (newsIntent ? "Google News + GDELT" : null),
         configured: research?.configured ?? Boolean(env.SERPER_API_KEY),
-        error: research?.error || newsState?.error || cache?.error ||
-          (env.SERPER_API_KEY ? "Nenhuma fonte confiável foi retornada." : "SERPER_API_KEY não configurada."),
+        error: (freshnessRequired && !freshnessVerified
+          ? "Nenhuma fonte com data verificável nos últimos 30 dias foi encontrada."
+          : research?.error || newsState?.error || cache?.error ||
+            (env.SERPER_API_KEY ? "Nenhuma fonte confiável foi retornada." : "SERPER_API_KEY não configurada.")),
         sourceCount: 0,
         fromCache: false,
         searchMs: researchMs,
         freshnessRequired,
-        freshnessVerified: freshnessRequired ? false : null
+        freshnessVerified: freshnessRequired ? freshnessVerified : null
       };
     } else {
       const searchedAt = fromCache
