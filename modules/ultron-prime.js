@@ -157,12 +157,13 @@ function renderGatewayDashboard(parent,report){
 }
 function renderMessage(parent,m,index){
   const item=document.createElement("article");item.className="message "+m.role;
-  if(m.role==="assistant")appendText(item,"span","J.A.R.V.I.S. PRIME","assistant-label");
+  if(m.role==="assistant"&&!m.gatewayDiagnostics)appendText(item,"span","J.A.R.V.I.S. PRIME","assistant-label");
   const bubble=document.createElement("div");bubble.className="message-bubble";
   if(m.role==="assistant"&&m.gatewayDiagnostics)renderGatewayDashboard(bubble,m.gatewayDiagnostics);
   else if(m.role==="assistant")renderPlainAnswer(bubble,m.text);
   else bubble.textContent=m.text;
   item.append(bubble);
+  if(m.gatewayDiagnostics){parent.append(item);return;}
   const meta=document.createElement("div");meta.className="message-meta";
   if(m.provider)appendText(meta,"span",m.provider);
   const copy=appendText(meta,"button","Copiar");
