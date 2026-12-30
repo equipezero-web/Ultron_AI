@@ -4,10 +4,94 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-29T23:55:59.009Z",
-  "oldestEventAt": "2026-12-29T00:23:00.000Z",
-  "windowStartAt": "2026-12-28T23:55:59.009Z",
+  "updatedAt": "2026-12-30T04:50:25.162Z",
+  "oldestEventAt": "2026-12-29T07:14:08.000Z",
+  "windowStartAt": "2026-12-29T04:50:25.162Z",
   "events": [
+    {
+      "id": "event-31b68aa3",
+      "category": "oceania",
+      "title": "Steve Smith faz 64 sem perder em 154 bolas e é 'enxaqueca' para a Nova Zelândia - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EZWlDLUNza1VaNVRPZWZOTXVFR2xISWFaYUJuTnhKTXhNblN2TG1ueFVxaDFuZG1CeGxFZUZULXU1eFdPVDdPRWtYb0hqLU0",
+      "description": "Steve Smith faz 64 sem perder em 154 bolas e é 'enxaqueca' para a Nova Zelândia &nbsp;&nbsp; 懂球帝",
+      "imageUrl": null,
+      "source": "懂球帝",
+      "publishedAt": "2026-12-30T03:22:42.000Z",
+      "firstSeenAt": "2026-12-30T04:50:25.162Z",
+      "lastSeenAt": "2026-12-30T04:50:25.162Z"
+    },
+    {
+      "id": "event-6eec4314",
+      "category": "brasil",
+      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 30-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaTRNS0Zzc3hlN0hHLVNQZE1iSnVVdU9PcWNtVUFiWmNhU2RMMFFZNWFzNTg5MzFOdkNkRHVDWmxVMGpyR3RoZDBFaEdmMzBLcnVYN0Z2cGRWMEdKdU9lTlYzc2ZPYXpVcWE4dnk2Tlh3RGFWeGZlZTdMaHVyQkR0WExnSjBmVHJvbDZpUjhVLUYxc2lFUWtXdThVbnF5blJvMXp4WnBaRWVMSzRRSmJfQQ",
+      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 30-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-30T03:03:59.000Z",
+      "firstSeenAt": "2026-12-30T04:50:25.162Z",
+      "lastSeenAt": "2026-12-30T04:50:25.162Z"
+    },
+    {
+      "id": "event-70dcbae4",
+      "category": "mundo",
+      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 30-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcDZJeUV3NnhrMnlTWjJJVE5zaG8wdXJHMFlzMkRua2hsLXpEX0ZoajZYNnh2ajRlaGM1LUtLYjlpdC14WDNrQzR4d3I2Ymk4cnZLUGIza0RRay1GYTVIM0dXVmJpOHg4Q3dpcTJkaXM4LXhSVlMtZWhNOUxRQlJxUnJGVUFKcm5LOF9qcmk5bUJyTTFKNU5Zc0daZzJaU2NKTF9fWkZWOWZSNVo5a285T0JFdVdOZUE4Yld6V3czSVlxX0U",
+      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 30-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-30T03:03:55.000Z",
+      "firstSeenAt": "2026-12-30T04:50:25.162Z",
+      "lastSeenAt": "2026-12-30T04:50:25.162Z"
+    },
+    {
+      "id": "event-c54e92ed",
+      "category": "clima",
+      "title": "El Niño deve enfraquecer até maio de 2027",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRYzA1QW5FdER5SEtWN005cGV3Tlo0bFJGb2dQU3lDbHJZMml0emM5c3gzeEpRSmNJUnNDamlhdkZmU2VRR0pjbk81NkhGWTJMclAzalJuMkJKM3ROWnZ6YjByTHRkNTg",
+      "description": "El Niño deve enfraquecer até maio de 2027 &nbsp;&nbsp; ES Brasil",
+      "imageUrl": null,
+      "source": "ES Brasil",
+      "publishedAt": "2026-12-30T03:00:35.000Z",
+      "firstSeenAt": "2026-12-30T04:50:25.162Z",
+      "lastSeenAt": "2026-12-30T04:50:25.162Z"
+    },
+    {
+      "id": "event-fa6d6e03",
+      "category": "brasil",
+      "title": "Lula telefona para presidente de Cuba e presta solidariedade",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+      "description": "O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos Estados Unidos a Havana. De acordo com o Palácio do Planalto, Lula criticou a omissão do Conselho de Segurança da Organização das Nações Unidas (ONU) e condenou o uso do poder econômico e bélico contra a soberania da ilha caribenha. Notícias relacionadas: Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU. ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina. Na ONU, potências globais questionam agressão dos EUA contra Cuba. O presidente também defendeu que os países da América Latina e o Caribe \"permaneçam como zona de paz e cooperação\". Durante a conversa, o presidente de Cuba citou a carta enviada por Lula à ONU para condenar os ataques e agradeceu o apoio do governo brasileiro. Entenda Na madrugada de segunda-feira (28), os Estados Unidos bombardearam Havana, capital do país. Os ataques começaram às 3h no horário de Cuba, 4h no horário de Brasília. Para justificar os ataques, o presid",
+      "imageUrl": "https://imagens.ebc.com.br/-IC7pd8EXKCX-RbsWz-Z3C6XlhE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/whatsapp_image_2023-06-22_at_13.02.29.jpeg?itok=l8_cn-vi",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-30T00:17:00.000Z",
+      "firstSeenAt": "2026-12-30T04:50:25.162Z",
+      "lastSeenAt": "2026-12-30T04:50:25.162Z"
+    },
+    {
+      "id": "event-f4cbaba8",
+      "category": "brasil",
+      "title": "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj",
+      "description": "Duas lanchas naufragaram nesta terça-feira (29) na Praia dos Ossos, em Armação dos Búzios, na Região dos Lagos, no estado do Rio de Janeiro. Segundo o Corpo de Bombeiros, pelo menos duas pessoas morreram e uma está desaparecida. Em nota oficial nas redes sociais, o Santos Futebol Clube disse que o desaparecido é o goleiro Diógenes Vinicius, de 25 anos, que assumiu a vaga de titular na equipe no final do Campeonato Brasileiro deste ano. O clube disse estar acompanhando o caso e aguardar informações oficiais das buscas. Também afirmou estar em contato com autoridades e ter se colocado à disposição da família para prestar apoio. O Corpo de Bombeiros disse ter contabilizado, até o momento, 25 pessoas envolvidas no acidente . A maioria apresentou ferimentos leves e foi conduzida para atendimento médico por ambulâncias da corporação e da Prefeitura de Búzios, e por embarcações civis. Os militares do quartel de Búzios realizam buscas na região para localizar Diógenes Vinicius, com apoio do quartel de Cabo Frio, município vizinho.",
+      "imageUrl": "https://imagens.ebc.com.br/3MeX9IclAXc38soESiZE2bquQK8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/14/images.jpg?itok=zNAd6JB7",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-30T00:07:00.000Z",
+      "firstSeenAt": "2026-12-30T04:50:25.162Z",
+      "lastSeenAt": "2026-12-30T04:50:25.162Z"
+    },
+    {
+      "id": "event-7aec66a9",
+      "category": "brasil",
+      "title": "- Jornal Panorama",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0VONGRjVXh6TVQxRnNYMkFIZUx6YjJXQU44N0Z5Mjd3WjZsZmNMb0FONXlaa2hqMWl5c3A1aFBOdE5EWEJmS3BPbWZZZ2wxeG1XdDNMOV84amY0VFNWbVd0VFQyanhSWEJPV2N4ckhjb3RFMlNrLV9vYUR0d21qZk5yaDZ0ejNOX2dMUjVvcWxoNHRlUDVDbjdTTHMxMVE",
+      "description": "- Jornal Panorama &nbsp;&nbsp; Jornal Panorama Minas",
+      "imageUrl": null,
+      "source": "Jornal Panorama Minas",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "firstSeenAt": "2026-12-30T04:50:25.162Z",
+      "lastSeenAt": "2026-12-30T04:50:25.162Z"
+    },
     {
       "id": "event-af36f9a5",
       "category": "brasil",
@@ -66,19 +150,19 @@
       "source": "DOL",
       "publishedAt": "2026-12-29T22:06:33.000Z",
       "firstSeenAt": "2026-12-29T23:55:59.009Z",
-      "lastSeenAt": "2026-12-29T23:55:59.009Z"
+      "lastSeenAt": "2026-12-30T04:50:25.162Z"
     },
     {
       "id": "event-b4fa5823",
       "category": "clima",
       "title": "El Niño e La Niña em 2027: impactos em Mato Grosso",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMG9oMUt5RjJ1RUp1TUhwMHdYUlpJeU5PdElabEFGU05wSzROMkFLem4zeUM5blN1b1lJd2RpTHNfR2NtZ29sbmZ3c3REVkJBaXQyMzF1SVJaLWdKblk3Mnh1V2hpRHppdHBlMldZYzBLeElXY3cycl9SdFk3cklycTB3dGFsWVEzZXJ5NjJreGY",
-      "description": "El Niño e La Niña em 2027: impactos em Mato Grosso &nbsp;&nbsp; A Tribuna MT",
+      "description": "El Niño deve perder força em 2027 e La Niña pode alterar cenário climático no segundo semestre &nbsp;&nbsp; A Tribuna MT",
       "imageUrl": null,
       "source": "A Tribuna MT",
       "publishedAt": "2026-12-29T22:00:05.000Z",
       "firstSeenAt": "2026-12-29T23:55:59.009Z",
-      "lastSeenAt": "2026-12-29T23:55:59.009Z"
+      "lastSeenAt": "2026-12-30T04:50:25.162Z"
     },
     {
       "id": "event-575fd830",
@@ -165,6 +249,18 @@
       "lastSeenAt": "2026-12-29T18:41:52.746Z"
     },
     {
+      "id": "event-a6b3e71d",
+      "category": "santa-catarina",
+      "title": "Defesa Civil alerta para possibilidade de temporais em Santa Catarina; Guaramirim deve redobrar a atenção",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYWVWNEVvZFpBdXZudktGb3EtMTc3SUNsNkc0WnU0M0ZzYTN3V1NIS0J2YjVGRDNvNDQxMEVXc3RjaDlvUmVrcm5UVGtrSDVjc2NzeEl0bW9nOHRJMHV4b3JlNEp3X0RWXzNVN21yaFdKODZqdDhJN3FjOHBWRGdYWmZTdlFuMDVxdUxGckFsTDVGanBIS0Z1a2V4b00zREt0c1hmenBBOEM2QUc4YWx3Qy10SmJTeXlVdzdvZEQzVkVMdV9DOU1Pc1p4VnNvdWtsbEE",
+      "description": "Defesa Civil alerta para possibilidade de temporais em Santa Catarina; Guaramirim deve redobrar a atenção &nbsp;&nbsp; folhadoestadosc.com.br",
+      "imageUrl": null,
+      "source": "folhadoestadosc.com.br",
+      "publishedAt": "2026-12-29T17:29:44.000Z",
+      "firstSeenAt": "2026-12-30T04:50:25.162Z",
+      "lastSeenAt": "2026-12-30T04:50:25.162Z"
+    },
+    {
       "id": "event-7b914b6a",
       "category": "brasil",
       "title": "Relembre 12 acontecimentos que movimentaram 2026",
@@ -186,7 +282,7 @@
       "source": "OCP News",
       "publishedAt": "2026-12-29T17:11:15.000Z",
       "firstSeenAt": "2026-12-29T18:41:52.746Z",
-      "lastSeenAt": "2026-12-29T18:41:52.746Z"
+      "lastSeenAt": "2026-12-30T04:50:25.162Z"
     },
     {
       "id": "event-7acd3fbb",
@@ -199,6 +295,18 @@
       "publishedAt": "2026-12-29T17:06:00.000Z",
       "firstSeenAt": "2026-12-29T18:41:52.746Z",
       "lastSeenAt": "2026-12-29T18:41:52.746Z"
+    },
+    {
+      "id": "event-8c4887ce",
+      "category": "santa-catarina",
+      "title": "Defesa Civil alerta para risco alto de temporais em Timbó e região",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd05NOVdpbEswUzBrUkxXQ3hRbDVRcGM0TGhaaVpGaUVLUkNJOFNTcW15RzFtTlFNY2pMX1VSdWdxbGJqdmNkZHVfOTQwOHRFZWYtTVFVWWZtVEd6VUFOVTBqcnIwOF9HdjdiS1Zuc04wMjZkOUdGOFlEMnh0cEY1Mm1CMWd5TDFObWZWR2hjSGNUWU53bE43Sy1QUTNTVW8",
+      "description": "Defesa Civil alerta para risco alto de temporais em Timbó e região &nbsp;&nbsp; Timbó Net",
+      "imageUrl": null,
+      "source": "Timbó Net",
+      "publishedAt": "2026-12-29T15:46:44.000Z",
+      "firstSeenAt": "2026-12-30T04:50:25.162Z",
+      "lastSeenAt": "2026-12-30T04:50:25.162Z"
     },
     {
       "id": "event-2179b1d",
@@ -379,74 +487,9 @@
       "publishedAt": "2026-12-29T07:14:08.000Z",
       "firstSeenAt": "2026-12-29T10:59:47.880Z",
       "lastSeenAt": "2026-12-29T23:55:59.009Z"
-    },
-    {
-      "id": "event-64e5749b",
-      "category": "clima",
-      "title": "La Niña vem em 2027? O que mostram as previsões da NOAA e os possíveis efeitos no Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFZXRHBvVjhJZXpydTZqWE50d2twNXBISEJVUHI0dm1jdWpVQmZXTmRqSTVZLWlKY0dfLUVMamZWQlEtdjR4c3p0b3lIdGxfNFVqeFNHY3BGUjNjVHdDWlkzNHlmSF9sdXhjOVMycktoX3hUT2JrWHZkdUIxR0VNZEoydlJyZnlQaTJ5SE54OVl1X1FVblI3bGZpZG45UzVrUHJUTXYySHlzR3Z3eW52QndR",
-      "description": "La Niña vem em 2027? O que mostram as previsões da NOAA e os possíveis efeitos no Brasil &nbsp;&nbsp; Site GLP4",
-      "imageUrl": null,
-      "source": "Site GLP4",
-      "publishedAt": "2026-12-29T03:07:07.000Z",
-      "firstSeenAt": "2026-12-29T03:12:58.646Z",
-      "lastSeenAt": "2026-12-29T10:59:47.880Z"
-    },
-    {
-      "id": "event-df3cb10f",
-      "category": "brasil",
-      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 29-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYTFweU1VdEM4ejFRZmVCZFBtXzM2bDlrem1BdWxCbF9LOENVQW85Z2hyNjY4TlBMTkhRWGw5WGFPdFpUcWszTDRHOGh1Tmx3b2RpU2JpdDJkV2c3RlZxbEpqUERWN3FNdFlvN2JGaldGRm4yUjR5MVVYZzJmdkUzVDhubFUzRTAxNEtXVmVEajFJbmxqRHhBLVJUb3dGdGYwczJGaVAxMVY4N0I4eDNrVA",
-      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 29-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-29T03:04:04.000Z",
-      "firstSeenAt": "2026-12-29T10:59:47.880Z",
-      "lastSeenAt": "2026-12-29T10:59:47.880Z"
-    },
-    {
-      "id": "event-15774236",
-      "category": "mundo",
-      "title": "O líder de Cuba, Miguel Díaz-Canel, afirmou nesta segunda-feira (28) que o governo dos Estados Unidos busca exterminar o país e que a liderança cubana não deixará de defendê-lo. Lo",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YX1VFSXlINXdTREtyM3lac01MUi0xSFBNYmo3VE05NmR2VmlfM2o0SWxfcXlwR1AyaUZYR3BtUm1nUDdlRkI2UG42WDZDa2hOVk5sdDBR",
-      "description": "O líder de Cuba, Miguel Díaz-Canel, afirmou nesta segunda-feira (28) que o governo dos Estados Unidos busca exterminar o país e que a liderança cubana não deixará de defendê-lo. Logo após o pronunciamento, Díaz-Canel participou de uma manifestaçã &nbsp;&nbsp; Instagram",
-      "imageUrl": null,
-      "source": "Instagram",
-      "publishedAt": "2026-12-29T00:39:18.000Z",
-      "firstSeenAt": "2026-12-29T03:12:58.646Z",
-      "lastSeenAt": "2026-12-29T03:12:58.646Z"
-    },
-    {
-      "id": "event-f79f4774",
-      "category": "mundo",
-      "title": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
-      "description": "O presidente Luiz Inácio Lula da Silva fez um apelo aos membros do Conselho de Segurança das Nações Unidas (ONU) para que intervenham na busca pela paz e pelo multilateralismo. A declaração ocorre após os ataques dos Estados Unidos contra Cuba na manhã desta segunda-feira (28). Em uma carta aberta endereçada aos membros permanentes do Conselho, Lula afirmou que “as ações militares dos Estados Unidos contra Cuba afrontam a preservação da América Latina e do Caribe como zona de paz e desafiam novamente o Conselho de Segurança da ONU”. >> Siga o canal da Agência Brasil no WhatsApp O presidente afirmou ainda que “o Conselho tem a obrigação de resgatar a força do multilateralismo e a credibilidade da ONU, citou o embargo contra a ilha e criticou o poder de veto dos países permanentes. Para ele, esse poder é usado de forma abusiva e “só beneficia aqueles que desejam dividir o mundo em zonas de influência”. Lula também pediu, na carta, que o Conselho se reúna urgentemente. Há uma reunião do Conselho marcada para esta terça-feira (29) às 10h no horário de Nova York, 12h no horário de Brasíli",
-      "imageUrl": "https://imagens.ebc.com.br/LkbXtY7pVDg0LOGliNmS9KKhS2c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/onu_0.jpg?itok=WhHFD2GU",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-29T00:23:00.000Z",
-      "firstSeenAt": "2026-12-29T03:12:58.646Z",
-      "lastSeenAt": "2026-12-29T03:12:58.646Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-29T03:12:58.646Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 14,
-      "newArticles": 8,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "europa",
-        "oceania"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-29T10:59:47.880Z",
       "ok": true,
@@ -495,34 +538,36 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-30T04:50:25.162Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 9,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "oceania"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-29T23:55:59.009Z",
+  "lastSuccessfulAt": "2026-12-30T04:50:25.162Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-29T23:55:59.009Z",
+      "checkedAt": "2026-12-30T04:50:25.162Z",
       "warnings": [
-        {
-          "id": "56912",
-          "title": "Onda de Calor",
-          "severity": "Grande Perigo",
-          "phase": "vigente",
-          "regions": [
-            "DO",
-            "DE"
-          ],
-          "startsAt": "2026-12-27T00:00:00.000Z",
-          "endsAt": "2026-12-30T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
         {
           "id": "56918",
           "title": "Onda de Calor",
           "severity": "Grande Perigo",
-          "phase": "previsto",
+          "phase": "vigente",
           "regions": [],
           "startsAt": "2026-12-30T00:00:00.000Z",
           "endsAt": "2027-01-04T00:00:00.000Z",
@@ -530,29 +575,13 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56902",
+          "id": "56916",
           "title": "Tempestade",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-30T00:00:00.000Z",
-          "endsAt": "2026-12-30T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56917",
-          "title": "Baixa Umidade",
           "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO"
-          ],
+          "phase": "vigente",
+          "regions": [],
           "startsAt": "2026-12-30T00:00:00.000Z",
-          "endsAt": "2026-12-30T00:00:00.000Z",
+          "endsAt": "2026-12-31T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
@@ -568,26 +597,12 @@
           "endsAt": "2026-12-31T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56899",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DO"
-          ],
-          "startsAt": "2026-12-30T00:00:00.000Z",
-          "endsAt": "2026-12-30T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-29T23:55:59.009Z",
+      "checkedAt": "2026-12-30T04:50:25.162Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
