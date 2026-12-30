@@ -4,10 +4,154 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-30T04:50:25.162Z",
-  "oldestEventAt": "2026-12-29T07:14:08.000Z",
-  "windowStartAt": "2026-12-29T04:50:25.162Z",
+  "updatedAt": "2026-12-30T12:29:51.562Z",
+  "oldestEventAt": "2026-12-29T12:51:00.000Z",
+  "windowStartAt": "2026-12-29T12:29:51.562Z",
   "events": [
+    {
+      "id": "event-36831a40",
+      "category": "santa-catarina",
+      "title": "Virada do ano começa sob alerta de temporais em SC",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2VhSVNUSXhmbmFfdkg0bkdRNmt3a0JBMVY5NzN3SDRzLXRVN25BT29uYTNnSFdfcXluWUF1YllpMWxNOUpTM01GSTZUM1FyUEQweF9wd3FtbV9MSVJ6dVBOOFN1eFFjVFQzTW0ycVFXTVhzdUZmckdmc3QxTmRUcWlBakhYbW5TYkFSbTdCdnMtRmdTaEpj",
+      "description": "Virada do ano começa sob alerta de temporais em SC &nbsp;&nbsp; Imagem da Ilha",
+      "imageUrl": null,
+      "source": "Imagem da Ilha",
+      "publishedAt": "2026-12-30T11:54:00.000Z",
+      "firstSeenAt": "2026-12-30T12:29:51.562Z",
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
+    },
+    {
+      "id": "event-8d350a6a",
+      "category": "santa-catarina",
+      "title": "Calor de até 38°C e temporais colocam Santa Catarina em alerta nesta quarta-feira",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVTRHTXMzaVBxTE43aXc3WnItakRnZzA2THpMUmUzX292aHljSG9VMmkwZkUyaVI4Y0hDbEpTT1Jva1RkUUxFUEdWMk9aZGhEMXl4TDI5TjRGbmd3c0FCSWE0cFBuMUJEbVhZd21PS2Y2dEJnalFnV3lZZkJGYVNmUWppemVQc1pHR3lSU1ZvZWRDS084MG9PNllnd080R0JrVXVVSXc5X3dwZFBTbUJ6TzM1eTZnT3Q0",
+      "description": "Calor de até 38°C e temporais colocam Santa Catarina em alerta nesta quarta-feira &nbsp;&nbsp; No Ponto SC",
+      "imageUrl": null,
+      "source": "No Ponto SC",
+      "publishedAt": "2026-12-30T11:35:07.000Z",
+      "firstSeenAt": "2026-12-30T12:29:51.562Z",
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
+    },
+    {
+      "id": "event-cd964f1d",
+      "category": "brasil",
+      "title": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
+      "description": "A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os rendimentos. A alíquota também alcançará Certificados de Recebíveis Imobiliários (CRI), Certificados de Recebíveis do Agronegócio (CRA) e Letras Imobiliárias Garantidas (LIG). Notícias relacionadas: Pacote fiscal prevê fundo para investimentos com economia de recursos. Câmara aprova projeto de pacote fiscal do governo. A mudança está prevista na Lei 15.588/2026 , publicada no Diário Oficial da União em 16 de dezembro e que instituiu o pacote de ajuste fiscal do governo. A cobrança será feita diretamente na fonte e incidirá apenas sobre os ganhos. A nova regra não atinge todos os investimentos dessas modalidades. Os títulos emitidos e integralizados (efetivamente pagos pelo investidor) até 31 de dezembro de 2026 continuarão isentos, mesmo que sejam negociados posteriormente no mercado secundário, quando os papéis trocam de donos. O fim da isenção reduz a rentabilidade líquid",
+      "imageUrl": "https://imagens.ebc.com.br/NdkjXp5MVYic-6AxUEk5vbDLTA0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mca_abr_21031913349.jpg?itok=CoVdCaT2",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-30T11:06:00.000Z",
+      "firstSeenAt": "2026-12-30T12:29:51.562Z",
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
+    },
+    {
+      "id": "event-3c37322d",
+      "category": "mundo",
+      "title": "Por dentro do Copacabana Palace: a história do hotel dos famosos e do maior Réveillon do mundo",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcGMwRlJOWmRJNmUweDMzdHRqNzRZNEdOdnZCNmVDS0xEQnpWY2xMNjVnM0JwalJETzhhZDdPQlhheHYtbzlFZFJDME1ZTmg5ZFFobXdpOWtfVm5jU3BwaHY5S2U3Z0pBQ3BxNk40VDdBNEl5dkpUYjgtOXhfTUJ0b01KbVB6bHRmbVRKY2RTamlHeEt5NkJvb24waG92c0pxRXlxcUpIamM1QXBYVlY4bV9xWDBhTjFoZ0VSYWxn",
+      "description": "Por dentro do Copacabana Palace: a história do hotel dos famosos e do maior Réveillon do mundo &nbsp;&nbsp; Exame",
+      "imageUrl": null,
+      "source": "Exame",
+      "publishedAt": "2026-12-30T11:03:15.000Z",
+      "firstSeenAt": "2026-12-30T12:29:51.562Z",
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
+    },
+    {
+      "id": "event-e8e02126",
+      "category": "brasil",
+      "title": "Exposição ao sol exige cuidados para evitar complicações; veja dicas",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/exposicao-ao-sol-exige-cuidados-para-evitar-complicacoes-veja-dicas",
+      "description": "A exposição direta e excessiva ao sol em dias de altas temperaturas pode provocar consequências mais imediatas, como queimaduras, exaustão térmica, desidratação e insolação, além de efeitos de longo prazo, como indisposição acumulada, envelhecimento da pele e, em casos mais graves, câncer de pele. O calor pode ainda agravar algumas doenças cardíacas, respiratórias e renais, alerta o médico Euclides Colaço, diretor do Departamento de Comunicação da Sociedade Brasileira de Medicina de Família e Comunidade. Entre os principais cuidados, recomenda-se evitar a exposição solar prolongada, principalmente entre as 10h e as 16h. Notícias relacionadas: Saiba como proteger a saúde dos idosos nos dias de calor intenso. Confira outras recomendações do especialista: Utilize protetor solar com fator de proteção solar (FPS) no mínimo 30. Ao escolher o produto, dê preferência àqueles que oferecem proteção contra os raios UVA e UVB. A reaplicação deve ser feita a cada duas horas, mas, em caso de transpiração excessiva ou contato com a água, como no mar e na piscina, é necessário reaplicar antes desse",
+      "imageUrl": "https://imagens.ebc.com.br/KF3sXqVLM1AfmYn_QuA3t7wbJ54=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017614_0.jpg?itok=XgFAs3S8",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-30T11:02:00.000Z",
+      "firstSeenAt": "2026-12-30T12:29:51.562Z",
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
+    },
+    {
+      "id": "event-f5a539be",
+      "category": "brasil",
+      "title": "Em 2026, CNBB promoveu 20 eventos e encontros com temas importantes para animação da vida da Igreja no Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLS1BVWY4YWpITVJHWlY0OFVMZ19jUU1RNkJlMFVXMm1uamtnRmNpRllxVC1sNWdvb2t5dFlERm1NODdmTmQ5LXhRNnVNYm9IamF4X0toOXlQOEpNWE5xUWtURmJoVUtoYkFLQ05FcXRuNUlIQ01YWmtSSldXUk85THJvd2hJcVp6UDNHVzdNX2VQa0hIMEhrNUxWcWRyR0dUNnVBSVBQR09RZ0lHbFpWcWpYR2FwY0E0aElib1ZHaWVVbm5vR1p1TzdxOGJTQQ",
+      "description": "Em 2026, CNBB promoveu 20 eventos e encontros com temas importantes para animação da vida da Igreja no Brasil &nbsp;&nbsp; CNBB",
+      "imageUrl": null,
+      "source": "CNBB",
+      "publishedAt": "2026-12-30T11:00:29.000Z",
+      "firstSeenAt": "2026-12-30T12:29:51.562Z",
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
+    },
+    {
+      "id": "event-c643300d",
+      "category": "brasil",
+      "title": "Futebol feminino: 2026 foi de novos protagonistas e seleção irregular",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/futebol-feminino-2026-foi-de-novos-protagonistas-e-selecao-irregular",
+      "description": "O ano que antecede o da Copa do Mundo Feminina no Brasil foi histórico. A seleção brasileira colocou mais uma taça no armário, desta vez a primeira em um torneio da Federação Internacional de Futebol (Fifa). Já o cenário nacional teve novos protagonistas e um surpreendente ocaso do clube que dominava a modalidade no país. Ao longo de 2026, a seleção dirigida por Arthur Elias esteve 12 vezes em campo. Foram seis vitórias, dois empates e quatro derrotas. Um ano irregular pensando em aproveitamento - 55,5%, superior apenas aos 50% de 2023, atingidos entre outubro e dezembro, quando o técnico iniciou o trabalho na Amarelinha. Entre 2024 e 2025, a estatística ficou acima dos 70%. Notícias relacionadas: São Paulo segura Corinthians e é campeão brasileiro pela 1ª vez. Inter conquista Copa do Brasil de futebol feminino sobre o Flamengo. Título da Copinha coroa ano histórico da Ferroviária na base feminina. Marcada por testes e 48 jogadoras monitoradas pela comissão técnica, a temporada teve tropeços, como a primeira derrota do Brasil para a Venezuela (1 a 0 em março, na Cidade do México). Ao",
+      "imageUrl": "https://imagens.ebc.com.br/4-nZ5zHi7u38VbJuOW95oyyP7EI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/sao_paulo_campeao_brasileirao_feminino_2026.jpg?itok=1TTsX6er",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-30T10:31:00.000Z",
+      "firstSeenAt": "2026-12-30T12:29:51.562Z",
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
+    },
+    {
+      "id": "event-4fbbfeb8",
+      "category": "mundo",
+      "title": "Retrospectiva 2026: 10 acontecimentos que marcaram o Brasil e o mundo",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUk41T184X1MxM0VBVkNUSm1pQlAwN1BYRmZ6LUZOUmcwY2FLY3VTNE1SZEZWYnZWUm0tbVRrWnd0bGc4VjNnMEJURnRRYkZ5SnZsaG94WXVNWDlUUDJJbS11NjFxM0dZN3lIdTJDa3pvZUtaaXZHZkpORkhTN2lBNWc5TlVpR2xxSDZ0QndwcmxWNjU5cXFwUVBlYjdZOWtfbkFEck1sYS1CUQ",
+      "description": "Retrospectiva 2026: 10 acontecimentos que marcaram o Brasil e o mundo &nbsp;&nbsp; Folha BV",
+      "imageUrl": null,
+      "source": "Folha BV",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "firstSeenAt": "2026-12-30T12:29:51.562Z",
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
+    },
+    {
+      "id": "event-519803f4",
+      "category": "america-latina",
+      "title": "Encontro de Trump na Flórida expõe divisão política e diplomática na América Latina em relação a Cuba - RFI",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVE5ReU5XSFAxOWFfSm52VWx4UkFDcXV0YlBKZWptTVMtQnI1cEhkOG5oVGlpNDBnbmRxUm1HNlAxeVYtdGJLTzI1Q01LcXhhTFdPT2ZfV0ExRkN5S3BZWDFGdjNuZG9oS0xNam9Tc1ZqakpGcy00emh6R3pfRHZnc0c2cUZ0WUkyVHlDMkNXSXhEUE1nMzBaQVEtQlVrNXQ1MW14RmVkRWhaMVlXdG5xcko5UnhyYlFhNVkwTkVpZGlCc0JfTUg1cVVHd25vMTEzOXl6MGZLamdGdmNpcjY1Wnl0X1BRX1FKeW1EUVUtNDZaQ2MxajVtWnpWRFhaZXZuWHZQV0NCTF9fREdycjkxTlE5bUI",
+      "description": "Encontro de Trump na Flórida expõe divisão política e diplomática na América Latina em relação a Cuba &nbsp;&nbsp; RFI",
+      "imageUrl": null,
+      "source": "RFI",
+      "publishedAt": "2026-12-30T08:18:32.000Z",
+      "firstSeenAt": "2026-12-30T12:29:51.562Z",
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
+    },
+    {
+      "id": "event-50046437",
+      "category": "mundo",
+      "title": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zODdrRFRPSDF5WDZaMEZUYkEyWVgyQ19GVW1RT3ZVb280dnFGaDltT2ZXUW5yTjRHM21kT2szLUVyZVBydmlTNDd1bEd3UFk0akc2SUtHU0V1MFRlNnR6c3o2Uk03Z05yNnc5WTVJWXZFYTBFZVZHb1JKMFlIQQ",
+      "description": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes &nbsp;&nbsp; ICL Notícias",
+      "imageUrl": null,
+      "source": "ICL Notícias",
+      "publishedAt": "2026-12-30T08:00:01.000Z",
+      "firstSeenAt": "2026-12-30T12:29:51.562Z",
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
+    },
+    {
+      "id": "event-f627ba4e",
+      "category": "clima",
+      "title": "El Niño perde força e La Niña pode mudar o padrão de chuvas no Brasil em 2027",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdUM3dW50dE5CUWtRUEFDam94UDdvaVdqdVBoaHlRR1p1dUh5ZmU4NGxzcThjRkMxeVBLbmVBOHJxeEdPNHZRcWl0bjYyXzN6X0JiRnVQMEdoeU1PTHYyMmFJY1V5ZmRWQm5yVW9fQkR2QXk1SFNITmJBcWhsajZLZjhLX1p4ZXRVRzM5WG9vZVdmYWd5XzdraC1NaXdjMllZZnRhMmQtV2J3eUhfbzZRWEFGRmU3LTg",
+      "description": "El Niño perde força e La Niña pode mudar o padrão de chuvas no Brasil em 2027 &nbsp;&nbsp; Maringá Post",
+      "imageUrl": null,
+      "source": "Maringá Post",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "firstSeenAt": "2026-12-30T12:29:51.562Z",
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
+    },
+    {
+      "id": "event-90c2c91a",
+      "category": "santa-catarina",
+      "title": "Defesa Civil de Santa Catarina prevê risco alto de temporais na véspera do Réveillon",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSTlZOE5UQjF3ZHI1bHVDaXVobGlOcnRjaUs0SXhGQW5zenJiRnhhS2RBbWZvQWlxN1pxbmx6SWFhU1BlS0hNSE8wX2dGekl2dHNndTJESGZSSmRJbDZHd1JqOUV1elN3VUVhZ2xjNnlDSUdFVUZjRE5HX3hRZzF5dlBTSXVSTjRxcUFCbHJsdjlzY2I2UlJ6SWFFUlJ3WnZFUThnSXFHVlJESndVc2FDSHI0WkVkTHU3S0EwTG9nUTVZMWJIeHBoR3ppdnczOUFQQkp3a3ZxTjdTSUVnYm5N",
+      "description": "Defesa Civil de Santa Catarina prevê risco alto de temporais na véspera do Réveillon &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-30T05:07:33.000Z",
+      "firstSeenAt": "2026-12-30T12:29:51.562Z",
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
+    },
     {
       "id": "event-31b68aa3",
       "category": "oceania",
@@ -18,7 +162,7 @@
       "source": "懂球帝",
       "publishedAt": "2026-12-30T03:22:42.000Z",
       "firstSeenAt": "2026-12-30T04:50:25.162Z",
-      "lastSeenAt": "2026-12-30T04:50:25.162Z"
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
     },
     {
       "id": "event-6eec4314",
@@ -43,6 +187,18 @@
       "publishedAt": "2026-12-30T03:03:55.000Z",
       "firstSeenAt": "2026-12-30T04:50:25.162Z",
       "lastSeenAt": "2026-12-30T04:50:25.162Z"
+    },
+    {
+      "id": "event-bc3a84fa",
+      "category": "clima",
+      "title": "El Niño deve enfraquecer até maio de 2027",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OQUpxQ0xNR0x1dHB0ODh1VGlvbk9FaFE2TWFzQ2JuUXJYNTlnSUU0QURjWHJsaW45NTJUcS1ITGZ5N0JISzkzaW83V0F5cGR3eXU3RWJzUWtoVk5EeUVOMFRCdU9Jb28",
+      "description": "El Niño deve enfraquecer até maio de 2027 &nbsp;&nbsp; comunhao.com.br",
+      "imageUrl": null,
+      "source": "comunhao.com.br",
+      "publishedAt": "2026-12-30T03:00:51.000Z",
+      "firstSeenAt": "2026-12-30T12:29:51.562Z",
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
     },
     {
       "id": "event-c54e92ed",
@@ -162,7 +318,7 @@
       "source": "A Tribuna MT",
       "publishedAt": "2026-12-29T22:00:05.000Z",
       "firstSeenAt": "2026-12-29T23:55:59.009Z",
-      "lastSeenAt": "2026-12-30T04:50:25.162Z"
+      "lastSeenAt": "2026-12-30T12:29:51.562Z"
     },
     {
       "id": "event-575fd830",
@@ -379,134 +535,9 @@
       "publishedAt": "2026-12-29T12:51:00.000Z",
       "firstSeenAt": "2026-12-29T18:41:52.746Z",
       "lastSeenAt": "2026-12-29T18:41:52.746Z"
-    },
-    {
-      "id": "event-f0090d56",
-      "category": "santa-catarina",
-      "title": "Defesa Civil alerta para temporais e ventos de até 70 km/h em Santa Catarina durante a semana",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMlBNcWJ0MnE5ellUOUVrbjNJRWZ3RDU4WkdJZEpyQ3EtaXNxc20xTzJUQk4zRWVhUzY4M29FTHNyNUlKZi1QWXM5WUFtNUVtQnpYVkd3NldTdkxXOGtPOGNVblRHMmk3cXRCSWdqcThoN0hvRHZoOFo1dFJPeDFRZVowVGV0OU1JdGh1bzRDdWs1VUJHSWRIX3JGdFFKQ2ZDNkNCLXdOMmdBTHZoNXdBRFVuQ1pQOFI1TDVMMUVObWJ4X015bVhGRw",
-      "description": "Defesa Civil alerta para temporais e ventos de até 70 km/h em Santa Catarina durante a semana &nbsp;&nbsp; Jornal do Comércio",
-      "imageUrl": null,
-      "source": "Jornal do Comércio",
-      "publishedAt": "2026-12-29T12:23:31.000Z",
-      "firstSeenAt": "2026-12-29T18:41:52.746Z",
-      "lastSeenAt": "2026-12-29T18:41:52.746Z"
-    },
-    {
-      "id": "event-c8a751f8",
-      "category": "mundo",
-      "title": "Confira os principais destaques do Jornal O Dia desta terça (29)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONEViX0RiUkxydmw3UWhwQmxTVXl3YjVTTXotd0thZ2Q4Wkl1Qlo1Q2ZrUW5kTWl5Rk52U3RpOGNYRHB3YXN4ZjNBeVBjNlJKdTB0OXp3RW5Ua0k0TDVjb0RSMmpYRWtpaVU4YjVncnJHeVFNX085N3VENG9Ca3RiVzhUZXE5Q095UlljczBPN1V5S1k0V1ZseFhUam1yZ0U5QmJIbHUxLTlLa1p3eVhxZ0x1V21wQQ",
-      "description": "Confira os principais destaques do Jornal O Dia desta terça (29) &nbsp;&nbsp; Portal O Dia",
-      "imageUrl": null,
-      "source": "Portal O Dia",
-      "publishedAt": "2026-12-29T10:45:59.000Z",
-      "firstSeenAt": "2026-12-29T10:59:47.880Z",
-      "lastSeenAt": "2026-12-29T10:59:47.880Z"
-    },
-    {
-      "id": "event-f024a25a",
-      "category": "brasil",
-      "title": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVl9LbHFZZWxqNUFHU1BLNWtydU14LXZISXhJSWdxdXY5VXNibU9yLXBwZjBSRmFsd0RsLWJ1V215YUFVOWdqZ2RMdjl2T1VWVE9LVGxDckczcUs0SFhTYmxESFVOLTQ4ZWRWMGZBaU1iemFLdS1jTTFvZnFnSlA4OGNrbUluaGl2VDY1eVFTb1pNZ05GN0xFYURjQzI4ZC1KNkUzOTQtb0otczRCbWc",
-      "description": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes &nbsp;&nbsp; Agência Brasil",
-      "imageUrl": null,
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-29T10:20:00.000Z",
-      "firstSeenAt": "2026-12-29T10:59:47.880Z",
-      "lastSeenAt": "2026-12-29T10:59:47.880Z"
-    },
-    {
-      "id": "event-9d6635dd",
-      "category": "santa-catarina",
-      "title": "Temporais atingem SC nesta terça e instabilidade deve marcar a virada do ano",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb0o4MTdhSzVObXNSS0Y0bFB2TDU2c3hDMkpFXy00MmRWdDdQem9NZVEtMG9OaFowNENmOFQzQ2dVVlZ0SDZ4OXUxT3lwdzRVODh5VDVPODRQMjlIalg1WUN0aDYtTi1QTjNOUVpfSDdweXRuYTkwMDBjblNoYktQN2NhT0VjQlZLYjRMbmN2eVV3RjBrMEhWWG00V0FFZUVEcE12NnNFUm5DVDh0bEpDQURWZw",
-      "description": "Temporais atingem SC nesta terça e instabilidade deve marcar a virada do ano &nbsp;&nbsp; No Ponto SC",
-      "imageUrl": null,
-      "source": "No Ponto SC",
-      "publishedAt": "2026-12-29T09:23:09.000Z",
-      "firstSeenAt": "2026-12-29T10:59:47.880Z",
-      "lastSeenAt": "2026-12-29T10:59:47.880Z"
-    },
-    {
-      "id": "event-e87dfaa9",
-      "category": "brasil",
-      "title": "Retrospectiva 2026: os acontecimentos que marcaram o Brasil",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb0FVb3Brblo3dGFNc3JOcmZVMHdDb2NHZF9YZGhtbEV0RC1NVnh2ODFxY3JvaTFRX1BUZnRoX3VIMjk0S05FR1lOZUhmbTRiekphT1U5YUE2R2NfVjAzRUgwWUxlMUR3amI4a3l3eG9BWnR6UWMyX2lRc1VwNTJyUGJlLWw0RUVGSmNFXw",
-      "description": "Retrospectiva 2026: os acontecimentos que marcaram o Brasil &nbsp;&nbsp; Exame",
-      "imageUrl": null,
-      "source": "Exame",
-      "publishedAt": "2026-12-29T09:02:54.000Z",
-      "firstSeenAt": "2026-12-29T10:59:47.880Z",
-      "lastSeenAt": "2026-12-29T10:59:47.880Z"
-    },
-    {
-      "id": "event-ae3115fb",
-      "category": "santa-catarina",
-      "title": "Chuva intensa e temporais colocam cidades de SC em alerta nesta terça-feira",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMUtzcnVRdE9YaWV6Mm1xRzVGTmlLU0dFOVBYR1oyN2t6MWo4a1BvUWloZUpyTE1rb210bkpBYTI0ZzJJc1lyWFQ3RXhMSUpWNDd1ZmlhME1BR2l6TTlPTDBPRU5JUnJCM2JfZUtfNzE0WWZSUTJDYVZmWmJHeUtIQUFDN3VYNmIxd1p1VzJ1NGRNTThMbjhKYWlSVzdUT0gxeTFIbXpRUldwNlp6LURFRGhwWQ",
-      "description": "Chuva intensa e temporais colocam cidades de SC em alerta nesta terça-feira &nbsp;&nbsp; SCC10",
-      "imageUrl": null,
-      "source": "SCC10",
-      "publishedAt": "2026-12-29T09:00:00.000Z",
-      "firstSeenAt": "2026-12-29T10:59:47.880Z",
-      "lastSeenAt": "2026-12-29T10:59:47.880Z"
-    },
-    {
-      "id": "event-8ee52077",
-      "category": "brasil",
-      "title": "De CCXP a Anime Friends: os principais eventos geek de 2027 no Brasil",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzZhcDRwRE9KdUlsSEpMSnUyYzRpcHNJVmVjMTlRU2lJNFk3em5mQ3ZITnJPblJzWXlhY3ZWVzFZT3RvenB5cGxyZWxBM09FSlRJMURWX3IxSDdQblp4MTZXSUN6WFVCRUVyUjNQeThWWllIcXhLRVE3U1dPVEczYjJsRFZ4TnM5ekdiMWpsRm1oRFBIX3c",
-      "description": "De CCXP a Anime Friends: os principais eventos geek de 2027 no Brasil &nbsp;&nbsp; Exame",
-      "imageUrl": null,
-      "source": "Exame",
-      "publishedAt": "2026-12-29T08:03:51.000Z",
-      "firstSeenAt": "2026-12-29T10:59:47.880Z",
-      "lastSeenAt": "2026-12-29T10:59:47.880Z"
-    },
-    {
-      "id": "event-b90b331c",
-      "category": "santa-catarina",
-      "title": "Calor e instabilidade: terça-feira deve ter chuva e possibilidade de temporais isolados no Oeste de SC",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPODhsYWZrUDhPMTZJT09hQVgyMWpFT1ZYSzhVclBYcWZHd2VURHZhN3ZMSGhoY3pQdlRhdjNQVm9pbmRqSmRNS0xjLXFCNm53U2M5QWVZaldCQ0tOVXgyaVJ4N3h4cGdaN1pZVVRNMjlYdnFhQm1XODZnZUxURm0wSG9RUHNvWW1adXEyYmpCN0wyNFVHVXhEeUw5aGhwUjZvSTM2b2FhQWZRRzlNVmlqdVdtNkEyd0t0S2ZIOEtieFVhSGgzTXBiNENwblMxajFkX0JfUVp0Z3NUYll3aU5nYUxTM0l4Tl9kSTFr",
-      "description": "Calor e instabilidade: terça-feira deve ter chuva e possibilidade de temporais isolados no Oeste de SC &nbsp;&nbsp; Oeste SC Notícias",
-      "imageUrl": null,
-      "source": "Oeste SC Notícias",
-      "publishedAt": "2026-12-29T07:47:00.000Z",
-      "firstSeenAt": "2026-12-29T10:59:47.880Z",
-      "lastSeenAt": "2026-12-29T10:59:47.880Z"
-    },
-    {
-      "id": "event-25e6a46b",
-      "category": "oceania",
-      "title": "Austrália cai para 228 no MCG e Nova Zelândia fecha dia 2 em 3-109 com Ravindra em 23 - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SYnY0NkU0MXR1eEdUVWJkQmpMazExbVFfOFlBY19jQVlsM0hCakdXQUd1SXFVS2o5LU1iMGItSWUtSi10QmI1cm1PRVU3dVE",
-      "description": "Austrália cai para 228 no MCG e Nova Zelândia fecha dia 2 em 3-109 com Ravindra em 23 &nbsp;&nbsp; 懂球帝",
-      "imageUrl": null,
-      "source": "懂球帝",
-      "publishedAt": "2026-12-29T07:14:08.000Z",
-      "firstSeenAt": "2026-12-29T10:59:47.880Z",
-      "lastSeenAt": "2026-12-29T23:55:59.009Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-29T10:59:47.880Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 14,
-      "newArticles": 10,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "europa",
-        "oceania"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-29T18:41:52.746Z",
       "ok": true,
@@ -554,34 +585,54 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-30T12:29:51.562Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 15,
+      "newArticles": 13,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina",
+        "oceania"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-30T04:50:25.162Z",
+  "lastSuccessfulAt": "2026-12-30T12:29:51.562Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-30T04:50:25.162Z",
+      "checkedAt": "2026-12-30T12:29:51.562Z",
       "warnings": [
         {
-          "id": "56918",
+          "id": "56935",
           "title": "Onda de Calor",
           "severity": "Grande Perigo",
           "phase": "vigente",
           "regions": [],
           "startsAt": "2026-12-30T00:00:00.000Z",
-          "endsAt": "2027-01-04T00:00:00.000Z",
+          "endsAt": "2027-01-05T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56916",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
+          "id": "56934",
+          "title": "Onda de Calor",
+          "severity": "Grande Perigo",
           "phase": "vigente",
-          "regions": [],
-          "startsAt": "2026-12-30T00:00:00.000Z",
-          "endsAt": "2026-12-31T00:00:00.000Z",
+          "regions": [
+            "DO",
+            "DE"
+          ],
+          "startsAt": "2026-12-27T00:00:00.000Z",
+          "endsAt": "2027-01-02T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
@@ -597,12 +648,50 @@
           "endsAt": "2026-12-31T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56933",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO",
+            "DO"
+          ],
+          "startsAt": "2027-01-01T00:00:00.000Z",
+          "endsAt": "2027-01-01T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56929",
+          "title": "Chuvas Intensas",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [],
+          "startsAt": "2026-12-31T00:00:00.000Z",
+          "endsAt": "2026-12-31T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56930",
+          "title": "Baixa Umidade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2026-12-31T00:00:00.000Z",
+          "endsAt": "2026-12-31T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-30T04:50:25.162Z",
+      "checkedAt": "2026-12-30T12:29:51.562Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
