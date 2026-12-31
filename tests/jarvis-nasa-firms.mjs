@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
 import {parseFirmsCsv,collectFirms,pollFirms,latestFirms} from "../backend/nasa-firms-monitor.js";
 const now=Date.parse("2026-11-23T16:00:00Z");
 const csv=[
@@ -15,6 +16,8 @@ assert.equal(parsed.events[0].kind,"heatDetection");
 assert.equal(parsed.events[0].eventAt,"2026-11-23T15:45:00Z");
 assert.equal(parsed.events[0].url,"https://firms.modaps.eosdis.nasa.gov/");
 assert.throws(()=>parseFirmsCsv("not,a,firms,feed",{now}),/schema/);
+const quoted=parseFirmsCsv("latitude,longitude,acq_date,acq_time,satellite,note\n-8.1,-34.9,2026-11-23,1545,N20,\"comma, inside quoted metadata\"",{now});
+assert.equal(quoted.acceptedCount,1,"Quoted CSV metadata must not shift coordinate columns");
 const noKey=await collectFirms({},{now:()=>now});
 assert.equal(noKey.ok,false);assert.equal(noKey.configured,false);
 let calls=0;
@@ -46,3 +49,7 @@ const latest=await latestFirms(env,{now:()=>now+60_000});
 assert.equal(latest.ok,true);assert.equal(latest.persistence,"cloudflare-d1");
 assert.equal(latest.cadenceMinutes,30);
 console.log("NASA FIRMS PASS: bounded CSV, server-only key, half-hour D1 dedup, safe public snapshot");
+
+const worker=readFileSync(new URL("../backend/worker.js",import.meta.url),"utf8");
+assert.match(worker,/path===\"\/api\/intelligence\/firms\"/);
+assert.match(worker,/pollFirms\(env\)/);
