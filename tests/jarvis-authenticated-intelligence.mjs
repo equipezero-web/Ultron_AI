@@ -11,7 +11,7 @@ const forecast={ok:true,kind:"global-short-term-forecast",
   current:{temperatureC:29,humidityPercent:65},
   days:[{date:"2026-11-19",maxC:30,minC:24,rainMm:4}]
 };
-let weatherCalls=0,newsCalls=0;
+let weatherCalls=0,newsCalls=0,researchCalls=0;
 const weatherLoader=async ({query,days})=>{
   weatherCalls++;
   assert.equal(query,"Recife");
@@ -31,7 +31,15 @@ const newsLoader=async (query,options)=>{
      publishedAt:"2026-11-19T11:30:00Z",source:"Fonte falsa"}
   ]};
 };
-const adapters={weatherLoader,newsLoader,now:()=>now};
+const researchLoader=async(query,options)=>{
+  researchCalls++;assert.equal(query,"Pesquise sobre El Niño no Brasil atualmente");
+  assert.equal(options.limit,6);assert.equal(options.media,false);
+  return {provider:"serpapi-google",providerLabel:"Google Search via SerpApi",
+    searchedAt:"2026-11-19T12:00:00Z",freshnessVerified:true,
+    results:[{title:"Boletim oficial",url:"https://example.gov.br/boletim",source:"example.gov.br",
+      date:"19 Nov 2026",snippet:"Fonte pública e recente."}]};
+};
+const adapters={weatherLoader,newsLoader,researchLoader,now:()=>now};
 const weather=await runVerifiedReadOnlyIntelligence({message:"Mostre previsão meteorológica",city:"Recife"},adapters);
 assert.equal(weather.ok,true);
 assert.equal(weather.steps[0].agent,"meteorology");
@@ -47,6 +55,17 @@ assert.equal(news.ok,true);
 assert.equal(news.steps[0].result.articles.length,1,"stale and unsafe links must not pass");
 assert.equal(news.steps[0].result.sourceCount,1);
 assert.equal(newsCalls,1);
+const research=await runVerifiedReadOnlyIntelligence(
+  {message:"Pesquise sobre El Niño no Brasil atualmente"},adapters);
+assert.equal(research.ok,true);
+assert.equal(research.steps[0].agent,"research");
+assert.equal(research.steps[0].result.provider,"Google Search via SerpApi");
+assert.equal(research.steps[0].result.results[0].url,"https://example.gov.br/boletim");
+assert.equal(researchCalls,1);
+const unverifiedResearch=await runVerifiedReadOnlyIntelligence(
+  {message:"Pesquise sobre El Niño no Brasil atualmente"},
+  {...adapters,researchLoader:async()=>({freshnessVerified:false,results:[{title:"Sem data",url:"https://example.org"}]})});
+assert.equal(unverifiedResearch.ok,false,"unverified freshness cannot be returned as completed research");
 const mixed=await runVerifiedReadOnlyIntelligence(
   {message:"Mostre previsão do tempo e notícias no globo",city:"Recife"},adapters);
 assert.equal(mixed.ok,false,"server does not claim browser rendering");
@@ -61,7 +80,7 @@ assert.equal((await runVerifiedReadOnlyIntelligence({message:"Previsão do tempo
 assert.equal((await runVerifiedReadOnlyIntelligence({message:"Apague arquivos do meu celular"},adapters)).error,"AGENT_NOT_AVAILABLE");
 assert.equal((await runVerifiedReadOnlyIntelligence({message:"Não mostre notícias"},adapters)).error,"NO_AFFIRMATIVE_ACTION");
 assert.equal((await runVerifiedReadOnlyIntelligence({message:"x".repeat(800)},adapters)).error,"INVALID_COMMAND");
-assert.equal(weatherCalls+newsCalls,previousCalls,"invalid/unsafe inputs must make no upstream calls");
+assert.equal(weatherCalls+newsCalls+researchCalls,previousCalls+1,"invalid/unsafe inputs must make no upstream calls");
 const offline=await runVerifiedReadOnlyIntelligence({message:"Mostre previsão",city:"Recife"},
   {...adapters,weatherLoader:async()=>({ok:false,status:503})});
 assert.equal(offline.ok,false);
@@ -76,7 +95,7 @@ const handler=worker.slice(worker.indexOf("async function handleAccountIntellige
 assert.match(handler,/authorizeJarvisAccount\(request,env\)/);
 assert.match(handler,/if\(!auth\.ok\)return accountPluginsJson/);
 assert.match(handler,/request\.method!=="POST"/);
-assert.match(handler,/request\.text\(\)/);
+assert.match(handler,/request\.text\(\)/);\nassert.match(handler,/researchLoader:\(query,options\)=>searchGoogle\(env,query,options\)/);
 assert.doesNotMatch(handler.replace(/\/\/[^\n]*/g,""),/operatorFrom|memoryKey|executeAccountPlugin|deviceBridge/);
 assert.match(worker,/if\(path\.startsWith\("\/api\/account\/"\)\)/);
 assert.match(worker,/if\(path==="\u002Fapi\u002Faccount\u002Fintelligence\u002Fexecute"\)return handleAccountIntelligence/);
