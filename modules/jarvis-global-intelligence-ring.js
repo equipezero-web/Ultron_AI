@@ -208,9 +208,12 @@ function installGlobalIntelligence(){
   if(!visible)return;
   try{
    if(!window.ULTRON_WORLD_CAMERAS?.open)await import("./jarvis-public-world-cameras.js");
-   const result=window.ULTRON_WORLD_CAMERAS?.open?.({cameraId:camera.id});
-   status.textContent=result?.ok===false?"Não foi possível abrir a câmera pública no Neural Ring.":
-    "Câmera selecionada: "+clean(camera.name,90)+". Posição aproximada; transmissão ao vivo não verificada.";
+   const cameras=window.ULTRON_WORLD_CAMERAS;
+   if(typeof cameras?.open!=="function")throw Error("Central de câmeras não inicializada");
+   const result=cameras.open({cameraId:camera.id});
+   status.textContent=result?.ok===true?
+    "Câmera selecionada: "+clean(camera.name,90)+". Posição aproximada; transmissão ao vivo não verificada.":
+    "A central não confirmou a abertura da câmera pública.";
   }catch(error){status.textContent="Módulo de câmeras indisponível: "+clean(error?.message,100);}
  }
  function appendNearby(container,point){
