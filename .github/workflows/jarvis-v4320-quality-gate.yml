@@ -61,6 +61,13 @@ jobs:
           node --check modules/jarvis-global-intelligence-ring.js
           node tests/jarvis-nasa-firms.mjs
 
+      - name: Nearby public cameras for global intelligence
+        run: |
+          node --check modules/jarvis-nearby-world-cameras.js
+          node --check modules/jarvis-global-intelligence-ring.js
+          node --check modules/jarvis-geospatial-visual.js
+          node tests/jarvis-nearby-world-cameras.mjs
+
       - name: Semantic operator intent
         run: |
           node --check backend/worker.js
