@@ -95,7 +95,8 @@ const handler=worker.slice(worker.indexOf("async function handleAccountIntellige
 assert.match(handler,/authorizeJarvisAccount\(request,env\)/);
 assert.match(handler,/if\(!auth\.ok\)return accountPluginsJson/);
 assert.match(handler,/request\.method!=="POST"/);
-assert.match(handler,/request\.text\(\)/);\nassert.match(handler,/researchLoader:\(query,options\)=>searchGoogle\(env,query,options\)/);
+assert.match(handler,/request\.text\(\)/);
+assert.match(handler,/researchLoader:\(query,options\)=>searchGoogle\(env,query,options\)/);
 assert.doesNotMatch(handler.replace(/\/\/[^\n]*/g,""),/operatorFrom|memoryKey|executeAccountPlugin|deviceBridge/);
 assert.match(worker,/if\(path\.startsWith\("\/api\/account\/"\)\)/);
 assert.match(worker,/if\(path==="\u002Fapi\u002Faccount\u002Fintelligence\u002Fexecute"\)return handleAccountIntelligence/);
