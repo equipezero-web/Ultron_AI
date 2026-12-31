@@ -204,14 +204,23 @@ export async function runLocalCommand(command){
     const geo=window.ULTRON_GEO_VISUAL;
     const global=window.ULTRON_GLOBAL_INTELLIGENCE;
     const weather=window.ULTRON_METEO_CENTER;
+    const commandCenter=window.JARVIS_COMMAND_CENTER;
     const hadGlobe=Boolean(earth?.state?.visible||geo?.state?.visible||
       global?.state?.visible||weather?.state?.visible);
+    const closers=[global?.close,weather?.close,geo?.close,earth?.close].filter(fn=>typeof fn==="function");
+    if(!closers.length&&typeof commandCenter?.setVisualMode!=="function")
+      return {ok:false,handled:true,route:"local-globe-close",provider:"jarvis-local",
+        text:"Controle do globo indisponível neste navegador; não posso confirmar o fechamento."};
     try{
-      global?.close?.();
-      weather?.close?.();
-      geo?.close?.();
-      earth?.close?.();
-      window.JARVIS_COMMAND_CENTER?.setVisualMode?.("ring");
+      const results=[];
+      if(typeof global?.close==="function")results.push(global.close());
+      if(typeof weather?.close==="function")results.push(weather.close());
+      if(typeof geo?.close==="function")results.push(geo.close());
+      if(typeof earth?.close==="function")results.push(earth.close());
+      if(typeof commandCenter?.setVisualMode==="function")commandCenter.setVisualMode("ring");
+      const failed=results.some(result=>result?.ok===false);
+      if(failed)return {ok:false,handled:true,route:"local-globe-close",provider:"jarvis-local",
+        text:"Um dos painéis não confirmou o fechamento. Verifique o Neural Ring."};
       return {ok:true,handled:true,route:"local-globe-close",provider:"jarvis-local",
         text:hadGlobe?"Globo e mapas fechados. Neural Ring restaurado; dados preservados.":
           "Globo já estava fechado. Neural Ring mantido; dados preservados."};
