@@ -74,13 +74,13 @@ assert.equal(mixed.status,207);
 assert.deepEqual(mixed.steps.map(s=>s.status),["completed","completed","unavailable"]);
 assert.equal(mixed.rendered,false);
 assert.match(mixed.nextAction,/Neural Ring/);
-const previousCalls=weatherCalls+newsCalls;
+const previousCalls=weatherCalls+newsCalls+researchCalls;
 assert.equal((await runVerifiedReadOnlyIntelligence({message:"Mostre clima",city:"javascript:invalid"},adapters)).error,"CITY_REQUIRED");
 assert.equal((await runVerifiedReadOnlyIntelligence({message:"Previsão do tempo",city:"Recife",days:300},adapters)).error,"DAYS_INVALID");
 assert.equal((await runVerifiedReadOnlyIntelligence({message:"Apague arquivos do meu celular"},adapters)).error,"AGENT_NOT_AVAILABLE");
 assert.equal((await runVerifiedReadOnlyIntelligence({message:"Não mostre notícias"},adapters)).error,"NO_AFFIRMATIVE_ACTION");
 assert.equal((await runVerifiedReadOnlyIntelligence({message:"x".repeat(800)},adapters)).error,"INVALID_COMMAND");
-assert.equal(weatherCalls+newsCalls+researchCalls,previousCalls+1,"invalid/unsafe inputs must make no upstream calls");
+assert.equal(weatherCalls+newsCalls+researchCalls,previousCalls,"invalid/unsafe inputs must make no upstream calls");
 const offline=await runVerifiedReadOnlyIntelligence({message:"Mostre previsão",city:"Recife"},
   {...adapters,weatherLoader:async()=>({ok:false,status:503})});
 assert.equal(offline.ok,false);
