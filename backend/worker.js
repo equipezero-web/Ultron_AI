@@ -1495,7 +1495,7 @@ async function health(env) {
       googleSearch: Boolean(env.SERPER_API_KEY||env.SERPAPI_API_KEY),
       automaticMedia: true,
       googleImagesConfigured: Boolean(env.SERPER_API_KEY||env.SERPAPI_API_KEY),
-      googleVideosConfigured: Boolean(env.SERPER_API_KEY||env.SERPAPI_API_KEY),
+      googleVideosConfigured: Boolean(env.SERPER_API_KEY),
       mediaMode:"automatic-google-youtube-v2",
       provider: env.SERPER_API_KEY ? "Google Search via Serper (SerpApi fallback)" : env.SERPAPI_API_KEY ? "Google Search via SerpApi" : null,
       serpapiConfigured:Boolean(env.SERPAPI_API_KEY),
