@@ -436,6 +436,13 @@ async function executeMessage(message, source = "terminal", approvedMission = fa
   // UI/earth commands and previously approved missions.
   if(window.ULTRON_PRIORITY?.state?.frozen)
     return {ok:false,status:"blocked",route:"p0-stop",priority:"P0"};
+  if(parseLocalCommand(clean)?.type==="globe-close"){
+    const result=await runLocalCommand(clean);
+    if(!result?.quiet)log(result?.text||"Falha ao fechar globo",!result?.ok);
+    state.lastRoute="local-globe-close";
+    return {ok:result?.ok===true,status:result?.ok?"completed":"failed",results:[
+      {route:"local-globe-close",ok:result?.ok===true,result}]};
+  }
   if(parseLocalCommand(clean)?.type==="dual-display"){
     const result=await runLocalCommand(clean);
     if(!result?.quiet)log(result?.text||"Modo duas telas indisponível",!result?.ok);
@@ -886,7 +893,7 @@ function enqueue(message, source = "terminal", approvedMission = false) {
       results:[{route:"local-conversation",ok:true,result:{text,verified:true}}]});
   }
   // Critical local UI commands bypass generic knowledge, media and TV routers.
-  if(isRingHomeCommand(message)||["clear-interface","capabilities","meteorological-close","dual-display"].includes(parseLocalCommand(message)?.type)){
+  if(isRingHomeCommand(message)||["clear-interface","capabilities","meteorological-close","dual-display","globe-close"].includes(parseLocalCommand(message)?.type)){
     const generation=queueGeneration;
     queue=queue.catch(()=>null).then(()=>generation!==queueGeneration
       ? {ok:false,status:"cancelled",route:"p0-stop"}:
