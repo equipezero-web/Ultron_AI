@@ -12,6 +12,10 @@ export function parseLocalCommand(value){
   if(/^(?:nao|nunca|se |e se |como (?:eu |posso |faco |faz)|por que|porque)\b/.test(q))return null;
   const plain=q.replace(/[.!?]+$/,"").trim();
 
+  // Explicit globe/map close is local navigation, never AI, search or device control.
+  if(/^(?:(?:limpar|limpe|fechar|feche|ocultar|oculte|desligar|desligue|remover|remova)\\s+(?:o\\s+)?(?:globo(?:\\s*3d)?|mapa(?:\\s*3d)?|globo terrestre))$/.test(plain))
+    return {type:"globe-close"};
+
   // Local extended-window layout commands must never be sent to AI or Android.
   if(/^(?:(?:ative|ativar|abrir|abra|habilite|habilitar|inicie|iniciar)\s+(?:o\s+)?)?(?:modo\s+)?(?:duas\s+telas|tela\s+dupla|dois\s+monitores)$/.test(plain))
     return {type:"dual-display",action:"activate"};
@@ -193,6 +197,28 @@ export async function runLocalCommand(command){
     return {handled:true,ok:result?.ok===true,route:"local-dual-display",
       provider:"jarvis-local",text:result?.message||
         "Não foi possível alterar o modo duas telas."};
+  }
+  if(intent.type==="globe-close"){
+    // Close only visible map/globe surfaces. Preserve source data, history and device state.
+    const earth=window.ULTRON_EARTH;
+    const geo=window.ULTRON_GEO_VISUAL;
+    const global=window.ULTRON_GLOBAL_INTELLIGENCE;
+    const weather=window.ULTRON_METEO_CENTER;
+    const hadGlobe=Boolean(earth?.state?.visible||geo?.state?.visible||
+      global?.state?.visible||weather?.state?.visible);
+    try{
+      global?.close?.();
+      weather?.close?.();
+      geo?.close?.();
+      earth?.close?.();
+      window.JARVIS_COMMAND_CENTER?.setVisualMode?.("ring");
+      return {ok:true,handled:true,route:"local-globe-close",provider:"jarvis-local",
+        text:hadGlobe?"Globo e mapas fechados. Neural Ring restaurado; dados preservados.":
+          "Globo já estava fechado. Neural Ring mantido; dados preservados."};
+    }catch(error){
+      return {ok:false,handled:true,route:"local-globe-close",provider:"jarvis-local",
+        text:"Não foi possível fechar completamente o globo: "+String(error?.message||error).slice(0,120)};
+    }
   }
   if(intent.type==="clear-interface"){
     const result=clearVisibleInterface();
