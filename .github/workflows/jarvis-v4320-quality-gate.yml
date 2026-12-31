@@ -74,6 +74,12 @@ jobs:
           node --check backend/web-research.js
           node tests/jarvis-serpapi-fallback.mjs
 
+      - name: System and global intelligence compound command
+        run: |
+          node --check modules/jarvis-system-global-command.js
+          node --check modules/ultron-orchestrator-v4270.js
+          node tests/jarvis-system-global-command.mjs
+
       - name: Semantic operator intent
         run: |
           node --check backend/worker.js
