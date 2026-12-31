@@ -54,6 +54,13 @@ jobs:
           node --check modules/ultron-orchestrator-v4270.js
           node tests/jarvis-local-globe-close.mjs
 
+      - name: NASA FIRMS VIIRS thermal anomaly monitor
+        run: |
+          node --check backend/nasa-firms-monitor.js
+          node --check backend/worker.js
+          node --check modules/jarvis-global-intelligence-ring.js
+          node tests/jarvis-nasa-firms.mjs
+
       - name: Semantic operator intent
         run: |
           node --check backend/worker.js
