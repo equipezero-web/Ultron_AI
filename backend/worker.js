@@ -1387,7 +1387,9 @@ async function handleAccountIntelligence(request,env){
     body=JSON.parse(raw);
     if(!body||typeof body!=="object"||Array.isArray(body))throw Error("body-invalid");
   }catch{return accountPluginsJson(request,env,{ok:false,error:"invalid-json"},400);}
-  const result=await runVerifiedReadOnlyIntelligence(body);
+  const result=await runVerifiedReadOnlyIntelligence(body,{
+    researchLoader:(query,options)=>searchGoogle(env,query,options)
+  });
   return accountPluginsJson(request,env,result,result.status||503);
 }
 
