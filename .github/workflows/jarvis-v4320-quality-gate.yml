@@ -48,6 +48,12 @@ jobs:
           node --check modules/jarvis-dual-display.js
           node tests/jarvis-dual-display.mjs
 
+      - name: Local globe close routing
+        run: |
+          node --check modules/jarvis-local-commands.js
+          node --check modules/ultron-orchestrator-v4270.js
+          node tests/jarvis-local-globe-close.mjs
+
       - name: Semantic operator intent
         run: |
           node --check backend/worker.js
