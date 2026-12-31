@@ -4,10 +4,70 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-30T23:23:46.285Z",
-  "oldestEventAt": "2026-12-30T00:00:00.000Z",
-  "windowStartAt": "2026-12-29T23:23:46.285Z",
+  "updatedAt": "2026-12-31T00:50:05.297Z",
+  "oldestEventAt": "2026-12-30T03:00:35.000Z",
+  "windowStartAt": "2026-12-30T00:50:05.297Z",
   "events": [
+    {
+      "id": "event-a334cb3",
+      "category": "mundo",
+      "title": "Os 20 fatos da política e economia para ficar de olho no Brasil e no mundo em 2027",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQy02aGgzX050eWYtQm1kei1DeG1zVWlWNXdRaGhHTTJQV1NRQ016b090dERQZzJ4cFUwd1JuOGhwNlZKSzdfQmZoZXlzR1MzeW1iaHRybUQyaVF5b0ZxX2l3MVhHaXR2U29EYU41eV9Cb0I1aGJrVnFGZlhVM0k3VFNieFFPRVdDUHQ3Um1JLUtMR25jWjdCZTlONUNaTmJkS0MwSkVzSndaU2tycjRuUEhUY09mZHp2Y09xa1FYbjhDbUV5anFydC1Fdw",
+      "description": "Os 20 fatos da política e economia para ficar de olho no Brasil e no mundo em 2027 &nbsp;&nbsp; brazileconomy.com.br",
+      "imageUrl": null,
+      "source": "brazileconomy.com.br",
+      "publishedAt": "2026-12-31T00:45:29.000Z",
+      "firstSeenAt": "2026-12-31T00:50:05.297Z",
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
+    },
+    {
+      "id": "event-aed9c38e",
+      "category": "brasil",
+      "title": "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios",
+      "description": "A Polícia Civil e o Ministério Público do Estado do Rio de Janeiro (MPRJ) informaram nesta quarta-feira (30) a abertura de investigações sobre o naufrágio de uma lancha em Armação dos Búzios, na Região dos Lagos, que deixou quatro mortos. Serão apuradas as causas do acidente e possíveis responsabilidades criminais. Entre as vítimas estão o goleiro do Santos Futebol Clube Diógenes Vinicius da Silva; o filho dele, Miguel Vinícius da Silva Coutinho, de 11 meses; a mãe do goleiro, Vilma Maria da Silva; e a babá Katia Regina Nunes Pereira. Notícias relacionadas: Corpo de goleiro do Santos é encontrado após acidente em Búzios. Segundo a Polícia Civil, o grupo realizava um passeio marítimo, dividido em duas embarcações. Mar revolto, ventos intensos e condições da maré teriam comprometido a estabilidade de uma das lanchas, que tombou e lançou parte dos ocupantes ao mar. A Polícia Civil também informa que o condutor da lancha foi preso em flagrante pelo crime de homicídio doloso, por não ter zelado pelos passageiros e por abandonar o local nadando, sem prestar socorro às vítimas. As testemunh",
+      "imageUrl": "https://imagens.ebc.com.br/W1l7ED6kLz3OflE0EhPEoBM_WUU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/30/5wprj6gvirftrajlmwg6ocswva_copy.jpg?itok=wyTmeIh2",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-30T23:49:00.000Z",
+      "firstSeenAt": "2026-12-31T00:50:05.297Z",
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
+    },
+    {
+      "id": "event-9a0dd0d5",
+      "category": "brasil",
+      "title": "PF prepara esquema de segurança para posse de Lula",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prepara-esquema-de-seguranca-para-posse-de-lula",
+      "description": "A Polícia Federal (PF) prepara um esquema especial de segurança para a posse do presidente Luiz Inácio Lula da Silva no seu quarto mandato, que será realizada na próxima terça-feira, dia 5 de janeiro, em Brasília. De acordo com a corporação, agentes federais participarão das ações para garantir a segurança das autoridades nacionais e internacionais que confirmaram presença na cerimônia. O efetivo empregado não foi divulgado. Notícias relacionadas: EBC terá programação especial para cobertura da posse e de shows. Planalto afirma que segurança para a posse de Lula está garantida. Os policiais serão responsáveis pelo acompanhamento de chefes de Estado, representantes de organismos internacionais, além de autoridades federais. As primeiras comitivas chegaram ao Brasil no dia 26 de dezembro e já estão sobre proteção. Crimes pela internet A PF também vai combater eventuais ataques cibernéticos e contará com equipes especializadas na identificação de ameaças digitais. O controle migratório nos aeroportos também será reforçado para garantir o deslocamento das delegações estrangeiras.",
+      "imageUrl": "https://imagens.ebc.com.br/BsxzHicZ8SQBOk-xaaUlzmn7POw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/30/dji_20261230082128_0020_d-8.jpg?itok=8MomnRzh",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-30T23:44:00.000Z",
+      "firstSeenAt": "2026-12-31T00:50:05.297Z",
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
+    },
+    {
+      "id": "event-1df19f1",
+      "category": "mundo",
+      "title": "Principais notícias do mundo na noite deste dia 30",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUnhpOFBsYVl6QnNZV3JHa0gybnZublhYNXBhUVJuNTVKaTJPZ0Rkb1RVb190T0lmSHJ1YmxaQ0pGNmVOQ0RnVHE5NWNHT3YtaF9aaWM4X0J0VnB5cW9Lckg5Z2VjcU9KZ0NSc0NqMmRKM19pSndRUFoxQXJOT1VaRHg4SWQxUVdfMUg2T1hPdG5CZEVjb0pfeUdZbHRjb1J5ZXBCaUJjNk5NNldHTGhV",
+      "description": "Principais notícias do mundo na noite deste dia 30 &nbsp;&nbsp; Tribuna do Sertão",
+      "imageUrl": null,
+      "source": "Tribuna do Sertão",
+      "publishedAt": "2026-12-30T23:32:00.000Z",
+      "firstSeenAt": "2026-12-31T00:50:05.297Z",
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
+    },
+    {
+      "id": "event-20c24c7c",
+      "category": "brasil",
+      "title": "Sancionada lei que cria cota nacional nos streamings",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sancionada-lei-que-cria-cota-nacional-nos-streamings",
+      "description": "O presidente Luiz Inácio Lula da Silva sancionou nesta terça-feira (29) a lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. De acordo com a nova legislação, aprovada neste mês pelo Senado , as plataformas terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras. Além disso, deverão pagar uma contribuição anual de até 3% sobre o faturamento no país, por meio da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine). A legislação abrange serviços de vídeo sob demanda, como a Netflix, Prime Video e Disney+; plataformas de compartilhamento de vídeos, como YouTube e TikTok; além de serviços de televisão pela internet que atendam usuários no Brasil, mesmo que as empresas tenham sede no exterior. Notícias relacionadas: Senado aprova regulação do streaming, que vai à sanção presidencial. Nova plataforma de streaming exibirá filmes de países do Brics. As exceções ficam para conteúdos jornalísticos, eventos esportivos ao vivo, jogos eletrônicos, conteúdos religiosos, videoaulas educa",
+      "imageUrl": "https://imagens.ebc.com.br/XxYBQxQ2EN_0067MUoLaDID4tcw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/20/back-view-woman-home-using-headphones-tablet.jpg?itok=woGfETVa",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-30T23:19:00.000Z",
+      "firstSeenAt": "2026-12-31T00:50:05.297Z",
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
+    },
     {
       "id": "event-8f2f7aa5",
       "category": "brasil",
@@ -18,7 +78,7 @@
       "source": "Observatório da TV",
       "publishedAt": "2026-12-30T22:53:00.000Z",
       "firstSeenAt": "2026-12-30T23:23:46.285Z",
-      "lastSeenAt": "2026-12-30T23:23:46.285Z"
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
     },
     {
       "id": "event-15d40f82",
@@ -78,7 +138,7 @@
       "source": "www.bra1.com.br",
       "publishedAt": "2026-12-30T17:40:59.000Z",
       "firstSeenAt": "2026-12-30T23:23:46.285Z",
-      "lastSeenAt": "2026-12-30T23:23:46.285Z"
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
     },
     {
       "id": "event-efca4b1a",
@@ -90,7 +150,7 @@
       "source": "Claudio Dantas",
       "publishedAt": "2026-12-30T16:11:47.000Z",
       "firstSeenAt": "2026-12-30T23:23:46.285Z",
-      "lastSeenAt": "2026-12-30T23:23:46.285Z"
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
     },
     {
       "id": "event-77a160d4",
@@ -102,7 +162,7 @@
       "source": "TopElegance",
       "publishedAt": "2026-12-30T15:53:00.000Z",
       "firstSeenAt": "2026-12-30T23:23:46.285Z",
-      "lastSeenAt": "2026-12-30T23:23:46.285Z"
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
     },
     {
       "id": "event-f28e34cc",
@@ -114,7 +174,7 @@
       "source": "O POTI",
       "publishedAt": "2026-12-30T15:48:09.000Z",
       "firstSeenAt": "2026-12-30T23:23:46.285Z",
-      "lastSeenAt": "2026-12-30T23:23:46.285Z"
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
     },
     {
       "id": "event-2ad2b44",
@@ -126,7 +186,7 @@
       "source": "Portal Engeplus",
       "publishedAt": "2026-12-30T15:46:26.000Z",
       "firstSeenAt": "2026-12-30T23:23:46.285Z",
-      "lastSeenAt": "2026-12-30T23:23:46.285Z"
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
     },
     {
       "id": "event-e7c1f7fe",
@@ -138,7 +198,7 @@
       "source": "Portal Grande Picos",
       "publishedAt": "2026-12-30T14:28:10.000Z",
       "firstSeenAt": "2026-12-30T23:23:46.285Z",
-      "lastSeenAt": "2026-12-30T23:23:46.285Z"
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
     },
     {
       "id": "event-e058442b",
@@ -150,7 +210,7 @@
       "source": "Defesa Civil - SC",
       "publishedAt": "2026-12-30T14:02:11.000Z",
       "firstSeenAt": "2026-12-30T23:23:46.285Z",
-      "lastSeenAt": "2026-12-30T23:23:46.285Z"
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
     },
     {
       "id": "event-36831a40",
@@ -258,7 +318,7 @@
       "source": "RFI",
       "publishedAt": "2026-12-30T08:18:32.000Z",
       "firstSeenAt": "2026-12-30T12:29:51.562Z",
-      "lastSeenAt": "2026-12-30T23:23:46.285Z"
+      "lastSeenAt": "2026-12-31T00:50:05.297Z"
     },
     {
       "id": "event-50046437",
@@ -355,60 +415,9 @@
       "publishedAt": "2026-12-30T03:00:35.000Z",
       "firstSeenAt": "2026-12-30T04:50:25.162Z",
       "lastSeenAt": "2026-12-30T04:50:25.162Z"
-    },
-    {
-      "id": "event-fa6d6e03",
-      "category": "brasil",
-      "title": "Lula telefona para presidente de Cuba e presta solidariedade",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
-      "description": "O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos Estados Unidos a Havana. De acordo com o Palácio do Planalto, Lula criticou a omissão do Conselho de Segurança da Organização das Nações Unidas (ONU) e condenou o uso do poder econômico e bélico contra a soberania da ilha caribenha. Notícias relacionadas: Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU. ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina. Na ONU, potências globais questionam agressão dos EUA contra Cuba. O presidente também defendeu que os países da América Latina e o Caribe \"permaneçam como zona de paz e cooperação\". Durante a conversa, o presidente de Cuba citou a carta enviada por Lula à ONU para condenar os ataques e agradeceu o apoio do governo brasileiro. Entenda Na madrugada de segunda-feira (28), os Estados Unidos bombardearam Havana, capital do país. Os ataques começaram às 3h no horário de Cuba, 4h no horário de Brasília. Para justificar os ataques, o presid",
-      "imageUrl": "https://imagens.ebc.com.br/-IC7pd8EXKCX-RbsWz-Z3C6XlhE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/whatsapp_image_2023-06-22_at_13.02.29.jpeg?itok=l8_cn-vi",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-30T00:17:00.000Z",
-      "firstSeenAt": "2026-12-30T04:50:25.162Z",
-      "lastSeenAt": "2026-12-30T04:50:25.162Z"
-    },
-    {
-      "id": "event-f4cbaba8",
-      "category": "brasil",
-      "title": "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj",
-      "description": "Duas lanchas naufragaram nesta terça-feira (29) na Praia dos Ossos, em Armação dos Búzios, na Região dos Lagos, no estado do Rio de Janeiro. Segundo o Corpo de Bombeiros, pelo menos duas pessoas morreram e uma está desaparecida. Em nota oficial nas redes sociais, o Santos Futebol Clube disse que o desaparecido é o goleiro Diógenes Vinicius, de 25 anos, que assumiu a vaga de titular na equipe no final do Campeonato Brasileiro deste ano. O clube disse estar acompanhando o caso e aguardar informações oficiais das buscas. Também afirmou estar em contato com autoridades e ter se colocado à disposição da família para prestar apoio. O Corpo de Bombeiros disse ter contabilizado, até o momento, 25 pessoas envolvidas no acidente . A maioria apresentou ferimentos leves e foi conduzida para atendimento médico por ambulâncias da corporação e da Prefeitura de Búzios, e por embarcações civis. Os militares do quartel de Búzios realizam buscas na região para localizar Diógenes Vinicius, com apoio do quartel de Cabo Frio, município vizinho.",
-      "imageUrl": "https://imagens.ebc.com.br/3MeX9IclAXc38soESiZE2bquQK8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/14/images.jpg?itok=zNAd6JB7",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-30T00:07:00.000Z",
-      "firstSeenAt": "2026-12-30T04:50:25.162Z",
-      "lastSeenAt": "2026-12-30T04:50:25.162Z"
-    },
-    {
-      "id": "event-7aec66a9",
-      "category": "brasil",
-      "title": "- Jornal Panorama",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0VONGRjVXh6TVQxRnNYMkFIZUx6YjJXQU44N0Z5Mjd3WjZsZmNMb0FONXlaa2hqMWl5c3A1aFBOdE5EWEJmS3BPbWZZZ2wxeG1XdDNMOV84amY0VFNWbVd0VFQyanhSWEJPV2N4ckhjb3RFMlNrLV9vYUR0d21qZk5yaDZ0ejNOX2dMUjVvcWxoNHRlUDVDbjdTTHMxMVE",
-      "description": "- Jornal Panorama &nbsp;&nbsp; Jornal Panorama Minas",
-      "imageUrl": null,
-      "source": "Jornal Panorama Minas",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "firstSeenAt": "2026-12-30T04:50:25.162Z",
-      "lastSeenAt": "2026-12-30T04:50:25.162Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-29T23:55:59.009Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 11,
-      "newArticles": 10,
-      "categories": [
-        "brasil",
-        "clima",
-        "mundo",
-        "oceania"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-30T04:50:25.162Z",
       "ok": true,
@@ -457,26 +466,31 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-31T00:50:05.297Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 15,
+      "newArticles": 5,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-30T23:23:46.285Z",
+  "lastSuccessfulAt": "2026-12-31T00:50:05.297Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-30T23:23:46.285Z",
+      "checkedAt": "2026-12-31T00:50:05.297Z",
       "warnings": [
-        {
-          "id": "56935",
-          "title": "Onda de Calor",
-          "severity": "Grande Perigo",
-          "phase": "vigente",
-          "regions": [],
-          "startsAt": "2026-12-30T00:00:00.000Z",
-          "endsAt": "2027-01-05T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
         {
           "id": "56934",
           "title": "Onda de Calor",
@@ -492,15 +506,13 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56919",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-31T00:00:00.000Z",
-          "endsAt": "2026-12-31T00:00:00.000Z",
+          "id": "56935",
+          "title": "Onda de Calor",
+          "severity": "Grande Perigo",
+          "phase": "vigente",
+          "regions": [],
+          "startsAt": "2026-12-30T00:00:00.000Z",
+          "endsAt": "2027-01-05T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
@@ -519,26 +531,24 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56929",
+          "id": "56931",
           "title": "Chuvas Intensas",
           "severity": "Perigo Potencial",
           "phase": "previsto",
           "regions": [],
-          "startsAt": "2026-12-31T00:00:00.000Z",
-          "endsAt": "2026-12-31T00:00:00.000Z",
+          "startsAt": "2027-01-01T00:00:00.000Z",
+          "endsAt": "2027-01-01T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56930",
+          "id": "56932",
           "title": "Baixa Umidade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2026-12-31T00:00:00.000Z",
-          "endsAt": "2026-12-31T00:00:00.000Z",
+          "regions": [],
+          "startsAt": "2027-01-01T00:00:00.000Z",
+          "endsAt": "2027-01-01T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         }
@@ -546,7 +556,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-30T23:23:46.285Z",
+      "checkedAt": "2026-12-31T00:50:05.297Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
