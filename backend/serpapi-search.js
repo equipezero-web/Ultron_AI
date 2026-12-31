@@ -6,7 +6,7 @@
 const ENDPOINT="https://serpapi.com/search.json";
 const MAX_QUERY=500, MAX_BODY=450000;
 const clean=(v,n=200)=>String(v??"").replace(/[\r\n<>]/g," ").replace(/\s+/g," ").trim().slice(0,n);
-const safeUrl=v=>{try{const u=new URL(String(v||""));return ["http:","https:"].includes(u.protocol)?u.href:null;}catch{return null;}};
+const safeUrl=v=>{try{const u=new URL(String(v||""));return u.protocol==="https:"?u.href:null;}catch{return null;}};
 async function apiSearch({key,q,engine,fetchImpl,timeoutMs=6000}){
  const params=new URLSearchParams({engine,q,gl:"br",hl:"pt-br",api_key:key});
  const controller=new AbortController();
