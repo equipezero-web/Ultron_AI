@@ -68,6 +68,12 @@ jobs:
           node --check modules/jarvis-geospatial-visual.js
           node tests/jarvis-nearby-world-cameras.mjs
 
+      - name: SerpApi Google research fallback
+        run: |
+          node --check backend/serpapi-search.js
+          node --check backend/web-research.js
+          node tests/jarvis-serpapi-fallback.mjs
+
       - name: Semantic operator intent
         run: |
           node --check backend/worker.js
