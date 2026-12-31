@@ -13,7 +13,7 @@ export function parseLocalCommand(value){
   const plain=q.replace(/[.!?]+$/,"").trim();
 
   // Explicit globe/map close is local navigation, never AI, search or device control.
-  if(/^(?:(?:limpar|limpe|fechar|feche|ocultar|oculte|desligar|desligue|remover|remova)\\s+(?:o\\s+)?(?:globo(?:\\s*3d)?|mapa(?:\\s*3d)?|globo terrestre))$/.test(plain))
+  if(/^(?:(?:limpar|limpe|fechar|feche|ocultar|oculte|desligar|desligue|remover|remova)\s+(?:o\s+)?(?:globo(?:\s*3d)?|mapa(?:\s*3d)?|globo terrestre))$/.test(plain))
     return {type:"globe-close"};
 
   // Local extended-window layout commands must never be sent to AI or Android.
