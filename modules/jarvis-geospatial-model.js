@@ -20,6 +20,7 @@ export const GEO_PALETTE={
   uncertainty:{color:"#e7c0ec",title:"Faixa dos membros de ensemble",short:"Incerteza"},
   earthquake:{color:"#ed965c",title:"Epicentro e magnitude",short:"Sismo"},
   wildfires:{color:"#ef7848",title:"Incêndio catalogado",short:"Queimada"},
+  heatDetection:{color:"#f1bd55",title:"Anomalia térmica detectada por satélite; não confirma incêndio",short:"Anomalia térmica"},
   volcanoes:{color:"#b879df",title:"Atividade vulcânica reportada",short:"Vulcão"},
   severeStorms:{color:"#e4a64e",title:"Tempestade reportada",short:"Tempestade"},
   floods:{color:"#499ddf",title:"Inundação catalogada",short:"Inundação"},
