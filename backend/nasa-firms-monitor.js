@@ -28,7 +28,7 @@ export function parseFirmsCsv(csv,{now=Date.now()}={}){
  if(typeof csv!=="string"||csv.length>MAX_BYTES)throw Error("FIRMS CSV too large");
  const lines=csv.replace(/^\uFEFF/,"").trim().split(/\r?\n/);
  if(lines.length<1)throw Error("Empty FIRMS feed");
- const header=lines.shift().split(",").map(x=>x.trim().replace(/^"|"$/g,"").toLowerCase());
+ const header=parseCsvRow(lines.shift()).map(x=>x.trim().toLowerCase());
  const idx=name=>header.indexOf(name);
  const required=["latitude","longitude","acq_date","acq_time","satellite"];
  if(required.some(c=>idx(c)<0))throw Error("FIRMS CSV schema unavailable");
