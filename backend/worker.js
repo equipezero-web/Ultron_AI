@@ -18,6 +18,7 @@ import {searchGlobalLocations,loadGlobalWeather} from "./weather-global.js";
 import {loadWeatherInsight} from "./weather-intelligence.js";
 import {pollWeatherMonitor,latestWeatherMonitor} from "./weather-monitor.js";
 import {pollGlobalIntelligence,latestGlobalIntelligence,collectGlobalIntelligence} from "./global-intelligence-monitor.js";
+import {pollFirms,latestFirms} from "./nasa-firms-monitor.js";
 import {recordWorldEvidenceAudit} from "./news-evidence-audit.js";
 import {advanceWorldEventTimeline} from "./news-world-evolution.js";
 import {pollWorldNewsMonitor,latestWorldNewsAlerts,readWorldNewsMonitorWithBootstrap,readWorldNewsHistory,readWorldNewsBatchComparison,isWorldNewsMonitorStatusIntent,buildWorldNewsMonitorStatusReply} from "./world-news-monitor.js";
@@ -1601,6 +1602,13 @@ export default {
           "X-Content-Type-Options":"nosniff"}
       });
     }
+    if(path==="/api/intelligence/firms"&&request.method==="GET"){
+      // Public read-only snapshot; NASA MAP_KEY remains server-side.
+      const result=await latestFirms(env);
+      return new Response(JSON.stringify(result),{status:result.ok?200:503,
+        headers:{...corsHeaders(),"Cache-Control":"public, max-age=120",
+          "X-Content-Type-Options":"nosniff"}});
+    }
     if(path==="/api/intelligence/global"&&request.method==="GET"){
       // First boot may occur BEFORE the first hourly cron wrote a D1 bucket.
       // Return real public-source data immediately, NEVER a fake empty map.
@@ -2183,6 +2191,7 @@ export default {
     ctx.waitUntil(pollWeatherMonitor(env).catch(error=>console.warn("JARVIS weather monitor unavailable",String(error?.message||error))));
     ctx.waitUntil(pollWorldNewsMonitor(env).catch(error=>
       console.warn("JARVIS world news monitor unavailable",String(error?.message||error))));
+    ctx.waitUntil(pollFirms(env).catch(()=>console.warn("JARVIS NASA FIRMS collection unavailable")));
     ctx.waitUntil(pollGlobalIntelligence(env).catch(error=>
       console.warn("JARVIS global intelligence collection failed",String(error?.message||error))));
     ctx.waitUntil(pollTrendIntelligence(env).catch(error=>
