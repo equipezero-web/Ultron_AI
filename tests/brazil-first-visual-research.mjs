@@ -8,6 +8,8 @@ assert.equal(isLiveNewsIntent('Qual a temperatura em Recife hoje?'),false);
 assert.equal(isLiveNewsIntent('Qual o preço do dólar hoje?'),false);
 assert.equal(normalizeResearchQuestion('Jarvis, me diga como anda o governo da China atualmente?'),'como anda o governo da China atualmente?');
 assert.ok(shouldResearchBeforeAnswer('Jarvis, como anda o governo da China atualmente?').needed);
+assert.equal(shouldResearchBeforeAnswer('Como está o El Niño atualmente?').reason,'freshness');
+assert.equal(shouldResearchBeforeAnswer('Como está a Rússia?').reason,'freshness');
 assert.equal(shouldResearchBeforeAnswer('Jarvis, ligue a TV agora').needed,false);
 assert.equal(shouldResearchBeforeAnswer('Escreva uma história sobre a China hoje').needed,false);
 assert.equal(shouldResearchBeforeAnswer('Quanto é 2 + 2?').needed,false);
@@ -45,14 +47,16 @@ assert.equal(shouldResearchBeforeAnswer('O que você pode fazer?').needed,false)
 assert.deepEqual(mediaPolicy('Qual é a capital da França?'),{images:false,videos:false});
 assert.deepEqual(mediaPolicy('Como funciona um motor turbo?'),{images:true,videos:true});
 const requests=[];
+const requestBodies=[];
 const original=globalThis.fetch;
 globalThis.fetch=async (input,init)=>{
  const url=String(input);
  requests.push(url);
+ requestBodies.push(String(init?.body||''));
  const topic=String(init?.body||'').includes('motor turbo')?'Motor turbo':'China';
  if(url.includes('google.serper.dev/videos'))return new Response(JSON.stringify({videos:[{title:topic+' explicação',link:'https://www.youtube.com/watch?v=dQw4w9WgXcQ'}]}),{status:200});
  if(url.includes('google.serper.dev/images'))return new Response(JSON.stringify({images:[{title:topic,imageUrl:'https://example.org/china.jpg',link:'https://example.org/china'}]}),{status:200});
- if(url.includes('google.serper.dev/search'))return new Response(JSON.stringify({organic:[{title:'China',link:'https://example.org/china',snippet:'Fonte de teste'}]}),{status:200});
+ if(url.includes('google.serper.dev/search'))return new Response(JSON.stringify({organic:[{title:'China',link:'https://example.org/china',snippet:'Fonte de teste',date:'2 days ago'}]}),{status:200});
  if(url.includes('news.google.com'))return new Response('<rss></rss>',{status:200});
  if(url.includes('gdeltproject.org')){
    const q=new URL(url).searchParams.get('query')||'';
@@ -64,11 +68,24 @@ globalThis.fetch=async (input,init)=>{
 };
 try{
  const research=await searchGoogle({SERPER_API_KEY:'mock'},'Como anda o governo da China atualmente?');
+ assert.equal(research.freshnessVerified,true,'Current research must have at least one recent dated source');
  assert.equal(researchVisualContext(research).images[0].src,'https://example.org/china.jpg');
+ assert.ok(requestBodies.some(body=>body.includes('"tbs":"qdr:m"')&&body.includes('after:')),'Current searches must apply a recent time filter');
  assert.ok(requests.some(u=>u.includes('/images')));
  assert.ok(requests.some(u=>u.includes('/videos')));
  assert.equal(researchVisualContext(research).videos[0].id,'dQw4w9WgXcQ');
  assert.equal(youtubeVideoId('https://evil.example/watch?v=dQw4w9WgXcQ'),null);
+ const currentFetch=globalThis.fetch;
+ globalThis.fetch=async(input,init)=>{
+   const u=String(input);
+   if(u.endsWith('/search'))return new Response(JSON.stringify({organic:[{title:'El Niño',link:'https://example.org/el-nino',snippet:'Resultado antigo',date:'Jun 15, 2026'}]}),{status:200});
+   return currentFetch(input,init);
+ };
+ const stale=await searchGoogle({SERPER_API_KEY:'mock'},'Como está o El Niño atualmente?');
+ assert.equal(stale.freshnessVerified,false,'Old search results must not verify current status');
+ assert.equal(stale.results.length,0);
+ assert.equal(stale.contextText,'');
+ globalThis.fetch=currentFetch;
  const motor=await searchGoogle({SERPER_API_KEY:'mock'},'Como funciona um motor turbo?');
  assert.ok(motor.images.length&&motor.videos.length,'Media retrieval must work beyond named countries');
  // A normal question must yield media even when regular search fails.

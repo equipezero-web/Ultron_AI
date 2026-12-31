@@ -1,8 +1,8 @@
 import API_CONFIG from "../config.js";
 import {PRIME_NAME} from "../backend/prime-architecture.js";
-import {renderMarkdown} from "./ultron-prime-markdown.js?v=1.8.0";
-import {createPrimeCanvas} from "./ultron-prime-canvas.js?v=1.8.0";
-import {createPrimeWorld} from "./jarvis-prime-world.js?v=1.8.0";
+import {renderMarkdown} from "./ultron-prime-markdown.js?v=1.8.2";
+import {createPrimeCanvas} from "./ultron-prime-canvas.js?v=1.8.2";
+import {createPrimeWorld} from "./jarvis-prime-world.js?v=1.8.2";
 import {classifyPrimeAction,GATEWAY_DIAGNOSTIC_QUERY,formatGatewayDiagnostics} from "./jarvis-prime-actions.js?v=1.5.1";
 
 const $=id=>document.getElementById(id);
@@ -113,13 +113,57 @@ function renderList(){
 function renderPlainAnswer(parent,text){
   renderMarkdown(parent,text,{onCode:(code,lang)=>canvas?.setDocument(code,{kind:({html:"html",css:"css",js:"javascript",javascript:"javascript",ts:"typescript",typescript:"typescript",py:"python",python:"python",java:"java",json:"json",md:"document",markdown:"document"}[lang.toLowerCase()]||"text"),title:"Código da resposta"})});
 }
+function renderGatewayDashboard(parent,report){
+  const providers=Array.isArray(report?.providers)?report.providers:[];
+  const header=document.createElement("section");header.className="gateway-dashboard";
+  const top=document.createElement("div");top.className="gateway-dashboard-head";
+  const heading=document.createElement("div");
+  appendText(heading,"span","NEURAL NETWORK · LIVE TELEMETRY","gateway-kicker");
+  appendText(heading,"h3","GATEWAY MATRIX","gateway-title");
+  appendText(heading,"span",(report.sharedStorage?"D1 SHARED":"LOCAL OBSERVATIONS")+" · "+(Number(report.windowMinutes)||15)+" MIN","gateway-scope");
+  top.append(heading);
+  const count=document.createElement("span");count.className="gateway-count";count.textContent=String(providers.length).padStart(2,"0")+" NODES";top.append(count);
+  header.append(top);
+  const grid=document.createElement("div");grid.className="gateway-grid";
+  for(const item of providers){
+    const card=document.createElement("article");card.className="gateway-node";
+    const state=String(item.state||"sem observações");
+    const samples=Math.max(0,Number(item.successes)||0)+Math.max(0,Number(item.failures)||0);
+    const successes=Math.max(0,Number(item.successes)||0);
+    const pct=samples?Math.round(successes/samples*100):null;
+    const status=item.cooling?"COOLDOWN":state==="sucesso observado"?"OPERATIONAL":state==="falha observada"?"DEGRADED":"NO DATA";
+    card.dataset.status=item.cooling?"cooling":pct===null?"unknown":pct>=80?"healthy":pct>0?"degraded":"offline";
+    const head=document.createElement("div");head.className="gateway-node-head";
+    appendText(head,"strong",String(item.provider||"Gateway").toUpperCase());
+    const led=document.createElement("span");led.className="gateway-led";led.setAttribute("aria-label",status);head.append(led);
+    card.append(head);
+    const metric=document.createElement("div");metric.className="gateway-metric";
+    const value=document.createElement("strong");value.textContent=pct===null?"—":pct+"%";
+    const label=document.createElement("span");label.textContent="SUCCESS RATE";
+    metric.append(value,label);card.append(metric);
+    const track=document.createElement("div");track.className="gateway-track";
+    const fill=document.createElement("span");fill.style.width=(pct===null?0:pct)+"%";track.append(fill);card.append(track);
+    const foot=document.createElement("div");foot.className="gateway-node-foot";
+    appendText(foot,"span",status,"gateway-state");
+    appendText(foot,"span",samples+" CHECKS");
+    card.append(foot);
+    appendText(card,"small",item.averageSuccessMs!=null?Math.round(Number(item.averageSuccessMs))+" ms AVG RESPONSE":samples?"LATENCY N/A":"AWAITING TELEMETRY","gateway-latency");
+    grid.append(card);
+  }
+  header.append(grid);
+  const note=document.createElement("div");note.className="gateway-dashboard-foot";
+  note.textContent="Índice calculado por sucessos ÷ tentativas observadas. Sem amostras = sem percentual; não representa teste ativo em tempo real.";
+  header.append(note);parent.append(header);
+}
 function renderMessage(parent,m,index){
   const item=document.createElement("article");item.className="message "+m.role;
-  if(m.role==="assistant")appendText(item,"span","J.A.R.V.I.S. PRIME","assistant-label");
+  if(m.role==="assistant"&&!m.gatewayDiagnostics)appendText(item,"span","J.A.R.V.I.S. PRIME","assistant-label");
   const bubble=document.createElement("div");bubble.className="message-bubble";
-  if(m.role==="assistant")renderPlainAnswer(bubble,m.text);
+  if(m.role==="assistant"&&m.gatewayDiagnostics)renderGatewayDashboard(bubble,m.gatewayDiagnostics);
+  else if(m.role==="assistant")renderPlainAnswer(bubble,m.text);
   else bubble.textContent=m.text;
   item.append(bubble);
+  if(m.gatewayDiagnostics){parent.append(item);return;}
   const meta=document.createElement("div");meta.className="message-meta";
   if(m.provider)appendText(meta,"span",m.provider);
   const copy=appendText(meta,"button","Copiar");
@@ -134,13 +178,15 @@ function renderMessage(parent,m,index){
       $("prompt").value=m.text;resizePrompt();$("prompt").focus();
     });
   }
-  if(m.role==="assistant"){
+  if(m.role==="assistant"&&!m.gatewayDiagnostics){
     const open=appendText(meta,"button","◫ Abrir no Canvas","prime-answer-canvas");
     open.type="button";open.addEventListener("click",()=>canvas?.setDocument(m.text,{kind:"document",title:active()?.title||"Resposta do J.A.R.V.I.S. Prime"}));
   }
   item.append(meta);parent.append(item);
 }
-function render(){
+function render({focusLatestAssistant=false}={}){
+  const scroll=$("conversation-scroll");
+  const previousScrollTop=scroll.scrollTop;
   renderList();
   const wrap=$("messages");wrap.replaceChildren();
   const c=active();
@@ -162,7 +208,16 @@ function render(){
   }
   $("send").hidden=state.busy;$("stop").hidden=!state.busy;
   $("send").disabled=state.busy||!$("prompt").value.trim();
-  $("conversation-scroll").scrollTop=$("conversation-scroll").scrollHeight;
+  if(focusLatestAssistant){
+    requestAnimationFrame(()=>{
+      const latest=wrap.querySelector(".message.assistant:last-of-type");
+      if(!latest)return;
+      const targetTop=scroll.scrollTop+latest.getBoundingClientRect().top-scroll.getBoundingClientRect().top;
+      scroll.scrollTo({top:Math.max(0,targetTop-12),behavior:"auto"});
+    });
+  }else{
+    scroll.scrollTop=previousScrollTop;
+  }
 }
 function resizePrompt(){
   const el=$("prompt");el.style.height="auto";el.style.height=Math.min(220,el.scrollHeight)+"px";
@@ -219,7 +274,9 @@ async function sendMessage(){
     const answer=intent?.type==="gateways"?formatGatewayDiagnostics(data):(typeof data.text==="string"?data.text:"");
     if(intent?.type==="gateways"&&!answer)throw Error("O núcleo não retornou um diagnóstico verificável dos gateways.");
     if(!answer?.trim())throw Error("O provedor não retornou uma resposta.");
-    chat.messages.push({role:"assistant",text:safeText(answer),provider:safeText(data.providerLabel||data.provider||"Multi-IA").slice(0,60)});
+    chat.messages.push(intent?.type==="gateways"
+      ? {role:"assistant",text:"",gatewayDiagnostics:data.providerDiagnostics,provider:"GATEWAY TELEMETRY"}
+      : {role:"assistant",text:safeText(answer),provider:safeText(data.providerLabel||data.provider||"Multi-IA").slice(0,60)});
     chat.updatedAt=now();persist();
     setConnection("Núcleo conectado",true);
   }catch(error){
@@ -229,7 +286,7 @@ async function sendMessage(){
       chat.updatedAt=now();persist();setConnection("Verifique a conexão",false);
     }
   }finally{
-    if(generation===state.generation){state.busy=false;state.controller=null;render();$("prompt").focus();}
+    if(generation===state.generation){state.busy=false;state.controller=null;render({focusLatestAssistant:true});$("prompt").focus();}
   }
 }
 function init(){

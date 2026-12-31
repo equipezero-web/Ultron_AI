@@ -590,12 +590,16 @@ async function prepareResearch(env, body) {
     }catch{}
   }
   const researchMs = Date.now() - researchStartedAt;
-  const usable = Boolean(researchContext && sources.length);
+  const freshnessRequired = !newsIntent && ["freshness", "factual-current"].includes(policy.reason);
+  const freshnessVerified = !freshnessRequired || research?.freshnessVerified === true;
+  const usable = Boolean(researchContext && sources.length) && freshnessVerified;
   return {
     active: true,
     policy,
     query,
     newsIntent,
+    freshnessRequired,
+    freshnessVerified,
     operatorId,
     cache,
     research,
@@ -616,6 +620,9 @@ async function prepareResearch(env, body) {
             provider: fromCache ? "research-cache" : (newsIntent ? "multi-source-live-news" : research?.provider),
             fromCache,
             newsIntent,
+            freshnessRequired,
+            freshnessVerified,
+            freshnessWindowDays: freshnessRequired ? 30 : null,
             skipLegacyResearch: true
           }
         }
@@ -1149,7 +1156,8 @@ async function handleAi(request, env) {
 
   if (prepared.active) {
     const {
-      policy, query, newsIntent, operatorId: researchOperatorId, cache, research, fallbackVisual,
+      policy, query, newsIntent, freshnessRequired, freshnessVerified,
+      operatorId: researchOperatorId, cache, research, fallbackVisual,
       newsState, sources, fromCache, researchMs, researchContext
     } = prepared;
 
@@ -1165,11 +1173,15 @@ async function handleAi(request, env) {
         reason: policy.reason,
         provider: research?.providerLabel || (newsIntent ? "Google News + GDELT" : null),
         configured: research?.configured ?? Boolean(env.SERPER_API_KEY),
-        error: research?.error || newsState?.error || cache?.error ||
-          (env.SERPER_API_KEY ? "Nenhuma fonte confiável foi retornada." : "SERPER_API_KEY não configurada."),
+        error: (freshnessRequired && !freshnessVerified
+          ? "Nenhuma fonte com data verificável nos últimos 30 dias foi encontrada."
+          : research?.error || newsState?.error || cache?.error ||
+            (env.SERPER_API_KEY ? "Nenhuma fonte confiável foi retornada." : "SERPER_API_KEY não configurada.")),
         sourceCount: 0,
         fromCache: false,
-        searchMs: researchMs
+        searchMs: researchMs,
+        freshnessRequired,
+        freshnessVerified: freshnessRequired ? freshnessVerified : null
       };
     } else {
       const searchedAt = fromCache
@@ -1232,6 +1244,10 @@ async function handleAi(request, env) {
         searchedAt: searchedAt || null,
         searchMs: researchMs,
         fromCache,
+        freshnessRequired: !newsIntent && ["freshness", "factual-current"].includes(policy.reason),
+        freshnessVerified: !newsIntent && ["freshness", "factual-current"].includes(policy.reason)
+          ? research?.freshnessVerified === true : null,
+        freshnessWindowDays: !newsIntent && ["freshness", "factual-current"].includes(policy.reason) ? 30 : null,
         savedToMemory: Boolean(memoryWrite?.saved),
         memoryStorage: memoryWrite?.storage || (fromCache ? "research_cache" : null),
         memoryExpiresAt: memoryWrite?.expiresAt || cache?.expiresAt || null,

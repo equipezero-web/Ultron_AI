@@ -20,6 +20,13 @@ assert.match(js,/conversationId:chat.id,memoryKey:operatorKey\(\)/);
 assert.match(js,/telemetry:\{primeMode:true\}/);
 assert.match(js,/state\.controller\?\.abort\(\)/);
 assert.match(js,/navigator\.clipboard/);
+assert.match(js,/function renderGatewayDashboard/);
+assert.match(js,/successes\/samples\*100/);
+assert.match(js,/pct===null\?"—"/);
+assert.match(js,/if\(m\.gatewayDiagnostics\)\{parent\.append\(item\);return;\}/);
+assert.match(css,/\.gateway-dashboard/);
+assert.match(css,/\.gateway-node\[data-status="healthy"\]/);
+
 assert.match(js,/\.replaceChildren\(/);
 assert.doesNotMatch(js,(/\.innerHTML\s*=/),"Never interpolate upstream model HTML");
 assert.doesNotMatch(js,(/eval\s*\(|new Function\s*\(/));

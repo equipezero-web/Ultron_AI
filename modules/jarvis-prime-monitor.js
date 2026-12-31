@@ -20,9 +20,9 @@ export function monitorVideoUrl(camera,origin){
   const raw=extra?"https://www.youtube-nocookie.com/embed/"+extra.embedId:findPublicCameras().includes(camera)?publicCameraEmbed(camera):null;
   if(!raw)return null;
   const url=new URL(raw);
-  // Playback begins muted only after the user explicitly starts the mosaic.
-  // Provider restrictions and browser autoplay policies can still block a feed.
-  url.searchParams.set("autoplay","1");
+  // Do not force playback on embed creation. The user starts each feed
+  // with the provider player controls after explicitly adding it to the panel.
+  url.searchParams.set("autoplay","0");
   url.searchParams.set("mute","1");
   url.searchParams.set("enablejsapi","1");
   url.searchParams.set("playsinline","1");
