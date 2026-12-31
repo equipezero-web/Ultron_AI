@@ -4,10 +4,46 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-31T00:50:05.297Z",
-  "oldestEventAt": "2026-12-30T03:00:35.000Z",
-  "windowStartAt": "2026-12-30T00:50:05.297Z",
+  "updatedAt": "2026-12-31T07:37:48.629Z",
+  "oldestEventAt": "2026-12-30T08:00:00.000Z",
+  "windowStartAt": "2026-12-30T07:37:48.629Z",
   "events": [
+    {
+      "id": "event-37427331",
+      "category": "brasil",
+      "title": "Eleições, Copa do Mundo, guerras, missão lunar e mais: a retrospectiva de 2026 em VÍDEO",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONzFOUHdwNDhoY2J1UEZndFZXMkFKSVVfU01USWJtOTlnNGlIdW5UMmd3UEJRRGxDU3BlVVdVMFpQMzRBSmRSTjdFM1BybnNHUExwZG5YMzB0Nmdjd3dDcElLc0VBSWIyUTB4NjdDdVk5MHBkVTZkRnlXUU1oQzdsX3JFaGI4R1F3MUwwVDJoNG9XaHZlUlVNR19BQXJ6Vk8taWx6eGJXVmRST1hfNWdpLTl5Vl9OUG1ONTdsQlNSZkJxYWlGM1pKenFRdWFFVWsy0gHfAUFVX3lxTFBYRXZ3LS00QkJBczZQM1dKXzFsWXhXRUl2MjJkdGlYUFg5aWFqMEJpVkZpT2hLcGR5X2JVVzNmOHlibUUyQ1MwSVBEVVYwV3lYYWw1U3RYWjJ1WnRCSU12SWY3eC12UWtxTGczWUQ5c0JsNG9qanlTb1pzdGhhM1FRYXZTSVE3RDhHVDVOTkZuS0dpNTBva2ZldnRYTWlNQTktU2Q2WlNQbFN3WlhJeklWSWFsTWdKR21Bc2NpR0xSZGhxajdpdXgzaFNXRlU5TDkzX3lnWk40ZklNRFd5ek0",
+      "description": "Eleições, Copa do Mundo, guerras, missão lunar e mais: a retrospectiva de 2026 em VÍDEO &nbsp;&nbsp; G1",
+      "imageUrl": null,
+      "source": "G1",
+      "publishedAt": "2026-12-31T04:30:49.000Z",
+      "firstSeenAt": "2026-12-31T07:37:48.629Z",
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
+    },
+    {
+      "id": "event-ef9026bb",
+      "category": "brasil",
+      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 31-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTEdHU0F1Uk4zYkJLX3hUMno0ZFg5RllJM01iVlk0YmM2M1FjaTRuaDk0V29rMC1ZNW9zWkZ2QlNmblZjMEIzeHd3czd2RzFZbTJ3a19NVUpHdUlkZnVtRXB2V1pRbU1mQVNrQWx6N1JJRXBVZTRYNnpJdkxYU1UxZDU3Ul9PVno3djBsV0pSM0RnV0tjTVl4VEhGQTNCaTNvM2dJTDEtWkJNUjFtSTgyeA",
+      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 31-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-31T03:04:01.000Z",
+      "firstSeenAt": "2026-12-31T07:37:48.629Z",
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
+    },
+    {
+      "id": "event-1110e007",
+      "category": "mundo",
+      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 31-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWQ1ZzZwQlZkMEEydFpvSDFqeTJNaEVVUFdSd3ZHWWlrR0hCS1U0dFA2WkRmeHZKc1h3d3M0aTV2ekxMT2hRVUlTbjBVb1QxXzhuVDRYWmRrWWstZnUzMzR0LVBFTUFkWUJwQ0x3T1JhMTdBZkJSbVhOeW55aTBzLWhiQ1hMdDdLVk5peFcyb21KSk9MeDZzSTJXTXA0My14b1B5cktENDd1YmxmUTdIbXJNaXFlSDBxbGJQRDZYWFM5NFk",
+      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 31-12-2026 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2026-12-31T03:03:57.000Z",
+      "firstSeenAt": "2026-12-31T07:37:48.629Z",
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
+    },
     {
       "id": "event-a334cb3",
       "category": "mundo",
@@ -18,7 +54,43 @@
       "source": "brazileconomy.com.br",
       "publishedAt": "2026-12-31T00:45:29.000Z",
       "firstSeenAt": "2026-12-31T00:50:05.297Z",
-      "lastSeenAt": "2026-12-31T00:50:05.297Z"
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
+    },
+    {
+      "id": "event-949f3a0f",
+      "category": "brasil",
+      "title": "Lula diz que buscará posto para Marina Silva a nível internacional",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+      "description": "O presidente Luiz Inácio Lula da Silva disse nesta quarta-feira (30) que irá buscar um posto para que a ex-ministra do Meio Ambiente Marina Silva represente o Brasil a nível internacional. “Acho que a Marina é uma das pessoas mais respeitadas no mundo na questão ambiental”, disse Lula durante live semanal ao lado do deputado André Janones (Rede-MG). Notícias relacionadas: Lula anuncia mais 21 nomes para compor ministério; veja lista completa. “Quero escarafunchar uma coisa importante em nível internacional para que a Marina possa representar o Brasil”. A fala de Lula ocorreu após o anúncio de mais 21 nomes para compor o primeiro escalão do seu quarto mandato , que começa em 5 de janeiro, quando ele toma posse. Ao todo, foram confirmados 41 ministérios. Uma campanha para que Marina Silva continuasse como ministra do Meio Ambiente chegou a ser promovida em redes sociais pela base eleitoral do presidente, mas o nome dela acabou ficando de fora. Para comandar a pasta, Lula acabou escolhendo o engenheiro florestal Jorge Viana, ex-governador e ex-senador do Acre, mesmo estado de Marina. Ao",
+      "imageUrl": "https://imagens.ebc.com.br/5rJ57SDNHxfITdXjTFYFKG5mOAo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/22/img_4454.jpg.jpg?itok=ERDTtqyj",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-31T00:45:00.000Z",
+      "firstSeenAt": "2026-12-31T07:37:48.629Z",
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
+    },
+    {
+      "id": "event-dce2429a",
+      "category": "brasil",
+      "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+      "description": "O governo brasileiro enviou manifestação oficial ao Escritório do Representante Comercial dos Estados Unidos (USTR, na sigla em inglês) alertando que a tarifa proposta de 10% sobre aeronaves prontas do Brasil prejudica os Estados Unidos, refutando os argumentos do governo de Donald Trump para adoção de novas taxas. “Os custos das tarifas propostas recairiam principalmente sobre as companhias aéreas, refinarias, fabricantes e consumidores dos EUA. Os jatos regionais em questão não competem com nenhuma aeronave fabricada nos EUA”, diz o documento enviado nessa terça-feira (29). Notícias relacionadas: Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil. A manifestação ocorreu no âmbito do processo aberto pelo USTR Jamieson Greer que propõe tarifas adicionais de 10% sobre as importações de açúcar e taxas de 10% para aeronaves prontas do Brasil importadas pelos EUA. “E o açúcar é uma matéria-prima necessária para a indústria americana, visto que a produção dos EUA não atende à demanda interna”, lembrou o governo brasileiro. O prazo para manifestações escritas no processo",
+      "imageUrl": "https://imagens.ebc.com.br/5GNoc-rbWaLFP4AvRDfyJLY7vCY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/25/bndes_aprova_emprestimo_de_r_1_bilhao_para_embraer_exportar_avioes.jpg?itok=uf7LrfvK",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-31T00:22:00.000Z",
+      "firstSeenAt": "2026-12-31T07:37:48.629Z",
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
+    },
+    {
+      "id": "event-6f8b717f",
+      "category": "santa-catarina",
+      "title": "Monitoramento Meteorológico DC/SC 30/12 20:50 - Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWE9CRnZVTG1Pa2cxUXlNcVhINkJWeGdJN3YxaGtJcVZheExFZ2wyWHUzV0VCN25aR0IybElSMThydW9sclZROUxscWlpcTF3eGoyMGdSQkF0bUxoYnJmdEl3X2k0cF9SRTU0OHFKTG1Td19QV3QtdVV6emtNZmp5OQ",
+      "description": "Monitoramento Meteorológico DC/SC 30/12 20:50 &nbsp;&nbsp; Defesa Civil - SC",
+      "imageUrl": null,
+      "source": "Defesa Civil - SC",
+      "publishedAt": "2026-12-30T23:56:21.000Z",
+      "firstSeenAt": "2026-12-31T07:37:48.629Z",
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
     },
     {
       "id": "event-aed9c38e",
@@ -81,6 +153,18 @@
       "lastSeenAt": "2026-12-31T00:50:05.297Z"
     },
     {
+      "id": "event-5b912934",
+      "category": "santa-catarina",
+      "title": "Temporal com raios, alagamentos, rajadas de vento e granizo na próxima hora - Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWVViNld0ZXJQOXJzNWwxcmI0TmxodlZPQmo5SVM3eURnLWdyVmg2d05MM1BObmV4djJPbVdGQjN3amEwRm5YR21DVmx2cF9ST29wb0EtclZyTG1IWmVDYnVKTVBZZVVkeDVUc1dINzY1Si1HdXNhemtZdHZaMmhPUHR2V1JTOHJtMVQzUGNxV3I0eXJSZ2VSUG5zTHdsSDQ2eVg1Qk1TNE4tZw",
+      "description": "Temporal com raios, alagamentos, rajadas de vento e granizo na próxima hora &nbsp;&nbsp; Defesa Civil - SC",
+      "imageUrl": null,
+      "source": "Defesa Civil - SC",
+      "publishedAt": "2026-12-30T22:47:19.000Z",
+      "firstSeenAt": "2026-12-31T07:37:48.629Z",
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
+    },
+    {
       "id": "event-15d40f82",
       "category": "brasil",
       "title": "Ministério da Cultura destina R$ 9 mi a 16 organizações sociais",
@@ -129,6 +213,18 @@
       "lastSeenAt": "2026-12-30T23:23:46.285Z"
     },
     {
+      "id": "event-6ab12cbe",
+      "category": "santa-catarina",
+      "title": "Temporais com raios, alagamentos, rajadas de vento e granizo nas próximas 2 horas - Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZjYtZjM4TGhJWU92REtaVm9zNWtITHozTHRZaHlQNjNGTUd6Wks5VmtEZ1JweTMtSElBN1pMcjhuZzI2amtTZXBpdEg5SEhKbTZnMV9LdS1tYU5NVTF6MzkyTnd6UzlWMDh1MmE0Ym9BMGx0b1FBdlVwTVJGMGw4RmkzZTYyaXYyR0cwWHc5R1h6THdnVHd4bUJjc3ZJWXBUeGFNcVpkYU1ucFl5dFdv",
+      "description": "Temporais com raios, alagamentos, rajadas de vento e granizo nas próximas 2 horas &nbsp;&nbsp; Defesa Civil - SC",
+      "imageUrl": null,
+      "source": "Defesa Civil - SC",
+      "publishedAt": "2026-12-30T18:22:57.000Z",
+      "firstSeenAt": "2026-12-31T07:37:48.629Z",
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
+    },
+    {
       "id": "event-d1c93c0f",
       "category": "clima",
       "title": "El Niño deve enfraquecer e dar lugar à La Niña em 2027, diz NOAA",
@@ -138,7 +234,7 @@
       "source": "www.bra1.com.br",
       "publishedAt": "2026-12-30T17:40:59.000Z",
       "firstSeenAt": "2026-12-30T23:23:46.285Z",
-      "lastSeenAt": "2026-12-31T00:50:05.297Z"
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
     },
     {
       "id": "event-efca4b1a",
@@ -150,7 +246,7 @@
       "source": "Claudio Dantas",
       "publishedAt": "2026-12-30T16:11:47.000Z",
       "firstSeenAt": "2026-12-30T23:23:46.285Z",
-      "lastSeenAt": "2026-12-31T00:50:05.297Z"
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
     },
     {
       "id": "event-77a160d4",
@@ -211,6 +307,18 @@
       "publishedAt": "2026-12-30T14:02:11.000Z",
       "firstSeenAt": "2026-12-30T23:23:46.285Z",
       "lastSeenAt": "2026-12-31T00:50:05.297Z"
+    },
+    {
+      "id": "event-dcd7a2e8",
+      "category": "clima",
+      "title": "El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1seGI5MW1adnQ1RmNrOGpRbkFFTUJzcEk3RkdSSXVxTTgwalNvMUVhYS13M3FDcnNaeTIyakF1cW1KUDFDUk1fOEpOX09HZ05fTmNZLXdvdWRIQm8",
+      "description": "El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña &nbsp;&nbsp; Diário Corumbaense",
+      "imageUrl": null,
+      "source": "Diário Corumbaense",
+      "publishedAt": "2026-12-30T12:43:57.000Z",
+      "firstSeenAt": "2026-12-31T07:37:48.629Z",
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
     },
     {
       "id": "event-36831a40",
@@ -309,6 +417,18 @@
       "lastSeenAt": "2026-12-30T12:29:51.562Z"
     },
     {
+      "id": "event-a0ca950a",
+      "category": "clima",
+      "title": "La Niña preocupa produtores rurais do Paraná em 2027",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOTlVZVUtcE9nSVB4eXI5SHpnMjZ6VDlTMy1YYmY1YVhJOXlGTmx0ZHFpV0xMLWJ2TzNsQVR1Y3RoTjAwZWdSSU9sSGF0elZEMnNIWk1rMDdQV2ZKekVqTkhIWUloa0ZTVGF3eGU3MHpkWnJwcHJVU2Z5aFhTNVdXRjQtT0NFRDQ",
+      "description": "La Niña preocupa produtores rurais do Paraná em 2027 &nbsp;&nbsp; Nova Era News",
+      "imageUrl": null,
+      "source": "Nova Era News",
+      "publishedAt": "2026-12-30T08:58:00.000Z",
+      "firstSeenAt": "2026-12-31T07:37:48.629Z",
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
+    },
+    {
       "id": "event-519803f4",
       "category": "america-latina",
       "title": "Encontro de Trump na Flórida expõe divisão política e diplomática na América Latina em relação a Cuba - RFI",
@@ -318,7 +438,7 @@
       "source": "RFI",
       "publishedAt": "2026-12-30T08:18:32.000Z",
       "firstSeenAt": "2026-12-30T12:29:51.562Z",
-      "lastSeenAt": "2026-12-31T00:50:05.297Z"
+      "lastSeenAt": "2026-12-31T07:37:48.629Z"
     },
     {
       "id": "event-50046437",
@@ -343,97 +463,9 @@
       "publishedAt": "2026-12-30T08:00:00.000Z",
       "firstSeenAt": "2026-12-30T12:29:51.562Z",
       "lastSeenAt": "2026-12-30T12:29:51.562Z"
-    },
-    {
-      "id": "event-90c2c91a",
-      "category": "santa-catarina",
-      "title": "Defesa Civil de Santa Catarina prevê risco alto de temporais na véspera do Réveillon",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSTlZOE5UQjF3ZHI1bHVDaXVobGlOcnRjaUs0SXhGQW5zenJiRnhhS2RBbWZvQWlxN1pxbmx6SWFhU1BlS0hNSE8wX2dGekl2dHNndTJESGZSSmRJbDZHd1JqOUV1elN3VUVhZ2xjNnlDSUdFVUZjRE5HX3hRZzF5dlBTSXVSTjRxcUFCbHJsdjlzY2I2UlJ6SWFFUlJ3WnZFUThnSXFHVlJESndVc2FDSHI0WkVkTHU3S0EwTG9nUTVZMWJIeHBoR3ppdnczOUFQQkp3a3ZxTjdTSUVnYm5N",
-      "description": "Defesa Civil de Santa Catarina prevê risco alto de temporais na véspera do Réveillon &nbsp;&nbsp; Tribuna do Sertão",
-      "imageUrl": null,
-      "source": "Tribuna do Sertão",
-      "publishedAt": "2026-12-30T05:07:33.000Z",
-      "firstSeenAt": "2026-12-30T12:29:51.562Z",
-      "lastSeenAt": "2026-12-30T12:29:51.562Z"
-    },
-    {
-      "id": "event-31b68aa3",
-      "category": "oceania",
-      "title": "Steve Smith faz 64 sem perder em 154 bolas e é 'enxaqueca' para a Nova Zelândia - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EZWlDLUNza1VaNVRPZWZOTXVFR2xISWFaYUJuTnhKTXhNblN2TG1ueFVxaDFuZG1CeGxFZUZULXU1eFdPVDdPRWtYb0hqLU0",
-      "description": "Steve Smith faz 64 sem perder em 154 bolas e é 'enxaqueca' para a Nova Zelândia &nbsp;&nbsp; 懂球帝",
-      "imageUrl": null,
-      "source": "懂球帝",
-      "publishedAt": "2026-12-30T03:22:42.000Z",
-      "firstSeenAt": "2026-12-30T04:50:25.162Z",
-      "lastSeenAt": "2026-12-30T12:29:51.562Z"
-    },
-    {
-      "id": "event-6eec4314",
-      "category": "brasil",
-      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 30-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaTRNS0Zzc3hlN0hHLVNQZE1iSnVVdU9PcWNtVUFiWmNhU2RMMFFZNWFzNTg5MzFOdkNkRHVDWmxVMGpyR3RoZDBFaEdmMzBLcnVYN0Z2cGRWMEdKdU9lTlYzc2ZPYXpVcWE4dnk2Tlh3RGFWeGZlZTdMaHVyQkR0WExnSjBmVHJvbDZpUjhVLUYxc2lFUWtXdThVbnF5blJvMXp4WnBaRWVMSzRRSmJfQQ",
-      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 30-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-30T03:03:59.000Z",
-      "firstSeenAt": "2026-12-30T04:50:25.162Z",
-      "lastSeenAt": "2026-12-30T04:50:25.162Z"
-    },
-    {
-      "id": "event-70dcbae4",
-      "category": "mundo",
-      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 30-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcDZJeUV3NnhrMnlTWjJJVE5zaG8wdXJHMFlzMkRua2hsLXpEX0ZoajZYNnh2ajRlaGM1LUtLYjlpdC14WDNrQzR4d3I2Ymk4cnZLUGIza0RRay1GYTVIM0dXVmJpOHg4Q3dpcTJkaXM4LXhSVlMtZWhNOUxRQlJxUnJGVUFKcm5LOF9qcmk5bUJyTTFKNU5Zc0daZzJaU2NKTF9fWkZWOWZSNVo5a285T0JFdVdOZUE4Yld6V3czSVlxX0U",
-      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 30-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-30T03:03:55.000Z",
-      "firstSeenAt": "2026-12-30T04:50:25.162Z",
-      "lastSeenAt": "2026-12-30T04:50:25.162Z"
-    },
-    {
-      "id": "event-bc3a84fa",
-      "category": "clima",
-      "title": "El Niño deve enfraquecer até maio de 2027",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OQUpxQ0xNR0x1dHB0ODh1VGlvbk9FaFE2TWFzQ2JuUXJYNTlnSUU0QURjWHJsaW45NTJUcS1ITGZ5N0JISzkzaW83V0F5cGR3eXU3RWJzUWtoVk5EeUVOMFRCdU9Jb28",
-      "description": "El Niño deve enfraquecer até maio de 2027 &nbsp;&nbsp; comunhao.com.br",
-      "imageUrl": null,
-      "source": "comunhao.com.br",
-      "publishedAt": "2026-12-30T03:00:51.000Z",
-      "firstSeenAt": "2026-12-30T12:29:51.562Z",
-      "lastSeenAt": "2026-12-30T12:29:51.562Z"
-    },
-    {
-      "id": "event-c54e92ed",
-      "category": "clima",
-      "title": "El Niño deve enfraquecer até maio de 2027",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRYzA1QW5FdER5SEtWN005cGV3Tlo0bFJGb2dQU3lDbHJZMml0emM5c3gzeEpRSmNJUnNDamlhdkZmU2VRR0pjbk81NkhGWTJMclAzalJuMkJKM3ROWnZ6YjByTHRkNTg",
-      "description": "El Niño deve enfraquecer até maio de 2027 &nbsp;&nbsp; ES Brasil",
-      "imageUrl": null,
-      "source": "ES Brasil",
-      "publishedAt": "2026-12-30T03:00:35.000Z",
-      "firstSeenAt": "2026-12-30T04:50:25.162Z",
-      "lastSeenAt": "2026-12-30T04:50:25.162Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-30T04:50:25.162Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 14,
-      "newArticles": 9,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "oceania"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-30T12:29:51.562Z",
       "ok": true,
@@ -482,14 +514,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2026-12-31T07:37:48.629Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 15,
+      "newArticles": 10,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2026-12-31T00:50:05.297Z",
+  "lastSuccessfulAt": "2026-12-31T07:37:48.629Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-31T00:50:05.297Z",
+      "checkedAt": "2026-12-31T07:37:48.629Z",
       "warnings": [
         {
           "id": "56934",
@@ -556,7 +604,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-31T00:50:05.297Z",
+      "checkedAt": "2026-12-31T07:37:48.629Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
