@@ -73,6 +73,7 @@ import {
 } from "./smart-router.js";
 import { buildOperationalPlan } from "./planner.js";
 import { planAgents } from "./intelligent-task-hub.js";
+import {listMultiAgentNetwork,buildMultiAgentPlan} from "./multi-agent-network.js";
 import {runVerifiedReadOnlyIntelligence} from "./jarvis-authenticated-intelligence.js";
 import { listSkills } from "./skill-hub.js";
 import { listTrajectories } from "./trajectory-hub.js";
@@ -2045,6 +2046,16 @@ export default {
       return json(result, result?.ok === false ? 400 : 200);
     }
 
+    // Read-only operator-scoped multi-agent catalog and adaptive research plan.
+    if (path === "/api/hubs/agents" && request.method === "POST") {
+      const body = await bodyOf(request);
+      const operatorId = await operatorFrom(body);
+      if (!operatorId) return missingOperator();
+      const network = listMultiAgentNetwork();
+      const message = String(body?.message || "").slice(0, 2000);
+      return json({ok:true,network,...(message.trim()?{plan:buildMultiAgentPlan(message)}:{})});
+    }
+
     // Read-only operator-scoped hub endpoints. No skill activation or agent execution via HTTP.
     if (path === "/api/hubs/plan" && request.method === "POST") {
       const body = await bodyOf(request);
@@ -2052,7 +2063,7 @@ export default {
       if (!operatorId) return missingOperator();
       const message = String(body?.message || "").slice(0, 2000);
       if (!message.trim()) return json({ok:false,error:"Comando vazio."},400);
-      return json({ok:true,plan:planAgents(message)});
+      return json({ok:true,plan:planAgents(message),networkPlan:buildMultiAgentPlan(message)});
     }
 
     if (path === "/api/hubs/skills" && request.method === "POST") {
