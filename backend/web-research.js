@@ -438,6 +438,8 @@ export async function searchGoogle(env,query,options={}){
  return {...primary,configured:true,provider:"serpapi-google",
    providerLabel:"Google Search via SerpApi",results,images,videos,
    contextText:results.length?buildGoogleContext(q,results,extras):"",extras,
+   freshnessVerified:!freshnessRequired||results.length>0,
+   freshnessWindowDays:freshnessRequired?30:null,
    quality:{sourceCount:results.length,averageScore:results.length?
      Math.round(results.reduce((sum,item)=>sum+Number(item.score||0),0)/results.length):0,
      diverseDomains:new Set(results.map(item=>item.source)).size},
