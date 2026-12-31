@@ -1,5 +1,5 @@
 import API_CONFIG from "../config.js";
-import {validateGeoScenario} from "./jarvis-geospatial-model.js?v=4.96.1";
+import {validateGeoScenario} from "./jarvis-geospatial-model.js?v=4.96.2";
 import {collectGlobalIntelligence} from "../backend/global-intelligence-monitor.js?v=5.13.0";
 
 // Global Intelligence uses the SAME Ring geospatial module and existing globe.
@@ -7,15 +7,15 @@ import {collectGlobalIntelligence} from "../backend/global-intelligence-monitor.
 const BACKEND=String(API_CONFIG.backendUrl||"").replace(/\/+$/,"");
 const SCENARIO="global-intelligence-events-v1";
 const kindMap={earthquake:"earthquake",wildfires:"wildfires",volcanoes:"volcanoes",
- severeStorms:"severeStorms",floods:"floods",landslides:"landslides",seaLakeIce:"seaLakeIce"};
+ severeStorms:"severeStorms",floods:"floods",landslides:"landslides",seaLakeIce:"seaLakeIce",heatDetection:"heatDetection"};
 const kindLabel={earthquake:"Sismo",wildfires:"Incêndio",volcanoes:"Vulcão",
  severeStorms:"Tempestade",floods:"Inundação",landslides:"Deslizamento",
- seaLakeIce:"Gelo marinho/lacustre"};
+ seaLakeIce:"Gelo marinho/lacustre",heatDetection:"Anomalia térmica (VIIRS)"};
 const validUrl=s=>{
  try{
   const u=new URL(String(s||""));
   return u.protocol==="https:"&&[
-   "earthquake.usgs.gov","eonet.gsfc.nasa.gov","gdacs.org","www.gdacs.org"
+   "earthquake.usgs.gov","eonet.gsfc.nasa.gov","gdacs.org","www.gdacs.org","firms.modaps.eosdis.nasa.gov"
   ].some(host=>u.hostname===host)?u.href:null;
  }catch{return null;}
 };
@@ -47,7 +47,7 @@ export function intelligenceScenario(report,{scope="world",kind="all"}={}){
    source:validUrl(e.url),observedAt:e.eventAt}));
  const data={id:SCENARIO,title:"INTELIGÊNCIA GLOBAL · eventos publicados",
   projection:"world",source:{
-   name:"USGS / NASA EONET / GDACS ("+sourceCount+"/3 fontes)",
+   name:"USGS / NASA EONET / GDACS / NASA FIRMS ("+sourceCount+"/"+report.sourceStatus.length+" fontes)",
    url:"https://eonet.gsfc.nasa.gov/",
    basePeriod:"Última coleta "+time(report.checkedAt),
    disclaimer:"Eventos reais publicados nas fontes; atualização e cobertura variam. Pinos são localização informada ou aproximada. Prioridade na lista não é gravidade calculada."
@@ -118,6 +118,31 @@ function installGlobalIntelligence(){
   }
   return {ok:true,visible:false};
  };
+ async function withFirms(base){
+  if(!BACKEND||!base?.ok)return base;
+  const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),4500);
+  try{
+   const response=await fetch(BACKEND+"/api/intelligence/firms",{
+     headers:{Accept:"application/json"},signal:ctl.signal,cache:"no-store"});
+   const firms=await response.json().catch(()=>null);
+   if(!response.ok||!firms?.ok||!Array.isArray(firms.events)){
+    return {...base,sourceStatus:[...base.sourceStatus,{source:"NASA FIRMS VIIRS",ok:false,
+      error:clean(firms?.error||"Snapshot indisponível",80),count:0}]};
+   }
+   const selected=firms.events.filter(e=>e?.source==="firms"&&e.kind==="heatDetection"&&
+     Number.isFinite(e.lat)&&Number.isFinite(e.lng)&&Number.isFinite(Date.parse(e.eventAt))&&
+     validUrl(e.url)).slice(0,15);
+   return {...base,events:[...selected,...base.events].slice(0,110),
+    sourceStatus:[...base.sourceStatus,{source:"NASA FIRMS VIIRS",ok:true,count:firms.acceptedCount,
+      receivedCount:firms.receivedCount,discardedCount:firms.discardedCount,
+      note:"NOAA-20 VIIRS · área aproximada do Brasil · anomalias térmicas"}],
+    firmsCoverage:"Brazil approximate bounding box",firmsCheckedAt:firms.checkedAt,
+    firmsStale:firms.stale===true};
+  }catch(error){
+   return {...base,sourceStatus:[...base.sourceStatus,{source:"NASA FIRMS VIIRS",ok:false,
+     error:clean(error?.message||"Fonte indisponível",80),count:0}]};
+  }finally{clearTimeout(timer);}
+ }
  const sourcePanel=()=>{
   footer.replaceChildren();
   for(const s of report?.sourceStatus||[]){
