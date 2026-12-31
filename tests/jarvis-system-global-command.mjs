@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
 import {parseSystemGlobalCommand} from "../modules/jarvis-system-global-command.js";
 for(const command of [
  "J.A.R.V.I.S., apresente o estado dos sistemas e abra a Inteligência Mundial no globo 3D",
@@ -13,3 +14,8 @@ for(const command of [
  "Apresente o estado dos sistemas e abra o aplicativo de mensagens"
 ])assert.equal(parseSystemGlobalCommand(command),null,command);
 console.log("SYSTEM GLOBAL ROUTE PASS: strict compound request and negative/question guard");
+
+const orchestrator=readFileSync(new URL("../modules/ultron-orchestrator-v4270.js",import.meta.url),"utf8");
+assert.match(orchestrator,/parseSystemGlobalCommand\(clean\)/);
+assert.match(orchestrator,/runLocalCommand\("abra a inteligencia global no globo 3d"\)/);
+assert.match(orchestrator,/parseSystemGlobalCommand\(message\)\|\|isRingHomeCommand/);
