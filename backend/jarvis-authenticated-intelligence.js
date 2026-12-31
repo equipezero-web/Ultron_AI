@@ -12,9 +12,9 @@ import {validateGeoScenario} from "../modules/jarvis-geospatial-model.js";
 const cap=(v,n=170)=>String(v??"").replace(/[\r\n<>]/g," ").trim().slice(0,n);
 const isHttps=v=>{try{const u=new URL(v);return u.protocol==="https:"&&!u.username&&!u.password;}catch{return false;}};
 const fail=(error,status=422,extra={})=>({ok:false,status,error,...extra});
-const allowed=new Set(["meteorology","news","visual"]);
+const allowed=new Set(["meteorology","news","research","visual"]);
 export async function runVerifiedReadOnlyIntelligence(input={},{
-  weatherLoader=loadGlobalWeather,newsLoader=loadLiveNewsContext,now=()=>Date.now()
+  weatherLoader=loadGlobalWeather,newsLoader=loadLiveNewsContext,researchLoader=null,now=()=>Date.now()
 }={}){
   const message=typeof input?.message==="string"?input.message.trim():"";
   if(!message||message.length>500)return fail("INVALID_COMMAND",400);
@@ -36,6 +36,21 @@ export async function runVerifiedReadOnlyIntelligence(input={},{
   if(needWeather&&![3,7,16].includes(days))return fail("DAYS_INVALID",400);
   // Loading functions have their own upstream timeouts and fixed hosts.
   const agents={
+    research:async()=>{
+      if(typeof researchLoader!=="function")return {ok:false};
+      const report=await researchLoader(message,{limit:6,media:false});
+      const results=(Array.isArray(report?.results)?report.results:[]).filter(item=>
+        isHttps(item?.url)&&typeof item?.title==="string"&&item.title.trim()).slice(0,6).map(item=>({
+          title:cap(item.title,190),url:item.url,source:cap(item.source||new URL(item.url).hostname,90),
+          date:cap(item.date||"",70),snippet:cap(item.snippet||"",320)
+        }));
+      if(!results.length||report?.freshnessVerified===false)return {ok:false};
+      return {ok:true,result:{type:"web-research",query:cap(message,200),
+        provider:cap(report.providerLabel||report.provider||"Pesquisa web",100),
+        searchedAt:cap(report.searchedAt||new Date(now()).toISOString(),45),
+        freshnessVerified:report.freshnessVerified!==false,results,
+        sourceCount:new Set(results.map(item=>item.source)).size}};
+    },
     meteorology:async()=>{
       const report=await weatherLoader({query:city,days});
       if(report?.ok!==true||report.kind!=="global-short-term-forecast"||
