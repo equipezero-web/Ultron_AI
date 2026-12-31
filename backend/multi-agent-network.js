@@ -60,7 +60,7 @@ export function listMultiAgentNetwork() {
   };
 }
 
-export function buildMultiAgentPlan(message, { maxAgents = 10 } = {}) {
+export function buildMultiAgentPlan(message, { maxAgents = 14 } = {}) {
   const raw = String(message || "").trim().slice(0, 2000);
   const text = normalize(raw);
   if (!text || !isResearch(text)) {
@@ -73,7 +73,7 @@ export function buildMultiAgentPlan(message, { maxAgents = 10 } = {}) {
   if (/\b(guerra|conflito|ataque|crise|diplomac\w*|governo|presidente)\b/i.test(text)) ["global", "geo", "history", "verification", "credibility"].forEach(id => selected.add(id));
   if (/\b(tudo|completo|profundo|detalhad\w*|investig\w*)\b/i.test(text)) ["expansion", "deep-research", "document", "verification", "credibility", "sentinel"].forEach(id => selected.add(id));
 
-  const chosen = AGENTS.filter(agent => selected.has(agent.id)).slice(0, Math.max(4, Math.min(14, Number(maxAgents) || 10)));
+  const chosen = AGENTS.filter(agent => selected.has(agent.id)).slice(0, Math.max(4, Math.min(14, Number(maxAgents) || 14)));
   return {
     advisory: true,
     dispatched: false,
