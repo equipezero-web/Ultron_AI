@@ -32,7 +32,7 @@ const newsLoader=async (query,options)=>{
   ]};
 };
 const researchLoader=async(query,options)=>{
-  researchCalls++;assert.equal(query,"Pesquise sobre El Niño no Brasil atualmente");
+  researchCalls++;assert.equal(query,"Pesquise sobre a missão Artemis atual");
   assert.equal(options.limit,6);assert.equal(options.media,false);
   return {provider:"serpapi-google",providerLabel:"Google Search via SerpApi",
     searchedAt:"2026-11-19T12:00:00Z",freshnessVerified:true,
@@ -56,14 +56,14 @@ assert.equal(news.steps[0].result.articles.length,1,"stale and unsafe links must
 assert.equal(news.steps[0].result.sourceCount,1);
 assert.equal(newsCalls,1);
 const research=await runVerifiedReadOnlyIntelligence(
-  {message:"Pesquise sobre El Niño no Brasil atualmente"},adapters);
+  {message:"Pesquise sobre a missão Artemis atual"},adapters);
 assert.equal(research.ok,true);
 assert.equal(research.steps[0].agent,"research");
 assert.equal(research.steps[0].result.provider,"Google Search via SerpApi");
 assert.equal(research.steps[0].result.results[0].url,"https://example.gov.br/boletim");
 assert.equal(researchCalls,1);
 const unverifiedResearch=await runVerifiedReadOnlyIntelligence(
-  {message:"Pesquise sobre El Niño no Brasil atualmente"},
+  {message:"Pesquise sobre a missão Artemis atual"},
   {...adapters,researchLoader:async()=>({freshnessVerified:false,results:[{title:"Sem data",url:"https://example.org"}]})});
 assert.equal(unverifiedResearch.ok,false,"unverified freshness cannot be returned as completed research");
 const mixed=await runVerifiedReadOnlyIntelligence(
