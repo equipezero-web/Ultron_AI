@@ -217,8 +217,8 @@ export async function runLocalCommand(command){
       if(typeof weather?.close==="function")results.push(weather.close());
       if(typeof geo?.close==="function")results.push(geo.close());
       if(typeof earth?.close==="function")results.push(earth.close());
-      if(typeof commandCenter?.setVisualMode==="function")commandCenter.setVisualMode("ring");
-      const failed=results.some(result=>result?.ok===false);
+      if(typeof commandCenter?.setVisualMode==="function")results.push(commandCenter.setVisualMode("ring"));
+      const failed=results.some(result=>result===false||result?.ok===false);
       if(failed)return {ok:false,handled:true,route:"local-globe-close",provider:"jarvis-local",
         text:"Um dos painéis não confirmou o fechamento. Verifique o Neural Ring."};
       return {ok:true,handled:true,route:"local-globe-close",provider:"jarvis-local",
