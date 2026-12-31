@@ -4,6 +4,8 @@ on:
     paths:
       - 'backend/skill-hub.js'
       - 'backend/intelligent-task-hub.js'
+      - 'backend/multi-agent-network.js'
+      - 'tests/jarvis-multi-agent-network.mjs'
       - 'backend/jarvis-authenticated-intelligence.js'
       - 'tests/jarvis-authenticated-intelligence.mjs'
       - 'backend/jarvis-account-access.js'
@@ -42,6 +44,7 @@ jobs:
         with:
           node-version: '22'
       - run: node tests/jarvis-intelligent-hubs.mjs
+      - run: node tests/jarvis-multi-agent-network.mjs
       - run: node tests/jarvis-authenticated-intelligence.mjs
       - run: node tests/jarvis-verified-intelligence-client.mjs
       - run: node tests/jarvis-verified-weather-scene.mjs
