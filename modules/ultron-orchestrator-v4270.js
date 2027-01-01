@@ -304,17 +304,6 @@ async function routeSingle(command, run, index = 0, {signal,awaitCompletion=fals
   const local=await runLocalCommand(command);
   ensureNotStopped(signal);
   if(local){if(!local.quiet)log(local.text,!local.ok);return {route:local.route,ok:local.ok,result:local};}
-  const mapboxIntent=window.ULTRON_MAPBOX_ROUTING?.parse?.(command);
-  if(mapboxIntent){
-    try{
-      const result=await window.ULTRON_MAPBOX_ROUTING.run(command);
-      log(result.text);
-      return {route:result.route,ok:true,result};
-    }catch(error){
-      const result={ok:false,route:"mapbox-directions",text:"ROTA MAPBOX // "+String(error?.message||error)};
-      log(result.text,true);return {route:result.route,ok:false,result};
-    }
-  }
   const plan=directPlan(command);
   if(plan){const result=await runActionPlan(plan,command,{signal});log(result.text,!result.ok);return {route:result.route,ok:result.ok,result};}
   if (isEarthStatusIntent(command)) {
