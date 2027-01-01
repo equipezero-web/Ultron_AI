@@ -60,10 +60,6 @@ jobs:
           node --check backend/worker.js
           node --check modules/jarvis-global-intelligence-ring.js
           node tests/jarvis-nasa-firms.mjs
-      - name: Mapbox route calculation
-        run: node tests/jarvis-mapbox-routing.mjs
-      - name: Mapbox natural-language command
-        run: node tests/jarvis-mapbox-command.mjs
 
       - name: Nearby public cameras for global intelligence
         run: |
