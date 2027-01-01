@@ -4,10 +4,82 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2027-01-01T02:09:20.646Z",
-  "oldestEventAt": "2026-12-31T03:03:57.000Z",
-  "windowStartAt": "2026-12-31T02:09:20.646Z",
+  "updatedAt": "2027-01-01T09:43:34.516Z",
+  "oldestEventAt": "2026-12-31T10:02:02.000Z",
+  "windowStartAt": "2026-12-31T09:43:34.516Z",
   "events": [
+    {
+      "id": "event-ea093165",
+      "category": "santa-catarina",
+      "title": "2027 começa com condições para temporais isolados em Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWU9LZWxaSW1pRkRBb2QyaXRCak5WY2pjVzdzdGRVUFJnT2FKMkRyOVBuRFA5NnMwc3pLaVN1NEVCcjg1cXNaa1pNVUdiWW82Z0F6bTNxSFdYaFdaNmpvZ3Z3bXkxZmM2YW9lc0NIdHVPajVXS2RBWXBlSk0xM0FLQ1dYazRJUG9CYTZWam03bFh3b0dUUW5F",
+      "description": "2027 começa com condições para temporais isolados em Santa Catarina &nbsp;&nbsp; TVBV ONLINE",
+      "imageUrl": null,
+      "source": "TVBV ONLINE",
+      "publishedAt": "2027-01-01T09:00:59.000Z",
+      "firstSeenAt": "2027-01-01T09:43:34.516Z",
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
+    },
+    {
+      "id": "event-a992420d",
+      "category": "mundo",
+      "title": "Calendário da inovação 2027: veja quais são os principais eventos de tecnologia e negócios deste ano",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbWcyNnc5Tm9wUHlnbWFxejVMLUFwc1BYQVhKMzZBd2N6OTZKMkRDbHdSdGJYcGVrQkxWaFRnSGhmWEQ4aGdEeHRxalFlMmhnbzlRZWhuQ19jWWRRbjUxeUF5SWFkcDdRN0loLXRDalJOSU1ObXdDS0RaLWxXdWF0X2ZXeFJrYWtVY2FtSVMyTHhENTdQZWZTazc5WXQ0S2gwb1M4UnphMUUyM0dZUmtiLWJUOXluTTQ1Z0ZpZ1FERkppSjVMaHNoVHRjeFNWTENKZE9QOWZ6VUtUWVktSk9vV2QtRWRrNkdvUGNpbnNR0gH8AUFVX3lxTE05bWNveWRVZUZnTHp1cDVmczBmeGFPZ3dyUml5NEMxcktPWG5TVUV6Wml4cjBSTl84V3Y0cGltOVhIaWlVMzRtTEM1ZmJOdXZodHdYdW1iMDhFSkVjUFFwSzE1SUIwYk0xc0pta21HVXF2YlZJWFZYSHdMbGxVVmJQS2V3UHphdXpDVW5fVkFpNFMxR2F3Smt4T1dDRXNKLWw0S0pjOW1xb2ROMWdhREhYY3VxSFA1RXVsUUswakR1b2EzYXB0d1ZucDZZcnlhdUVZRGwwOFNPRWo3STQyTDQySE50T2drbDFFdkhXaEpkQWRCN0xqNHlhbWhCaA",
+      "description": "Calendário da inovação 2027: veja quais são os principais eventos de tecnologia e negócios deste ano &nbsp;&nbsp; Valor Econômico",
+      "imageUrl": null,
+      "source": "Valor Econômico",
+      "publishedAt": "2027-01-01T09:00:00.000Z",
+      "firstSeenAt": "2027-01-01T09:43:34.516Z",
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
+    },
+    {
+      "id": "event-c9f17f17",
+      "category": "brasil",
+      "title": "Dez acontecimentos que marcaram o setor automotivo no Brasil e no mundo",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLXJMUnhVZERMNVdYSVNsTGxRdWduaTVJYWJqWEJBMWJRQ2ZZc3hCemFjaGtPRC1ON2t6SE4xQW1DV2Rma1FZOXV1eE82ZUxkZXhHZXh5TVpNMUhKa045Ry1WbmpVclVZcTVJRHRfMXllYkczTDZwRUNaRHZEUVVmTXduNUVRVTNNVmc3cjJfcjJPLTZ6TkNjUzNXQk8yWUVPTkU4TmVVbGFoN2I2eEJzWG5oTU5wNzVuVVd2aUExbWFIbmk1SFVEYUREZmtzVjN50gHWAUFVX3lxTE1HWDBHenJWbnhWbTJoZzBNamlmQVkwdlBXdEg2N0ljQnRreVRWWkZ0eG1VRzJKLU9KeEJRX3FxQTZiWDNyeHRmYXhFTlQ3MFpCQWxEMmhQT3dCTDJJTVlFMWJKb1lXR0RsU3ZFUG9PSTB4S2JxSzJoNUZxZE9TSE5oSVJnaWxtcnVqR3JvcWJiNGRhVTVCN0NPVlBqS0hVVHhwRkNqRXlWV1RIOEJqRmg2SzlKNnJYQTlfcWNPUDg1Z0w5cjA0THNEaC1FbC1aRDhVS2luNXc",
+      "description": "Dez acontecimentos que marcaram o setor automotivo no Brasil e no mundo &nbsp;&nbsp; Estadão",
+      "imageUrl": null,
+      "source": "Estadão",
+      "publishedAt": "2027-01-01T08:30:00.000Z",
+      "firstSeenAt": "2027-01-01T09:43:34.516Z",
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
+    },
+    {
+      "id": "event-6f7ab852",
+      "category": "mundo",
+      "title": "Forbes Indica: os Eventos de Lifestyle mais Legais de Janeiro pelo Mundo",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTmV2ZzhYbVA0ZlFSc0RuZVp3R3RnS3hoUjdrMnVmR09LZ2pSRTdjaF9zYlp0b2Z2NzNTQzhfZXNSTFU3NGZhd3dOWGZYdFZCZkp3TmlJeW43WEZqUnYtZ1RNaEowRUtnOG5XSDRwS1VOekdlR0NodklwVjhDSldvUDZfSGpMbGxVbU9sNGp4cXUtdGg4S1h1VTBWd0h4Z01QSVVTdWFWalp4b3BBazRCTDhFdVU",
+      "description": "Forbes Indica: os Eventos de Lifestyle mais Legais de Janeiro pelo Mundo &nbsp;&nbsp; Forbes Brasil",
+      "imageUrl": null,
+      "source": "Forbes Brasil",
+      "publishedAt": "2027-01-01T08:12:00.000Z",
+      "firstSeenAt": "2027-01-01T09:43:34.516Z",
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
+    },
+    {
+      "id": "event-f936a569",
+      "category": "brasil",
+      "title": "Faixa presidencial: entenda rito e história na posse de presidentes",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajRLVkw1T0tzVUtUakk2UHN3MG9LdkQ2ZC02a3EyUGZJd1JFalhiVTBSRUpCMDlHbVNFVlNrajZCUkk1S3ljbjFqdzFFN0pzTFRDUzNPOGhCbS1ERENLdDYtS3lKTTdXZHpaZWlDd3dBcUVyeWMzemp4MzdMLW8zbmRQNHpRbWZIeEF3ODV5WmtDa0ZCRXVPVXNYWDJBSzhCWkxZYTNzRFE",
+      "description": "Faixa presidencial: entenda rito e história na posse de presidentes &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2027-01-01T07:25:59.000Z",
+      "firstSeenAt": "2027-01-01T09:43:34.516Z",
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
+    },
+    {
+      "id": "event-c2fd3965",
+      "category": "brasil",
+      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 01-01-2027",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV01sVEh4bG04QUMwQ05nUUFKTzBXdV92T3lWdFBDV2FwME02ZWE1WU9aVDVLUlpjTjIzbUx0MzItRE1KRmZKTHRUTmYwUUp4eDk1ckg2WDZ0RFVIRWNvcTQ2QjRpUVQ2WDBVa184b2hmTWhpSkVZYy1BQk1oek9pMUFKUVVOTGVwMG1uNkNobmNCZVlMRnZhODlUVGFsVW56a21fTjJJcUxMeFRYVXJxTg",
+      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 01-01-2027 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2027-01-01T03:04:50.000Z",
+      "firstSeenAt": "2027-01-01T09:43:34.516Z",
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
+    },
     {
       "id": "event-c82f37f5",
       "category": "brasil",
@@ -18,7 +90,7 @@
       "source": "sampi.net.br",
       "publishedAt": "2026-12-31T21:58:48.000Z",
       "firstSeenAt": "2027-01-01T02:09:20.646Z",
-      "lastSeenAt": "2027-01-01T02:09:20.646Z"
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
     },
     {
       "id": "event-7ebcdcb",
@@ -30,7 +102,7 @@
       "source": "O Tempo",
       "publishedAt": "2026-12-31T21:20:45.000Z",
       "firstSeenAt": "2026-12-31T21:40:53.056Z",
-      "lastSeenAt": "2027-01-01T02:09:20.646Z"
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
     },
     {
       "id": "event-28577e49",
@@ -45,6 +117,18 @@
       "lastSeenAt": "2027-01-01T02:09:20.646Z"
     },
     {
+      "id": "event-e392a30b",
+      "category": "clima",
+      "title": "TV Jangadeiro",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWVVxczM2X2F6Z3JRMDF3emR3QWtua2pNR09pUXJSWmNLQVI1X2EzLThzYkQ3dTZUOTdfMTk5M0J4bmplR29DMHA2dnZublkxOHRGN0xRY1NTWk9paThwV3BQcG9scjRBalpqRTZvanBVbDdaRmFOakNQR2pmXzc1SjR2dGpNWTg4am9QZmNVczdPS1NpYUpjR2U3T2J4WS1GSkNPSFJfMlJURlRSUThzN2FNTXF3eGtOMHVJbnFvMko4WVRMbFVScldR",
+      "description": "TV Jangadeiro &nbsp;&nbsp; TV Jangadeiro",
+      "imageUrl": null,
+      "source": "TV Jangadeiro",
+      "publishedAt": "2026-12-31T20:39:54.000Z",
+      "firstSeenAt": "2027-01-01T09:43:34.516Z",
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
+    },
+    {
       "id": "event-cdd17261",
       "category": "santa-catarina",
       "title": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 2 horas - Defesa Civil",
@@ -54,7 +138,7 @@
       "source": "Defesa Civil - SC",
       "publishedAt": "2026-12-31T20:01:13.000Z",
       "firstSeenAt": "2027-01-01T02:09:20.646Z",
-      "lastSeenAt": "2027-01-01T02:09:20.646Z"
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
     },
     {
       "id": "event-e4d7f003",
@@ -126,7 +210,7 @@
       "source": "Portal iG",
       "publishedAt": "2026-12-31T19:19:00.000Z",
       "firstSeenAt": "2026-12-31T21:40:53.056Z",
-      "lastSeenAt": "2027-01-01T02:09:20.646Z"
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
     },
     {
       "id": "event-99252be7",
@@ -174,7 +258,7 @@
       "source": "OBemdito",
       "publishedAt": "2026-12-31T17:51:00.000Z",
       "firstSeenAt": "2026-12-31T21:40:53.056Z",
-      "lastSeenAt": "2027-01-01T02:09:20.646Z"
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
     },
     {
       "id": "event-f9b1ac50",
@@ -198,7 +282,7 @@
       "source": "Terra",
       "publishedAt": "2026-12-31T17:38:06.000Z",
       "firstSeenAt": "2026-12-31T21:40:53.056Z",
-      "lastSeenAt": "2027-01-01T02:09:20.646Z"
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
     },
     {
       "id": "event-e3a3e0be",
@@ -258,7 +342,7 @@
       "source": "Jornal de Brasília",
       "publishedAt": "2026-12-31T16:27:52.000Z",
       "firstSeenAt": "2027-01-01T02:09:20.646Z",
-      "lastSeenAt": "2027-01-01T02:09:20.646Z"
+      "lastSeenAt": "2027-01-01T09:43:34.516Z"
     },
     {
       "id": "event-a4b4385a",
@@ -367,73 +451,9 @@
       "publishedAt": "2026-12-31T10:02:02.000Z",
       "firstSeenAt": "2026-12-31T15:45:39.903Z",
       "lastSeenAt": "2027-01-01T02:09:20.646Z"
-    },
-    {
-      "id": "event-5a8c3517",
-      "category": "mundo",
-      "title": "De Nordeste atrasado a Tralli nas eleições: Globo brincou de jogo dos 7 erros em 2026",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb1BnWGR5b05pU2NiSUtseUZqNVR2OW9ZRTRZRXVjOXpHWlI5MEotNXhuY1I5RTlHS191NENfWWJuZGNidzVLYU9sYkkxMmlVMVhJOFFyZ2FXTERsXzY4ZGQzRUtscm9oZDRSa1h4dlRQVTc5dEtiTndpUU1JZm51dGVTYmVNamxlNGVua3d1eV9FNEdNc3RYSzBnVjlpZFU1aDBxSUtEckFuMFREVnRhb2ZIdzlYajQ3SlVaQVY2cWdITE9mSXFEZkZhbUM4bW1EVkItRzBnemLSAecBQVVfeXFMT09BYmRLQkYxQ3dJRVNqV1R4dTZiZFFmVGFpaUdNM0xCQURpcnhuRUV2cXV3cy15VjZBc1NIa01saVhUUUwxTUEtRG5IbTRXZkRUZmtXcE10dEZpa2hjTUdzOUFhRGlfZTI4RTZqUVZCRmdRX3hVLTJhd25NbEhvZjkySXp6VUd3NXZOT1RkRUt4em9DOTRpWVZNTXFRQ2xWZ2xUVUYtenNHN0hGcHdqVHA5TDMzd2t4UmFkVUc5UkZkVVkxbWJLTlNHcHU1aTRLUXdVQnIwUkI0TUVZWmljZlRoMlppZ1Rv",
-      "description": "De Nordeste atrasado a Tralli nas eleições: Globo brincou de jogo dos 7 erros em 2026 &nbsp;&nbsp; Notícias da TV",
-      "imageUrl": null,
-      "source": "Notícias da TV",
-      "publishedAt": "2026-12-31T09:10:00.000Z",
-      "firstSeenAt": "2026-12-31T15:45:39.903Z",
-      "lastSeenAt": "2026-12-31T15:45:39.903Z"
-    },
-    {
-      "id": "event-37427331",
-      "category": "brasil",
-      "title": "Eleições, Copa do Mundo, guerras, missão lunar e mais: a retrospectiva de 2026 em VÍDEO",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONzFOUHdwNDhoY2J1UEZndFZXMkFKSVVfU01USWJtOTlnNGlIdW5UMmd3UEJRRGxDU3BlVVdVMFpQMzRBSmRSTjdFM1BybnNHUExwZG5YMzB0Nmdjd3dDcElLc0VBSWIyUTB4NjdDdVk5MHBkVTZkRnlXUU1oQzdsX3JFaGI4R1F3MUwwVDJoNG9XaHZlUlVNR19BQXJ6Vk8taWx6eGJXVmRST1hfNWdpLTl5Vl9OUG1ONTdsQlNSZkJxYWlGM1pKenFRdWFFVWsy0gHfAUFVX3lxTFBYRXZ3LS00QkJBczZQM1dKXzFsWXhXRUl2MjJkdGlYUFg5aWFqMEJpVkZpT2hLcGR5X2JVVzNmOHlibUUyQ1MwSVBEVVYwV3lYYWw1U3RYWjJ1WnRCSU12SWY3eC12UWtxTGczWUQ5c0JsNG9qanlTb1pzdGhhM1FRYXZTSVE3RDhHVDVOTkZuS0dpNTBva2ZldnRYTWlNQTktU2Q2WlNQbFN3WlhJeklWSWFsTWdKR21Bc2NpR0xSZGhxajdpdXgzaFNXRlU5TDkzX3lnWk40ZklNRFd5ek0",
-      "description": "Eleições, Copa do Mundo, guerras, missão lunar e mais: a retrospectiva de 2026 em VÍDEO &nbsp;&nbsp; G1",
-      "imageUrl": null,
-      "source": "G1",
-      "publishedAt": "2026-12-31T04:30:49.000Z",
-      "firstSeenAt": "2026-12-31T07:37:48.629Z",
-      "lastSeenAt": "2026-12-31T07:37:48.629Z"
-    },
-    {
-      "id": "event-ef9026bb",
-      "category": "brasil",
-      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 31-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTEdHU0F1Uk4zYkJLX3hUMno0ZFg5RllJM01iVlk0YmM2M1FjaTRuaDk0V29rMC1ZNW9zWkZ2QlNmblZjMEIzeHd3czd2RzFZbTJ3a19NVUpHdUlkZnVtRXB2V1pRbU1mQVNrQWx6N1JJRXBVZTRYNnpJdkxYU1UxZDU3Ul9PVno3djBsV0pSM0RnV0tjTVl4VEhGQTNCaTNvM2dJTDEtWkJNUjFtSTgyeA",
-      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 31-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-31T03:04:01.000Z",
-      "firstSeenAt": "2026-12-31T07:37:48.629Z",
-      "lastSeenAt": "2026-12-31T07:37:48.629Z"
-    },
-    {
-      "id": "event-1110e007",
-      "category": "mundo",
-      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 31-12-2026",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWQ1ZzZwQlZkMEEydFpvSDFqeTJNaEVVUFdSd3ZHWWlrR0hCS1U0dFA2WkRmeHZKc1h3d3M0aTV2ekxMT2hRVUlTbjBVb1QxXzhuVDRYWmRrWWstZnUzMzR0LVBFTUFkWUJwQ0x3T1JhMTdBZkJSbVhOeW55aTBzLWhiQ1hMdDdLVk5peFcyb21KSk9MeDZzSTJXTXA0My14b1B5cktENDd1YmxmUTdIbXJNaXFlSDBxbGJQRDZYWFM5NFk",
-      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 31-12-2026 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2026-12-31T03:03:57.000Z",
-      "firstSeenAt": "2026-12-31T07:37:48.629Z",
-      "lastSeenAt": "2026-12-31T07:37:48.629Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-31T07:37:48.629Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 15,
-      "newArticles": 10,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-31T15:45:39.903Z",
       "ok": true,
@@ -483,14 +503,31 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2027-01-01T09:43:34.516Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 15,
+      "newArticles": 7,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina",
+        "oceania"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2027-01-01T02:09:20.646Z",
+  "lastSuccessfulAt": "2027-01-01T09:43:34.516Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2027-01-01T02:09:20.646Z",
+      "checkedAt": "2027-01-01T09:43:34.516Z",
       "warnings": [
         {
           "id": "56934",
@@ -549,7 +586,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2027-01-01T02:09:20.646Z",
+      "checkedAt": "2027-01-01T09:43:34.516Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
