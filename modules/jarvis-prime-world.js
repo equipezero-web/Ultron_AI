@@ -176,7 +176,9 @@ export function createPrimeWorld({onState}={}){
     if(!result.ok){
       const reason=result.reason==="LOCATION_NOT_FOUND"?"Não encontrei o endereço: "+(result.place||"ponto informado")+". ":
         result.reason==="ROUTE_NOT_FOUND"?"O Mapbox não encontrou um percurso entre esses pontos. ":
-        result.reason==="CANCELLED"?"A criação da rota foi cancelada. ":"Não foi possível consultar o Mapbox Directions. ";
+        result.reason==="CANCELLED"?"A criação da rota foi cancelada. ":
+        /^(?:DIRECTIONS|GEOCODE)_HTTP_(?:401|403)$/.test(result.reason||"")?"O token público Mapbox não tem permissão para Geocoding/Search ou Directions. Confira os escopos do token. ":
+        "Não foi possível consultar o Mapbox Directions. ";
       return {ok:false,text:reason+"Confira os locais e tente novamente."};
     }
     const km=(result.distanceMeters/1000).toLocaleString("pt-BR",{maximumFractionDigits:1});
