@@ -145,7 +145,7 @@ jobs:
 
       - name: Guard production secrets
         run: |
-          ! grep -RInE '(CLOUDFLARE_API_TOKEN|GEMINI_API_KEY|GROQ_API_KEY|OPENROUTER_API_KEY|COHERE_API_KEY|SERPER_API_KEY|SERPAPI_API_KEY|NASA_FIRMS_MAP_KEY)[[:space:]]*[:=][[:space:]]*["'"'][^"'"']+["'"']' --exclude='*.yml' --exclude='*.yaml' .
+          ! grep -RInE '(CLOUDFLARE_API_TOKEN|GEMINI_API_KEY|GROQ_API_KEY|OPENROUTER_API_KEY|COHERE_API_KEY|SERPER_API_KEY|SERPAPI_API_KEY|NASA_FIRMS_MAP_KEY|MAPBOX_ACCESS_TOKEN)[[:space:]]*[:=][[:space:]]*["'"'][^"'"']+["'"']' --exclude='*.yml' --exclude='*.yaml' .
 
       - name: Legacy worker regression guard
         run: |
