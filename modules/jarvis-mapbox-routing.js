@@ -44,4 +44,4 @@ export async function runMapboxRoute(message){
   window.dispatchEvent(new CustomEvent("jarvis:mapbox-route-created",{detail:{...result,selectedRoute:0}}));
   return {ok:true,route:"mapbox-directions",text:summary,data:result};
 }
-window.ULTRON_MAPBOX_ROUTING={parse:parseMapboxRouteIntent,run:runMapboxRoute};
+if(typeof window!=="undefined")window.ULTRON_MAPBOX_ROUTING={parse:parseMapboxRouteIntent,run:runMapboxRoute};
