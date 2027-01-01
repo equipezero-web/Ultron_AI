@@ -1,4 +1,5 @@
 import {handleWindyWebcams} from "./windy-webcams.js";
+import {createMapboxRoute} from "./mapbox-routing.js";
 import {handleProviderProbe} from "./provider-active-probe.js";
 import {runStageBOneShotVerification,loadStageBOneShotVerification} from "./one-shot-provider-verification.js";
 import {isJarvisProjectOpinion,JARVIS_PROJECT_OPINION} from "./jarvis-project-opinion.js";
@@ -1567,6 +1568,18 @@ export default {
       return new Response(JSON.stringify(result),{status:result.ok?200:result.status||503,
        headers:{...corsHeaders(),"Cache-Control":result.ok?"public, max-age=900":"no-store",
         "X-Content-Type-Options":"nosniff"}});
+    }
+    // Operator-authenticated Mapbox route calculation; the access token stays in Worker secrets.
+    if(path==="/api/mapbox/route"&&request.method==="POST"){
+      const body=await bodyOf(request);
+      const operatorId=await operatorFrom(body);
+      if(!operatorId)return missingOperator();
+      const result=await createMapboxRoute(env,{
+        origin:body?.origin,destination:body?.destination,
+        waypoints:Array.isArray(body?.waypoints)?body.waypoints.slice(0,10):[],
+        profile:body?.profile||"driving"
+      });
+      return json(result,result.ok?200:result.configured===false?503:400);
     }
     // Watchlists are private, unlike public forecast and sample-monitor routes.
     if(path==="/api/geo/watchlist"&&request.method==="POST"){
