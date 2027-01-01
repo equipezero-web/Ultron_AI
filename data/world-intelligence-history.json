@@ -4,10 +4,22 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2026-12-31T21:40:53.056Z",
-  "oldestEventAt": "2026-12-30T22:17:00.000Z",
-  "windowStartAt": "2026-12-30T21:40:53.056Z",
+  "updatedAt": "2027-01-01T02:09:20.646Z",
+  "oldestEventAt": "2026-12-31T03:03:57.000Z",
+  "windowStartAt": "2026-12-31T02:09:20.646Z",
   "events": [
+    {
+      "id": "event-c82f37f5",
+      "category": "brasil",
+      "title": "Folha da Região: Retrospectiva: 12 fatos que marcaram 2026 no Brasil e no mundo",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONmlHbDJuclYzdFktR2xLNlg5WVhDekEzWU8wMWFBcjJINjc1b1FUdElqZVZpWjk4S0RVRGt6cmxleG9rWlRkMFI0cDBRa3J1VjNNMUQ2LUpkS0pnWU01b3BITW9rVGNBRXN3UmpUZENKbUo1c3pXQVVtSDBzelB0eEFuLVJrakdDajh1WWMycnZ6eVdLVTh3dmpFQnZUcm1zdXlEaXdaVmVKdjlJckhYTGVocTBQcW9qdEJwVHRoWVlXaXcwSkE",
+      "description": "Folha da Região: Retrospectiva: 12 fatos que marcaram 2026 no Brasil e no mundo &nbsp;&nbsp; sampi.net.br",
+      "imageUrl": null,
+      "source": "sampi.net.br",
+      "publishedAt": "2026-12-31T21:58:48.000Z",
+      "firstSeenAt": "2027-01-01T02:09:20.646Z",
+      "lastSeenAt": "2027-01-01T02:09:20.646Z"
+    },
     {
       "id": "event-7ebcdcb",
       "category": "santa-catarina",
@@ -18,7 +30,43 @@
       "source": "O Tempo",
       "publishedAt": "2026-12-31T21:20:45.000Z",
       "firstSeenAt": "2026-12-31T21:40:53.056Z",
-      "lastSeenAt": "2026-12-31T21:40:53.056Z"
+      "lastSeenAt": "2027-01-01T02:09:20.646Z"
+    },
+    {
+      "id": "event-28577e49",
+      "category": "brasil",
+      "title": "Brasil e mundo em 2026: relembre 12 fatos marcantes",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMVNUTmh1eUt0R3puWXowaUFGSmdXNW1hMjY3eFNyeU1lV29jVk1RR1c0X2lIUkVqRGR1RXo3UVdQS1FpNlBfdFpMTmhFN1ozekRvZGVsREhKQm9TWmNTLTNxeWNHMzdqcm9UOUtvcFRsRS1jdDlaQjQ1c0ltVWdVVlhTMFZfdw",
+      "description": "Brasil e mundo em 2026: relembre 12 fatos marcantes &nbsp;&nbsp; Hora Campinas",
+      "imageUrl": null,
+      "source": "Hora Campinas",
+      "publishedAt": "2026-12-31T21:00:55.000Z",
+      "firstSeenAt": "2027-01-01T02:09:20.646Z",
+      "lastSeenAt": "2027-01-01T02:09:20.646Z"
+    },
+    {
+      "id": "event-cdd17261",
+      "category": "santa-catarina",
+      "title": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 2 horas - Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWJJd1ZxdUxOdFhsemE4T1R2T2tRbTlrX3hwR0dPazFmRDhORnVIdGdZdmd3eGZULVkzbkV5azRYZVV3Q2xtNE5LLWNiQmRIU3Z3T25XeXlqZXZENlY4WDNxdE9yeGttcW1Yb2ZxdGpkZU5zQmxlazBZVjFVMm4tV2dTWGxaT3NpY21jSmIwbElhbDRnaGw2bVZucnpDWXhLQ2tMcklPd1pkenFfTk11LUR5Yw",
+      "description": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 2 horas &nbsp;&nbsp; Defesa Civil - SC",
+      "imageUrl": null,
+      "source": "Defesa Civil - SC",
+      "publishedAt": "2026-12-31T20:01:13.000Z",
+      "firstSeenAt": "2027-01-01T02:09:20.646Z",
+      "lastSeenAt": "2027-01-01T02:09:20.646Z"
+    },
+    {
+      "id": "event-e4d7f003",
+      "category": "brasil",
+      "title": "Retrospectiva 2026: 10 eventos que impactaram o mercado de Bitcoin e criptomoedas no Brasil em 2026",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUlKd3VBVktVZ1BNaDEyUVM0djJLMDhCUE9paFZxNmFLbHpfdF9wZFBqVFlWNjRnRUYzR0oyUEVoSW9NazJjWmZmcEIyUmVuV1FPZDMtbGRxR3pMY2hIWEVJQW42VzZCR1lVbmVQdmFqVWtuUTQ0UFVvbzF5cU9LaFBORDlhUnZJanc",
+      "description": "Retrospectiva 2026: 10 eventos que impactaram o mercado de Bitcoin e criptomoedas no Brasil em 2026 &nbsp;&nbsp; BitNotícias",
+      "imageUrl": null,
+      "source": "BitNotícias",
+      "publishedAt": "2026-12-31T20:00:20.000Z",
+      "firstSeenAt": "2027-01-01T02:09:20.646Z",
+      "lastSeenAt": "2027-01-01T02:09:20.646Z"
     },
     {
       "id": "event-6435e8ea",
@@ -42,7 +90,19 @@
       "source": "Agência Brasil",
       "publishedAt": "2026-12-31T19:44:00.000Z",
       "firstSeenAt": "2026-12-31T21:40:53.056Z",
-      "lastSeenAt": "2026-12-31T21:40:53.056Z"
+      "lastSeenAt": "2027-01-01T02:09:20.646Z"
+    },
+    {
+      "id": "event-3fd566c4",
+      "category": "santa-catarina",
+      "title": "Defesa Civil confirma ocorrência de tornado no litoral sul de Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZmRIODRCQXNEby1pTjd4VUFQQXQtOF9oSkFnb042bzBtN3Q3NU42TkN0eTI4ZWJkYjU3YnFVYmJfdE83eFh5U3p3VVE5emtsWnZJd3Raek1kdWU5NXZCa0Nvb21PM1ZSa2RHbk5kUXUxVHRNV2FDZFpKXy1DWEtZeGhwQ1NjNjdLclo2aV9SbHlzc3BtSnU2VXFEWWlHY3czTjBn",
+      "description": "Defesa Civil confirma ocorrência de tornado no litoral sul de Santa Catarina &nbsp;&nbsp; TVBV ONLINE",
+      "imageUrl": null,
+      "source": "TVBV ONLINE",
+      "publishedAt": "2026-12-31T19:30:27.000Z",
+      "firstSeenAt": "2027-01-01T02:09:20.646Z",
+      "lastSeenAt": "2027-01-01T02:09:20.646Z"
     },
     {
       "id": "event-2d8396bf",
@@ -66,7 +126,7 @@
       "source": "Portal iG",
       "publishedAt": "2026-12-31T19:19:00.000Z",
       "firstSeenAt": "2026-12-31T21:40:53.056Z",
-      "lastSeenAt": "2026-12-31T21:40:53.056Z"
+      "lastSeenAt": "2027-01-01T02:09:20.646Z"
     },
     {
       "id": "event-99252be7",
@@ -114,7 +174,7 @@
       "source": "OBemdito",
       "publishedAt": "2026-12-31T17:51:00.000Z",
       "firstSeenAt": "2026-12-31T21:40:53.056Z",
-      "lastSeenAt": "2026-12-31T21:40:53.056Z"
+      "lastSeenAt": "2027-01-01T02:09:20.646Z"
     },
     {
       "id": "event-f9b1ac50",
@@ -138,7 +198,7 @@
       "source": "Terra",
       "publishedAt": "2026-12-31T17:38:06.000Z",
       "firstSeenAt": "2026-12-31T21:40:53.056Z",
-      "lastSeenAt": "2026-12-31T21:40:53.056Z"
+      "lastSeenAt": "2027-01-01T02:09:20.646Z"
     },
     {
       "id": "event-e3a3e0be",
@@ -162,7 +222,7 @@
       "source": "Jornal Noroeste",
       "publishedAt": "2026-12-31T17:00:00.000Z",
       "firstSeenAt": "2026-12-31T21:40:53.056Z",
-      "lastSeenAt": "2026-12-31T21:40:53.056Z"
+      "lastSeenAt": "2027-01-01T02:09:20.646Z"
     },
     {
       "id": "event-e128cea7",
@@ -187,6 +247,18 @@
       "publishedAt": "2026-12-31T16:47:16.000Z",
       "firstSeenAt": "2026-12-31T21:40:53.056Z",
       "lastSeenAt": "2026-12-31T21:40:53.056Z"
+    },
+    {
+      "id": "event-1b91bf10",
+      "category": "oceania",
+      "title": "Já é 2027 na Austrália, Nova Zelândia, Japão e Coreia do Sul; veja países que já celebraram a virada - Jornal de Brasília",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbzlpT0k0SzRSVzBEVG9MbkhzWHpQenNRX3FUV0RZWHRtVmQzcUlhU2ZnWTE5LWN3TEc2d0NsY0lNLWtHenk1T3JfNjNGaHRHSU5GMWVuYThxZHc0TnU0VXN6MzVRVGFMak1jdkdEVnJmRGpxNFh6NlQyZ1Fka1hjMHR3emxhWEJxbHNnVlhuaUczZG1OdW1aSHh6SEVrREpFTUp4MXVRTndnSWFMOWVKTzY0SEJYNDRJRWpxREYwMm11cW9Ja1RodkEycThYR0x0LWNfY1BKdkNWYlpSYnc",
+      "description": "Já é 2027 na Austrália, Nova Zelândia, Japão e Coreia do Sul; veja países que já celebraram a virada &nbsp;&nbsp; Jornal de Brasília",
+      "imageUrl": null,
+      "source": "Jornal de Brasília",
+      "publishedAt": "2026-12-31T16:27:52.000Z",
+      "firstSeenAt": "2027-01-01T02:09:20.646Z",
+      "lastSeenAt": "2027-01-01T02:09:20.646Z"
     },
     {
       "id": "event-a4b4385a",
@@ -294,7 +366,7 @@
       "source": "Portal A12",
       "publishedAt": "2026-12-31T10:02:02.000Z",
       "firstSeenAt": "2026-12-31T15:45:39.903Z",
-      "lastSeenAt": "2026-12-31T15:45:39.903Z"
+      "lastSeenAt": "2027-01-01T02:09:20.646Z"
     },
     {
       "id": "event-5a8c3517",
@@ -343,185 +415,9 @@
       "publishedAt": "2026-12-31T03:03:57.000Z",
       "firstSeenAt": "2026-12-31T07:37:48.629Z",
       "lastSeenAt": "2026-12-31T07:37:48.629Z"
-    },
-    {
-      "id": "event-a334cb3",
-      "category": "mundo",
-      "title": "Os 20 fatos da política e economia para ficar de olho no Brasil e no mundo em 2027",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQy02aGgzX050eWYtQm1kei1DeG1zVWlWNXdRaGhHTTJQV1NRQ016b090dERQZzJ4cFUwd1JuOGhwNlZKSzdfQmZoZXlzR1MzeW1iaHRybUQyaVF5b0ZxX2l3MVhHaXR2U29EYU41eV9Cb0I1aGJrVnFGZlhVM0k3VFNieFFPRVdDUHQ3Um1JLUtMR25jWjdCZTlONUNaTmJkS0MwSkVzSndaU2tycjRuUEhUY09mZHp2Y09xa1FYbjhDbUV5anFydC1Fdw",
-      "description": "Os 20 fatos da política e economia para ficar de olho no Brasil e no mundo em 2027 &nbsp;&nbsp; brazileconomy.com.br",
-      "imageUrl": null,
-      "source": "brazileconomy.com.br",
-      "publishedAt": "2026-12-31T00:45:29.000Z",
-      "firstSeenAt": "2026-12-31T00:50:05.297Z",
-      "lastSeenAt": "2026-12-31T07:37:48.629Z"
-    },
-    {
-      "id": "event-949f3a0f",
-      "category": "brasil",
-      "title": "Lula diz que buscará posto para Marina Silva a nível internacional",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
-      "description": "O presidente Luiz Inácio Lula da Silva disse nesta quarta-feira (30) que irá buscar um posto para que a ex-ministra do Meio Ambiente Marina Silva represente o Brasil a nível internacional. “Acho que a Marina é uma das pessoas mais respeitadas no mundo na questão ambiental”, disse Lula durante live semanal ao lado do deputado André Janones (Rede-MG). Notícias relacionadas: Lula anuncia mais 21 nomes para compor ministério; veja lista completa. “Quero escarafunchar uma coisa importante em nível internacional para que a Marina possa representar o Brasil”. A fala de Lula ocorreu após o anúncio de mais 21 nomes para compor o primeiro escalão do seu quarto mandato , que começa em 5 de janeiro, quando ele toma posse. Ao todo, foram confirmados 41 ministérios. Uma campanha para que Marina Silva continuasse como ministra do Meio Ambiente chegou a ser promovida em redes sociais pela base eleitoral do presidente, mas o nome dela acabou ficando de fora. Para comandar a pasta, Lula acabou escolhendo o engenheiro florestal Jorge Viana, ex-governador e ex-senador do Acre, mesmo estado de Marina. Ao",
-      "imageUrl": "https://imagens.ebc.com.br/5rJ57SDNHxfITdXjTFYFKG5mOAo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/22/img_4454.jpg.jpg?itok=ERDTtqyj",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-31T00:45:00.000Z",
-      "firstSeenAt": "2026-12-31T07:37:48.629Z",
-      "lastSeenAt": "2026-12-31T07:37:48.629Z"
-    },
-    {
-      "id": "event-dce2429a",
-      "category": "brasil",
-      "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
-      "description": "O governo brasileiro enviou manifestação oficial ao Escritório do Representante Comercial dos Estados Unidos (USTR, na sigla em inglês) alertando que a tarifa proposta de 10% sobre aeronaves prontas do Brasil prejudica os Estados Unidos, refutando os argumentos do governo de Donald Trump para adoção de novas taxas. “Os custos das tarifas propostas recairiam principalmente sobre as companhias aéreas, refinarias, fabricantes e consumidores dos EUA. Os jatos regionais em questão não competem com nenhuma aeronave fabricada nos EUA”, diz o documento enviado nessa terça-feira (29). Notícias relacionadas: Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil. A manifestação ocorreu no âmbito do processo aberto pelo USTR Jamieson Greer que propõe tarifas adicionais de 10% sobre as importações de açúcar e taxas de 10% para aeronaves prontas do Brasil importadas pelos EUA. “E o açúcar é uma matéria-prima necessária para a indústria americana, visto que a produção dos EUA não atende à demanda interna”, lembrou o governo brasileiro. O prazo para manifestações escritas no processo",
-      "imageUrl": "https://imagens.ebc.com.br/5GNoc-rbWaLFP4AvRDfyJLY7vCY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/25/bndes_aprova_emprestimo_de_r_1_bilhao_para_embraer_exportar_avioes.jpg?itok=uf7LrfvK",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-31T00:22:00.000Z",
-      "firstSeenAt": "2026-12-31T07:37:48.629Z",
-      "lastSeenAt": "2026-12-31T07:37:48.629Z"
-    },
-    {
-      "id": "event-6f8b717f",
-      "category": "santa-catarina",
-      "title": "Monitoramento Meteorológico DC/SC 30/12 20:50 - Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWE9CRnZVTG1Pa2cxUXlNcVhINkJWeGdJN3YxaGtJcVZheExFZ2wyWHUzV0VCN25aR0IybElSMThydW9sclZROUxscWlpcTF3eGoyMGdSQkF0bUxoYnJmdEl3X2k0cF9SRTU0OHFKTG1Td19QV3QtdVV6emtNZmp5OQ",
-      "description": "Monitoramento Meteorológico DC/SC 30/12 20:50 &nbsp;&nbsp; Defesa Civil - SC",
-      "imageUrl": null,
-      "source": "Defesa Civil - SC",
-      "publishedAt": "2026-12-30T23:56:21.000Z",
-      "firstSeenAt": "2026-12-31T07:37:48.629Z",
-      "lastSeenAt": "2026-12-31T07:37:48.629Z"
-    },
-    {
-      "id": "event-aed9c38e",
-      "category": "brasil",
-      "title": "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios",
-      "description": "A Polícia Civil e o Ministério Público do Estado do Rio de Janeiro (MPRJ) informaram nesta quarta-feira (30) a abertura de investigações sobre o naufrágio de uma lancha em Armação dos Búzios, na Região dos Lagos, que deixou quatro mortos. Serão apuradas as causas do acidente e possíveis responsabilidades criminais. Entre as vítimas estão o goleiro do Santos Futebol Clube Diógenes Vinicius da Silva; o filho dele, Miguel Vinícius da Silva Coutinho, de 11 meses; a mãe do goleiro, Vilma Maria da Silva; e a babá Katia Regina Nunes Pereira. Notícias relacionadas: Corpo de goleiro do Santos é encontrado após acidente em Búzios. Segundo a Polícia Civil, o grupo realizava um passeio marítimo, dividido em duas embarcações. Mar revolto, ventos intensos e condições da maré teriam comprometido a estabilidade de uma das lanchas, que tombou e lançou parte dos ocupantes ao mar. A Polícia Civil também informa que o condutor da lancha foi preso em flagrante pelo crime de homicídio doloso, por não ter zelado pelos passageiros e por abandonar o local nadando, sem prestar socorro às vítimas. As testemunh",
-      "imageUrl": "https://imagens.ebc.com.br/W1l7ED6kLz3OflE0EhPEoBM_WUU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/30/5wprj6gvirftrajlmwg6ocswva_copy.jpg?itok=wyTmeIh2",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-30T23:49:00.000Z",
-      "firstSeenAt": "2026-12-31T00:50:05.297Z",
-      "lastSeenAt": "2026-12-31T00:50:05.297Z"
-    },
-    {
-      "id": "event-9a0dd0d5",
-      "category": "brasil",
-      "title": "PF prepara esquema de segurança para posse de Lula",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prepara-esquema-de-seguranca-para-posse-de-lula",
-      "description": "A Polícia Federal (PF) prepara um esquema especial de segurança para a posse do presidente Luiz Inácio Lula da Silva no seu quarto mandato, que será realizada na próxima terça-feira, dia 5 de janeiro, em Brasília. De acordo com a corporação, agentes federais participarão das ações para garantir a segurança das autoridades nacionais e internacionais que confirmaram presença na cerimônia. O efetivo empregado não foi divulgado. Notícias relacionadas: EBC terá programação especial para cobertura da posse e de shows. Planalto afirma que segurança para a posse de Lula está garantida. Os policiais serão responsáveis pelo acompanhamento de chefes de Estado, representantes de organismos internacionais, além de autoridades federais. As primeiras comitivas chegaram ao Brasil no dia 26 de dezembro e já estão sobre proteção. Crimes pela internet A PF também vai combater eventuais ataques cibernéticos e contará com equipes especializadas na identificação de ameaças digitais. O controle migratório nos aeroportos também será reforçado para garantir o deslocamento das delegações estrangeiras.",
-      "imageUrl": "https://imagens.ebc.com.br/BsxzHicZ8SQBOk-xaaUlzmn7POw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/30/dji_20261230082128_0020_d-8.jpg?itok=8MomnRzh",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-30T23:44:00.000Z",
-      "firstSeenAt": "2026-12-31T00:50:05.297Z",
-      "lastSeenAt": "2026-12-31T00:50:05.297Z"
-    },
-    {
-      "id": "event-1df19f1",
-      "category": "mundo",
-      "title": "Principais notícias do mundo na noite deste dia 30",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUnhpOFBsYVl6QnNZV3JHa0gybnZublhYNXBhUVJuNTVKaTJPZ0Rkb1RVb190T0lmSHJ1YmxaQ0pGNmVOQ0RnVHE5NWNHT3YtaF9aaWM4X0J0VnB5cW9Lckg5Z2VjcU9KZ0NSc0NqMmRKM19pSndRUFoxQXJOT1VaRHg4SWQxUVdfMUg2T1hPdG5CZEVjb0pfeUdZbHRjb1J5ZXBCaUJjNk5NNldHTGhV",
-      "description": "Principais notícias do mundo na noite deste dia 30 &nbsp;&nbsp; Tribuna do Sertão",
-      "imageUrl": null,
-      "source": "Tribuna do Sertão",
-      "publishedAt": "2026-12-30T23:32:00.000Z",
-      "firstSeenAt": "2026-12-31T00:50:05.297Z",
-      "lastSeenAt": "2026-12-31T00:50:05.297Z"
-    },
-    {
-      "id": "event-20c24c7c",
-      "category": "brasil",
-      "title": "Sancionada lei que cria cota nacional nos streamings",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sancionada-lei-que-cria-cota-nacional-nos-streamings",
-      "description": "O presidente Luiz Inácio Lula da Silva sancionou nesta terça-feira (29) a lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. De acordo com a nova legislação, aprovada neste mês pelo Senado , as plataformas terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras. Além disso, deverão pagar uma contribuição anual de até 3% sobre o faturamento no país, por meio da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine). A legislação abrange serviços de vídeo sob demanda, como a Netflix, Prime Video e Disney+; plataformas de compartilhamento de vídeos, como YouTube e TikTok; além de serviços de televisão pela internet que atendam usuários no Brasil, mesmo que as empresas tenham sede no exterior. Notícias relacionadas: Senado aprova regulação do streaming, que vai à sanção presidencial. Nova plataforma de streaming exibirá filmes de países do Brics. As exceções ficam para conteúdos jornalísticos, eventos esportivos ao vivo, jogos eletrônicos, conteúdos religiosos, videoaulas educa",
-      "imageUrl": "https://imagens.ebc.com.br/XxYBQxQ2EN_0067MUoLaDID4tcw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/20/back-view-woman-home-using-headphones-tablet.jpg?itok=woGfETVa",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-30T23:19:00.000Z",
-      "firstSeenAt": "2026-12-31T00:50:05.297Z",
-      "lastSeenAt": "2026-12-31T00:50:05.297Z"
-    },
-    {
-      "id": "event-8f2f7aa5",
-      "category": "brasil",
-      "title": "Arquivo A revisita os principais acontecimentos de 2026 no Brasil e no mundo",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcElNbzRGbWU2eDdVUmtVc1VSa2xOMmJiLVJ1WlZHVGtzUFQxaXVtdnMwdzFNM1o2RVBlYi1xUEVPa3l3T1B1aTJxVXpzdmgwNXJhVFlZYWd0bXVGMGxTVkt6cUFjNTgxb09Kcl9HZXVOcG1KZnRBR2M3ald5Q19nc0FQYzM2UkRWQWc4a195SE9Xdm9wRWVBTENkLTF5aGc1aFF5SUh2WG5uTmw3cHBfZnk1MEM1YlYyVS1RbG40TFpKeWxIemRqcXBrZEMwTngw",
-      "description": "Arquivo A revisita os principais acontecimentos de 2026 no Brasil e no mundo &nbsp;&nbsp; Observatório da TV",
-      "imageUrl": null,
-      "source": "Observatório da TV",
-      "publishedAt": "2026-12-30T22:53:00.000Z",
-      "firstSeenAt": "2026-12-30T23:23:46.285Z",
-      "lastSeenAt": "2026-12-31T00:50:05.297Z"
-    },
-    {
-      "id": "event-5b912934",
-      "category": "santa-catarina",
-      "title": "Temporal com raios, alagamentos, rajadas de vento e granizo na próxima hora - Defesa Civil",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWVViNld0ZXJQOXJzNWwxcmI0TmxodlZPQmo5SVM3eURnLWdyVmg2d05MM1BObmV4djJPbVdGQjN3amEwRm5YR21DVmx2cF9ST29wb0EtclZyTG1IWmVDYnVKTVBZZVVkeDVUc1dINzY1Si1HdXNhemtZdHZaMmhPUHR2V1JTOHJtMVQzUGNxV3I0eXJSZ2VSUG5zTHdsSDQ2eVg1Qk1TNE4tZw",
-      "description": "Temporal com raios, alagamentos, rajadas de vento e granizo na próxima hora &nbsp;&nbsp; Defesa Civil - SC",
-      "imageUrl": null,
-      "source": "Defesa Civil - SC",
-      "publishedAt": "2026-12-30T22:47:19.000Z",
-      "firstSeenAt": "2026-12-31T07:37:48.629Z",
-      "lastSeenAt": "2026-12-31T07:37:48.629Z"
-    },
-    {
-      "id": "event-15d40f82",
-      "category": "brasil",
-      "title": "Ministério da Cultura destina R$ 9 mi a 16 organizações sociais",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ministerio-da-cultura-destina-r-9-mi-16-organizacoes-sociais",
-      "description": "O Ministério da Cultura (MinC) assinou termos de compromisso cultural com 16 organizações da sociedade civil selecionadas no 2º Edital de Seleção para Fomento à Rede de Pontões de Cultura Viva. As parcerias somam R$ 9,08 milhões em investimentos e preveem ações de formação, intercâmbio de conhecimentos, comunicação e mobilização cultural em todo o país. Os recursos estão distribuídos em dois eixos. O primeiro, regional e territorial, contempla seis organizações, com investimento de R$ 3,08 milhões. Há uma entidade selecionada para cada região brasileira e outra para o território da Bacia do Rio Doce. O segundo eixo - nacional, temático e identitário - reúne dez organizações e concentra R$ 6 milhões. As iniciativas contempladas abrangem culturas tradicionais e populares, povos indígenas, culturas urbanas e periféricas, territórios rurais e cultura alimentar, cultura da infância, linguagens artísticas, livro e leitura, cultura e saúde, além de duas organizações ligadas aos povos e comunidades tradicionais de matriz africana. O edital de fomento é conduzido pela Secretaria de Cidadania",
-      "imageUrl": "https://imagens.ebc.com.br/fYoqWxuXk6MNaEHmIq1E9C4ULiM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/30/afc2009d-3abc-4099-b67d-7b15c233eef6_copy.jpg?itok=Ws5B7Jtv",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-30T22:25:00.000Z",
-      "firstSeenAt": "2026-12-30T23:23:46.285Z",
-      "lastSeenAt": "2026-12-30T23:23:46.285Z"
-    },
-    {
-      "id": "event-62b172fa",
-      "category": "brasil",
-      "title": "Após ataque à Cuba, Trump reúne apoio de aliados latino-americanos",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
-      "description": "Após a agressão militar contra Cuba, o presidente Donald Trump reuniu apoio de países latino-americanos do chamado “Escudo das Américas” em encontro na Flórida, nos Estados Unidos (EUA). A reunião resultou em uma declaração, publicada nesta quarta-feira (30) pela Casa Branca, em que os países latino-americanos “reconhecem” as preocupações de segurança do governo norte-americano em relação a Cuba. Notícias relacionadas: Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal. Lula telefona para presidente de Cuba e presta solidariedade . “Nós, Chefes de Estado e de Governo dos países participantes do Escudo das Américas, reconhecemos as preocupações de segurança expressas pelos EUA em relação ao alegado desenvolvimento de capacidades de drones e mísseis em Cuba”, diz o documento . Além do presidente dos EUA, a declaração foi assinada pelos presidentes da Argentina, Bolívia, Colômbia, Costa Rica, República Dominicana, Equador, El Salvador, Guiana, Honduras, Panamá, Paraguai, Peru e Trinidad e Tobago. Segundo o governo Trump, o Chile não assinou devido a “restrições de tempo”.",
-      "imageUrl": "https://imagens.ebc.com.br/XCIySCu8A4Bf3MkeASYHwZN-9yM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/30/2026-12-30t084812z_1_lynxmpembt0f2_rtroptp_4_cuba-crisis-trump-security.jpg?itok=wyfFgkEv",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-30T22:17:00.000Z",
-      "firstSeenAt": "2026-12-30T23:23:46.285Z",
-      "lastSeenAt": "2026-12-30T23:23:46.285Z"
     }
   ],
   "checks": [
-    {
-      "at": "2026-12-30T23:23:46.285Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 15,
-      "newArticles": 12,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
-    {
-      "at": "2026-12-31T00:50:05.297Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 15,
-      "newArticles": 5,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2026-12-31T07:37:48.629Z",
       "ok": true,
@@ -570,14 +466,31 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2027-01-01T02:09:20.646Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 15,
+      "newArticles": 6,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina",
+        "oceania"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
-  "checkCount": 5,
-  "lastSuccessfulAt": "2026-12-31T21:40:53.056Z",
+  "checkCount": 4,
+  "lastSuccessfulAt": "2027-01-01T02:09:20.646Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2026-12-31T21:40:53.056Z",
+      "checkedAt": "2027-01-01T02:09:20.646Z",
       "warnings": [
         {
           "id": "56934",
@@ -605,43 +518,6 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56940",
-          "title": "Chuvas Intensas",
-          "severity": "Perigo Potencial",
-          "phase": "vigente",
-          "regions": [],
-          "startsAt": "2026-12-31T00:00:00.000Z",
-          "endsAt": "2027-01-01T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56932",
-          "title": "Baixa Umidade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2027-01-01T00:00:00.000Z",
-          "endsAt": "2027-01-01T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56942",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO",
-            "DE",
-            "DO"
-          ],
-          "startsAt": "2027-01-01T00:00:00.000Z",
-          "endsAt": "2027-01-01T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
           "id": "56944",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
@@ -655,12 +531,25 @@
           "endsAt": "2027-01-02T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
+        },
+        {
+          "id": "56945",
+          "title": "Tempestade",
+          "severity": "Perigo Potencial",
+          "phase": "previsto",
+          "regions": [
+            "DO"
+          ],
+          "startsAt": "2027-01-02T00:00:00.000Z",
+          "endsAt": "2027-01-02T00:00:00.000Z",
+          "source": "INMET",
+          "url": "https://avisos.inmet.gov.br/"
         }
       ]
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2026-12-31T21:40:53.056Z",
+      "checkedAt": "2027-01-01T02:09:20.646Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
