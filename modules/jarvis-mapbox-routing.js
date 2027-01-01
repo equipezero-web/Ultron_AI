@@ -5,7 +5,7 @@ const normalize=value=>String(value||"").normalize("NFD").replace(/[\\u0300-\\u0
 export function parseMapboxRouteIntent(message){
   const raw=String(message||"").trim();
   const text=normalize(raw).replace(/^(?:j\\.?a\\.?r\\.?v\\.?i\\.?s|ultron)[,: ]+/,"").replace(/[.!?]+$/,"").trim();
-  const match=text.match(/^(?:trace|tracar|crie|criar|calcule|calcular|monte|montar|gere|gerar|planeje|planejar)\\s+(?:uma?\\s+)?rota\\s+(?:de|entre)\\s+(.+?)\\s+(?:ate|para|e)\\s+(.+)$/);
+  const profile=/\\b(?:a pe|caminhando|caminhada)\\b/.test(text)?"walking":\n    /\\b(?:bicicleta|bike|ciclismo)\\b/.test(text)?"cycling":"driving";\n  const routeText=text.replace(/\\s+(?:a pe|caminhando|caminhada|de bicicleta|de bike|ciclismo)$/,"");\n  const match=routeText.match(/^(?:trace|tracar|crie|criar|calcule|calcular|monte|montar|gere|gerar|planeje|planejar)\\s+(?:uma?\\s+)?rota\\s+(?:de|entre)\\s+(.+?)\\s+(?:ate|para|e)\\s+(.+)$/);
   if(!match)return null;
   const origin=match[1].replace(/^(?:o|a)\\s+/,"").trim();
   const destination=match[2].replace(/^(?:o|a)\\s+/,"").trim();
