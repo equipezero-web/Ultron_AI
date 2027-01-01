@@ -117,8 +117,7 @@ export function createPrimeMapbox({host,onStatus}){
     if(!token)return {ok:false,reason:"TOKEN_MISSING"};
     const seq=++navigation,initialized=await open();
     if(!initialized.ok)return initialized;
-    const coordinates=[],labels=[];
-    try{
+    clearRoute();status("Calculando rota no Mapbox Directions...");\n    const coordinates=[],labels=[];\n    try{
       for(const place of places){
         if(signal?.aborted||seq!==navigation)return {ok:false,reason:"CANCELLED"};
         const search=new URL("https://api.mapbox.com/search/geocode/v6/forward");
