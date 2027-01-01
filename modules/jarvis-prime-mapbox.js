@@ -37,8 +37,7 @@ function loadPrimeMapbox(){
   return libraryPromise;
 }
 export function createPrimeMapbox({host,onStatus}){
-  let map=null,init=null,ready=false,tokenUsed=null;
-  let navigation=0;
+  let map=null,init=null,ready=false,tokenUsed=null;\n  let navigation=0,routeMarkers=[];
   const status=message=>onStatus?.(message);
   const resize=()=>{try{map?.resize();}catch{}};
   async function open(){
@@ -99,8 +98,75 @@ export function createPrimeMapbox({host,onStatus}){
     })();
     return init;
   }
+  function clearRoute(){
+    if(!map)return false;
+    for(const id of ["jarvis-prime-route-casing","jarvis-prime-route-line"]){
+      if(map.getLayer(id))map.removeLayer(id);
+    }
+    if(map.getSource("jarvis-prime-route"))map.removeSource("jarvis-prime-route");
+    for(const marker of routeMarkers)marker.remove();
+    routeMarkers=[];return true;
+  }
+  async function route(origin,destination,{profile="driving",waypoints=[],signal}={}){
+    const selected=String(profile||"driving").toLowerCase();
+    if(!["driving","walking","cycling"].includes(selected))return {ok:false,reason:"PROFILE_INVALID"};
+    const places=[origin,...(Array.isArray(waypoints)?waypoints.slice(0,8):[]),destination];
+    if(places.length<2||places.length>10||places.some(value=>!String(value||"").trim()||String(value).length>160))
+      return {ok:false,reason:"ROUTE_POINTS_INVALID"};
+    const token=getPrimeMapboxToken();
+    if(!token)return {ok:false,reason:"TOKEN_MISSING"};
+    const seq=++navigation,initialized=await open();
+    if(!initialized.ok)return initialized;
+    const coordinates=[],labels=[];
+    try{
+      for(const place of places){
+        if(signal?.aborted||seq!==navigation)return {ok:false,reason:"CANCELLED"};
+        const search=new URL("https://api.mapbox.com/search/geocode/v6/forward");
+        search.search=new URLSearchParams({q:String(place).trim(),access_token:token,language:"pt",limit:"1",autocomplete:"false"});
+        const response=await fetch(search,{signal:signal?AbortSignal.any([signal,AbortSignal.timeout(12000)]):AbortSignal.timeout(12000),cache:"no-store"});
+        if(!response.ok)return {ok:false,reason:"GEOCODE_HTTP_"+response.status};
+        const data=await response.json(),feature=data.features?.[0],point=feature?.geometry?.coordinates;
+        if(!Array.isArray(point)||point.length<2||!point.slice(0,2).every(Number.isFinite))
+          return {ok:false,reason:"LOCATION_NOT_FOUND",place:String(place)};
+        coordinates.push(point.slice(0,2));
+        const properties=feature.properties||{};
+        labels.push(String(properties.full_address||[properties.name,properties.place_formatted].filter(Boolean).join(", ")||place).slice(0,180));
+      }
+      const directions=new URL("https://api.mapbox.com/directions/v5/mapbox/"+selected+"/"+coordinates.map(point=>point.join(",")).join(";"));
+      directions.search=new URLSearchParams({access_token:token,geometries:"geojson",overview:"full",steps:"true",alternatives:"true",language:"pt"});
+      const response=await fetch(directions,{signal:signal?AbortSignal.any([signal,AbortSignal.timeout(15000)]):AbortSignal.timeout(15000),cache:"no-store"});
+      if(!response.ok)return {ok:false,reason:"DIRECTIONS_HTTP_"+response.status};
+      const data=await response.json();
+      const routes=Array.isArray(data.routes)?data.routes.slice(0,3):[];
+      const chosen=routes.find(item=>Array.isArray(item?.geometry?.coordinates)&&item.geometry.coordinates.length>=2&&Number.isFinite(item.distance)&&Number.isFinite(item.duration));
+      if(!chosen)return {ok:false,reason:"ROUTE_NOT_FOUND"};
+      if(signal?.aborted||seq!==navigation||!map||!ready)return {ok:false,reason:"CANCELLED"};
+      clearRoute();
+      map.addSource("jarvis-prime-route",{type:"geojson",data:{type:"Feature",properties:{provider:"Mapbox Directions"},geometry:chosen.geometry}});
+      map.addLayer({id:"jarvis-prime-route-casing",type:"line",source:"jarvis-prime-route",
+        layout:{"line-cap":"round","line-join":"round"},paint:{"line-color":"#07121e","line-width":9,"line-opacity":0.9}});
+      map.addLayer({id:"jarvis-prime-route-line",type:"line",source:"jarvis-prime-route",
+        layout:{"line-cap":"round","line-join":"round"},paint:{"line-color":"#e6b75e","line-width":5,"line-opacity":0.98}});
+      const Marker=globalThis.mapboxgl?.Marker;
+      if(Marker){
+        routeMarkers.push(new Marker({color:"#63d9a4"}).setLngLat(coordinates[0]).addTo(map));
+        routeMarkers.push(new Marker({color:"#ff806f"}).setLngLat(coordinates.at(-1)).addTo(map));
+      }
+      const west=Math.min(...coordinates.map(p=>p[0])),east=Math.max(...coordinates.map(p=>p[0]));
+      const south=Math.min(...coordinates.map(p=>p[1])),north=Math.max(...coordinates.map(p=>p[1]));
+      map.fitBounds([[west,south],[east,north]],{padding:52,maxZoom:15,duration:1000});
+      status("Rota Mapbox calculada · "+labels[0]+" → "+labels.at(-1)+".");
+      return {ok:true,provider:"Mapbox Directions",profile:selected,places:labels,
+        routes:routes.filter(item=>Array.isArray(item?.geometry?.coordinates)&&Number.isFinite(item.distance)&&Number.isFinite(item.duration))
+          .map(item=>({distanceMeters:item.distance,durationSeconds:item.duration,geometry:item.geometry})),
+        distanceMeters:chosen.distance,durationSeconds:chosen.duration,geometry:chosen.geometry};
+    }catch(error){
+      return {ok:false,reason:signal?.aborted||seq!==navigation?"CANCELLED":"ROUTE_UNAVAILABLE"};
+    }
+  }
   function reset(){
     if(!map)return false;
+    clearRoute();
     map.flyTo({center:[-34.8770,-8.0476],zoom:2.2,pitch:0,bearing:0,duration:1000,essential:true});
     return true;
   }
@@ -135,5 +201,5 @@ export function createPrimeMapbox({host,onStatus}){
     }catch(error){return {ok:false,reason:signal?.aborted||seq!==navigation?"CANCELLED":"GEOCODE_UNAVAILABLE"};}
   }
   function close(){navigation++;map?.stop?.();}
-  return {open,focus,reset,resize,close,get active(){return Boolean(map&&ready);}};
+  return {open,focus,route,clearRoute,reset,resize,close,get active(){return Boolean(map&&ready);}};
 }
