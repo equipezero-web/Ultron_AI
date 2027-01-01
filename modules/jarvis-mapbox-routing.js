@@ -49,12 +49,11 @@ function showRoutePanel(result,intent){
   svg.setAttribute("viewBox","0 0 800 320");svg.setAttribute("role","img");
   svg.setAttribute("aria-label","Traçado da rota retornada pelo Mapbox");
   Object.assign(svg.style,{width:"100%",height:"min(42vh,320px)",minHeight:"170px",background:"#071c2c",borderRadius:"10px"});
-  const xs=coords.map(p=>p[0]),ys=coords.map(p=>p[1]);
-  const minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys);
+  const stride=Math.max(1,Math.ceil(coords.length/500));\n  const displayCoords=coords.filter((_,index)=>index%stride===0);\n  if(displayCoords.at(-1)!==coords.at(-1))displayCoords.push(coords.at(-1));\n  let minX=Infinity,maxX=-Infinity,minY=Infinity,maxY=-Infinity;\n  for(const point of displayCoords){minX=Math.min(minX,point[0]);maxX=Math.max(maxX,point[0]);minY=Math.min(minY,point[1]);maxY=Math.max(maxY,point[1]);}
   const sx=x=>40+(x-minX)/Math.max(1e-9,maxX-minX)*720;
   const sy=y=>280-(y-minY)/Math.max(1e-9,maxY-minY)*240;
   const path=document.createElementNS("http://www.w3.org/2000/svg","path");
-  path.setAttribute("d",coords.map((p,i)=>(i?"L":"M")+sx(p[0]).toFixed(2)+","+sy(p[1]).toFixed(2)).join(" "));
+  path.setAttribute("d",displayCoords.map((p,i)=>(i?"L":"M")+sx(p[0]).toFixed(2)+","+sy(p[1]).toFixed(2)).join(" "));
   path.setAttribute("fill","none");path.setAttribute("stroke","#e7b85d");path.setAttribute("stroke-width","7");
   path.setAttribute("stroke-linecap","round");path.setAttribute("stroke-linejoin","round");
   const start=document.createElementNS("http://www.w3.org/2000/svg","circle");
