@@ -18,6 +18,7 @@ import {searchGlobalLocations,loadGlobalWeather} from "./weather-global.js";
 import {loadWeatherInsight} from "./weather-intelligence.js";
 import {pollWeatherMonitor,latestWeatherMonitor} from "./weather-monitor.js";
 import {pollGlobalIntelligence,latestGlobalIntelligence,collectGlobalIntelligence} from "./global-intelligence-monitor.js";
+import {pollFirms,latestFirms} from "./nasa-firms-monitor.js";
 import {recordWorldEvidenceAudit} from "./news-evidence-audit.js";
 import {advanceWorldEventTimeline} from "./news-world-evolution.js";
 import {pollWorldNewsMonitor,latestWorldNewsAlerts,readWorldNewsMonitorWithBootstrap,readWorldNewsHistory,readWorldNewsBatchComparison,isWorldNewsMonitorStatusIntent,buildWorldNewsMonitorStatusReply} from "./world-news-monitor.js";
@@ -848,7 +849,7 @@ async function executeAiCore(env, body) {
     ? {text:primeCapabilityReport(message),provider:"jarvis-local",
        providerLabel:"J.A.R.V.I.S. PRIME",model:"prime-capabilities",attempts:[]}
     : isSelfCapabilityQuestion(message)
-      ? {text:capabilityAnswer({...telemetry,systemCapabilities:{...telemetry.systemCapabilities,deviceBridge:Boolean(env.ULTRON_DB),googleSearch:Boolean(env.SERPER_API_KEY)}}),provider:"jarvis-local",providerLabel:"JARVIS",model:"capability-catalog",attempts:[]}
+      ? {text:capabilityAnswer({...telemetry,systemCapabilities:{...telemetry.systemCapabilities,deviceBridge:Boolean(env.ULTRON_DB),googleSearch:Boolean(env.SERPER_API_KEY||env.SERPAPI_API_KEY)}}),provider:"jarvis-local",providerLabel:"JARVIS",model:"capability-catalog",attempts:[]}
       : await unifiedGeneration(aiMessage);
   let aiPasses = 1;
   let researchMs = 0;
@@ -863,7 +864,7 @@ async function executeAiCore(env, body) {
   if (
     !alreadyGrounded &&
     body?.allowUncertaintyResearch !== false &&
-    env.SERPER_API_KEY &&
+    (env.SERPER_API_KEY||env.SERPAPI_API_KEY) &&
     answerLooksUncertain(aiResult.text)
   ) {
     const researchStartedAt = Date.now();
@@ -1173,11 +1174,11 @@ async function handleAi(request, env) {
         used: false,
         reason: policy.reason,
         provider: research?.providerLabel || (newsIntent ? "Google News + GDELT" : null),
-        configured: research?.configured ?? Boolean(env.SERPER_API_KEY),
+        configured: research?.configured ?? Boolean(env.SERPER_API_KEY||env.SERPAPI_API_KEY),
         error: (freshnessRequired && !freshnessVerified
           ? "Nenhuma fonte com data verificável nos últimos 30 dias foi encontrada."
           : research?.error || newsState?.error || cache?.error ||
-            (env.SERPER_API_KEY ? "Nenhuma fonte confiável foi retornada." : "SERPER_API_KEY não configurada.")),
+            (env.SERPER_API_KEY||env.SERPAPI_API_KEY ? "Nenhuma fonte confiável foi retornada." : "SERPER_API_KEY e SERPAPI_API_KEY não configuradas.")),
         sourceCount: 0,
         fromCache: false,
         searchMs: researchMs,
@@ -1266,7 +1267,7 @@ async function handleAi(request, env) {
   if(prepared.active){
     data.mediaStatus={
       automatic:true,
-      configured:Boolean(env.SERPER_API_KEY),
+      configured:Boolean(env.SERPER_API_KEY||env.SERPAPI_API_KEY),
       imageCount:data.visualContext?.images?.length||0,
       videoCount:data.visualContext?.videos?.length||0,
       imageError:prepared.research?.mediaStatus?.imageError||null,
@@ -1386,7 +1387,9 @@ async function handleAccountIntelligence(request,env){
     body=JSON.parse(raw);
     if(!body||typeof body!=="object"||Array.isArray(body))throw Error("body-invalid");
   }catch{return accountPluginsJson(request,env,{ok:false,error:"invalid-json"},400);}
-  const result=await runVerifiedReadOnlyIntelligence(body);
+  const result=await runVerifiedReadOnlyIntelligence(body,{
+    researchLoader:(query,options)=>searchGoogle(env,query,options)
+  });
   return accountPluginsJson(request,env,result,result.status||503);
 }
 
@@ -1475,7 +1478,7 @@ async function health(env) {
     visualContext: true,
     localFileContextBridge: true,
     laTeamContextBridge: true,
-    uncertaintyResearchRetry: Boolean(env.SERPER_API_KEY),
+    uncertaintyResearchRetry: Boolean(env.SERPER_API_KEY||env.SERPAPI_API_KEY),
     internalSystems: {
       laTeamContextBridge: true,
       internalContextPriority: true,
@@ -1491,16 +1494,17 @@ async function health(env) {
     communicationPush: {configured:pushConfiguration(env).enabled,consentRequired:true,source:"INMET",authenticated:true},
     webResearch: {
       enabled: true,
-      googleSearch: Boolean(env.SERPER_API_KEY),
+      googleSearch: Boolean(env.SERPER_API_KEY||env.SERPAPI_API_KEY),
       automaticMedia: true,
-      googleImagesConfigured: Boolean(env.SERPER_API_KEY),
+      googleImagesConfigured: Boolean(env.SERPER_API_KEY||env.SERPAPI_API_KEY),
       googleVideosConfigured: Boolean(env.SERPER_API_KEY),
       mediaMode:"automatic-google-youtube-v2",
-      provider: env.SERPER_API_KEY ? "Google Search via Serper" : null,
+      provider: env.SERPER_API_KEY ? "Google Search via Serper (SerpApi fallback)" : env.SERPAPI_API_KEY ? "Google Search via SerpApi" : null,
+      serpapiConfigured:Boolean(env.SERPAPI_API_KEY),
       memoryCache: Boolean(env.ULTRON_DB),
       expiringResearchCache: Boolean(env.ULTRON_DB),
       sourceRanking: true,
-      uncertaintyRetry: Boolean(env.SERPER_API_KEY),
+      uncertaintyRetry: Boolean(env.SERPER_API_KEY||env.SERPAPI_API_KEY),
       conversationMemorySafe: true,
       mode: "research-gate-v3"
     },
@@ -1600,6 +1604,13 @@ export default {
         headers:{...corsHeaders(),"Cache-Control":"public, max-age=60",
           "X-Content-Type-Options":"nosniff"}
       });
+    }
+    if(path==="/api/intelligence/firms"&&request.method==="GET"){
+      // Public read-only snapshot; NASA MAP_KEY remains server-side.
+      const result=await latestFirms(env);
+      return new Response(JSON.stringify(result),{status:result.ok?200:503,
+        headers:{...corsHeaders(),"Cache-Control":"public, max-age=120",
+          "X-Content-Type-Options":"nosniff"}});
     }
     if(path==="/api/intelligence/global"&&request.method==="GET"){
       // First boot may occur BEFORE the first hourly cron wrote a D1 bucket.
@@ -2183,6 +2194,7 @@ export default {
     ctx.waitUntil(pollWeatherMonitor(env).catch(error=>console.warn("JARVIS weather monitor unavailable",String(error?.message||error))));
     ctx.waitUntil(pollWorldNewsMonitor(env).catch(error=>
       console.warn("JARVIS world news monitor unavailable",String(error?.message||error))));
+    ctx.waitUntil(pollFirms(env).catch(()=>console.warn("JARVIS NASA FIRMS collection unavailable")));
     ctx.waitUntil(pollGlobalIntelligence(env).catch(error=>
       console.warn("JARVIS global intelligence collection failed",String(error?.message||error))));
     ctx.waitUntil(pollTrendIntelligence(env).catch(error=>

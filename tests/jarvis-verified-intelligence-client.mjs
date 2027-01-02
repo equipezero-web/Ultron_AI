@@ -27,7 +27,11 @@ const apiResult={ok:false,partial:true,rendered:false,steps:[
      url:"https://example.org/atual",description:"Resumo",image:null},
     {title:"Link inseguro",url:"javascript:alert(1)"}
   ]}},
-  {id:"step-3",agent:"visual",status:"unavailable"}
+  {id:"step-3",agent:"research",status:"completed",result:{
+    provider:"Google Search via SerpApi",searchedAt:"2026-11-19T12:00:00Z",freshnessVerified:true,
+    results:[{title:"Boletim oficial",url:"https://example.gov.br/boletim",source:"example.gov.br",
+      date:"19 Nov 2026",snippet:"Fonte pública recente."}] }},
+  {id:"step-4",agent:"visual",status:"unavailable"}
 ]};
 const fetchImpl=async(url,init)=>{
   requested.push({url,init});
@@ -53,6 +57,8 @@ assert.ok(!Object.hasOwn(payload,"memoryKey"));
 assert.equal(rendered.length,1);
 assert.match(rendered[0].text,/Globo 3D: nenhuma renderização/);
 assert.match(rendered[0].text,/Open-Meteo/);
+assert.match(rendered[0].text,/Pesquisa na web/);
+assert.match(rendered[0].text,/https:\/\/example\.gov\.br\/boletim/);
 assert.equal(rendered[0].options.visual.cards.length,1,"unsafe image/news link rejected");
 assert.equal(rendered[0].options.visual.cards[0].url,"https://example.org/atual");
 

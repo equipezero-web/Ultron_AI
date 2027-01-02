@@ -7,6 +7,7 @@ import {parseJarvisOperationalSelfTest,runJarvisOperationalSelfTest} from "./jar
 import {classifyOperatorTurn,splitOperatorSteps} from "./jarvis-intent-engine.js?v=4.69.0";
 import {directPlan,resolveActionPlan,runActionPlan} from "./jarvis-action-engine.js?v=4.104.0";
 import {parseLocalCommand,runLocalCommand} from "./jarvis-local-commands.js?v=5.66.0";
+import {parseSystemGlobalCommand} from "./jarvis-system-global-command.js";
 import {parseDirectorIntent,parseRegionalNewsVisualIntent,parseBriefingIntent,parsePublicCameraAudioIntent,parseCommunicationNotificationIntent,parseNewsVisualCloseIntent,parseMobilePairingIntent} from "./jarvis-communication-intents.js?v=5.55.0";
 import {buildRegionalNewsVisual} from "./jarvis-regional-news-visual.js?v=5.54.0";
 import {parseMissionControl,assessCompoundMission,createMissionGate} from "./jarvis-mission-safety.js";
@@ -436,6 +437,33 @@ async function executeMessage(message, source = "terminal", approvedMission = fa
   // UI/earth commands and previously approved missions.
   if(window.ULTRON_PRIORITY?.state?.frozen)
     return {ok:false,status:"blocked",route:"p0-stop",priority:"P0"};
+  const systemGlobal=parseSystemGlobalCommand(clean);
+  if(systemGlobal){
+    const core=window.ULTRON_CORE;
+    let diagnostics=null;
+    try{if(typeof core?.status==="function")diagnostics=await core.status();}
+    catch(error){log("SISTEMAS // consulta indisponível: "+String(error?.message||error).slice(0,110),true);}
+    if(diagnostics){
+      const summary=typeof diagnostics==="string"?diagnostics:
+        typeof diagnostics?.text==="string"?diagnostics.text:
+        "Diagnóstico consultado no núcleo. Detalhes disponíveis no painel SISTEMA.";
+      log("SISTEMAS // "+summary.slice(0,500));
+    }else log("SISTEMAS // estado não confirmado; diagnóstico indisponível.",true);
+    const local=await runLocalCommand("abra a inteligencia global no globo 3d");
+    const ok=local?.ok===true;
+    log(local?.text||"Inteligência mundial indisponível.",!ok);
+    state.processed++;if(!ok)state.failed++;
+    state.lastRoute="system-global-composite";
+    state.lastResult={route:state.lastRoute,ok,result:{diagnosticsAvailable:Boolean(diagnostics),globeResult:local}};
+    return {ok,status:ok?"completed":"failed",results:[state.lastResult]};
+  }
+  if(parseLocalCommand(clean)?.type==="globe-close"){
+    const result=await runLocalCommand(clean);
+    if(!result?.quiet)log(result?.text||"Falha ao fechar globo",!result?.ok);
+    state.lastRoute="local-globe-close";
+    return {ok:result?.ok===true,status:result?.ok?"completed":"failed",results:[
+      {route:"local-globe-close",ok:result?.ok===true,result}]};
+  }
   if(parseLocalCommand(clean)?.type==="dual-display"){
     const result=await runLocalCommand(clean);
     if(!result?.quiet)log(result?.text||"Modo duas telas indisponível",!result?.ok);
@@ -886,7 +914,7 @@ function enqueue(message, source = "terminal", approvedMission = false) {
       results:[{route:"local-conversation",ok:true,result:{text,verified:true}}]});
   }
   // Critical local UI commands bypass generic knowledge, media and TV routers.
-  if(isRingHomeCommand(message)||["clear-interface","capabilities","meteorological-close","dual-display"].includes(parseLocalCommand(message)?.type)){
+  if(parseSystemGlobalCommand(message)||isRingHomeCommand(message)||["clear-interface","capabilities","meteorological-close","dual-display","globe-close"].includes(parseLocalCommand(message)?.type)){
     const generation=queueGeneration;
     queue=queue.catch(()=>null).then(()=>generation!==queueGeneration
       ? {ok:false,status:"cancelled",route:"p0-stop"}:

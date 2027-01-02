@@ -48,6 +48,38 @@ jobs:
           node --check modules/jarvis-dual-display.js
           node tests/jarvis-dual-display.mjs
 
+      - name: Local globe close routing
+        run: |
+          node --check modules/jarvis-local-commands.js
+          node --check modules/ultron-orchestrator-v4270.js
+          node tests/jarvis-local-globe-close.mjs
+
+      - name: NASA FIRMS VIIRS thermal anomaly monitor
+        run: |
+          node --check backend/nasa-firms-monitor.js
+          node --check backend/worker.js
+          node --check modules/jarvis-global-intelligence-ring.js
+          node tests/jarvis-nasa-firms.mjs
+
+      - name: Nearby public cameras for global intelligence
+        run: |
+          node --check modules/jarvis-nearby-world-cameras.js
+          node --check modules/jarvis-global-intelligence-ring.js
+          node --check modules/jarvis-geospatial-visual.js
+          node tests/jarvis-nearby-world-cameras.mjs
+
+      - name: SerpApi Google research fallback
+        run: |
+          node --check backend/serpapi-search.js
+          node --check backend/web-research.js
+          node tests/jarvis-serpapi-fallback.mjs
+
+      - name: System and global intelligence compound command
+        run: |
+          node --check modules/jarvis-system-global-command.js
+          node --check modules/ultron-orchestrator-v4270.js
+          node tests/jarvis-system-global-command.mjs
+
       - name: Semantic operator intent
         run: |
           node --check backend/worker.js
@@ -113,7 +145,7 @@ jobs:
 
       - name: Guard production secrets
         run: |
-          ! grep -RInE '(CLOUDFLARE_API_TOKEN|GEMINI_API_KEY|GROQ_API_KEY|OPENROUTER_API_KEY|COHERE_API_KEY)[[:space:]]*[:=][[:space:]]*["'"'][^"'"']+["'"']' --exclude='*.yml' --exclude='*.yaml' .
+          ! grep -RInE '(CLOUDFLARE_API_TOKEN|GEMINI_API_KEY|GROQ_API_KEY|OPENROUTER_API_KEY|COHERE_API_KEY|SERPER_API_KEY|SERPAPI_API_KEY|NASA_FIRMS_MAP_KEY|MAPBOX_ACCESS_TOKEN)[[:space:]]*[:=][[:space:]]*["'"'][^"'"']+["'"']' --exclude='*.yml' --exclude='*.yaml' .
 
       - name: Legacy worker regression guard
         run: |

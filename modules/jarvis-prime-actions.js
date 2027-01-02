@@ -12,6 +12,15 @@ export function classifyPrimeAction(message,context={}){
   if(/\b(?:codigo|programar|programacao|desenvolver|criar um site|criar uma pagina|tutorial|documentacao|implementar|comprar|fotografar|fotografia|modelo de camera)\b/.test(q))return null;
   const gateways=/\b(?:gateways?|provedores?(?: de ia)?|modelos de ia)\b/.test(q);
   if(gateways&&/\b(?:online|offline|ativos?|disponiveis?|funcionando|status|estado|diagnostico|saude|conectad[oa]s?)\b/.test(q))return {type:"gateways"};
+  const routeProfile=/\\b(?:a pe|caminhando|caminhada)\\b/.test(q)?"walking":
+    /\\b(?:bicicleta|bike|ciclismo)\\b/.test(q)?"cycling":"driving";
+  const routeText=raw.replace(/\\s+(?:a p[eé]|caminhando|caminhada|de bicicleta|de bike|ciclismo)$/i,"");
+  const routeMatch=routeText.match(/^(?:trace|tracar|crie|criar|calcule|calcular|monte|montar|gere|gerar|planeje|planejar)\\s+(?:uma?\\s+)?rota\\s+(?:de|entre)\\s+(.+?)\\s+(?:at[eé]|para|e)\\s+(.+)$/i);
+  if(routeMatch){
+    const origin=location(routeMatch[1]),destination=location(routeMatch[2]);
+    if(origin.length>=2&&destination.length>=2&&origin.length<=160&&destination.length<=160)
+      return {type:"route",provider:"mapbox",origin,destination,profile:routeProfile};
+  }
   if(/^(?:fech[ae]r?|encerre|oculte|sair d[oa]s?)\s+(?:(?:o|a|as|os)\s+)?(?:globo|sat[eé]lite|cameras|webcams|painel mundial)\b/.test(q)){
     if(sensitive.test(q))return null;
     return {type:"close-world"};

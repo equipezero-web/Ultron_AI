@@ -45,6 +45,13 @@ function summarizeStep(step){
       " · consulta "+clean(result.fetchedAt,42)+
       ". É previsão numérica, não alerta oficial.";
   }
+  if(step.agent==="research"){
+    const items=(result.results||[]).slice(0,5);
+    return "Pesquisa na web · "+clean(result.provider,90)+" · "+clean(result.searchedAt,42)+": "+
+      items.map(a=>clean(a.title,130)+" — "+clean(a.source,70)+
+        (a.date?" · "+clean(a.date,35):"")+" · "+clean(a.url,180)).join("; ")+
+      (result.freshnessVerified===false?" · atualidade não confirmada":"");
+  }
   if(step.agent==="news"){
     const items=(result.articles||[]).slice(0,4);
     return "Notícias brasileiras: "+items.map(a=>clean(a.title,130)+" ("+clean(a.source,70)+
@@ -121,7 +128,7 @@ export async function runVerifiedIntelligenceCommand(intent,{fetchImpl,showAnswe
   if(!data||!Array.isArray(data.steps)){
     return {ok:false,route:"verified-intelligence",text:"INTELIGÊNCIA VERIFICADA // resposta inválida do backend, sem dados confirmados."};
   }
-  const steps=data.steps.filter(s=>["meteorology","news","visual"].includes(s?.agent));
+  const steps=data.steps.filter(s=>["meteorology","news","research","visual"].includes(s?.agent));
   const weather=steps.find(s=>s.agent==="meteorology"&&s.status==="completed");
   const wantsGeo=Boolean(intent.view&&steps.some(s=>s.agent==="visual"));
   let geoOutcome=null;

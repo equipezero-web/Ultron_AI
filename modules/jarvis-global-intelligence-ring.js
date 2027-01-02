@@ -1,5 +1,6 @@
 import API_CONFIG from "../config.js";
-import {validateGeoScenario} from "./jarvis-geospatial-model.js?v=4.96.1";
+import {nearbyWorldCameras} from "./jarvis-nearby-world-cameras.js";
+import {validateGeoScenario} from "./jarvis-geospatial-model.js?v=4.96.2";
 import {collectGlobalIntelligence} from "../backend/global-intelligence-monitor.js?v=5.13.0";
 
 // Global Intelligence uses the SAME Ring geospatial module and existing globe.
@@ -7,15 +8,15 @@ import {collectGlobalIntelligence} from "../backend/global-intelligence-monitor.
 const BACKEND=String(API_CONFIG.backendUrl||"").replace(/\/+$/,"");
 const SCENARIO="global-intelligence-events-v1";
 const kindMap={earthquake:"earthquake",wildfires:"wildfires",volcanoes:"volcanoes",
- severeStorms:"severeStorms",floods:"floods",landslides:"landslides",seaLakeIce:"seaLakeIce"};
+ severeStorms:"severeStorms",floods:"floods",landslides:"landslides",seaLakeIce:"seaLakeIce",heatDetection:"heatDetection"};
 const kindLabel={earthquake:"Sismo",wildfires:"Incêndio",volcanoes:"Vulcão",
  severeStorms:"Tempestade",floods:"Inundação",landslides:"Deslizamento",
- seaLakeIce:"Gelo marinho/lacustre"};
+ seaLakeIce:"Gelo marinho/lacustre",heatDetection:"Anomalia térmica (VIIRS)"};
 const validUrl=s=>{
  try{
   const u=new URL(String(s||""));
   return u.protocol==="https:"&&[
-   "earthquake.usgs.gov","eonet.gsfc.nasa.gov","gdacs.org","www.gdacs.org"
+   "earthquake.usgs.gov","eonet.gsfc.nasa.gov","gdacs.org","www.gdacs.org","firms.modaps.eosdis.nasa.gov"
   ].some(host=>u.hostname===host)?u.href:null;
  }catch{return null;}
 };
@@ -47,7 +48,7 @@ export function intelligenceScenario(report,{scope="world",kind="all"}={}){
    source:validUrl(e.url),observedAt:e.eventAt}));
  const data={id:SCENARIO,title:"INTELIGÊNCIA GLOBAL · eventos publicados",
   projection:"world",source:{
-   name:"USGS / NASA EONET / GDACS ("+sourceCount+"/3 fontes)",
+   name:"USGS / NASA EONET / GDACS / NASA FIRMS ("+sourceCount+"/"+report.sourceStatus.length+" fontes)",
    url:"https://eonet.gsfc.nasa.gov/",
    basePeriod:"Última coleta "+time(report.checkedAt),
    disclaimer:"Eventos reais publicados nas fontes; atualização e cobertura variam. Pinos são localização informada ou aproximada. Prioridade na lista não é gravidade calculada."
@@ -110,6 +111,15 @@ function installGlobalIntelligence(){
  let report=null,fetchAt=0,visible=false,view="2d",scope="world",kind="all",requestId=0;
  let lastFetchMode="unknown",lastError="",inflight=null;
  let lastWakeAt=0,awakened=false;
+ const onGeoSelect=event=>{
+  const p=event?.detail?.point;
+  if(!visible||event?.detail?.scenario!==SCENARIO||!p)return;
+  feed.querySelector(".jarvis-global-selected-cameras")?.remove();
+  const group=elt("section","jarvis-global-selected-cameras");
+  group.append(elt("strong","","Câmeras públicas próximas ao ponto selecionado"));
+  appendNearby(group,p);feed.prepend(group);
+ };
+ window.addEventListener("ultron:geo-point-selected",onGeoSelect);
  const close=()=>{
   ++requestId;visible=false;panel.hidden=true;panel.setAttribute("aria-busy","false");
   if(window.ULTRON_GEO_VISUAL?.state?.scenario===SCENARIO){
@@ -118,13 +128,38 @@ function installGlobalIntelligence(){
   }
   return {ok:true,visible:false};
  };
+ async function withFirms(base){
+  if(!BACKEND||!base?.ok)return base;
+  const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),4500);
+  try{
+   const response=await fetch(BACKEND+"/api/intelligence/firms",{
+     headers:{Accept:"application/json"},signal:ctl.signal,cache:"no-store"});
+   const firms=await response.json().catch(()=>null);
+   if(!response.ok||!firms?.ok||!Array.isArray(firms.events)){
+    return {...base,sourceStatus:[...base.sourceStatus,{source:"NASA FIRMS VIIRS",ok:false,
+      error:clean(firms?.error||"Snapshot indisponível",80),count:0}]};
+   }
+   const selected=firms.events.filter(e=>e?.source==="firms"&&e.kind==="heatDetection"&&
+     Number.isFinite(e.lat)&&Number.isFinite(e.lng)&&Number.isFinite(Date.parse(e.eventAt))&&
+     validUrl(e.url)).slice(0,15);
+   return {...base,events:[...selected,...base.events].slice(0,110),
+    sourceStatus:[...base.sourceStatus,{source:"NASA FIRMS VIIRS",ok:true,count:firms.acceptedCount,
+      receivedCount:firms.receivedCount,discardedCount:firms.discardedCount,
+      note:"NOAA-20 VIIRS · área aproximada do Brasil · anomalias térmicas"}],
+    firmsCoverage:"Brazil approximate bounding box",firmsCheckedAt:firms.checkedAt,
+    firmsStale:firms.stale===true};
+  }catch(error){
+   return {...base,sourceStatus:[...base.sourceStatus,{source:"NASA FIRMS VIIRS",ok:false,
+     error:clean(error?.message||"Fonte indisponível",80),count:0}]};
+  }finally{clearTimeout(timer);}
+ }
  const sourcePanel=()=>{
   footer.replaceChildren();
   for(const s of report?.sourceStatus||[]){
    const accepted=Math.max(0,Number(s.count)||0),raw=Math.max(0,Number(s.receivedCount)||0);
    const coverage=s.ok?(raw>accepted?" · "+accepted+"/"+raw+" registros válidos":
      accepted===0?" · 0 eventos elegíveis":""):"";
-   const detail=s.ok?(s.mode==="official-recent-fallback"?"confirmada · feed oficial alternativo":"confirmada")+coverage:
+   const detail=s.ok?(s.mode==="official-recent-fallback"?"confirmada · feed oficial alternativo":"confirmada")+coverage+(s.stale?" · dados defasados":""):
      "não confirmada"+(s.error?" · "+clean(s.error,55):"");
    const item=elt("span","",s.source.toUpperCase()+": "+detail);
    item.className="jarvis-global-source"+(s.ok?"":" missing");footer.append(item);
@@ -169,6 +204,32 @@ function installGlobalIntelligence(){
   try{return await inflight;}
   finally{inflight=null;}
  }
+ async function openCamera(camera){
+  if(!visible)return;
+  try{
+   if(!window.ULTRON_WORLD_CAMERAS?.open)await import("./jarvis-public-world-cameras.js");
+   const cameras=window.ULTRON_WORLD_CAMERAS;
+   if(typeof cameras?.open!=="function")throw Error("Central de câmeras não inicializada");
+   const result=cameras.open({cameraId:camera.id});
+   status.textContent=result?.ok===true?
+    "Câmera selecionada: "+clean(camera.name,90)+". Posição aproximada; transmissão ao vivo não verificada.":
+    "A central não confirmou a abertura da câmera pública.";
+  }catch(error){status.textContent="Módulo de câmeras indisponível: "+clean(error?.message,100);}
+ }
+ function appendNearby(container,point){
+  const matches=nearbyWorldCameras({lat:point?.lat,lng:point?.lng,maxKm:50,limit:3});
+  const area=elt("div","jarvis-global-nearby-cameras");
+  area.append(elt("small","",matches.length?
+   "Câmeras públicas catalogadas próximas (distância ao ponto de referência, não ao equipamento):":
+   "Nenhuma câmera catalogada em até 50 km deste ponto."));
+  for(const camera of matches){
+   const b=elt("button","jarvis-global-nearby-camera","Câmera: "+camera.name+" · ~"+camera.distanceKm+" km"+
+    (camera.hasPublishedPlayer?" · player divulgado":" · página da fonte"));
+   b.type="button";b.setAttribute("aria-label","Abrir câmera pública "+camera.name);
+   b.addEventListener("click",()=>void openCamera(camera));area.append(b);
+  }
+  container.append(area);
+ }
  function renderList(selected,request){
   feed.replaceChildren();
   for(const item of selected.slice(0,14)){
@@ -199,7 +260,7 @@ function installGlobalIntelligence(){
        " · "+time(item.eventAt)+". Fonte: "+item.source.toUpperCase()+
        ". Posição representativa pode não ser o centro real da área afetada.";
    });
-   article.append(button,meta,link);feed.append(article);
+   article.append(button,meta,link);appendNearby(article,item);feed.append(article);
   }
  }
  async function draw(request){

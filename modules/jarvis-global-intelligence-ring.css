@@ -183,3 +183,10 @@ body.jarvis-command-center .jarvis-context-map-status[hidden]{display:none!impor
   min-height:32px;flex:1 1 84px;
  }
 }
+
+/* Nearby camera references are opt-in; catalog proximity is not a live-signal claim. */
+body.jarvis-command-center .jarvis-global-nearby-cameras{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;padding-top:7px;border-top:1px solid rgba(130,170,205,.22)}
+body.jarvis-command-center .jarvis-global-nearby-cameras small{flex:1 1 100%;font:10px/1.4 system-ui,sans-serif;color:#9fb7ca}
+body.jarvis-command-center .jarvis-global-nearby-camera{flex:0 1 auto;max-width:100%;padding:5px 8px;border:1px solid rgba(215,174,92,.38);border-radius:7px;background:rgba(16,29,46,.72);color:#e9d6aa;font:10px/1.3 system-ui,sans-serif;text-align:left}
+body.jarvis-command-center .jarvis-global-selected-cameras{display:flex;flex-wrap:wrap;gap:6px;padding:8px;margin-bottom:8px;border:1px solid rgba(215,174,92,.3);border-radius:9px;background:rgba(8,19,33,.8)}
+body.jarvis-command-center .jarvis-global-selected-cameras>strong{flex:1 1 100%;font:600 11px/1.4 system-ui,sans-serif;color:#e8d4a4}

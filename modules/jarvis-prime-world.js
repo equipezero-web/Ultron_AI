@@ -1,4 +1,4 @@
-import {createPrimeMapbox,getPrimeMapboxToken,setPrimeMapboxToken} from "./jarvis-prime-mapbox.js?v=1.5.1";
+import {createPrimeMapbox,getPrimeMapboxToken,setPrimeMapboxToken} from "./jarvis-prime-mapbox.js?v=1.5.2";
 import {createPrimeWindy} from "./jarvis-prime-windy.js?v=1.7.1";
 import {scopeFromSearch} from "./jarvis-windy-scopes.js?v=1.7.0";
 import {createPrimeMonitor} from "./jarvis-prime-monitor.js?v=1.8.0";
@@ -164,9 +164,33 @@ export function createPrimeWorld({onState}={}){
     }
     return {ok:true,text:"Mapa de satélite centralizado em "+outcome.label+"."};
   }
+  async function navigateMapboxRoute(intent,signal){
+    globeProvider="mapbox";
+    const ready=await show("globe");
+    if(signal?.aborted||!opened||mode!=="globe"||globeProvider!=="mapbox")
+      return {ok:false,text:"Criação da rota cancelada."};
+    if(!ready?.ok)return {ok:false,text:ready.reason==="TOKEN_MISSING"?
+      "O Mapbox precisa de um token público pk.* configurado neste navegador.":
+      "Não consegui iniciar o Mapbox. Verifique o token, a conexão e o suporte a WebGL."};
+    const result=await mapbox.route(intent.origin,intent.destination,{profile:intent.profile,waypoints:intent.waypoints||[],signal});
+    if(!result.ok){
+      const reason=result.reason==="LOCATION_NOT_FOUND"?"Não encontrei o endereço: "+(result.place||"ponto informado")+". ":
+        result.reason==="ROUTE_NOT_FOUND"?"O Mapbox não encontrou um percurso entre esses pontos. ":
+        result.reason==="CANCELLED"?"A criação da rota foi cancelada. ":
+        /^(?:DIRECTIONS|GEOCODE)_HTTP_(?:401|403)$/.test(result.reason||"")?"O token público Mapbox não tem permissão para Geocoding/Search ou Directions. Confira os escopos do token. ":
+        "Não foi possível consultar o Mapbox Directions. ";
+      return {ok:false,text:reason+"Confira os locais e tente novamente."};
+    }
+    const km=(result.distanceMeters/1000).toLocaleString("pt-BR",{maximumFractionDigits:1});
+    const mins=Math.max(1,Math.round(result.durationSeconds/60));
+    const duration=mins>=60?Math.floor(mins/60)+" h "+(mins%60)+" min":mins+" min";
+    const text="Rota criada pelo Mapbox e desenhada no globo satélite: "+result.places[0]+" → "+result.places.at(-1)+
+      ". Distância: "+km+" km. Tempo estimado: "+duration+". Perfil: "+result.profile+".";
+    changeState(text);return {ok:true,text};
+  }
   async function openFromMessage(message,{signal,intent=classifyPrimeWorldIntent(message,{opened,mode,globeProvider})}={}){
     if(!intent)return null;
-    if(intent.type==="close-world"){close();return {ok:true,text:"Exploração mundial fechada."};}
+    if(intent.type==="close-world"){close();return {ok:true,text:"Exploração mundial fechada."};}\n    if(intent.type==="route")return navigateMapboxRoute(intent,signal);
     if(intent.type==="cameras"){
       pendingLocation=null;
       $("world-camera-search").value=intent.search;

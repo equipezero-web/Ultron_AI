@@ -12,6 +12,10 @@ export function parseLocalCommand(value){
   if(/^(?:nao|nunca|se |e se |como (?:eu |posso |faco |faz)|por que|porque)\b/.test(q))return null;
   const plain=q.replace(/[.!?]+$/,"").trim();
 
+  // Explicit globe/map close is local navigation, never AI, search or device control.
+  if(/^(?:(?:limpar|limpe|fechar|feche|ocultar|oculte|desligar|desligue|remover|remova)\s+(?:o\s+)?(?:globo(?:\s*3d)?|mapa(?:\s*3d)?|globo terrestre))$/.test(plain))
+    return {type:"globe-close"};
+
   // Local extended-window layout commands must never be sent to AI or Android.
   if(/^(?:(?:ative|ativar|abrir|abra|habilite|habilitar|inicie|iniciar)\s+(?:o\s+)?)?(?:modo\s+)?(?:duas\s+telas|tela\s+dupla|dois\s+monitores)$/.test(plain))
     return {type:"dual-display",action:"activate"};
@@ -193,6 +197,37 @@ export async function runLocalCommand(command){
     return {handled:true,ok:result?.ok===true,route:"local-dual-display",
       provider:"jarvis-local",text:result?.message||
         "Não foi possível alterar o modo duas telas."};
+  }
+  if(intent.type==="globe-close"){
+    // Close only visible map/globe surfaces. Preserve source data, history and device state.
+    const earth=window.ULTRON_EARTH;
+    const geo=window.ULTRON_GEO_VISUAL;
+    const global=window.ULTRON_GLOBAL_INTELLIGENCE;
+    const weather=window.ULTRON_METEO_CENTER;
+    const commandCenter=window.JARVIS_COMMAND_CENTER;
+    const hadGlobe=Boolean(earth?.state?.visible||geo?.state?.visible||
+      global?.state?.visible||weather?.state?.visible);
+    const closers=[global?.close,weather?.close,geo?.close,earth?.close].filter(fn=>typeof fn==="function");
+    if(!closers.length&&typeof commandCenter?.setVisualMode!=="function")
+      return {ok:false,handled:true,route:"local-globe-close",provider:"jarvis-local",
+        text:"Controle do globo indisponível neste navegador; não posso confirmar o fechamento."};
+    try{
+      const results=[];
+      if(typeof global?.close==="function")results.push(global.close());
+      if(typeof weather?.close==="function")results.push(weather.close());
+      if(typeof geo?.close==="function")results.push(geo.close());
+      if(typeof earth?.close==="function")results.push(earth.close());
+      if(typeof commandCenter?.setVisualMode==="function")results.push(commandCenter.setVisualMode("ring"));
+      const failed=results.some(result=>result===false||result?.ok===false);
+      if(failed)return {ok:false,handled:true,route:"local-globe-close",provider:"jarvis-local",
+        text:"Um dos painéis não confirmou o fechamento. Verifique o Neural Ring."};
+      return {ok:true,handled:true,route:"local-globe-close",provider:"jarvis-local",
+        text:hadGlobe?"Globo e mapas fechados. Neural Ring restaurado; dados preservados.":
+          "Globo já estava fechado. Neural Ring mantido; dados preservados."};
+    }catch(error){
+      return {ok:false,handled:true,route:"local-globe-close",provider:"jarvis-local",
+        text:"Não foi possível fechar completamente o globo: "+String(error?.message||error).slice(0,120)};
+    }
   }
   if(intent.type==="clear-interface"){
     const result=clearVisibleInterface();

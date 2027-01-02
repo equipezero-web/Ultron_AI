@@ -1,4 +1,5 @@
 import {classifyJarvisTurn} from "./jarvis-conversation-router.js";
+import {searchSerpApi} from "./serpapi-search.js";
 const SERPER_ENDPOINT = "https://google.serper.dev/search";
 const SEARCH_TIMEOUT_MS = 3200;
 const VISUAL_REQUEST=/\b(imagem|imagens|foto|fotos|fotografia|fotografias|mostre uma|mostre imagens|quero ver|exiba|visualize|ilustre|picture|photos)\b/i;
@@ -291,7 +292,7 @@ export function youtubeVideoId(value){
     return /^[A-Za-z0-9_-]{11}$/.test(id||'')?id:null;
   }catch{return null;}
 }
-export async function searchGoogle(env, query, { limit = 6, media = null } = {}) {
+async function searchSerper(env, query, { limit = 6, media = null } = {}) {
   const startedAt = Date.now();
   const selected=media===false?{images:false,videos:false}:media===true?{images:true,videos:true}:mediaPolicy(query);
   const apiKey = String(env?.SERPER_API_KEY || "").trim();
@@ -413,6 +414,42 @@ export async function searchGoogle(env, query, { limit = 6, media = null } = {})
       elapsedMs: Date.now() - startedAt
     };
   }
+}
+
+export async function searchGoogle(env,query,options={}){
+ const primary=await searchSerper(env,query,options);
+ if(Array.isArray(primary.results)&&primary.results.length)return primary;
+ if(!env?.SERPAPI_API_KEY)return primary;
+ const q=clean(normalizeResearchQuestion(query),500);
+ if(!q)return primary;
+ const selected=options.media===false?{images:false}:options.media===true?{images:true}:mediaPolicy(query);
+ const includeImages=Boolean(selected.images)&&!(Array.isArray(primary.images)&&primary.images.length);
+ const fallback=await searchSerpApi(env,q,{includeImages,limit:options.limit||6});
+ if(!fallback.ok)return {...primary,fallback:{provider:"serpapi-google",configured:fallback.configured,
+   used:false,error:fallback.error}};
+ let results=dedupeAndRank((fallback.results||[]).map(normalizeResult).filter(Boolean),
+   Math.max(3,Math.min(8,Number(options.limit)||6)));
+ const freshnessRequired=Boolean(primary.extras?.freshness);
+ if(freshnessRequired)results=results.filter(item=>!item.date||isFreshSearchResult(item));
+ const images=[...(primary.images||[]),...(fallback.images||[])].slice(0,4);
+ const videos=Array.isArray(primary.videos)?primary.videos:[];
+ const extras={...(primary.extras||{}),answerBox:primary.extras?.answerBox||"",
+   knowledgeGraph:primary.extras?.knowledgeGraph||""};
+ return {...primary,configured:true,provider:"serpapi-google",
+   providerLabel:"Google Search via SerpApi",results,images,videos,
+   contextText:results.length?buildGoogleContext(q,results,extras):"",extras,
+   freshnessVerified:!freshnessRequired||results.length>0,
+   freshnessWindowDays:freshnessRequired?30:null,
+   quality:{sourceCount:results.length,averageScore:results.length?
+     Math.round(results.reduce((sum,item)=>sum+Number(item.score||0),0)/results.length):0,
+     diverseDomains:new Set(results.map(item=>item.source)).size},
+   error:results.length?null:"SerpApi não retornou fontes textuais recentes e válidas.",
+   searchedAt:new Date().toISOString(),
+   mediaStatus:{automatic:true,imageCount:images.length,videoCount:videos.length,
+     imageError:fallback.mediaStatus?.imageError||primary.mediaStatus?.imageError||null,
+     videoError:primary.mediaStatus?.videoError||null},
+   fallback:{provider:"serpapi-google",configured:true,used:results.length>0,
+     imagesRequested:includeImages}};
 }
 
 export function researchVisualContext(research) {
