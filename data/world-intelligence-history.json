@@ -4,10 +4,46 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2027-01-02T03:26:45.718Z",
-  "oldestEventAt": "2027-01-01T07:25:59.000Z",
-  "windowStartAt": "2027-01-01T03:26:45.718Z",
+  "updatedAt": "2027-01-02T10:42:03.348Z",
+  "oldestEventAt": "2027-01-01T12:00:00.000Z",
+  "windowStartAt": "2027-01-01T10:42:03.348Z",
   "events": [
+    {
+      "id": "event-d987eda6",
+      "category": "brasil",
+      "title": "O Brasil e o mundo em 2026 sob diferentes perspectivas",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTFJDakdQNFB0bHdSdVhPRklMdW8zVkV5VXhySXZ1R21YRVZKRXFXYXZWUmw0Y0xVLUdkTm1FVS0xYmdYdk9yU0w1Y1dLVG5lbWppZW5Va0dZZ0hBY1E0T0M5enBSQVdkS0tyaGRTRjJwLXY1OG40NWJQelN0SEQ1UkVlSWNqbHdkRHJNV2tQZWc",
+      "description": "O Brasil e o mundo em 2026 sob diferentes perspectivas &nbsp;&nbsp; Portal A12",
+      "imageUrl": null,
+      "source": "Portal A12",
+      "publishedAt": "2027-01-02T10:02:23.000Z",
+      "firstSeenAt": "2027-01-02T10:42:03.348Z",
+      "lastSeenAt": "2027-01-02T10:42:03.348Z"
+    },
+    {
+      "id": "event-3784e478",
+      "category": "santa-catarina",
+      "title": "Previsão do tempo em SC: sábado (2) tem chuva no litoral",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa00zQkkwRG4wMktwSFktWXBFU2lnVmY2UEF1LUhFUnpKT2MtdEl3UzFlaGlULWROS2hRTkNLRlhZd28zOE5KTENUTThjZ2p5OUZObXc1a3ltZFpJbGVmNXVYaHh6amZOQUl5QjBDM3BNSklPa1pkOEtnai1mZE9GUXdBV2dobmRUSTNpakM1V25EUU5uR095SzlWZUdBLUw2a2FsNkNKYUREU2pGcEtIS28yNzNxbXljdTZJaWZHMFFyTXczVzlSTS1HMFBXbFQxTFlvUExRRHNJaVdZdzFLUWFB",
+      "description": "Previsão do tempo em SC: sábado (2) tem chuva no litoral &nbsp;&nbsp; SCC10",
+      "imageUrl": null,
+      "source": "SCC10",
+      "publishedAt": "2027-01-02T07:00:00.000Z",
+      "firstSeenAt": "2027-01-02T10:42:03.348Z",
+      "lastSeenAt": "2027-01-02T10:42:03.348Z"
+    },
+    {
+      "id": "event-135c4f7a",
+      "category": "oceania",
+      "title": "Austrália e Nova Zelândia expressam \"profunda preocupação\" com conflito - Notícias ao Minuto",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVnlBLUExTUpGb1V6TzB5UDcxeW90dHB5NU9nUXFHSk1XejdQQWJBM0JyOW4yX3JWRnhTbktIZUpEb0VMaC1IMnpIUEdvbXNKQzk0Q1J3TGFrZHZYZVRUS2ZqSjFOWEFDSERHRXVnLWtOWDRvNUtnNkNQOEE2OUdCdUxFbU4wRkhJQWthMG9FQkVGVXNxZzMyZDhTMnhoX1lpVlFrdF9IMkZxRWkzVHppNnBvLTRWS2U5N3k2Z1RR",
+      "description": "Austrália e Nova Zelândia expressam \"profunda preocupação\" com conflito &nbsp;&nbsp; Notícias ao Minuto",
+      "imageUrl": null,
+      "source": "Notícias ao Minuto",
+      "publishedAt": "2027-01-02T06:47:00.000Z",
+      "firstSeenAt": "2027-01-02T10:42:03.348Z",
+      "lastSeenAt": "2027-01-02T10:42:03.348Z"
+    },
     {
       "id": "event-71570b08",
       "category": "brasil",
@@ -18,7 +54,7 @@
       "source": "Band",
       "publishedAt": "2027-01-02T03:04:04.000Z",
       "firstSeenAt": "2027-01-02T03:26:45.718Z",
-      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+      "lastSeenAt": "2027-01-02T10:42:03.348Z"
     },
     {
       "id": "event-5ddd304b",
@@ -30,7 +66,19 @@
       "source": "Claudemir Pereira",
       "publishedAt": "2027-01-02T03:03:00.000Z",
       "firstSeenAt": "2027-01-02T03:26:45.718Z",
-      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+      "lastSeenAt": "2027-01-02T10:42:03.348Z"
+    },
+    {
+      "id": "event-8a94e9d9",
+      "category": "brasil",
+      "title": "Arábia Saudita, Emirados Árabes Unidos e Kuwait respondem a ataques aéreos",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlQ0VzhSWFBOQ29KVUt0a0hObFlyQXlGZnZFMjhSNVRGQW1ualkxdzE0b0Y5NE0tVVNaQVczX0tqaG01RjZZN29EOU01SVYwcUMtQlJqUERFdklRdTBIVm0tNWdObnBJRHMyNFMyZTFVRXNHbTRid1pMQ2Q4NDhJejNJaDFzTEQzcVpfSjQ4SkdGZXpEQmx0RFUxcm9UVFYtdHNKeGtXMi04WDdGbjNxQ1NB",
+      "description": "Arábia Saudita, Emirados Árabes Unidos e Kuwait respondem a ataques aéreos &nbsp;&nbsp; CNN Brasil",
+      "imageUrl": null,
+      "source": "CNN Brasil",
+      "publishedAt": "2027-01-02T02:08:14.000Z",
+      "firstSeenAt": "2027-01-02T10:42:03.348Z",
+      "lastSeenAt": "2027-01-02T10:42:03.348Z"
     },
     {
       "id": "event-ce5e2af6",
@@ -42,7 +90,7 @@
       "source": "Imprensa 24h",
       "publishedAt": "2027-01-01T23:22:04.000Z",
       "firstSeenAt": "2027-01-02T03:26:45.718Z",
-      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+      "lastSeenAt": "2027-01-02T10:42:03.348Z"
     },
     {
       "id": "event-3b9cad5c",
@@ -54,7 +102,7 @@
       "source": "G1",
       "publishedAt": "2027-01-01T23:20:34.000Z",
       "firstSeenAt": "2027-01-02T03:26:45.718Z",
-      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+      "lastSeenAt": "2027-01-02T10:42:03.348Z"
     },
     {
       "id": "event-86a84caf",
@@ -73,12 +121,12 @@
       "category": "brasil",
       "title": "Conheça a história de Marcola",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tNWZ4dzZNSUcxWUxlVnhUa1lwLVF3VmZxSFNibHY0M1dOMTgya2FTblFZZU51YjJHTzE3dnhXNWwxN1NlSjZjUHR4UFduOHNDWFJQVXEtQ1FMNExSRkR3TjNvdTFfYTFSeXN0VmQ4VTBzdlVwNUJ1V0hLeHg",
-      "description": "Conheça a história de Marcola &nbsp;&nbsp; Brasil Paralelo",
+      "description": "Quem é Marcola? Conheça a história do homem que ajudou a transformar o PCC na maior facção do país &nbsp;&nbsp; Brasil Paralelo",
       "imageUrl": null,
       "source": "Brasil Paralelo",
       "publishedAt": "2027-01-01T21:39:58.000Z",
       "firstSeenAt": "2027-01-02T03:26:45.718Z",
-      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+      "lastSeenAt": "2027-01-02T10:42:03.348Z"
     },
     {
       "id": "event-5c2a814d",
@@ -162,7 +210,7 @@
       "source": "Camboriú News",
       "publishedAt": "2027-01-01T20:06:49.000Z",
       "firstSeenAt": "2027-01-01T23:09:27.938Z",
-      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+      "lastSeenAt": "2027-01-02T10:42:03.348Z"
     },
     {
       "id": "event-26f9a1e7",
@@ -174,7 +222,7 @@
       "source": "CBN São José dos Campos e Vale",
       "publishedAt": "2027-01-01T19:09:13.000Z",
       "firstSeenAt": "2027-01-01T23:09:27.938Z",
-      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+      "lastSeenAt": "2027-01-02T10:42:03.348Z"
     },
     {
       "id": "event-2a03509c",
@@ -198,7 +246,7 @@
       "source": "www.jmlitoral.com.br",
       "publishedAt": "2027-01-01T17:52:25.000Z",
       "firstSeenAt": "2027-01-01T17:57:19.970Z",
-      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+      "lastSeenAt": "2027-01-02T10:42:03.348Z"
     },
     {
       "id": "event-34ced76d",
@@ -331,86 +379,9 @@
       "publishedAt": "2027-01-01T12:00:00.000Z",
       "firstSeenAt": "2027-01-01T17:57:19.970Z",
       "lastSeenAt": "2027-01-01T17:57:19.970Z"
-    },
-    {
-      "id": "event-ea093165",
-      "category": "santa-catarina",
-      "title": "2027 começa com condições para temporais isolados em Santa Catarina",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWU9LZWxaSW1pRkRBb2QyaXRCak5WY2pjVzdzdGRVUFJnT2FKMkRyOVBuRFA5NnMwc3pLaVN1NEVCcjg1cXNaa1pNVUdiWW82Z0F6bTNxSFdYaFdaNmpvZ3Z3bXkxZmM2YW9lc0NIdHVPajVXS2RBWXBlSk0xM0FLQ1dYazRJUG9CYTZWam03bFh3b0dUUW5F",
-      "description": "2027 começa com condições para temporais isolados em Santa Catarina &nbsp;&nbsp; TVBV ONLINE",
-      "imageUrl": null,
-      "source": "TVBV ONLINE",
-      "publishedAt": "2027-01-01T09:00:59.000Z",
-      "firstSeenAt": "2027-01-01T09:43:34.516Z",
-      "lastSeenAt": "2027-01-01T17:57:19.970Z"
-    },
-    {
-      "id": "event-a992420d",
-      "category": "mundo",
-      "title": "Calendário da inovação 2027: veja quais são os principais eventos de tecnologia e negócios deste ano",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbWcyNnc5Tm9wUHlnbWFxejVMLUFwc1BYQVhKMzZBd2N6OTZKMkRDbHdSdGJYcGVrQkxWaFRnSGhmWEQ4aGdEeHRxalFlMmhnbzlRZWhuQ19jWWRRbjUxeUF5SWFkcDdRN0loLXRDalJOSU1ObXdDS0RaLWxXdWF0X2ZXeFJrYWtVY2FtSVMyTHhENTdQZWZTazc5WXQ0S2gwb1M4UnphMUUyM0dZUmtiLWJUOXluTTQ1Z0ZpZ1FERkppSjVMaHNoVHRjeFNWTENKZE9QOWZ6VUtUWVktSk9vV2QtRWRrNkdvUGNpbnNR0gH8AUFVX3lxTE05bWNveWRVZUZnTHp1cDVmczBmeGFPZ3dyUml5NEMxcktPWG5TVUV6Wml4cjBSTl84V3Y0cGltOVhIaWlVMzRtTEM1ZmJOdXZodHdYdW1iMDhFSkVjUFFwSzE1SUIwYk0xc0pta21HVXF2YlZJWFZYSHdMbGxVVmJQS2V3UHphdXpDVW5fVkFpNFMxR2F3Smt4T1dDRXNKLWw0S0pjOW1xb2ROMWdhREhYY3VxSFA1RXVsUUswakR1b2EzYXB0d1ZucDZZcnlhdUVZRGwwOFNPRWo3STQyTDQySE50T2drbDFFdkhXaEpkQWRCN0xqNHlhbWhCaA",
-      "description": "Calendário da inovação 2027: veja quais são os principais eventos de tecnologia e negócios deste ano &nbsp;&nbsp; Valor Econômico",
-      "imageUrl": null,
-      "source": "Valor Econômico",
-      "publishedAt": "2027-01-01T09:00:00.000Z",
-      "firstSeenAt": "2027-01-01T09:43:34.516Z",
-      "lastSeenAt": "2027-01-01T09:43:34.516Z"
-    },
-    {
-      "id": "event-c9f17f17",
-      "category": "brasil",
-      "title": "Dez acontecimentos que marcaram o setor automotivo no Brasil e no mundo",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLXJMUnhVZERMNVdYSVNsTGxRdWduaTVJYWJqWEJBMWJRQ2ZZc3hCemFjaGtPRC1ON2t6SE4xQW1DV2Rma1FZOXV1eE82ZUxkZXhHZXh5TVpNMUhKa045Ry1WbmpVclVZcTVJRHRfMXllYkczTDZwRUNaRHZEUVVmTXduNUVRVTNNVmc3cjJfcjJPLTZ6TkNjUzNXQk8yWUVPTkU4TmVVbGFoN2I2eEJzWG5oTU5wNzVuVVd2aUExbWFIbmk1SFVEYUREZmtzVjN50gHWAUFVX3lxTE1HWDBHenJWbnhWbTJoZzBNamlmQVkwdlBXdEg2N0ljQnRreVRWWkZ0eG1VRzJKLU9KeEJRX3FxQTZiWDNyeHRmYXhFTlQ3MFpCQWxEMmhQT3dCTDJJTVlFMWJKb1lXR0RsU3ZFUG9PSTB4S2JxSzJoNUZxZE9TSE5oSVJnaWxtcnVqR3JvcWJiNGRhVTVCN0NPVlBqS0hVVHhwRkNqRXlWV1RIOEJqRmg2SzlKNnJYQTlfcWNPUDg1Z0w5cjA0THNEaC1FbC1aRDhVS2luNXc",
-      "description": "Dez acontecimentos que marcaram o setor automotivo no Brasil e no mundo &nbsp;&nbsp; Estadão",
-      "imageUrl": null,
-      "source": "Estadão",
-      "publishedAt": "2027-01-01T08:30:00.000Z",
-      "firstSeenAt": "2027-01-01T09:43:34.516Z",
-      "lastSeenAt": "2027-01-01T09:43:34.516Z"
-    },
-    {
-      "id": "event-6f7ab852",
-      "category": "mundo",
-      "title": "Forbes Indica: os Eventos de Lifestyle mais Legais de Janeiro pelo Mundo",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTmV2ZzhYbVA0ZlFSc0RuZVp3R3RnS3hoUjdrMnVmR09LZ2pSRTdjaF9zYlp0b2Z2NzNTQzhfZXNSTFU3NGZhd3dOWGZYdFZCZkp3TmlJeW43WEZqUnYtZ1RNaEowRUtnOG5XSDRwS1VOekdlR0NodklwVjhDSldvUDZfSGpMbGxVbU9sNGp4cXUtdGg4S1h1VTBWd0h4Z01QSVVTdWFWalp4b3BBazRCTDhFdVU",
-      "description": "Forbes Indica: os Eventos de Lifestyle mais Legais de Janeiro pelo Mundo &nbsp;&nbsp; Forbes Brasil",
-      "imageUrl": null,
-      "source": "Forbes Brasil",
-      "publishedAt": "2027-01-01T08:12:00.000Z",
-      "firstSeenAt": "2027-01-01T09:43:34.516Z",
-      "lastSeenAt": "2027-01-01T09:43:34.516Z"
-    },
-    {
-      "id": "event-f936a569",
-      "category": "brasil",
-      "title": "Faixa presidencial: entenda rito e história na posse de presidentes",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajRLVkw1T0tzVUtUakk2UHN3MG9LdkQ2ZC02a3EyUGZJd1JFalhiVTBSRUpCMDlHbVNFVlNrajZCUkk1S3ljbjFqdzFFN0pzTFRDUzNPOGhCbS1ERENLdDYtS3lKTTdXZHpaZWlDd3dBcUVyeWMzemp4MzdMLW8zbmRQNHpRbWZIeEF3ODV5WmtDa0ZCRXVPVXNYWDJBSzhCWkxZYTNzRFE",
-      "description": "Faixa presidencial: entenda rito e história na posse de presidentes &nbsp;&nbsp; CNN Brasil",
-      "imageUrl": null,
-      "source": "CNN Brasil",
-      "publishedAt": "2027-01-01T07:25:59.000Z",
-      "firstSeenAt": "2027-01-01T09:43:34.516Z",
-      "lastSeenAt": "2027-01-01T09:43:34.516Z"
     }
   ],
   "checks": [
-    {
-      "at": "2027-01-01T09:43:34.516Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 15,
-      "newArticles": 7,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina",
-        "oceania"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2027-01-01T17:57:19.970Z",
       "ok": true,
@@ -461,14 +432,30 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2027-01-02T10:42:03.348Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 14,
+      "newArticles": 4,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "oceania"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2027-01-02T03:26:45.718Z",
+  "lastSuccessfulAt": "2027-01-02T10:42:03.348Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2027-01-02T03:26:45.718Z",
+      "checkedAt": "2027-01-02T10:42:03.348Z",
       "warnings": [
         {
           "id": "56935",
@@ -499,7 +486,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2027-01-02T03:26:45.718Z",
+      "checkedAt": "2027-01-02T10:42:03.348Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",
