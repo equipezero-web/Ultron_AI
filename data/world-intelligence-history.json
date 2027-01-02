@@ -4,10 +4,82 @@
   "windowHours": 24,
   "monitoredBy": "github-actions-scheduled",
   "targetIntervalMinutes": 15,
-  "updatedAt": "2027-01-01T23:09:27.938Z",
-  "oldestEventAt": "2027-01-01T03:04:50.000Z",
-  "windowStartAt": "2026-12-31T23:09:27.938Z",
+  "updatedAt": "2027-01-02T03:26:45.718Z",
+  "oldestEventAt": "2027-01-01T07:25:59.000Z",
+  "windowStartAt": "2027-01-01T03:26:45.718Z",
   "events": [
+    {
+      "id": "event-71570b08",
+      "category": "brasil",
+      "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 02-01-2027",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd2tNWFhyWEszQXhsWmJ4Yk9LZDN3cUJPMlRsR2Rham9JRTU0TGZ4X3h6WUpyLUU3dzBCemxaWXlNbnUwZGZLdzBXaEQ3bm1RQWNBYkRzTlRkTTNLSDBNMW5OaXphUmJIWmpMUUtRWVdrbmNLd29ncWxYek1IQkZNMjVjRGFnbmtjT2VjMWFpVjVZbERWcG9sVWoxSFkzejg4ZjFqOHFGdnZ6NUFjcEg5eXV0b1ZHWkItczVNdGwyRGZQcEE",
+      "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 02-01-2027 &nbsp;&nbsp; Band",
+      "imageUrl": null,
+      "source": "Band",
+      "publishedAt": "2027-01-02T03:04:04.000Z",
+      "firstSeenAt": "2027-01-02T03:26:45.718Z",
+      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+    },
+    {
+      "id": "event-5ddd304b",
+      "category": "clima",
+      "title": "BRASIL. El Niño deve enfraquecer no 1º semestre e cederá lugar à La Niña",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNXUXJpeWZadXF6d0NJaEFkc0JVcUszWXJ5UkhQQURJSmdON3pORTdyMFg0SVJKdmZwb2gzQjZHMUZ0UzFXVGZzNmZ6ekszVlZwMWlycEo3R3F5aU12VlNKTjV6eXNwbWtIVTM0aFlVWVhGVm1zZUJpWEdhU0wxelc1VXZSOEM2LVhPUWU1bV9tazhyX2FNeDNrQkFoX0dKZjNTZGFtVTBxYnlGVHRERFhWTGNWUQ",
+      "description": "BRASIL. El Niño deve enfraquecer no 1º semestre e cederá lugar à La Niña &nbsp;&nbsp; Claudemir Pereira",
+      "imageUrl": null,
+      "source": "Claudemir Pereira",
+      "publishedAt": "2027-01-02T03:03:00.000Z",
+      "firstSeenAt": "2027-01-02T03:26:45.718Z",
+      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+    },
+    {
+      "id": "event-ce5e2af6",
+      "category": "clima",
+      "title": "Verão 2027 terá calor acima da média e mais chuva no Sudeste",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVVo4ZUVCb3kyRWJINUVoX3FXMlVSRU9ZdVF3X29nWkJfRlk1R19raTNYZ0E2Qk1ZMmRkSEJzSDVvQmxBMGhhQ1J4SjdGZmNsNDNOR2c2aXpmYllSUjAzSjVLbnBBX1U2aU1MQlVhMHROU2M5RW95TnZnbDNDT1VuRG53",
+      "description": "Verão 2027 terá calor acima da média e mais chuva no Sudeste &nbsp;&nbsp; Imprensa 24h",
+      "imageUrl": null,
+      "source": "Imprensa 24h",
+      "publishedAt": "2027-01-01T23:22:04.000Z",
+      "firstSeenAt": "2027-01-02T03:26:45.718Z",
+      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+    },
+    {
+      "id": "event-3b9cad5c",
+      "category": "mundo",
+      "title": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna'",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zUjZBbXNnVzJCcnQyZDFHNGt0ZWNHaHRtNEFtUC1iOUhMaXlkQXVYUWhwS1RDWkc2bE9lWFFqY2xVMUtDYmNBbDQxNHVqUWUtemJxWV9uNGlVdFp0ajU3ZUN3dEpTR1o3Zm85LTN3cEl1alFKWGx5NVJUMm_SAYsBQVVfeXFMUGE0c3djYUo5NXRiMmNNRjJhTlJJdUE2dnlwWjlOTWFiVC15dEo5dGRuTEprSXdYTTR3S2VZSS11ZURiVG5IYmFhc1h4MmVYMktnQm11M0FZSzVzbnNCT1hkYW9HME1Ga1ZaVExFajc2S1NOQ3VKVll5X3BlN0VTd0wtUDdEUWRPV3RCQQ",
+      "description": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna' &nbsp;&nbsp; G1",
+      "imageUrl": null,
+      "source": "G1",
+      "publishedAt": "2027-01-01T23:20:34.000Z",
+      "firstSeenAt": "2027-01-02T03:26:45.718Z",
+      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+    },
+    {
+      "id": "event-86a84caf",
+      "category": "santa-catarina",
+      "title": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 3 horas - Defesa Civil",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUExmTEZYYjdTNkx1a3RFUUZVcXJsZFlWUU5hd1JqZ0dBczdXaVZsM1JVN0VnZXdYOW1OSjhGbERJU2FsSUZmS3RtUndRQmxya09oQWsyS0ZsQ3FzMGx0bjJxek52SFdWcVlwUGk1Z1RZeU9hSENxUXNVQXlrZHVOeF9VaWUzUUlLS2pzVVA4T0JtYXRLcElUVzIteGRZSnlsUHFwdlQ3Tl83ZTFfYlg4aTg2dw",
+      "description": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 3 horas &nbsp;&nbsp; Defesa Civil - SC",
+      "imageUrl": null,
+      "source": "Defesa Civil - SC",
+      "publishedAt": "2027-01-01T21:50:57.000Z",
+      "firstSeenAt": "2027-01-02T03:26:45.718Z",
+      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+    },
+    {
+      "id": "event-76d4cd1f",
+      "category": "brasil",
+      "title": "Conheça a história de Marcola",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tNWZ4dzZNSUcxWUxlVnhUa1lwLVF3VmZxSFNibHY0M1dOMTgya2FTblFZZU51YjJHTzE3dnhXNWwxN1NlSjZjUHR4UFduOHNDWFJQVXEtQ1FMNExSRkR3TjNvdTFfYTFSeXN0VmQ4VTBzdlVwNUJ1V0hLeHg",
+      "description": "Conheça a história de Marcola &nbsp;&nbsp; Brasil Paralelo",
+      "imageUrl": null,
+      "source": "Brasil Paralelo",
+      "publishedAt": "2027-01-01T21:39:58.000Z",
+      "firstSeenAt": "2027-01-02T03:26:45.718Z",
+      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+    },
     {
       "id": "event-5c2a814d",
       "category": "santa-catarina",
@@ -30,7 +102,19 @@
       "source": "Agência Brasil",
       "publishedAt": "2027-01-01T20:37:00.000Z",
       "firstSeenAt": "2027-01-01T23:09:27.938Z",
-      "lastSeenAt": "2027-01-01T23:09:27.938Z"
+      "lastSeenAt": "2027-01-02T03:26:45.718Z"
+    },
+    {
+      "id": "event-baca8ce9",
+      "category": "mundo",
+      "title": "EUA e Israel têm objetivos distintos ao atacar Irã, avalia professor",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZG01cmlPQWV6c0NYOW94dWQ2MUhJVTJobm9rOG9wMjVXY25GZVpyMnZhUmVQTGRTeFZEdHdpT0cxSHBOSjdENWxFaUtlZlA5blFuWVRVclZXYjhYaXg1aVBxMVhCT29mYTZ2cE13N2NsVjR3Z3poUWFjZlBxbmxIRGZ2V2NKbXNUbEJJdHI1OVdIWmQyTmcteHRJN0MtRVpQTnlVYm1vQmJ2eGJJ",
+      "description": "EUA e Israel têm objetivos distintos ao atacar Irã, avalia professor &nbsp;&nbsp; SBT News",
+      "imageUrl": null,
+      "source": "SBT News",
+      "publishedAt": "2027-01-01T20:37:00.000Z",
+      "firstSeenAt": "2027-01-02T03:26:45.718Z",
+      "lastSeenAt": "2027-01-02T03:26:45.718Z"
     },
     {
       "id": "event-33105cdc",
@@ -42,7 +126,7 @@
       "source": "Agência Brasil",
       "publishedAt": "2027-01-01T20:28:00.000Z",
       "firstSeenAt": "2027-01-01T23:09:27.938Z",
-      "lastSeenAt": "2027-01-01T23:09:27.938Z"
+      "lastSeenAt": "2027-01-02T03:26:45.718Z"
     },
     {
       "id": "event-1a346f10",
@@ -78,7 +162,7 @@
       "source": "Camboriú News",
       "publishedAt": "2027-01-01T20:06:49.000Z",
       "firstSeenAt": "2027-01-01T23:09:27.938Z",
-      "lastSeenAt": "2027-01-01T23:09:27.938Z"
+      "lastSeenAt": "2027-01-02T03:26:45.718Z"
     },
     {
       "id": "event-26f9a1e7",
@@ -90,7 +174,7 @@
       "source": "CBN São José dos Campos e Vale",
       "publishedAt": "2027-01-01T19:09:13.000Z",
       "firstSeenAt": "2027-01-01T23:09:27.938Z",
-      "lastSeenAt": "2027-01-01T23:09:27.938Z"
+      "lastSeenAt": "2027-01-02T03:26:45.718Z"
     },
     {
       "id": "event-2a03509c",
@@ -114,7 +198,7 @@
       "source": "www.jmlitoral.com.br",
       "publishedAt": "2027-01-01T17:52:25.000Z",
       "firstSeenAt": "2027-01-01T17:57:19.970Z",
-      "lastSeenAt": "2027-01-01T23:09:27.938Z"
+      "lastSeenAt": "2027-01-02T03:26:45.718Z"
     },
     {
       "id": "event-34ced76d",
@@ -307,38 +391,9 @@
       "publishedAt": "2027-01-01T07:25:59.000Z",
       "firstSeenAt": "2027-01-01T09:43:34.516Z",
       "lastSeenAt": "2027-01-01T09:43:34.516Z"
-    },
-    {
-      "id": "event-c2fd3965",
-      "category": "brasil",
-      "title": "Bora Brasil: Assista às principais notícias e análises do dia - 01-01-2027",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV01sVEh4bG04QUMwQ05nUUFKTzBXdV92T3lWdFBDV2FwME02ZWE1WU9aVDVLUlpjTjIzbUx0MzItRE1KRmZKTHRUTmYwUUp4eDk1ckg2WDZ0RFVIRWNvcTQ2QjRpUVQ2WDBVa184b2hmTWhpSkVZYy1BQk1oek9pMUFKUVVOTGVwMG1uNkNobmNCZVlMRnZhODlUVGFsVW56a21fTjJJcUxMeFRYVXJxTg",
-      "description": "Bora Brasil: Assista às principais notícias e análises do dia - 01-01-2027 &nbsp;&nbsp; Band",
-      "imageUrl": null,
-      "source": "Band",
-      "publishedAt": "2027-01-01T03:04:50.000Z",
-      "firstSeenAt": "2027-01-01T09:43:34.516Z",
-      "lastSeenAt": "2027-01-01T09:43:34.516Z"
     }
   ],
   "checks": [
-    {
-      "at": "2027-01-01T02:09:20.646Z",
-      "ok": true,
-      "partial": false,
-      "observedArticles": 15,
-      "newArticles": 6,
-      "categories": [
-        "brasil",
-        "santa-catarina",
-        "clima",
-        "mundo",
-        "america-latina",
-        "oceania"
-      ],
-      "inmetChecked": true,
-      "ensoChecked": true
-    },
     {
       "at": "2027-01-01T09:43:34.516Z",
       "ok": true,
@@ -389,14 +444,31 @@
       ],
       "inmetChecked": true,
       "ensoChecked": true
+    },
+    {
+      "at": "2027-01-02T03:26:45.718Z",
+      "ok": true,
+      "partial": false,
+      "observedArticles": 13,
+      "newArticles": 7,
+      "categories": [
+        "brasil",
+        "santa-catarina",
+        "clima",
+        "mundo",
+        "america-latina",
+        "oceania"
+      ],
+      "inmetChecked": true,
+      "ensoChecked": true
     }
   ],
   "checkCount": 4,
-  "lastSuccessfulAt": "2027-01-01T23:09:27.938Z",
+  "lastSuccessfulAt": "2027-01-02T03:26:45.718Z",
   "latest": {
     "alerts": {
       "checked": true,
-      "checkedAt": "2027-01-01T23:09:27.938Z",
+      "checkedAt": "2027-01-02T03:26:45.718Z",
       "warnings": [
         {
           "id": "56935",
@@ -410,65 +482,16 @@
           "url": "https://avisos.inmet.gov.br/"
         },
         {
-          "id": "56952",
-          "title": "Acumulado de Chuva",
-          "severity": "Perigo",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2027-01-02T00:00:00.000Z",
-          "endsAt": "2027-01-02T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56951",
-          "title": "Chuvas Intensas",
-          "severity": "Perigo Potencial",
-          "phase": "vigente",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2027-01-01T00:00:00.000Z",
-          "endsAt": "2027-01-02T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56944",
+          "id": "56954",
           "title": "Tempestade",
           "severity": "Perigo Potencial",
           "phase": "previsto",
           "regions": [
-            "DO",
             "DO",
             "DE"
           ],
-          "startsAt": "2027-01-02T00:00:00.000Z",
-          "endsAt": "2027-01-02T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56945",
-          "title": "Tempestade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [
-            "DO"
-          ],
-          "startsAt": "2027-01-02T00:00:00.000Z",
-          "endsAt": "2027-01-02T00:00:00.000Z",
-          "source": "INMET",
-          "url": "https://avisos.inmet.gov.br/"
-        },
-        {
-          "id": "56953",
-          "title": "Baixa Umidade",
-          "severity": "Perigo Potencial",
-          "phase": "previsto",
-          "regions": [],
-          "startsAt": "2027-01-02T00:00:00.000Z",
-          "endsAt": "2027-01-02T00:00:00.000Z",
+          "startsAt": "2027-01-03T00:00:00.000Z",
+          "endsAt": "2027-01-03T00:00:00.000Z",
           "source": "INMET",
           "url": "https://avisos.inmet.gov.br/"
         }
@@ -476,7 +499,7 @@
     },
     "enso": {
       "checked": true,
-      "checkedAt": "2027-01-01T23:09:27.938Z",
+      "checkedAt": "2027-01-02T03:26:45.718Z",
       "bulletin": {
         "status": "El Niño Advisory",
         "issued": "10 December 2026",

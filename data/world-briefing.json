@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": "1.0",
-  "fetchedAt": "2027-01-01T23:09:27.938Z",
+  "fetchedAt": "2027-01-02T03:26:45.718Z",
   "priority": [
     "Brasil",
     "Santa Catarina",
@@ -22,6 +22,22 @@
       "label": "Brasil",
       "articles": [
         {
+          "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 02-01-2027",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd2tNWFhyWEszQXhsWmJ4Yk9LZDN3cUJPMlRsR2Rham9JRTU0TGZ4X3h6WUpyLUU3dzBCemxaWXlNbnUwZGZLdzBXaEQ3bm1RQWNBYkRzTlRkTTNLSDBNMW5OaXphUmJIWmpMUUtRWVdrbmNLd29ncWxYek1IQkZNMjVjRGFnbmtjT2VjMWFpVjVZbERWcG9sVWoxSFkzejg4ZjFqOHFGdnZ6NUFjcEg5eXV0b1ZHWkItczVNdGwyRGZQcEE?oc=5",
+          "publishedAt": "2027-01-02T03:04:04.000Z",
+          "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 02-01-2027 &nbsp;&nbsp; Band",
+          "source": "Band",
+          "imageUrl": null
+        },
+        {
+          "title": "Conheça a história de Marcola",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tNWZ4dzZNSUcxWUxlVnhUa1lwLVF3VmZxSFNibHY0M1dOMTgya2FTblFZZU51YjJHTzE3dnhXNWwxN1NlSjZjUHR4UFduOHNDWFJQVXEtQ1FMNExSRkR3TjNvdTFfYTFSeXN0VmQ4VTBzdlVwNUJ1V0hLeHg?oc=5",
+          "publishedAt": "2027-01-01T21:39:58.000Z",
+          "description": "Conheça a história de Marcola &nbsp;&nbsp; Brasil Paralelo",
+          "source": "Brasil Paralelo",
+          "imageUrl": null
+        },
+        {
           "title": "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza",
           "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza",
           "publishedAt": "2027-01-01T20:37:00.000Z",
@@ -36,22 +52,6 @@
           "description": "Uma mulher de 27 anos morreu após o desabamento da estrutura de um bar em uma festa de réveillon em Salvador (BA). Ao menos outras cinco pessoas foram encaminhadas ao Hospital Geral do Estado (HGE) com ferimentos leves ou moderados. A vítima era Maria Luísa Gama de Andrade. Natural de Euclides da Cunha, Maria Luísa era médica e trabalhava no município de Tucano, no nordeste baiano. O Conselho Regional de Medicina do Estado da Bahia emitiu nota de pesar. Notícias relacionadas: Bombeiros buscam 3 desaparecidos após naufrágio na Região dos Lagos. A tragédia ocorreu no bar Blue Praia, no bairro de Rio Vermelho. Segundo a Defesa Civil de Salvador, o bar tinha dois pavimentos e a parte de cima desabou sobre pessoas que estavam embaixo se abrigando da chuva. Ainda de acordo com a Codesal, uma avaliação preliminar da estrutura identificou sinais de oxidação das partes metálicas e descamação do concreto. Mas as causas definitivas ainda dependem de avaliação técnica. Não há informações sobre superlotação no dia da festa. Em nota, o Blue Praia afirmou que funciona legalmente há 12 anos e que es",
           "source": "Agência Brasil",
           "imageUrl": "https://imagens.ebc.com.br/NhQC9TcA5laKa0rf6NOYIgezoAg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2027/01/01/desabamento_em_festa_de_ano_novo_em_salvador_ba_mata_uma_mulher.jpg?itok=hLcNdZa1"
-        },
-        {
-          "title": "Bombeiros buscam 3 desaparecidos após naufrágio na Região dos Lagos",
-          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/bombeiros-buscam-3-desaparecidos-apos-naufragio-na-regiao-dos-lagos",
-          "publishedAt": "2027-01-01T20:20:00.000Z",
-          "description": "O Corpo de Bombeiros Militar do Estado do Rio de Janeiro (CBMERJ) informou que seguem nesta sexta-feira (1º) as buscas por três pessoas desaparecidas após o naufrágio de uma embarcação de pesca na Região dos Lagos, ocorrido na tarde de quinta-feira (31). No dia do acidente, duas pessoas foram retiradas do mar com vida por um navio de cruzeiro que passava próximo ao local do naufrágio, a cerca 17 quilômetros (km) da costa. Notícias relacionadas: Presidente do Santos afirma que contrato de Diógenes será cumprido. Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios. O Posto de Comando e de apoio à operação está montado na Praia dos Anjos, em Arraial do Cabo. As buscas também abrangem a região da Ilha do Farol do Cabo. Segundo o relato dos sobreviventes, dois dos desaparecidos podem ter tentado chegar à ilha a nado. A embarcação foi localizada virada e parcialmente submersa na altura de Jaconé, em Saquarema, a cerca de 70 km do local do acidente. Como os destroços continuaram em movimento, as equipes marcaram um novo ponto de interesse, onde as buscas submersas foram co",
-          "source": "Agência Brasil",
-          "imageUrl": "https://imagens.ebc.com.br/qtzRGgZ-Tr00daMVKAgJwN8DldU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2027/01/01/bombeiros_buscam_3_desaparecidos_apos_naufragio_na_regiao_dos_lagos01_0.jpg?itok=9KkvIXgx"
-        },
-        {
-          "title": "Campeã da Libertadores, Byanca Brasil se consagra Rainha da América",
-          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/campea-da-libertadores-byanca-brasil-se-consagra-rainha-da-america",
-          "publishedAt": "2027-01-01T20:13:00.000Z",
-          "description": "Campeã da Libertadores Feminina pelo Cruzeiro, Byanca Brasil foi a ganhadora do prêmio Rainha da América, organizado pelo jornal uruguaio El País . Em pleito que teve a participação de 250 jornalistas do continente, a jogadora de 31 anos recebeu 66 votos, 26 a mais que a também atacante Vic Albuquerque, do Corinthians, que ficou na segunda colocação. A reportagem sobre a premiação destaca que Byanca teve que superar crises de ansiedade durante a temporada 2025, em que cogitou parar de jogar, para brilhar em 2026, marcando 17 gols em 33 jogos, com nove assistências. Na campanha que culminou no inédito título cruzeirense na Libertadores, a atacante e capitã terminou como artilheira, balançando as redes seis vezes. Notícias relacionadas: Futebol feminino: 2026 foi de novos protagonistas e seleção irregular. O reconhecimento feminino surgiu em 2021, 35 anos após o El País se tornar responsável pelo Rei da América, premiação criada originalmente pelo jornal venezuelano El Mundo em 1971. Entre as mulheres, o Brasil é amplamente hegemônico, com cinco ganhadoras. Apenas em 2022, quando a ata",
-          "source": "Agência Brasil",
-          "imageUrl": "https://imagens.ebc.com.br/0S_PcSy6ernt2TaYNyazsZG3QT8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2027/01/01/campea_da_libertadores_byanca_brasil_se_consagra_rainha_da_america.jpg?itok=QwwBogrg"
         }
       ],
       "checked": true,
@@ -62,10 +62,10 @@
       "label": "Santa Catarina",
       "articles": [
         {
-          "title": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 2 horas - Defesa Civil",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT0puV2NPUFJreDJFYy1GdmF1MkQzVEt4a2tKREdUb1hjdGdCaXBVOVlzRm5QamJYVnl1ZS1xU3F5ZnBfQ2U0MndKNUswT0c1NzRwUG1pRHY0RTlzbVk2d3ZxMlRkREoyU29TamRVSnVYVE5iZjlsZjRCZ3hwaVRxdGVGSDhxWjlKT3ZudXdKMDZFRTdWanlnSXAwREttUmNvTkEyWDJlUGdCRDdRcXUwUFJ3WQ?oc=5",
-          "publishedAt": "2027-01-01T21:00:42.000Z",
-          "description": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 2 horas &nbsp;&nbsp; Defesa Civil - SC",
+          "title": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 3 horas - Defesa Civil",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUExmTEZYYjdTNkx1a3RFUUZVcXJsZFlWUU5hd1JqZ0dBczdXaVZsM1JVN0VnZXdYOW1OSjhGbERJU2FsSUZmS3RtUndRQmxya09oQWsyS0ZsQ3FzMGx0bjJxek52SFdWcVlwUGk1Z1RZeU9hSENxUXNVQXlrZHVOeF9VaWUzUUlLS2pzVVA4T0JtYXRLcElUVzIteGRZSnlsUHFwdlQ3Tl83ZTFfYlg4aTg2dw?oc=5",
+          "publishedAt": "2027-01-01T21:50:57.000Z",
+          "description": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 3 horas &nbsp;&nbsp; Defesa Civil - SC",
           "source": "Defesa Civil - SC",
           "imageUrl": null
         },
@@ -94,27 +94,27 @@
       "label": "Clima e El Niño",
       "articles": [
         {
+          "title": "BRASIL. El Niño deve enfraquecer no 1º semestre e cederá lugar à La Niña",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNXUXJpeWZadXF6d0NJaEFkc0JVcUszWXJ5UkhQQURJSmdON3pORTdyMFg0SVJKdmZwb2gzQjZHMUZ0UzFXVGZzNmZ6ekszVlZwMWlycEo3R3F5aU12VlNKTjV6eXNwbWtIVTM0aFlVWVhGVm1zZUJpWEdhU0wxelc1VXZSOEM2LVhPUWU1bV9tazhyX2FNeDNrQkFoX0dKZjNTZGFtVTBxYnlGVHRERFhWTGNWUQ?oc=5",
+          "publishedAt": "2027-01-02T03:03:00.000Z",
+          "description": "BRASIL. El Niño deve enfraquecer no 1º semestre e cederá lugar à La Niña &nbsp;&nbsp; Claudemir Pereira",
+          "source": "Claudemir Pereira",
+          "imageUrl": null
+        },
+        {
+          "title": "Verão 2027 terá calor acima da média e mais chuva no Sudeste",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVVo4ZUVCb3kyRWJINUVoX3FXMlVSRU9ZdVF3X29nWkJfRlk1R19raTNYZ0E2Qk1ZMmRkSEJzSDVvQmxBMGhhQ1J4SjdGZmNsNDNOR2c2aXpmYllSUjAzSjVLbnBBX1U2aU1MQlVhMHROU2M5RW95TnZnbDNDT1VuRG53?oc=5",
+          "publishedAt": "2027-01-01T23:22:04.000Z",
+          "description": "Verão 2027 terá calor acima da média e mais chuva no Sudeste &nbsp;&nbsp; Imprensa 24h",
+          "source": "Imprensa 24h",
+          "imageUrl": null
+        },
+        {
           "title": "El Niño deve influenciar o clima até maio de 2027",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2g3N1FMNVdINV9odHRSWEhuZmxLOTlNejFLRWFoSWRJZEpvMndUbzdnZzI5bFBtbkZMQXItSFVKdzZoc2hicGllWUZhTnp5TEY3dzNOMHRjRFgxZzVTdUVTMnVXOERGX1ZjVUlVRVg2bkhHM1dOZ0JqR0VlQmdySGVOYw?oc=5",
           "publishedAt": "2027-01-01T19:09:13.000Z",
           "description": "El Niño deve influenciar o clima até maio de 2027 &nbsp;&nbsp; CBN São José dos Campos e Vale",
           "source": "CBN São José dos Campos e Vale",
-          "imageUrl": null
-        },
-        {
-          "title": "Inmet prevê calor acima da média no verão 2026/2027 sob El Niño",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdjZ5cnB2bnFydVVQSjZKQUVXTEZxZW5IX2ZUSHFieFVBMjRBMFNwTG5HRGtVaV9oVVl4QWY0NzEzNjk2Q1pmbU1fR285TlRyMlJERmhUX09BRGFQQnlFY3dFaGNCTUxzUGFoeW5NVDIwSVExR2xkbVpvQW1tWnl6UGMxVTdBOWZldXdEZ0xHWGVCaHNpbEtsTEhyd2RrS0VsMFlBRw?oc=5",
-          "publishedAt": "2027-01-01T16:03:25.000Z",
-          "description": "Inmet prevê calor acima da média no verão 2026/2027 sob El Niño &nbsp;&nbsp; Mix Vale",
-          "source": "Mix Vale",
-          "imageUrl": null
-        },
-        {
-          "title": "Depois de um verão de calor intenso, RJ pode ter frio mais forte com chegada da La Niña em 2027",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORkRsMlFIQnc0VGlyWEU0dlpaUXJ4STdfYlRxbjdQaW5EdWpqZmdZRW9lV2tEUnpianJuZWZScmZhX2tKZDh6T3hDQmNqVE5SQzBzR2tWak1ZWEExeFMyN3pUc1VqLUN6M1JxcVhmcFhBOE9fMWlyTkM3aE9PX0phaGZMajFEYWlEaEloeGtBRHRfcHBsTnJHcFlkTzFXOFRYOU9EUGZIeVZLTEJTUXVaMVVUbWlNTkRkcXZLN1ktbVhSQkJfRVA2VTlzaWhnVGRMQ19vRVd0M1FLTWtMQzdXalpB?oc=5",
-          "publishedAt": "2027-01-01T13:54:47.000Z",
-          "description": "Depois de um verão de calor intenso, RJ pode ter frio mais forte com chegada da La Niña em 2027 &nbsp;&nbsp; Diário do Rio",
-          "source": "Diário do Rio",
           "imageUrl": null
         }
       ],
@@ -126,27 +126,27 @@
       "label": "Mundo",
       "articles": [
         {
-          "title": "Principais notícias do mundo na tarde de hoje (31)",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZEkwOUN5YkF3V1NNS1ZZX243YmlZSndsZTF5NTV0MG81azNzVW9xbVhCNHBueTAwTVV6dzBHVml3YzBVbHNaSmhvX1gxQzZvOWpvMlRrTDlVMngzRjdGandSUUNQUXJ5X3RNZjdHbWRjUFFGdlh4MDJUbTJaeExLVTIxa05ESmZncXBxOHF2bFRYeEZ6U1lIRU9BclQ2dnBKeGE1X0xHWC1wcXFD?oc=5",
-          "publishedAt": "2027-01-01T18:20:41.000Z",
-          "description": "Principais notícias do mundo na tarde de hoje (31) &nbsp;&nbsp; Tribuna do Sertão",
-          "source": "Tribuna do Sertão",
+          "title": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 02-01-2027",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd2tNWFhyWEszQXhsWmJ4Yk9LZDN3cUJPMlRsR2Rham9JRTU0TGZ4X3h6WUpyLUU3dzBCemxaWXlNbnUwZGZLdzBXaEQ3bm1RQWNBYkRzTlRkTTNLSDBNMW5OaXphUmJIWmpMUUtRWVdrbmNLd29ncWxYek1IQkZNMjVjRGFnbmtjT2VjMWFpVjVZbERWcG9sVWoxSFkzejg4ZjFqOHFGdnZ6NUFjcEg5eXV0b1ZHWkItczVNdGwyRGZQcEE?oc=5",
+          "publishedAt": "2027-01-02T03:04:04.000Z",
+          "description": "Jornal da Band ao vivo: Assista às principais notícias do Brasil e do mundo - 02-01-2027 &nbsp;&nbsp; Band",
+          "source": "Band",
           "imageUrl": null
         },
         {
-          "title": "Esportes em 2027: calendário tem Copa do Mundo, Pan-Americano e mais eventos",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2MkMzMVF2UjhOUV9PX3JoZThqOV9XTzlMa01TNzhSQzFqaVRuV25VaW9ZTlNJc0FNN0Qwa3RWa3BRWVIzWmlqYmlLNllaR0JUMFA2TVpGZkRTTnc2clE4WHpFTDNVajdqRV9OS0o5T1pJMFM5ZUlaZQ?oc=5",
-          "publishedAt": "2027-01-01T15:22:32.000Z",
-          "description": "Esportes em 2027: calendário tem Copa do Mundo, Pan-Americano e mais eventos &nbsp;&nbsp; Rádio Itatiaia",
-          "source": "Rádio Itatiaia",
+          "title": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna'",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zUjZBbXNnVzJCcnQyZDFHNGt0ZWNHaHRtNEFtUC1iOUhMaXlkQXVYUWhwS1RDWkc2bE9lWFFqY2xVMUtDYmNBbDQxNHVqUWUtemJxWV9uNGlVdFp0ajU3ZUN3dEpTR1o3Zm85LTN3cEl1alFKWGx5NVJUMm_SAYsBQVVfeXFMUGE0c3djYUo5NXRiMmNNRjJhTlJJdUE2dnlwWjlOTWFiVC15dEo5dGRuTEprSXdYTTR3S2VZSS11ZURiVG5IYmFhc1h4MmVYMktnQm11M0FZSzVzbnNCT1hkYW9HME1Ga1ZaVExFajc2S1NOQ3VKVll5X3BlN0VTd0wtUDdEUWRPV3RCQQ?oc=5",
+          "publishedAt": "2027-01-01T23:20:34.000Z",
+          "description": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna' &nbsp;&nbsp; G1",
+          "source": "G1",
           "imageUrl": null
         },
         {
-          "title": "De eleições à Copa do Mundo: os principais acontecimentos de 2026",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFdULU5HUExnSG1pdk50dm9TT0RhZS1paDM2bE94TmtubXd2U0JHWk5kaC05X0loRklweUd4bzJpMWRLeTdHcXAxVVN6SEhoRHZteXJ5eUg3ekxMUTMyelFHQXV1TmtNVjJ4QjZsY01QSVdVd2ZvUnZEcURqYy1aR1VwRzZCeEZrdWtjNWNNdTdvajRmT3JrMG1YUDF1UQ?oc=5",
-          "publishedAt": "2027-01-01T14:15:00.000Z",
-          "description": "De eleições à Copa do Mundo: os principais acontecimentos de 2026 &nbsp;&nbsp; Portal A12",
-          "source": "Portal A12",
+          "title": "EUA e Israel têm objetivos distintos ao atacar Irã, avalia professor",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZG01cmlPQWV6c0NYOW94dWQ2MUhJVTJobm9rOG9wMjVXY25GZVpyMnZhUmVQTGRTeFZEdHdpT0cxSHBOSjdENWxFaUtlZlA5blFuWVRVclZXYjhYaXg1aVBxMVhCT29mYTZ2cE13N2NsVjR3Z3poUWFjZlBxbmxIRGZ2V2NKbXNUbEJJdHI1OVdIWmQyTmcteHRJN0MtRVpQTnlVYm1vQmJ2eGJJ?oc=5",
+          "publishedAt": "2027-01-01T20:37:00.000Z",
+          "description": "EUA e Israel têm objetivos distintos ao atacar Irã, avalia professor &nbsp;&nbsp; SBT News",
+          "source": "SBT News",
           "imageUrl": null
         }
       ],
@@ -157,6 +157,14 @@
       "id": "america-latina",
       "label": "América Latina",
       "articles": [
+        {
+          "title": "Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal - pontaporaemdia",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX3dObVdSUTl3OUpmcmhkMWUxQ1o3bWx1alF6NTFRX0I2Ul90RURiTkhiczFaN01faXNvVmtXYk1xb0o3aFd1NWZpME9OcU9HTmR2SXJnWkFva0lvMWh0bVpkc2xfUzBOR2J1ZmMxWmlETks0YzJmVXRaSDR2ckdLV2IwOFQyUXdjYnF2QTlCSEVCN3B1MEFBQW1Balc0OEN6dUlLLVYxWGtIZHVsaWdTbDhB?oc=5",
+          "publishedAt": "2026-12-30T22:17:07.000Z",
+          "description": "Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal &nbsp;&nbsp; pontaporaemdia",
+          "source": "pontaporaemdia",
+          "imageUrl": null
+        },
         {
           "title": "Encontro de Trump na Flórida expõe divisão política e diplomática na América Latina em relação a Cuba - RFI",
           "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVE5ReU5XSFAxOWFfSm52VWx4UkFDcXV0YlBKZWptTVMtQnI1cEhkOG5oVGlpNDBnbmRxUm1HNlAxeVYtdGJLTzI1Q01LcXhhTFdPT2ZfV0ExRkN5S3BZWDFGdjNuZG9oS0xNam9Tc1ZqakpGcy00emh6R3pfRHZnc0c2cUZ0WUkyVHlDMkNXSXhEUE1nMzBaQVEtQlVrNXQ1MW14RmVkRWhaMVlXdG5xcko5UnhyYlFhNVkwTkVpZGlCc0JfTUg1cVVHd25vMTEzOXl6MGZLamdGdmNpcjY1Wnl0X1BRX1FKeW1EUVUtNDZaQ2MxajVtWnpWRFhaZXZuWHZQV0NCTF9fREdycjkxTlE5bUI?oc=5",
@@ -237,65 +245,16 @@
         "url": "https://avisos.inmet.gov.br/"
       },
       {
-        "id": "56952",
-        "title": "Acumulado de Chuva",
-        "severity": "Perigo",
-        "phase": "previsto",
-        "regions": [],
-        "startsAt": "2027-01-02T00:00:00.000Z",
-        "endsAt": "2027-01-02T00:00:00.000Z",
-        "source": "INMET",
-        "url": "https://avisos.inmet.gov.br/"
-      },
-      {
-        "id": "56951",
-        "title": "Chuvas Intensas",
-        "severity": "Perigo Potencial",
-        "phase": "vigente",
-        "regions": [
-          "DO"
-        ],
-        "startsAt": "2027-01-01T00:00:00.000Z",
-        "endsAt": "2027-01-02T00:00:00.000Z",
-        "source": "INMET",
-        "url": "https://avisos.inmet.gov.br/"
-      },
-      {
-        "id": "56944",
+        "id": "56954",
         "title": "Tempestade",
         "severity": "Perigo Potencial",
         "phase": "previsto",
         "regions": [
-          "DO",
           "DO",
           "DE"
         ],
-        "startsAt": "2027-01-02T00:00:00.000Z",
-        "endsAt": "2027-01-02T00:00:00.000Z",
-        "source": "INMET",
-        "url": "https://avisos.inmet.gov.br/"
-      },
-      {
-        "id": "56945",
-        "title": "Tempestade",
-        "severity": "Perigo Potencial",
-        "phase": "previsto",
-        "regions": [
-          "DO"
-        ],
-        "startsAt": "2027-01-02T00:00:00.000Z",
-        "endsAt": "2027-01-02T00:00:00.000Z",
-        "source": "INMET",
-        "url": "https://avisos.inmet.gov.br/"
-      },
-      {
-        "id": "56953",
-        "title": "Baixa Umidade",
-        "severity": "Perigo Potencial",
-        "phase": "previsto",
-        "regions": [],
-        "startsAt": "2027-01-02T00:00:00.000Z",
-        "endsAt": "2027-01-02T00:00:00.000Z",
+        "startsAt": "2027-01-03T00:00:00.000Z",
+        "endsAt": "2027-01-03T00:00:00.000Z",
         "source": "INMET",
         "url": "https://avisos.inmet.gov.br/"
       }
